@@ -22,8 +22,8 @@ Since v172 pass B also checks each learner line's English as a Recall prompt
 **Batch 3 is released at v173** (2026-11-26): Classifiers & Demonstratives,
 Drinks, Numbers, Restaurant & Ordering, Tourist Attractions, plus four existing
 lines William changed by ear. Record: `docs/review/2026-11-17-batch-3-review.md`.
-**Once it is pushed, check the audio:** `python3 tools/content-batch/audio_release_check.py
---base <the commit before v173>` — 67 clips expected.
+**The audio is checked:** `audio_release_check.py` against the pushed release —
+67 clips expected, 67 changed.
 
 **21 of 52 lessons meet the lesson rules; 31 remain.**
 
@@ -35,14 +35,25 @@ lines William changed by ear. Record: `docs/review/2026-11-17-batch-3-review.md`
   list is in the v172 delivery note and STATUS.
 - **QA of v170 and v171** in the app — the five lessons, and Body Parts
   sentence 5 and chat line 3.
-- **Whether to narrow the two-signal rule** to points about meaning, register
-  or word choice (BACKLOG, Content). Batch 3, reviewed twice, showed that two
-  models agreeing on a small point does not survive a second run.
 
 **Next: batch 4, by `CONTENT_PLAYBOOK.md`.** The worklist's next five are
 Colors, Cooking & Kitchen, Asking Directions, Emergencies and Feelings &
 Emotions — all ordinary vocabulary lessons, each about 3 sentences and 5 words
-short. **The scripts are in `tools/content-batch/`** — read its README first.
+short.
+
+**Batch 4 carries a one-batch trial of the settling rule (William,
+2026-11-26) — not a change to the playbook.** Batch 3, reviewed twice by fresh
+sessions, showed that A and A2 agreeing on a small point often does not survive
+a second run (`docs/review/2026-11-17-batch-3-review.md` §4). For batch 4 only:
+an agreement whose sole point is adding or dropping one of a fixed list — 唔該
+(m4 goi1), a pronoun, 啲 (di1), 咁 (gam2), 都 (dou1), 真係 (zan1 hai6), or a
+final particle — does not count as a signal. It is logged, not applied, and
+every other agreement settles by playbook §4 as written. The list is fixed
+before the review, not judged line by line. The trial is applied in the batch
+4 review document and an optional `compare.py` flag; CONTENT_PLAYBOOK.md §4
+stays as it is. **After batch 4, compare** — how many agreements the list
+removed, and whether any removed point looked real — **and William decides**
+whether it becomes a rule, is dropped, or runs one more batch. **The scripts are in `tools/content-batch/`** — read its README first.
 What batches 2 and 3 taught, now in the playbook or the backlog:
 - Write each line's purpose so it does not hand over the wording (step 4) —
   batch 3 still lost ten agreements to it ("suggest", "when", "some").
