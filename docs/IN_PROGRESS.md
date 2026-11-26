@@ -27,18 +27,19 @@ data, docs and all 75 clips match.
 **16 of 52 lessons meet the lesson rules; 36 remain.**
 
 **Waiting on William — none of it blocks batch 3:**
-- **Device QA of v172** — Chat's Read · Speak · Recall selector, *Play whole
+- **Device QA of v172** (deployed 2026-11-26) — Chat's Read · Speak · Recall selector, *Play whole
   chat*, the new Recall mode, and Fill-the-Gap gone (DES-66, MOCK-41). The QA
   list is in the v172 delivery note and STATUS.
-- **Tier-1 spec rule 8, proposed with Recall:** a learner turn's English has to
-  be a fair prompt for its line, now that Recall shows it as one. Confirm or
-  reword (CONTENT_SPEC_TIER1.md).
 - **嘅 (ge3) or a classifier** for "my" and "your" in two existing lines
   (BACKLOG, Content). Undecided, so both stay.
 - **Whether `generate-audio.js` should take a list in `--force`** before batch
   3, so a release is one command, not nine (BACKLOG, Content).
 - **QA of v170 and v171** in the app — the five lessons, and Body Parts
   sentence 5 and chat line 3.
+
+**Batch 3 is being drafted in another chat (2026-11-26).** Its review is being
+redone against the v172 playbook: no Fill-the-Gap options, and pass B now also
+checks each learner line's English as a Recall prompt (tier-1 spec rule 8).
 
 **Next: batch 3, by `CONTENT_PLAYBOOK.md`.** The worklist's worst five are
 Classifiers & Demonstratives, Drinks, Numbers, Restaurant & Ordering and

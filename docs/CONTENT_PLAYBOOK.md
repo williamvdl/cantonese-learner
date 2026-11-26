@@ -14,7 +14,7 @@ the author uses along the way are in `tools/content-batch/`.*
 The four lesson rules, the same at every tier, are in `CONTENT.md` §3. The
 reasoning behind this design is in `PROPOSAL-content-playbook.md`.
 
-Last updated: 2026-11-17 · sw.js at v171
+Last updated: 2026-11-26 · sw.js at v172
 
 > **Status: CONFIRMED by William, 2026-11-14.** This is the process for all
 > content from here on; he expects it to change in small ways as it is used,
@@ -213,6 +213,13 @@ Nothing else — no English, no topic name.
 they mean different things, that is a **meaning flag**. A note about a line
 reading as written Chinese is a **written-form flag**. A note about ambiguity
 is recorded and not acted on — in the pilot all eight were noise.
+**For a learner's chat line, compare once more, the other way round** (since
+v172; tier-1 spec rule 8). Chat's Recall mode shows that line's English as the
+prompt, so the English has to be a fair one. If pass B's literal translation
+says clearly more than the lesson's English — the English is a looser
+paraphrase that several different replies would fit — or the English copies
+the Cantonese so word for word that it hands over the wording, that is a
+**prompt flag**. It is settled by rewriting the English, not the Cantonese.
 
 **Pass C — Rubric read.**
 *Packet:* the scene card; every line with Chinese, jyutping and English; the
@@ -255,6 +262,7 @@ when an AI's judgement of Cantonese can be trusted.
 | The flag | What the author does | Why |
 |---|---|---|
 | **Meaning** — pass B's translation differs from the lesson's English | Fix the line | A model compares two English sentences reliably |
+| **Prompt** — a learner's chat line whose English is looser than pass B's translation, or gives the wording away | Fix the English, not the Cantonese | The same comparison of two English sentences; the line itself is not in question (since v172) |
 | **Flow or scene** — a "no" to any of pass C's chat questions | Fix the chat, changing the scene if that is the honest fix | Pass C caught two real faults this way in the pilot |
 | **Too hard, or breaks a spec rule** | Fix the line | Countable against the spec |
 | **On the house list** | Fix the line | A native speaker has already ruled on it |

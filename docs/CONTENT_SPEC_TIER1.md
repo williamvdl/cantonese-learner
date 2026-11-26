@@ -5,7 +5,7 @@ Read this before authoring a new topic or retrofitting an existing tier-1
 lesson. `CONTENT.md` records what exists and what is planned; this file records
 how to build one. Its sibling is `CONTENT_SPEC_TIER2.md`.*
 
-Last updated: 2026-11-12 · sw.js at v167
+Last updated: 2026-11-26 · sw.js at v172
 
 > **Status: APPROVED by William, 2026-11-12.** Tier 1 had never had a written
 > spec — CONTENT.md §3 only described what was built. This is the first one,
@@ -171,8 +171,9 @@ drift. Everything else in this file is the part that is particular to tier 1.
    Recall mode shows that English, with the line before it, and asks for the
    Cantonese (DES-66), so the English has to carry what the line says — not a
    looser paraphrase that several different replies would fit, and not a gloss
-   that gives the wording away. *Proposed 2026-11-26 with Recall; for William to
-   confirm.* Replaces the `opts`/`optsJ` rule, retired with Fill-the-Gap.
+   that gives the wording away. *Decided 2026-11-26,* with Recall. Checked at
+   review as a **prompt flag** (playbook, pass B). Replaces the `opts`/`optsJ`
+   rule, retired with Fill-the-Gap.
 9. **A named speaker matches the voice that reads the part.** CONTENT.md §3.
    *As built.*
 10. **Each scene declares its setting** — home and family, everyday life,
