@@ -138,14 +138,19 @@
         },
         {
           "sid": "location-t1-s03",
-          "c": "你嘅銀包喺袋入面。",
-          "j": "nei5 ge3 ngan4 baau1 hai2 doi2 jap6 min6.",
+          "c": "你個銀包喺袋入面。",
+          "j": "nei5 go3 ngan4 baau1 hai2 doi2 jap6 min6.",
           "e": "Your wallet is inside the bag.",
           "bd": [
             {
-              "c": "你嘅",
-              "j": "nei5 ge3",
+              "c": "你",
+              "j": "nei5",
               "e": "your"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "(classifier)"
             },
             {
               "c": "銀包",

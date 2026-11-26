@@ -41,6 +41,13 @@
  * newly added content. Edited existing text won't auto-detect as stale — delete
  * the specific file, or use --force, to regenerate it.
  *
+ * --force=<scope> regenerates every file whose path contains the scope, so a
+ * release that changes clips under their old names lists them all in ONE run:
+ * --force=a,b,c. Until v173 it took one scope per run, a release needed one
+ * command per scope, and a command that was missed failed silently (v170's
+ * Body Parts sentence 5). A scope that matches no file is now an error before
+ * anything is generated, so a typo cannot pass as a clip that was regenerated.
+ *
  * AFTER ANY --force RUN (or deleting a file to regenerate it): bump AUDIO_CACHE
  * in sw.js. Since v161 the app keeps every clip it has played in a cache that
  * deploys don't clear, so a regenerated file under an old name is never
@@ -81,6 +88,8 @@
  *   node tools/generate-audio.js --convo=beginner-s1 # one checkpoint conversation
  *   node tools/generate-audio.js --force             # regenerate EVERYTHING
  *   node tools/generate-audio.js --force=greetings   # regenerate one topic/convo's existing files too
+ *   node tools/generate-audio.js --force=topic-drinks-r1,drinks-t1-s05,attractions-009
+ *                                                    # several scopes in one run, comma-separated
  *   node tools/generate-audio.js --out=../audio-sample   # write elsewhere — audition without touching audio/
  *   node tools/generate-audio.js --provider=google   # the old backend
  *   node tools/generate-audio.js --delay=3000        # ms between calls; raise if you hit 429s
@@ -114,7 +123,8 @@ const args = process.argv.slice(2);
 const arg = (name) => { const m = args.find(a => a.startsWith(`--${name}=`)); return m ? m.split('=').slice(1).join('=') : null; };
 const DRY = args.includes('--dry');
 const FORCE_ALL = args.includes('--force');
-const FORCE_SCOPE = arg('force');
+// --force=a,b,c — any number of scopes, comma-separated (since v173).
+const FORCE_SCOPES = (arg('force') || '').split(',').map(s => s.trim()).filter(Boolean);
 const ONLY_TOPIC = arg('topic');
 const ONLY_CONVO = arg('convo');
 const PROVIDER = (arg('provider') || 'azure').toLowerCase();
@@ -313,12 +323,22 @@ function collectJobs() {
 
 function needsGeneration(job) {
   if (FORCE_ALL) return true;
-  if (FORCE_SCOPE && job.outPath.includes(FORCE_SCOPE)) return true;
+  if (FORCE_SCOPES.some(scope => job.outPath.includes(scope))) return true;
   return !fs.existsSync(job.outPath);
 }
 
 async function main() {
   const jobs = collectJobs();
+
+  // Every --force scope must match at least one file. Checked before anything
+  // is generated — or, with --dry, before the plan is printed.
+  const unmatched = FORCE_SCOPES.filter(scope => !jobs.some(j => j.outPath.includes(scope)));
+  if (unmatched.length) {
+    log(`\n--force scope matches no file: ${unmatched.join(', ')}`);
+    log('Nothing generated. Check the spelling against the output layout above (a sid, a word id, or topic-<key>-r<round>).');
+    process.exitCode = 1;
+    return;
+  }
   const pending = jobs.filter(needsGeneration);
 
   log(`\nProvider: ${provider.label}`);
@@ -327,6 +347,8 @@ async function main() {
   log(`${jobs.length} total items (${pending.length} to generate, ${jobs.length - pending.length} already exist).`);
   log(`Words/sentences voice: ${VOICE_NAME}`);
   log(`Conversation voices: You=${VOICE_YOU}  Other=${VOICE_OTHER}\n`);
+  FORCE_SCOPES.forEach(scope => log(`  --force ${scope}: ${jobs.filter(j => j.outPath.includes(scope)).length} file(s)`));
+  if (FORCE_SCOPES.length) log('');
 
   if (DRY) {
     pending.forEach(j => log(`  would generate: ${j.label}  [${j.voice}]`));

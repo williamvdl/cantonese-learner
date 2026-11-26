@@ -128,7 +128,9 @@ The author delivers the changed files with the batch's lessons deleted from
 William unzips over the repo, runs the commands, then commits and pushes — in
 that order, so data and audio go live together. New lines generate on a plain
 run; rewritten sentences and any changed chat need `--force` and an
-`AUDIO_CACHE` bump (tier-1 spec §10.6). **Once it is pushed, the author checks
+`AUDIO_CACHE` bump (tier-1 spec §10.6). **Since v173 that is one command:**
+`--force` takes every scope at once, comma-separated, and a scope that matches
+no file stops the run before anything is generated. **Once it is pushed, the author checks
 the audio against the data** with `tools/content-batch/audio_release_check.py`:
 a missed `--force` run fails silently, leaving new text over an old clip, and
 v170 had one.
@@ -335,6 +337,22 @@ A question ending in 嗎 (maa3) · 想要 (soeng2 jiu3) · 提款機 (tai4 fun2 
 · 晚上好 (maan5 soeng6 hou2), said sometimes · and the eleven word pairs marked
 "both fine" in `docs/review/2026-11-13-word-list-audit.md` §8, where either
 word may be used.
+
+**Set by William — conventions, not a native speaker's ruling**
+
+Kept apart from the list above, which is only for what a native speaker ruled
+on. Each was settled where both AI models kept making the same point across
+batches, and William chose by ear.
+
+- **A particular thing someone owns takes the classifier for "my" or "your",
+  not 嘅 (ge3):** 我間房 (ngo5 gaan1 fong2) "my room", 你個銀包 (nei5 go3 ngan4
+  baau1) "your wallet", 我部電話 (ngo5 bou6 din6 waa2) "my phone". **嘅 (ge3)
+  stays right** for a relationship after 係 (hai6) — 佢係我嘅朋友 (keoi5 hai6
+  ngo5 ge3 pang4 jau5) — for something abstract, 我嘅興趣 (ngo5 ge3 hing3
+  ceoi3) "my hobby", for "mine" or "yours" with no noun, 呢個係我嘅 (ni1 go3 hai6
+  ngo5 ge3), and in set phrases like 多謝你嘅邀請 (do1 ze6 nei5 ge3 jiu1 cing2).
+  *2026-11-26, batch 3: Home sentence 4 and Location sentence 3 changed at
+  v173. Three more lines fit the pattern and are listed in BACKLOG.*
 
 ---
 

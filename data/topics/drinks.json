@@ -201,10 +201,10 @@
         },
         {
           "sid": "drinks-t1-s05",
-          "c": "我杯奶茶走甜。",
-          "j": "ngo5 bui1 naai5 caa4 zau2 tim4.",
+          "c": "我杯奶茶走糖。",
+          "j": "ngo5 bui1 naai5 caa4 zau2 tong4.",
           "e": "My milk tea, no sugar.",
-          "note": "走 (zau2) in ordering means \"hold / leave out\" — 走甜 (zau2 tim4) \"no sugar\", 走冰 (zau2 bing1) \"no ice\". So 奶茶走甜 (naai5 caa4 zau2 tim4) is \"milk tea, no sugar\" — essential cha chaan teng shorthand.",
+          "note": "走 (zau2) in ordering means \"hold / leave out\" — 走糖 (zau2 tong4) \"no sugar\", 走冰 (zau2 bing1) \"no ice\". So 奶茶走糖 (naai5 caa4 zau2 tong4) is \"milk tea, no sugar\" — essential cha chaan teng shorthand.",
           "bd": [
             {
               "c": "我",
@@ -222,150 +222,415 @@
               "e": "milk tea"
             },
             {
-              "c": "走甜",
-              "j": "zau2 tim4",
+              "c": "走糖",
+              "j": "zau2 tong4",
               "e": "no sugar"
+            }
+          ]
+        },
+        {
+          "sid": "drinks-t1-s06",
+          "c": "我想飲杯水。",
+          "j": "ngo5 soeng2 jam2 bui1 seoi2.",
+          "e": "I'd like a glass of water.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "想",
+              "j": "soeng2",
+              "e": "would like to"
+            },
+            {
+              "c": "飲",
+              "j": "jam2",
+              "e": "drink"
+            },
+            {
+              "c": "杯",
+              "j": "bui1",
+              "e": "(a glass of)"
+            },
+            {
+              "c": "水",
+              "j": "seoi2",
+              "e": "water"
+            }
+          ]
+        },
+        {
+          "sid": "drinks-t1-s07",
+          "c": "雪櫃有冇果汁呀？",
+          "j": "syut3 gwai6 jau5 mou5 gwo2 zap1 aa3?",
+          "e": "Is there any juice in the fridge?",
+          "note": "<strong>有冇</strong> (jau5 mou5) — literally \"have, not have\" — asks whether there is any: 有冇果汁？ (jau5 mou5 gwo2 zap1?) \"is there any juice?\"",
+          "bd": [
+            {
+              "c": "雪櫃",
+              "j": "syut3 gwai6",
+              "e": "fridge"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "is there any"
+            },
+            {
+              "c": "果汁",
+              "j": "gwo2 zap1",
+              "e": "juice"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "drinks-t1-s08",
+          "c": "我唔飲汽水。",
+          "j": "ngo5 m4 jam2 hei3 seoi2.",
+          "e": "I don't drink soft drinks.",
+          "note": "<strong>汽水</strong> (hei3 seoi2) is literally \"gas water\" — any fizzy soft drink.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔",
+              "j": "m4",
+              "e": "don't"
+            },
+            {
+              "c": "飲",
+              "j": "jam2",
+              "e": "drink"
+            },
+            {
+              "c": "汽水",
+              "j": "hei3 seoi2",
+              "e": "soft drinks"
+            }
+          ]
+        },
+        {
+          "sid": "drinks-t1-s09",
+          "c": "我朝早飲豆漿。",
+          "j": "ngo5 ziu1 zou2 jam2 dau6 zoeng1.",
+          "e": "I drink soy milk in the morning.",
+          "note": "A time word like <strong>朝早</strong> (ziu1 zou2) \"in the morning\" goes before the verb, not at the end as in English.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "朝早",
+              "j": "ziu1 zou2",
+              "e": "in the morning"
+            },
+            {
+              "c": "飲",
+              "j": "jam2",
+              "e": "drink"
+            },
+            {
+              "c": "豆漿",
+              "j": "dau6 zoeng1",
+              "e": "soy milk"
+            }
+          ]
+        },
+        {
+          "sid": "drinks-t1-s10",
+          "c": "我哋開支紅酒啦。",
+          "j": "ngo5 dei6 hoi1 zi1 hung4 zau2 laa1.",
+          "e": "Let's open a bottle of red wine.",
+          "note": "<strong>支</strong> (zi1) is the classifier for bottles — 一支紅酒 (jat1 zi1 hung4 zau2) \"a bottle of red wine\", 一支水 (jat1 zi1 seoi2) \"a bottle of water\".",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "開",
+              "j": "hoi1",
+              "e": "open"
+            },
+            {
+              "c": "支",
+              "j": "zi1",
+              "e": "(classifier: bottles)"
+            },
+            {
+              "c": "紅酒",
+              "j": "hung4 zau2",
+              "e": "red wine"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(suggestion)"
+            }
+          ]
+        },
+        {
+          "sid": "drinks-t1-s11",
+          "c": "啲細路想飲熱朱古力。",
+          "j": "di1 sai3 lou6 soeng2 jam2 jit6 zyu1 gu1 lik1.",
+          "e": "The kids want hot chocolate.",
+          "note": "<strong>朱古力</strong> (zyu1 gu1 lik1) is the English word \"chocolate\", borrowed by sound, like 咖啡 (gaa3 fe1) \"coffee\".",
+          "bd": [
+            {
+              "c": "啲",
+              "j": "di1",
+              "e": "the"
+            },
+            {
+              "c": "細路",
+              "j": "sai3 lou6",
+              "e": "kids"
+            },
+            {
+              "c": "想",
+              "j": "soeng2",
+              "e": "want to"
+            },
+            {
+              "c": "飲",
+              "j": "jam2",
+              "e": "drink"
+            },
+            {
+              "c": "熱",
+              "j": "jit6",
+              "e": "hot"
+            },
+            {
+              "c": "朱古力",
+              "j": "zyu1 gu1 lik1",
+              "e": "chocolate"
             }
           ]
         }
       ],
       "convo": {
-        "title": "Ordering a drink",
+        "title": "Out of milk",
         "speakers": [
-          "Waiter",
+          "Partner",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "飲咩呀？",
-            "j": "jam2 me1 aa3?",
-            "e": "What would you like to drink?",
+            "c": "你飲咖啡定茶呀？",
+            "j": "nei5 jam2 gaa3 fe1 ding6 caa4 aa3?",
+            "e": "Coffee or tea?",
             "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
               {
                 "c": "飲",
                 "j": "jam2",
                 "e": "drink"
               },
               {
-                "c": "咩",
-                "j": "me1",
-                "e": "what"
+                "c": "咖啡",
+                "j": "gaa3 fe1",
+                "e": "coffee"
+              },
+              {
+                "c": "定",
+                "j": "ding6",
+                "e": "or"
+              },
+              {
+                "c": "茶",
+                "j": "caa4",
+                "e": "tea"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(particle)"
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "一杯凍檸茶，唔該。",
-            "j": "jat1 bui1 dung3 ning4 caa4, m4 goi1.",
-            "e": "An iced lemon tea, please.",
+            "c": "咖啡啦，加啲奶。",
+            "j": "gaa3 fe1 laa1, gaa1 di1 naai5.",
+            "e": "Coffee — with a bit of milk.",
             "bd": [
               {
-                "c": "一杯",
-                "j": "jat1 bui1",
-                "e": "one cup"
+                "c": "咖啡",
+                "j": "gaa3 fe1",
+                "e": "coffee"
               },
               {
-                "c": "凍檸茶",
-                "j": "dung3 ning4 caa4",
-                "e": "iced lemon tea"
+                "c": "啦",
+                "j": "laa1",
+                "e": "(choosing)"
               },
               {
-                "c": "唔該",
-                "j": "m4 goi1",
-                "e": "please"
+                "c": "加",
+                "j": "gaa1",
+                "e": "add"
+              },
+              {
+                "c": "啲",
+                "j": "di1",
+                "e": "a bit of"
+              },
+              {
+                "c": "奶",
+                "j": "naai5",
+                "e": "milk"
               }
             ]
           },
           {
-            "u": false,
-            "c": "要唔要加冰呀？",
-            "j": "jiu3 m4 jiu3 gaa1 bing1 aa3?",
-            "e": "Want ice in it?",
+            "c": "冇奶喇，得豆漿。",
+            "j": "mou5 naai5 laa3, dak1 dau6 zoeng1.",
+            "e": "We're out of milk — there's only soy milk.",
             "bd": [
               {
-                "c": "要唔要",
-                "j": "jiu3 m4 jiu3",
-                "e": "want or not"
+                "c": "冇",
+                "j": "mou5",
+                "e": "no"
               },
               {
-                "c": "加冰",
-                "j": "gaa1 bing1",
-                "e": "add ice"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(particle)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "少冰，走甜。",
-            "j": "siu2 bing1, zau2 tim4.",
-            "e": "Less ice, no sugar.",
-            "bd": [
-              {
-                "c": "少冰",
-                "j": "siu2 bing1",
-                "e": "less ice"
-              },
-              {
-                "c": "走甜",
-                "j": "zau2 tim4",
-                "e": "no sugar"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "仲要唔要其他嘢？",
-            "j": "zung6 jiu3 m4 jiu3 kei4 taa1 je5?",
-            "e": "Anything else?",
-            "bd": [
-              {
-                "c": "仲",
-                "j": "zung6",
-                "e": "still / also"
-              },
-              {
-                "c": "要唔要",
-                "j": "jiu3 m4 jiu3",
-                "e": "want"
-              },
-              {
-                "c": "其他嘢",
-                "j": "kei4 taa1 je5",
-                "e": "other things"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "唔使喇，多謝！",
-            "j": "m4 sai2 laa3, do1 ze6!",
-            "e": "No need, thanks!",
-            "bd": [
-              {
-                "c": "唔使",
-                "j": "m4 sai2",
-                "e": "no need"
+                "c": "奶",
+                "j": "naai5",
+                "e": "milk"
               },
               {
                 "c": "喇",
                 "j": "laa3",
-                "e": "(particle)"
+                "e": "(now)"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thanks"
+                "c": "得",
+                "j": "dak1",
+                "e": "only have"
+              },
+              {
+                "c": "豆漿",
+                "j": "dau6 zoeng1",
+                "e": "soy milk"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "咁我飲果汁啦。",
+            "j": "gam2 ngo5 jam2 gwo2 zap1 laa1.",
+            "e": "Then I'll have juice.",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "飲",
+                "j": "jam2",
+                "e": "drink"
+              },
+              {
+                "c": "果汁",
+                "j": "gwo2 zap1",
+                "e": "juice"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(deciding)"
+              }
+            ]
+          },
+          {
+            "c": "啲細路想飲熱朱古力喎。",
+            "j": "di1 sai3 lou6 soeng2 jam2 jit6 zyu1 gu1 lik1 wo3.",
+            "e": "But the kids want hot chocolate.",
+            "bd": [
+              {
+                "c": "啲",
+                "j": "di1",
+                "e": "the"
+              },
+              {
+                "c": "細路",
+                "j": "sai3 lou6",
+                "e": "kids"
+              },
+              {
+                "c": "想",
+                "j": "soeng2",
+                "e": "want to"
+              },
+              {
+                "c": "飲",
+                "j": "jam2",
+                "e": "drink"
+              },
+              {
+                "c": "熱朱古力",
+                "j": "jit6 zyu1 gu1 lik1",
+                "e": "hot chocolate"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(pointing it out)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我落街買奶啦。",
+            "j": "ngo5 lok6 gaai1 maai5 naai5 laa1.",
+            "e": "I'll pop downstairs and buy milk.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "落街",
+                "j": "lok6 gaai1",
+                "e": "go out (down to the street)"
+              },
+              {
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
+              },
+              {
+                "c": "奶",
+                "j": "naai5",
+                "e": "milk"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(deciding)"
               }
             ]
           }
@@ -373,5 +638,5 @@
       }
     }
   },
-  "_sidSeq": 5
+  "_sidSeq": 11
 }

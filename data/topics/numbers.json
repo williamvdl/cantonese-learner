@@ -27,6 +27,12 @@
           "e": "Two"
         },
         {
+          "id": "numbers-022",
+          "c": "兩",
+          "j": "loeng5",
+          "e": "Two (of something)"
+        },
+        {
           "id": "numbers-004",
           "c": "三",
           "j": "saam1",
@@ -170,20 +176,25 @@
         },
         {
           "sid": "numbers-t1-s04",
-          "c": "我兩歲。",
-          "j": "ngo5 loeng5 seoi3.",
-          "e": "I'm two years old.",
-          "note": "Two words for \"two\": 兩 (loeng5) before a classifier or measure — 兩歲 (loeng5 seoi3) \"two years old\", 兩個 (loeng5 go3) \"two of them\" — while 二 (ji6) is for counting and bigger numbers (二十 (ji6 sap6) \"twenty\"). So it's 兩歲 (loeng5 seoi3), never 二歲 (ji6 seoi3).",
+          "c": "佢今年九歲。",
+          "j": "keoi5 gam1 nin4 gau2 seoi3.",
+          "e": "He's nine this year.",
+          "note": "Age is counted in <strong>歲</strong> (seoi3) \"years old\": 九歲 (gau2 seoi3) \"nine\". Two years old is 兩歲 (loeng5 seoi3), not 二歲 (ji6 seoi3).",
           "bd": [
             {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
+              "c": "佢",
+              "j": "keoi5",
+              "e": "he"
             },
             {
-              "c": "兩",
-              "j": "loeng5",
-              "e": "two (with measure)"
+              "c": "今年",
+              "j": "gam1 nin4",
+              "e": "this year"
+            },
+            {
+              "c": "九",
+              "j": "gau2",
+              "e": "nine"
             },
             {
               "c": "歲",
@@ -220,170 +231,367 @@
               "e": "friends"
             }
           ]
+        },
+        {
+          "sid": "numbers-t1-s11",
+          "c": "我屋企有四個人。",
+          "j": "ngo5 uk1 kei2 jau5 sei3 go3 jan4.",
+          "e": "There are four people in my family.",
+          "note": "<strong>屋企</strong> (uk1 kei2) is \"home\", and also the family who live there.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "屋企",
+              "j": "uk1 kei2",
+              "e": "home, family"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "has"
+            },
+            {
+              "c": "四",
+              "j": "sei3",
+              "e": "four"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "(classifier)"
+            },
+            {
+              "c": "人",
+              "j": "jan4",
+              "e": "people"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s12",
+          "c": "而家七點。",
+          "j": "ji4 gaa1 cat1 dim2.",
+          "e": "It's seven o'clock.",
+          "note": "<strong>點</strong> (dim2) after a number gives the hour — 七點 (cat1 dim2) \"seven o'clock\". Listen for 七 (cat1) against 一 (jat1): they are easy to mix up.",
+          "bd": [
+            {
+              "c": "而家",
+              "j": "ji4 gaa1",
+              "e": "now"
+            },
+            {
+              "c": "七",
+              "j": "cat1",
+              "e": "seven"
+            },
+            {
+              "c": "點",
+              "j": "dim2",
+              "e": "o'clock"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s13",
+          "c": "呢個八蚊。",
+          "j": "ni1 go3 baat3 man1.",
+          "e": "This one is eight dollars.",
+          "note": "<strong>蚊</strong> (man1) is the everyday word for dollars — 八蚊 (baat3 man1) \"eight dollars\".",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "八",
+              "j": "baat3",
+              "e": "eight"
+            },
+            {
+              "c": "蚊",
+              "j": "man1",
+              "e": "dollars"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s14",
+          "c": "我住六零八號房。",
+          "j": "ngo5 zyu6 luk6 ling4 baat3 hou6 fong2.",
+          "e": "I'm in room 608.",
+          "note": "Room and phone numbers are read out digit by digit, and 0 is <strong>零</strong> (ling4): 六零八 (luk6 ling4 baat3) \"six-oh-eight\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "住",
+              "j": "zyu6",
+              "e": "am staying in"
+            },
+            {
+              "c": "六零八",
+              "j": "luk6 ling4 baat3",
+              "e": "six-zero-eight"
+            },
+            {
+              "c": "號房",
+              "j": "hou6 fong2",
+              "e": "room number"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s15",
+          "c": "我有兩個細路。",
+          "j": "ngo5 jau5 loeng5 go3 sai3 lou6.",
+          "e": "I have two kids.",
+          "note": "<strong>兩</strong> (loeng5) is \"two\" in front of a classifier — 兩個 (loeng5 go3), 兩杯 (loeng5 bui1), 兩歲 (loeng5 seoi3). 二 (ji6) is \"two\" when counting, and inside bigger numbers like 二十 (ji6 sap6) \"twenty\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "have"
+            },
+            {
+              "c": "兩",
+              "j": "loeng5",
+              "e": "two"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "(classifier)"
+            },
+            {
+              "c": "細路",
+              "j": "sai3 lou6",
+              "e": "kids"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Buying fruit at the market",
+        "title": "Swapping numbers",
         "speakers": [
-          "Vendor",
+          "Colleague",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好！想買啲咩？",
-            "j": "nei5 hou2! soeng2 maai5 di1 me1?",
-            "e": "Hello! What would you like?",
+            "c": "你電話幾多號呀？",
+            "j": "nei5 din6 waa2 gei2 do1 hou6 aa3?",
+            "e": "What's your phone number?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "你",
+                "j": "nei5",
+                "e": "your"
               },
               {
-                "c": "想",
-                "j": "soeng2",
-                "e": "want to"
+                "c": "電話",
+                "j": "din6 waa2",
+                "e": "phone"
               },
               {
-                "c": "買",
-                "j": "maai5",
-                "e": "buy"
+                "c": "幾多號",
+                "j": "gei2 do1 hou6",
+                "e": "what number"
               },
               {
-                "c": "啲咩",
-                "j": "di1 me1",
-                "e": "what things"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我想買蘋果。有幾多個？",
-            "j": "ngo5 soeng2 maai5 ping4 gwo2. jau5 gei2 do1 go3?",
-            "e": "I'd like apples. How many are there?",
+            "c": "九四六八，零七三二。",
+            "j": "gau2 sei3 luk6 baat3, ling4 cat1 saam1 ji6.",
+            "e": "9468 0732.",
             "bd": [
+              {
+                "c": "九",
+                "j": "gau2",
+                "e": "nine"
+              },
+              {
+                "c": "四",
+                "j": "sei3",
+                "e": "four"
+              },
+              {
+                "c": "六",
+                "j": "luk6",
+                "e": "six"
+              },
+              {
+                "c": "八",
+                "j": "baat3",
+                "e": "eight"
+              },
+              {
+                "c": "零",
+                "j": "ling4",
+                "e": "zero"
+              },
+              {
+                "c": "七",
+                "j": "cat1",
+                "e": "seven"
+              },
+              {
+                "c": "三",
+                "j": "saam1",
+                "e": "three"
+              },
+              {
+                "c": "二",
+                "j": "ji6",
+                "e": "two"
+              }
+            ]
+          },
+          {
+            "c": "係咪零一三二呀？",
+            "j": "hai6 mai6 ling4 jat1 saam1 ji6 aa3?",
+            "e": "Is that 0132?",
+            "bd": [
+              {
+                "c": "係咪",
+                "j": "hai6 mai6",
+                "e": "is it"
+              },
+              {
+                "c": "零",
+                "j": "ling4",
+                "e": "zero"
+              },
+              {
+                "c": "一",
+                "j": "jat1",
+                "e": "one"
+              },
+              {
+                "c": "三",
+                "j": "saam1",
+                "e": "three"
+              },
+              {
+                "c": "二",
+                "j": "ji6",
+                "e": "two"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔係，係零七三二。",
+            "j": "m4 hai6, hai6 ling4 cat1 saam1 ji6.",
+            "e": "No, it's 0732.",
+            "bd": [
+              {
+                "c": "唔係",
+                "j": "m4 hai6",
+                "e": "no"
+              },
+              {
+                "c": "係",
+                "j": "hai6",
+                "e": "it's"
+              },
+              {
+                "c": "零",
+                "j": "ling4",
+                "e": "zero"
+              },
+              {
+                "c": "七",
+                "j": "cat1",
+                "e": "seven"
+              },
+              {
+                "c": "三",
+                "j": "saam1",
+                "e": "three"
+              },
+              {
+                "c": "二",
+                "j": "ji6",
+                "e": "two"
+              }
+            ]
+          },
+          {
+            "c": "好，我打畀你試下。",
+            "j": "hou2, ngo5 daa2 bei2 nei5 si3 haa5.",
+            "e": "OK, I'll call you to check.",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
               {
                 "c": "我",
                 "j": "ngo5",
                 "e": "I"
               },
               {
-                "c": "想買",
-                "j": "soeng2 maai5",
-                "e": "want to buy"
+                "c": "打畀你",
+                "j": "daa2 bei2 nei5",
+                "e": "call you"
               },
               {
-                "c": "蘋果",
-                "j": "ping4 gwo2",
-                "e": "apple"
-              },
-              {
-                "c": "有",
-                "j": "jau5",
-                "e": "have / there are"
-              },
-              {
-                "c": "幾多個",
-                "j": "gei2 do1 go3",
-                "e": "how many (items)"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "有十個，每個五蚊。",
-            "j": "jau5 sap6 go3, mui5 go3 ng5 man1.",
-            "e": "Ten available, five dollars each.",
-            "bd": [
-              {
-                "c": "有",
-                "j": "jau5",
-                "e": "there are"
-              },
-              {
-                "c": "十個",
-                "j": "sap6 go3",
-                "e": "ten (items)"
-              },
-              {
-                "c": "每個",
-                "j": "mui5 go3",
-                "e": "each one"
-              },
-              {
-                "c": "五蚊",
-                "j": "ng5 man1",
-                "e": "five dollars"
+                "c": "試下",
+                "j": "si3 haa5",
+                "e": "to try it"
               }
             ]
           },
           {
             "u": true,
-            "c": "我要三個，多謝。",
-            "j": "ngo5 jiu3 saam1 go3, do1 ze6.",
-            "e": "I'll take three, thank you.",
+            "c": "響喇，啱喇！",
+            "j": "hoeng2 laa3, ngaam1 laa3!",
+            "e": "It's ringing — that's right!",
             "bd": [
               {
-                "c": "我要",
-                "j": "ngo5 jiu3",
-                "e": "I want / I'll take"
+                "c": "響",
+                "j": "hoeng2",
+                "e": "ring"
               },
               {
-                "c": "三個",
-                "j": "saam1 go3",
-                "e": "three (items)"
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "好，三個係十五蚊。",
-            "j": "hou2, saam1 go3 hai6 sap6 ng5 man1.",
-            "e": "Sure, three is fifteen dollars.",
-            "bd": [
-              {
-                "c": "好",
-                "j": "hou2",
-                "e": "good / ok"
+                "c": "啱",
+                "j": "ngaam1",
+                "e": "right"
               },
               {
-                "c": "三個",
-                "j": "saam1 go3",
-                "e": "three (items)"
-              },
-              {
-                "c": "係",
-                "j": "hai6",
-                "e": "is / equals"
-              },
-              {
-                "c": "十五蚊",
-                "j": "sap6 ng5 man1",
-                "e": "fifteen dollars"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好呀，多謝！",
-            "j": "hou2 aa3, do1 ze6!",
-            "e": "Great, thank you!",
-            "bd": [
-              {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "great"
-              },
-              {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           }
@@ -770,6 +978,6 @@
       }
     }
   },
-  "_idSeq": 21,
-  "_sidSeq": 10
+  "_idSeq": 22,
+  "_sidSeq": 15
 }

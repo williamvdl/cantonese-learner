@@ -85,13 +85,17 @@ data/
   topics/<key>.json     the corpus — words, sentences, per-tier conversation
   patterns.json         66 patterns, 150 drills — DORMANT, see §4
 audio/
-  words/ 585    sentences/ 362    convos/ 494
+  words/ 586    sentences/ 389    convos/ 496
 ```
 
 `topics_index.json` is a **hand-maintained summary** of the topic files, loaded
 at boot so the Topics grid and the tier ladder render without fetching 42 files.
 Derived data maintained by hand can disagree with its source, and it currently
 does in four places (§4).
+
+**Adding or removing a word changes `wordCounts` here too.** `content-report.js
+--check` fails on the drift (`index drift: …`); v173's added 兩 (loeng5) needed
+it, and the drift was nearly missed (STATUS, notes).
 
 ### Topic JSON schema
 
@@ -125,19 +129,19 @@ does in four places (§4).
 |---|---|
 | Topics | 42 |
 | Topic-tiers (a topic at one tier = one lesson) | 52 |
-| Words | 585 |
-| Sentences | 362 |
-| Sentences with a teaching note | 273 (75%) |
-| Sentences with a word breakdown | 362 (100%) |
+| Words | 586 |
+| Sentences | 389 |
+| Sentences with a teaching note | 297 (76%) |
+| Sentences with a word breakdown | 389 (100%) |
 | Topic conversations | 52 |
-| Topic conversation lines | 349 |
+| Topic conversation lines | 351 |
 | Checkpoint conversations | 15 |
 | Checkpoint conversation lines | 145 |
 
-> **585 words, not 600.** The project instructions record "600/600 words" from
+> **586 words, not 600.** The project instructions record "600/600 words" from
 > the ID-minting work. That is the count of `wid` references inside
 > `patterns.json`'s 150 drills — 600 drill *items*, four per drill. The word
-> corpus is 585, which is what the validator reports on its `ids assigned` line
+> corpus is 586 (585 until v173 added 兩 (loeng5) to Numbers), which is what the validator reports on its `ids assigned` line
 > and what `audio/words/` holds. Two correct numbers about two different things.
 
 ### Paths
@@ -247,23 +251,24 @@ six pre-spec tier-2 rounds.
 
 ### Lesson rules
 
-Measured 2026-11-17 at v170, after retrofit batch 2, against the four rules in
+Measured 2026-11-26 at v173, after retrofit batch 3, against the four rules in
 §3, *Lesson rules*. (On 2026-11-11, before any retrofit: 8 of 52, 135 sentences
 short, 217 words unused.) Full per-lesson
 table in the script output; `--worklist` lists what each lesson lacks.
 
 | Measure | Count |
 |---|---|
-| Lessons meeting every rule | **16 of 52** |
-| Lessons pending retrofit | 36 — 33 tier-1 lessons, and `feelings`, `greetings` and `numbers` tier 2 |
-| Sentences short of the minimum | 103, across 36 lessons |
-| Words not yet used where the rule needs them | 142 of 585 |
-| Sentences containing none of their topic's words | 6 |
+| Lessons meeting every rule | **21 of 52** |
+| Lessons pending retrofit | 31 — 28 tier-1 lessons, and `feelings`, `greetings` and `numbers` tier 2 |
+| Sentences short of the minimum | 88, across 31 lessons |
+| Words not yet used where the rule needs them | 113 of 586 |
+| Sentences containing none of their topic's words | 3 |
 | Lessons marked *long* | 1 — `connectives`, 20 sentences, deliberate (§3) |
 
 **Meeting every rule:** `connectives`; tier 1 of `animals`, `body` and `family`
 (retrofit batch 1, v169) and of `adjectives`, `clothing`, `fruitveg`, `home`
-and `location` (batch 2, v170); and tier 2 of `body`, `comparisons`, `food`,
+and `location` (batch 2, v170) and of `attractions`, `classifiers`, `drinks`,
+`numbers` and `restaurant` (batch 3, v173); and tier 2 of `body`, `comparisons`, `food`,
 `friends`, `modals`, `restaurant` and `shopping`.
 
 **Tier 1 was authored to a different shape** — 5 sentences and a 6-line

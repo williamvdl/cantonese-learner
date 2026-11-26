@@ -2844,8 +2844,8 @@
           "frameE": "Want to go to the museum — first ask …",
           "answer": {
             "wid": "attractions-009",
-            "c": "開幾點",
-            "j": "hoi1 gei2 dim2",
+            "c": "幾點開門",
+            "j": "gei2 dim2 hoi1 mun4",
             "e": "what time does it open"
           },
           "distractors": [

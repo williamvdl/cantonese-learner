@@ -217,175 +217,401 @@
               "e": "(particle)"
             }
           ]
+        },
+        {
+          "sid": "classifiers-t1-s06",
+          "c": "我買咗條魚。",
+          "j": "ngo5 maai5 zo2 tiu4 jyu2.",
+          "e": "I bought a fish.",
+          "note": "<strong>條</strong> (tiu4) is the classifier for long, thin things — 條魚 (tiu4 jyu2) \"a fish\", 條褲 (tiu4 fu3) \"a pair of trousers\", 條路 (tiu4 lou6) \"a road\". As in speech, the 一 (jat1) \"one\" before it has dropped.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "買咗",
+              "j": "maai5 zo2",
+              "e": "bought"
+            },
+            {
+              "c": "條",
+              "j": "tiu4",
+              "e": "(classifier: long things)"
+            },
+            {
+              "c": "魚",
+              "j": "jyu2",
+              "e": "fish"
+            }
+          ]
+        },
+        {
+          "sid": "classifiers-t1-s07",
+          "c": "呢張相好靚。",
+          "j": "ni1 zoeng1 soeng2 hou2 leng3.",
+          "e": "This photo is lovely.",
+          "note": "<strong>張</strong> (zoeng1) is the classifier for flat things — 張相 (zoeng1 soeng2) \"a photo\", 張紙 (zoeng1 zi2) \"a sheet of paper\", 張枱 (zoeng1 toi2) \"a table\".",
+          "bd": [
+            {
+              "c": "呢",
+              "j": "ni1",
+              "e": "this"
+            },
+            {
+              "c": "張",
+              "j": "zoeng1",
+              "e": "(classifier: flat things)"
+            },
+            {
+              "c": "相",
+              "j": "soeng2",
+              "e": "photo"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "靚",
+              "j": "leng3",
+              "e": "lovely"
+            }
+          ]
+        },
+        {
+          "sid": "classifiers-t1-s08",
+          "c": "唔該，畀對筷子我。",
+          "j": "m4 goi1, bei2 deoi3 faai3 zi2 ngo5.",
+          "e": "A pair of chopsticks, please.",
+          "note": "<strong>對</strong> (deoi3) counts things that come in pairs — 對筷子 (deoi3 faai3 zi2) \"a pair of chopsticks\", 對鞋 (deoi3 haai4) \"a pair of shoes\". 畀…我 (bei2…ngo5) is \"give me…\", with the thing in the middle.",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
+            },
+            {
+              "c": "畀",
+              "j": "bei2",
+              "e": "give"
+            },
+            {
+              "c": "對",
+              "j": "deoi3",
+              "e": "(classifier: pairs)"
+            },
+            {
+              "c": "筷子",
+              "j": "faai3 zi2",
+              "e": "chopsticks"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "me"
+            }
+          ]
+        },
+        {
+          "sid": "classifiers-t1-s09",
+          "c": "我部電話壞咗。",
+          "j": "ngo5 bou6 din6 waa2 waai6 zo2.",
+          "e": "My phone is broken.",
+          "note": "<strong>部</strong> (bou6) is the classifier for machines — 部電話 (bou6 din6 waa2) \"a phone\", 部車 (bou6 ce1) \"a car\", 部電腦 (bou6 din6 nou5) \"a computer\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "部",
+              "j": "bou6",
+              "e": "(classifier: machines)"
+            },
+            {
+              "c": "電話",
+              "j": "din6 waa2",
+              "e": "phone"
+            },
+            {
+              "c": "壞咗",
+              "j": "waai6 zo2",
+              "e": "has broken"
+            }
+          ]
+        },
+        {
+          "sid": "classifiers-t1-s10",
+          "c": "呢個好平。",
+          "j": "ni1 go3 hou2 peng4.",
+          "e": "This one is cheap.",
+          "note": "<strong>呢個</strong> (ni1 go3) is \"this one\": 呢 (ni1) \"this\" with the all-purpose classifier 個 (go3). Once it is clear what you mean, the noun can go.",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "平",
+              "j": "peng4",
+              "e": "cheap"
+            }
+          ]
+        },
+        {
+          "sid": "classifiers-t1-s11",
+          "c": "我想要嗰個。",
+          "j": "ngo5 soeng2 jiu3 go2 go3.",
+          "e": "I'd like that one.",
+          "note": "<strong>嗰個</strong> (go2 go3) is \"that one\" — 嗰 (go2) \"that\" is the partner of 呢 (ni1) \"this\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "想要",
+              "j": "soeng2 jiu3",
+              "e": "would like"
+            },
+            {
+              "c": "嗰個",
+              "j": "go2 go3",
+              "e": "that one"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Choosing at a shop",
+        "title": "Packing for the weekend",
         "speakers": [
-          "Shopkeeper",
+          "Partner",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你想要邊個呀？",
-            "j": "nei5 soeng2 jiu3 bin1 go3 aa3?",
-            "e": "Which one would you like?",
+            "c": "你帶幾多件衫呀？",
+            "j": "nei5 daai3 gei2 do1 gin6 saam1 aa3?",
+            "e": "How many tops are you taking?",
             "bd": [
               {
-                "c": "你想要",
-                "j": "nei5 soeng2 jiu3",
-                "e": "which would you"
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
-                "c": "邊個",
-                "j": "bin1 go3",
-                "e": "which one"
+                "c": "帶",
+                "j": "daai3",
+                "e": "take"
               },
               {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(particle)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "我想要呢個。",
-            "j": "ngo5 soeng2 jiu3 ni1 go3.",
-            "e": "I would like this one.",
-            "bd": [
-              {
-                "c": "我想要",
-                "j": "ngo5 soeng2 jiu3",
-                "e": "I would like"
-              },
-              {
-                "c": "呢個",
-                "j": "ni1 go3",
-                "e": "this one"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "要幾多個呀？",
-            "j": "jiu3 gei2 do1 go3 aa3?",
-            "e": "How many?",
-            "bd": [
-              {
-                "c": "要",
-                "j": "jiu3",
-                "e": "want"
-              },
-              {
-                "c": "幾多個",
-                "j": "gei2 do1 go3",
+                "c": "幾多",
+                "j": "gei2 do1",
                 "e": "how many"
               },
               {
+                "c": "件",
+                "j": "gin6",
+                "e": "(classifier: clothing)"
+              },
+              {
+                "c": "衫",
+                "j": "saam1",
+                "e": "tops"
+              },
+              {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(particle)"
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "要兩個，同埋嗰張枱。",
-            "j": "jiu3 loeng5 go3, tung4 maai4 go2 zoeng1 toi2.",
-            "e": "Two, and that table.",
+            "c": "三件衫，兩條褲。",
+            "j": "saam1 gin6 saam1, loeng5 tiu4 fu3.",
+            "e": "Three tops and two pairs of trousers.",
             "bd": [
               {
-                "c": "要",
-                "j": "jiu3",
-                "e": "want"
+                "c": "三",
+                "j": "saam1",
+                "e": "three"
               },
               {
-                "c": "兩個",
-                "j": "loeng5 go3",
+                "c": "件",
+                "j": "gin6",
+                "e": "(classifier)"
+              },
+              {
+                "c": "衫",
+                "j": "saam1",
+                "e": "tops"
+              },
+              {
+                "c": "兩",
+                "j": "loeng5",
                 "e": "two"
               },
               {
-                "c": "同埋",
-                "j": "tung4 maai4",
-                "e": "and also"
+                "c": "條",
+                "j": "tiu4",
+                "e": "(classifier)"
               },
               {
-                "c": "嗰張",
-                "j": "go2 zoeng1",
-                "e": "that [flat thing]"
-              },
-              {
-                "c": "枱",
-                "j": "toi2",
-                "e": "table"
+                "c": "褲",
+                "j": "fu3",
+                "e": "trousers"
               }
             ]
           },
           {
-            "u": false,
-            "c": "好，仲要唔要呢啲杯？",
-            "j": "hou2, zung6 jiu3 m4 jiu3 ni1 di1 bui1?",
-            "e": "Okay, do you want these cups too?",
+            "c": "帶埋對波鞋啦。",
+            "j": "daai3 maai4 deoi3 bo1 haai4 laa1.",
+            "e": "Take your trainers too.",
             "bd": [
               {
-                "c": "好",
-                "j": "hou2",
-                "e": "okay"
+                "c": "帶埋",
+                "j": "daai3 maai4",
+                "e": "take as well"
               },
               {
-                "c": "仲",
-                "j": "zung6",
-                "e": "also"
+                "c": "對",
+                "j": "deoi3",
+                "e": "(classifier: pairs)"
               },
               {
-                "c": "要唔要",
-                "j": "jiu3 m4 jiu3",
-                "e": "want"
+                "c": "波鞋",
+                "j": "bo1 haai4",
+                "e": "trainers"
               },
               {
-                "c": "呢啲",
-                "j": "ni1 di1",
-                "e": "these"
-              },
-              {
-                "c": "杯",
-                "j": "bui1",
-                "e": "cups"
+                "c": "啦",
+                "j": "laa1",
+                "e": "(suggestion)"
               }
             ]
           },
           {
             "u": true,
-            "c": "唔使喇，呢個就夠喇。",
-            "j": "m4 sai2 laa3, ni1 go3 zau6 gau3 laa3.",
-            "e": "No need, this is enough.",
+            "c": "放唔落喇，呢個袋太細。",
+            "j": "fong3 m4 lok6 laa3, ni1 go3 doi2 taai3 sai3.",
+            "e": "They won't fit — this bag's too small.",
             "bd": [
               {
-                "c": "唔使",
-                "j": "m4 sai2",
-                "e": "no need"
+                "c": "放唔落",
+                "j": "fong3 m4 lok6",
+                "e": "won't fit in"
               },
               {
                 "c": "喇",
                 "j": "laa3",
-                "e": "(particle)"
+                "e": "(it's so)"
               },
               {
                 "c": "呢個",
                 "j": "ni1 go3",
-                "e": "this one"
+                "e": "this"
               },
               {
-                "c": "就夠",
-                "j": "zau6 gau3",
-                "e": "is enough"
+                "c": "袋",
+                "j": "doi2",
+                "e": "bag"
               },
               {
-                "c": "喇",
-                "j": "laa3",
-                "e": "(particle)"
+                "c": "太",
+                "j": "taai3",
+                "e": "too"
+              },
+              {
+                "c": "細",
+                "j": "sai3",
+                "e": "small"
+              }
+            ]
+          },
+          {
+            "c": "用嗰個袋啦，大啲。",
+            "j": "jung6 go2 go3 doi2 laa1, daai6 di1.",
+            "e": "Use that bag — it's bigger.",
+            "bd": [
+              {
+                "c": "用",
+                "j": "jung6",
+                "e": "use"
+              },
+              {
+                "c": "嗰個",
+                "j": "go2 go3",
+                "e": "that"
+              },
+              {
+                "c": "袋",
+                "j": "doi2",
+                "e": "bag"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(suggestion)"
+              },
+              {
+                "c": "大啲",
+                "j": "daai6 di1",
+                "e": "bigger"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好呀，咁我可以帶埋本書。",
+            "j": "hou2 aa3, gam2 ngo5 ho2 ji5 daai3 maai4 bun2 syu1.",
+            "e": "Great — so I can take a book as well.",
+            "bd": [
+              {
+                "c": "好呀",
+                "j": "hou2 aa3",
+                "e": "great"
+              },
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "so"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "可以",
+                "j": "ho2 ji5",
+                "e": "can"
+              },
+              {
+                "c": "帶埋",
+                "j": "daai3 maai4",
+                "e": "take as well"
+              },
+              {
+                "c": "本",
+                "j": "bun2",
+                "e": "(classifier: books)"
+              },
+              {
+                "c": "書",
+                "j": "syu1",
+                "e": "book"
               }
             ]
           }
@@ -393,5 +619,5 @@
       }
     }
   },
-  "_sidSeq": 5
+  "_sidSeq": 11
 }

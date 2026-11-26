@@ -6,7 +6,7 @@
   },
   "rounds": {
     "1": {
-      "note": "Sightseeing relies on a few useful patterns. <strong>開幾點</strong> (hoi1 gei2 dim2) = 'opens at what time' — works for shops, restaurants, anywhere with hours. 門票 (mun4 piu3) is your entry ticket; 入場 (jap6 coeng4) is the act of entering. Watch for 唔可以拍照 (m4 ho2 ji5 paak3 ziu3, 'photos not allowed') signs at many HK museums and temples.",
+      "note": "Sightseeing relies on a few useful patterns. <strong>幾點開門</strong> (gei2 dim2 hoi1 mun4) = 'what time does it open' — works for shops, restaurants, anywhere with hours. 門票 (mun4 piu3) is your entry ticket; 入場 (jap6 coeng4) is the act of entering. Watch for 唔可以拍照 (m4 ho2 ji5 paak3 ziu3, 'photos not allowed') signs at many HK museums and temples.",
       "words": [
         {
           "id": "attractions-001",
@@ -58,8 +58,8 @@
         },
         {
           "id": "attractions-009",
-          "c": "開幾點",
-          "j": "hoi1 gei2 dim2",
+          "c": "幾點開門",
+          "j": "gei2 dim2 hoi1 mun4",
           "e": "What time does it open"
         },
         {
@@ -202,160 +202,334 @@
               "e": "map"
             }
           ]
+        },
+        {
+          "sid": "attractions-t1-s06",
+          "c": "博物館幾點開門呀？",
+          "j": "bok3 mat6 gun2 gei2 dim2 hoi1 mun4 aa3?",
+          "e": "What time does the museum open?",
+          "note": "<strong>幾點開門</strong> (gei2 dim2 hoi1 mun4) asks what time a place opens: 幾點 (gei2 dim2) \"what time\", 開門 (hoi1 mun4) \"open its doors\". It works for a museum, a shop or a restaurant.",
+          "bd": [
+            {
+              "c": "博物館",
+              "j": "bok3 mat6 gun2",
+              "e": "museum"
+            },
+            {
+              "c": "幾點開門",
+              "j": "gei2 dim2 hoi1 mun4",
+              "e": "what time does it open"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "attractions-t1-s07",
+          "c": "呢度今日唔開放。",
+          "j": "ni1 dou6 gam1 jat6 m4 hoi1 fong3.",
+          "e": "It's not open to visitors today.",
+          "note": "<strong>開放</strong> (hoi1 fong3) is open to the public — said of parks, museums and sights.",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "this place"
+            },
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "唔",
+              "j": "m4",
+              "e": "not"
+            },
+            {
+              "c": "開放",
+              "j": "hoi1 fong3",
+              "e": "open to visitors"
+            }
+          ]
+        },
+        {
+          "sid": "attractions-t1-s08",
+          "c": "入場要排隊。",
+          "j": "jap6 coeng4 jiu3 paai4 deoi2.",
+          "e": "You have to queue to get in.",
+          "bd": [
+            {
+              "c": "入場",
+              "j": "jap6 coeng4",
+              "e": "getting in"
+            },
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "need to"
+            },
+            {
+              "c": "排隊",
+              "j": "paai4 deoi2",
+              "e": "queue"
+            }
+          ]
+        },
+        {
+          "sid": "attractions-t1-s09",
+          "c": "我想買啲紀念品。",
+          "j": "ngo5 soeng2 maai5 di1 gei2 nim6 ban2.",
+          "e": "I'd like to buy some souvenirs.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "想",
+              "j": "soeng2",
+              "e": "would like to"
+            },
+            {
+              "c": "買",
+              "j": "maai5",
+              "e": "buy"
+            },
+            {
+              "c": "啲",
+              "j": "di1",
+              "e": "some"
+            },
+            {
+              "c": "紀念品",
+              "j": "gei2 nim6 ban2",
+              "e": "souvenirs"
+            }
+          ]
+        },
+        {
+          "sid": "attractions-t1-s10",
+          "c": "導遊幾點到？",
+          "j": "dou6 jau4 gei2 dim2 dou3?",
+          "e": "What time does the guide arrive?",
+          "bd": [
+            {
+              "c": "導遊",
+              "j": "dou6 jau4",
+              "e": "tour guide"
+            },
+            {
+              "c": "幾點",
+              "j": "gei2 dim2",
+              "e": "what time"
+            },
+            {
+              "c": "到",
+              "j": "dou3",
+              "e": "arrives"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Buying tickets at a tourist spot",
+        "title": "No photos inside",
         "speakers": [
-          "Staff",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好，幾多位呀？",
-            "j": "nei5 hou2, gei2 do1 wai2 aa3?",
-            "e": "Hello, how many people?",
+            "c": "嘩，咁多人排隊！",
+            "j": "waa3, gam3 do1 jan4 paai4 deoi2!",
+            "e": "Wow, so many people queuing!",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "嘩",
+                "j": "waa3",
+                "e": "wow"
               },
               {
-                "c": "幾多",
-                "j": "gei2 do1",
-                "e": "how many"
+                "c": "咁多",
+                "j": "gam3 do1",
+                "e": "so many"
               },
               {
-                "c": "位",
-                "j": "wai2",
-                "e": "people (polite)"
+                "c": "人",
+                "j": "jan4",
+                "e": "people"
+              },
+              {
+                "c": "排隊",
+                "j": "paai4 deoi2",
+                "e": "queuing"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔使驚，我網上買咗門票。",
+            "j": "m4 sai2 geng1, ngo5 mong5 soeng6 maai5 zo2 mun4 piu3.",
+            "e": "Don't worry — I bought tickets online.",
+            "bd": [
+              {
+                "c": "唔使驚",
+                "j": "m4 sai2 geng1",
+                "e": "don't worry"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "網上",
+                "j": "mong5 soeng6",
+                "e": "online"
+              },
+              {
+                "c": "買咗",
+                "j": "maai5 zo2",
+                "e": "bought"
+              },
+              {
+                "c": "門票",
+                "j": "mun4 piu3",
+                "e": "tickets"
+              }
+            ]
+          },
+          {
+            "c": "咁我哋可以直接入場啦！",
+            "j": "gam2 ngo5 dei6 ho2 ji5 zik6 zip3 jap6 coeng4 laa1!",
+            "e": "So we can go straight in!",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "so"
+              },
+              {
+                "c": "我哋",
+                "j": "ngo5 dei6",
+                "e": "we"
+              },
+              {
+                "c": "可以",
+                "j": "ho2 ji5",
+                "e": "can"
+              },
+              {
+                "c": "直接",
+                "j": "zik6 zip3",
+                "e": "straight"
+              },
+              {
+                "c": "入場",
+                "j": "jap6 coeng4",
+                "e": "go in"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(pleased)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "入面唔可以拍照喎。",
+            "j": "jap6 min6 m4 ho2 ji5 paak3 ziu3 wo3.",
+            "e": "You can't take photos inside, you know.",
+            "bd": [
+              {
+                "c": "入面",
+                "j": "jap6 min6",
+                "e": "inside"
+              },
+              {
+                "c": "唔可以",
+                "j": "m4 ho2 ji5",
+                "e": "can't"
+              },
+              {
+                "c": "拍照",
+                "j": "paak3 ziu3",
+                "e": "take photos"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(pointing it out)"
+              }
+            ]
+          },
+          {
+            "c": "吓？咁點算呀？",
+            "j": "haa2? gam2 dim2 syun3 aa3?",
+            "e": "What? So what do we do?",
+            "bd": [
+              {
+                "c": "吓",
+                "j": "haa2",
+                "e": "what?"
+              },
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "so"
+              },
+              {
+                "c": "點算",
+                "j": "dim2 syun3",
+                "e": "what to do"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(soft particle)"
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "兩位，一個大人一個細路。",
-            "j": "loeng5 wai2, jat1 go3 daai6 jan4 jat1 go3 sai3 lou6.",
-            "e": "Two, one adult and one child.",
+            "c": "出嚟先買啲紀念品啦。",
+            "j": "ceot1 lai4 sin1 maai5 di1 gei2 nim6 ban2 laa1.",
+            "e": "Let's buy some souvenirs when we come out.",
             "bd": [
               {
-                "c": "兩位",
-                "j": "loeng5 wai2",
-                "e": "two (people)"
+                "c": "出嚟",
+                "j": "ceot1 lai4",
+                "e": "coming out"
               },
               {
-                "c": "大人",
-                "j": "daai6 jan4",
-                "e": "adult"
+                "c": "先",
+                "j": "sin1",
+                "e": "then"
               },
               {
-                "c": "細路",
-                "j": "sai3 lou6",
-                "e": "child"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "大人一百，細路五十。",
-            "j": "daai6 jan4 jat1 baak3, sai3 lou6 ng5 sap6.",
-            "e": "Adult $100, child $50.",
-            "bd": [
-              {
-                "c": "大人",
-                "j": "daai6 jan4",
-                "e": "adult"
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
               },
               {
-                "c": "一百",
-                "j": "jat1 baak3",
-                "e": "100"
+                "c": "啲",
+                "j": "di1",
+                "e": "some"
               },
               {
-                "c": "細路",
-                "j": "sai3 lou6",
-                "e": "child"
+                "c": "紀念品",
+                "j": "gei2 nim6 ban2",
+                "e": "souvenirs"
               },
               {
-                "c": "五十",
-                "j": "ng5 sap6",
-                "e": "50"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "開幾點呀？",
-            "j": "hoi1 gei2 dim2 aa3?",
-            "e": "What time do you open?",
-            "bd": [
-              {
-                "c": "開",
-                "j": "hoi1",
-                "e": "open"
-              },
-              {
-                "c": "幾點",
-                "j": "gei2 dim2",
-                "e": "what time"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(soft)"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "九點到六點。",
-            "j": "gau2 dim2 dou3 luk6 dim2.",
-            "e": "9 to 6.",
-            "bd": [
-              {
-                "c": "九點",
-                "j": "gau2 dim2",
-                "e": "9 o'clock"
-              },
-              {
-                "c": "到",
-                "j": "dou3",
-                "e": "to / until"
-              },
-              {
-                "c": "六點",
-                "j": "luk6 dim2",
-                "e": "6 o'clock"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好，畀兩張。",
-            "j": "hou2, bei2 loeng5 zoeng1.",
-            "e": "OK, give me two.",
-            "bd": [
-              {
-                "c": "好",
-                "j": "hou2",
-                "e": "OK"
-              },
-              {
-                "c": "畀",
-                "j": "bei2",
-                "e": "give"
-              },
-              {
-                "c": "兩張",
-                "j": "loeng5 zoeng1",
-                "e": "two (tickets)"
+                "c": "啦",
+                "j": "laa1",
+                "e": "(suggestion)"
               }
             ]
           }
@@ -364,5 +538,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

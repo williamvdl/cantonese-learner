@@ -75,7 +75,7 @@
           "c": "唔該，畀我個餐牌。",
           "j": "m4 goi1, bei2 ngo5 go3 caan1 paai2.",
           "e": "Excuse me, please give me the menu.",
-          "note": "畀 (bei2) \"give\", also written 俾 (bei2) — the order is give + thing + person: 畀我個餐牌 (bei2 ngo5 go3 caan1 paai2) \"give me the menu\". 餐牌 (caan1 paai2) is the menu.",
+          "note": "畀 (bei2) \"give\", also written 俾 (bei2) — here the order is give + person + thing: 畀我個餐牌 (bei2 ngo5 go3 caan1 paai2) \"give me the menu\". People also say 畀個餐牌我 (bei2 go3 caan1 paai2 ngo5), with the person last. 餐牌 (caan1 paai2) is the menu.",
           "bd": [
             {
               "c": "唔該",
@@ -106,10 +106,10 @@
         },
         {
           "sid": "restaurant-t1-s02",
-          "c": "我想叫凍檸茶。",
-          "j": "ngo5 soeng2 giu3 dung3 ning4 caa4.",
-          "e": "I'd like to order iced lemon tea.",
-          "note": "Here 叫 (giu3) means \"to order\" food or drink — 叫凍檸茶 (giu3 dung3 ning4 caa4) \"order an iced lemon tea\". Same 叫 (giu3) as \"to call / be named\" — context decides.",
+          "c": "我想要凍檸茶。",
+          "j": "ngo5 soeng2 jiu3 dung3 ning4 caa4.",
+          "e": "I'd like an iced lemon tea.",
+          "note": "<strong>想要</strong> (soeng2 jiu3) \"would like\" is the plain way to ask for something. To order more, people use 叫 (giu3) \"to order\": 再叫多啲 (zoi3 giu3 do1 di1) \"order some more\".",
           "bd": [
             {
               "c": "我",
@@ -117,14 +117,9 @@
               "e": "I"
             },
             {
-              "c": "想",
-              "j": "soeng2",
+              "c": "想要",
+              "j": "soeng2 jiu3",
               "e": "would like"
-            },
-            {
-              "c": "叫",
-              "j": "giu3",
-              "e": "order"
             },
             {
               "c": "凍",
@@ -140,9 +135,10 @@
         },
         {
           "sid": "restaurant-t1-s03",
-          "c": "我好餓呀！",
-          "j": "ngo5 hou2 ngo6 aa3!",
-          "e": "I'm so hungry!",
+          "c": "我好飽呀！",
+          "j": "ngo5 hou2 baau2 aa3!",
+          "e": "I'm so full!",
+          "note": "<strong>飽</strong> (baau2) is \"full\" after eating; its opposite is 餓 (ngo6) \"hungry\".",
           "bd": [
             {
               "c": "我",
@@ -152,17 +148,17 @@
             {
               "c": "好",
               "j": "hou2",
-              "e": "very"
+              "e": "so"
             },
             {
-              "c": "餓",
-              "j": "ngo6",
-              "e": "hungry"
+              "c": "飽",
+              "j": "baau2",
+              "e": "full"
             },
             {
               "c": "呀",
               "j": "aa3",
-              "e": "(emphasis)"
+              "e": "(exclamation)"
             }
           ]
         },
@@ -203,155 +199,406 @@
               "e": "delicious"
             }
           ]
+        },
+        {
+          "sid": "restaurant-t1-s14",
+          "c": "唔該，我哋想落單。",
+          "j": "m4 goi1, ngo5 dei6 soeng2 lok6 daan1.",
+          "e": "Excuse me, we'd like to order.",
+          "note": "<strong>落單</strong> (lok6 daan1) is \"to place an order\". Its partner at the end of the meal is 埋單 (maai4 daan1) \"the bill\".",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "excuse me"
+            },
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "想",
+              "j": "soeng2",
+              "e": "would like to"
+            },
+            {
+              "c": "落單",
+              "j": "lok6 daan1",
+              "e": "order"
+            }
+          ]
+        },
+        {
+          "sid": "restaurant-t1-s15",
+          "c": "嗰個侍應好好人。",
+          "j": "go2 go3 si6 jing3 hou2 hou2 jan4.",
+          "e": "That waiter is really nice.",
+          "note": "<strong>侍應</strong> (si6 jing3) is a waiter or waitress. To call one over, people just say 唔該！ (m4 goi1!).",
+          "bd": [
+            {
+              "c": "嗰個",
+              "j": "go2 go3",
+              "e": "that"
+            },
+            {
+              "c": "侍應",
+              "j": "si6 jing3",
+              "e": "waiter"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "好人",
+              "j": "hou2 jan4",
+              "e": "nice, kind"
+            }
+          ]
+        },
+        {
+          "sid": "restaurant-t1-s16",
+          "c": "呢度啲點心好好食。",
+          "j": "ni1 dou6 di1 dim2 sam1 hou2 hou2 sik6.",
+          "e": "The dim sum here is really good.",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "啲",
+              "j": "di1",
+              "e": "the"
+            },
+            {
+              "c": "點心",
+              "j": "dim2 sam1",
+              "e": "dim sum"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "好食",
+              "j": "hou2 sik6",
+              "e": "tasty"
+            }
+          ]
+        },
+        {
+          "sid": "restaurant-t1-s17",
+          "c": "唔該，一杯熱奶茶。",
+          "j": "m4 goi1, jat1 bui1 jit6 naai5 caa4.",
+          "e": "A hot milk tea, please.",
+          "note": "<strong>熱</strong> (jit6) \"hot\" and 凍 (dung3) \"cold\" go in front of a drink — 熱奶茶 (jit6 naai5 caa4), 凍奶茶 (dung3 naai5 caa4).",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
+            },
+            {
+              "c": "一",
+              "j": "jat1",
+              "e": "one"
+            },
+            {
+              "c": "杯",
+              "j": "bui1",
+              "e": "(a cup of)"
+            },
+            {
+              "c": "熱",
+              "j": "jit6",
+              "e": "hot"
+            },
+            {
+              "c": "奶茶",
+              "j": "naai5 caa4",
+              "e": "milk tea"
+            }
+          ]
+        },
+        {
+          "sid": "restaurant-t1-s18",
+          "c": "唔該，凍奶茶少冰。",
+          "j": "m4 goi1, dung3 naai5 caa4 siu2 bing1.",
+          "e": "An iced milk tea with less ice, please.",
+          "note": "<strong>少冰</strong> (siu2 bing1) is \"less ice\"; for none at all, 走冰 (zau2 bing1).",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
+            },
+            {
+              "c": "凍",
+              "j": "dung3",
+              "e": "cold"
+            },
+            {
+              "c": "奶茶",
+              "j": "naai5 caa4",
+              "e": "milk tea"
+            },
+            {
+              "c": "少冰",
+              "j": "siu2 bing1",
+              "e": "less ice"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Lunch at a cha chaan teng",
+        "title": "Yum cha on a busy Sunday",
         "speakers": [
-          "Waiter",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好！要點嘢呀？",
-            "j": "nei5 hou2! jiu3 dim2 je5 aa3?",
-            "e": "Hello! What would you like?",
+            "c": "你想食咩點心呀？",
+            "j": "nei5 soeng2 sik6 me1 dim2 sam1 aa3?",
+            "e": "Which dim sum do you fancy?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
-                "c": "要",
-                "j": "jiu3",
-                "e": "want"
+                "c": "想",
+                "j": "soeng2",
+                "e": "want to"
               },
               {
-                "c": "點嘢",
-                "j": "dim2 je5",
+                "c": "食",
+                "j": "sik6",
+                "e": "eat"
+              },
+              {
+                "c": "咩",
+                "j": "me1",
                 "e": "what"
+              },
+              {
+                "c": "點心",
+                "j": "dim2 sam1",
+                "e": "dim sum"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(soft particle)"
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我要叉燒飯，唔該。",
-            "j": "ngo5 jiu3 caa1 siu1 faan6, m4 goi1.",
-            "e": "I'd like char siu rice, please.",
+            "c": "蝦餃同燒賣。",
+            "j": "haa1 gaau2 tung4 siu1 maai2.",
+            "e": "Har gow and siu mai.",
             "bd": [
+              {
+                "c": "蝦餃",
+                "j": "haa1 gaau2",
+                "e": "har gow (prawn dumplings)"
+              },
+              {
+                "c": "同",
+                "j": "tung4",
+                "e": "and"
+              },
+              {
+                "c": "燒賣",
+                "j": "siu1 maai2",
+                "e": "siu mai (pork dumplings)"
+              }
+            ]
+          },
+          {
+            "c": "啲侍應好忙，冇人嚟。",
+            "j": "di1 si6 jing3 hou2 mong4, mou5 jan4 lai4.",
+            "e": "The waiters are so busy — nobody's coming.",
+            "bd": [
+              {
+                "c": "啲",
+                "j": "di1",
+                "e": "the"
+              },
+              {
+                "c": "侍應",
+                "j": "si6 jing3",
+                "e": "waiters"
+              },
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "so"
+              },
+              {
+                "c": "忙",
+                "j": "mong4",
+                "e": "busy"
+              },
+              {
+                "c": "冇人",
+                "j": "mou5 jan4",
+                "e": "nobody"
+              },
+              {
+                "c": "嚟",
+                "j": "lai4",
+                "e": "comes"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔該！我哋落單呀！",
+            "j": "m4 goi1! ngo5 dei6 lok6 daan1 aa3!",
+            "e": "Excuse me! We'd like to order!",
+            "bd": [
+              {
+                "c": "唔該",
+                "j": "m4 goi1",
+                "e": "excuse me"
+              },
+              {
+                "c": "我哋",
+                "j": "ngo5 dei6",
+                "e": "we"
+              },
+              {
+                "c": "落單",
+                "j": "lok6 daan1",
+                "e": "order"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(calling out)"
+              }
+            ]
+          },
+          {
+            "c": "蝦餃嚟喇！好香呀！",
+            "j": "haa1 gaau2 lai4 laa3! hou2 hoeng1 aa3!",
+            "e": "Here come the har gow! They smell great!",
+            "bd": [
+              {
+                "c": "蝦餃",
+                "j": "haa1 gaau2",
+                "e": "har gow"
+              },
+              {
+                "c": "嚟喇",
+                "j": "lai4 laa3",
+                "e": "have arrived"
+              },
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "really"
+              },
+              {
+                "c": "香",
+                "j": "hoeng1",
+                "e": "smell good"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(exclamation)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "係呀，好好食！",
+            "j": "hai6 aa3, hou2 hou2 sik6!",
+            "e": "Yes — they're delicious!",
+            "bd": [
+              {
+                "c": "係呀",
+                "j": "hai6 aa3",
+                "e": "yes"
+              },
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "really"
+              },
+              {
+                "c": "好食",
+                "j": "hou2 sik6",
+                "e": "tasty"
+              }
+            ]
+          },
+          {
+            "c": "要唔要再叫多啲？",
+            "j": "jiu3 m4 jiu3 zoi3 giu3 do1 di1?",
+            "e": "Shall we order some more?",
+            "bd": [
+              {
+                "c": "要唔要",
+                "j": "jiu3 m4 jiu3",
+                "e": "shall we"
+              },
+              {
+                "c": "再",
+                "j": "zoi3",
+                "e": "again"
+              },
+              {
+                "c": "叫",
+                "j": "giu3",
+                "e": "order"
+              },
+              {
+                "c": "多啲",
+                "j": "do1 di1",
+                "e": "some more"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔使喇，我食飽喇。",
+            "j": "m4 sai2 laa3, ngo5 sik6 baau2 laa3.",
+            "e": "No need — I'm full.",
+            "bd": [
+              {
+                "c": "唔使",
+                "j": "m4 sai2",
+                "e": "no need"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              },
               {
                 "c": "我",
                 "j": "ngo5",
                 "e": "I"
               },
               {
-                "c": "要",
-                "j": "jiu3",
-                "e": "want"
+                "c": "食飽",
+                "j": "sik6 baau2",
+                "e": "have eaten my fill"
               },
               {
-                "c": "叉燒飯",
-                "j": "caa1 siu1 faan6",
-                "e": "char siu rice"
-              },
-              {
-                "c": "唔該",
-                "j": "m4 goi1",
-                "e": "please"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "飲乜嘢？",
-            "j": "jam2 mat1 je5?",
-            "e": "What would you like to drink?",
-            "bd": [
-              {
-                "c": "飲",
-                "j": "jam2",
-                "e": "drink"
-              },
-              {
-                "c": "乜嘢",
-                "j": "mat1 je5",
-                "e": "what"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "凍檸茶，少冰。",
-            "j": "dung3 ning4 caa4, siu2 bing1.",
-            "e": "Iced lemon tea, less ice.",
-            "bd": [
-              {
-                "c": "凍",
-                "j": "dung3",
-                "e": "cold / iced"
-              },
-              {
-                "c": "檸茶",
-                "j": "ning4 caa4",
-                "e": "lemon tea"
-              },
-              {
-                "c": "少冰",
-                "j": "siu2 bing1",
-                "e": "less ice"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "好，等陣就嚟。",
-            "j": "hou2, dang2 zan6 zau6 lai4.",
-            "e": "OK, coming right up.",
-            "bd": [
-              {
-                "c": "好",
-                "j": "hou2",
-                "e": "OK"
-              },
-              {
-                "c": "等陣",
-                "j": "dang2 zan6",
-                "e": "in a moment"
-              },
-              {
-                "c": "就",
-                "j": "zau6",
-                "e": "will"
-              },
-              {
-                "c": "嚟",
-                "j": "lai4",
-                "e": "come"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "唔該晒。",
-            "j": "m4 goi1 saai3.",
-            "e": "Thanks a lot.",
-            "bd": [
-              {
-                "c": "唔該",
-                "j": "m4 goi1",
-                "e": "thanks"
-              },
-              {
-                "c": "晒",
-                "j": "saai3",
-                "e": "(emphasizer - a lot)"
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           }
@@ -585,7 +832,7 @@
           "c": "我要碗麵，唔該走青。",
           "j": "ngo5 jiu3 wun2 min6, m4 goi1 zau2 ceng1.",
           "e": "I'll have a bowl of noodles, no spring onion please.",
-          "note": "走青 (zau2 ceng1) \"hold the spring onion\" — 走 (zau2) \"leave out\" removes anything: 走冰 (zau2 bing1) \"no ice\", 走甜 (zau2 tim4) \"no sugar\". 青 (ceng1) here is spring onion / greens.",
+          "note": "走青 (zau2 ceng1) \"hold the spring onion\" — 走 (zau2) \"leave out\" removes anything: 走冰 (zau2 bing1) \"no ice\", 走糖 (zau2 tong4) \"no sugar\". 青 (ceng1) here is spring onion / greens.",
           "bd": [
             {
               "c": "我",
@@ -958,5 +1205,5 @@
     }
   },
   "_idSeq": 19,
-  "_sidSeq": 13
+  "_sidSeq": 18
 }

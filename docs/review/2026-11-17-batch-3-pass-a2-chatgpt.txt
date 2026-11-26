@@ -1,0 +1,84 @@
+K-S1 | 唔該，我想要一杯咖啡。 | m4 goi1, ngo5 soeng2 jiu3 jat1 bui1 gaa3 fe1 | 唔該，畀杯咖啡我。 | m4 goi1, bei2 bui1 gaa3 fe1 ngo5
+K-S2 | 呢本書真係好好睇。 | ni1 bun2 syu1 zan1 hai6 hou2 hou2 tai2 | 呢本書真係好值得睇。 | ni1 bun2 syu1 zan1 hai6 hou2 zik6 dak1 tai2
+K-S3 | 嗰隻狗係邊個㗎？ | go2 zek3 gau2 hai6 bin1 go3 gaa3 | 嗰隻狗係邊個嘅？ | go2 zek3 gau2 hai6 bin1 go3 ge3
+K-S4 | 我買咗兩件上衣。 | ngo5 maai5 zo2 loeng5 gin6 soeng6 ji1 | 我買咗兩件衫。 | ngo5 maai5 zo2 loeng5 gin6 saam1
+K-S5 | 呢個水果幾多錢？ | ni1 go3 seoi2 gwo2 gei2 do1 cin2 | 呢個生果幾多錢？ | ni1 go3 saang1 gwo2 gei2 do1 cin2
+K-S6 | 我買咗一條魚。 | ngo5 maai5 zo2 jat1 tiu4 jyu2 | 我買咗條魚。 | ngo5 maai5 zo2 tiu4 jyu2
+K-S7 | 呢張相好靚。 | ni1 zoeng1 soeng2 hou2 leng3 | 呢張相真係好靚。 | ni1 zoeng1 soeng2 zan1 hai6 hou2 leng3
+K-S8 | 唔該，畀對筷子我。 | m4 goi1, bei2 deoi3 faai3 zi2 ngo5 | 唔該，想要對筷子。 | m4 goi1, soeng2 jiu3 deoi3 faai3 zi2
+K-S9 | 我部電話壞咗。 | ngo5 bou6 din6 waa2 waai6 zo2 | 我部手機壞咗。 | ngo5 bou6 sau2 gei1 waai6 zo2
+K-S10 | 呢個平。 | ni1 go3 peng4 | 呢個好平。 | ni1 go3 hou2 peng4
+K-S11 | 我想要嗰個。 | ngo5 soeng2 jiu3 go2 go3 | 我要嗰個。 | ngo5 jiu3 go2 go3
+K-C1 | 你帶幾多件上衣呀？ | nei5 daai3 gei2 do1 gin6 soeng6 ji1 aa3 | 你會帶幾多件衫呀？ | nei5 wui5 daai3 gei2 do1 gin6 saam1 aa3
+K-C2 | 三件上衣同兩條褲。 | saam1 gin6 soeng6 ji1 tung4 loeng5 tiu4 fu3 | 我帶三件衫同兩條褲。 | ngo5 daai3 saam1 gin6 saam1 tung4 loeng5 tiu4 fu3
+K-C3 | 記得帶埋對波鞋呀。 | gei3 dak1 daai3 maai4 deoi3 bo1 haai4 aa3 | 你都要帶埋對波鞋呀。 | nei5 dou1 jiu3 daai3 maai4 deoi3 bo1 haai4 aa3
+K-C4 | 放唔落呀，呢個袋太細喇。 | fong3 m4 lok6 aa3, ni1 go3 doi2 taai3 sai3 laa3 | 呢個袋太細，裝唔晒。 | ni1 go3 doi2 taai3 sai3, zong1 m4 saai3
+K-C5 | 用嗰個袋啦，大啲呀。 | jung6 go2 go3 doi2 laa1, daai6 di1 aa3 | 用呢個袋啦，呢個大啲。 | jung6 ni1 go3 doi2 laa1, ni1 go3 daai6 di1
+K-C6 | 好呀，而家可以帶埋本書喇。 | hou2 aa3, ji4 gaa1 ho2 ji5 daai3 maai4 bun2 syu1 laa3 | 好呀，咁就可以帶多本書喇。 | hou2 aa3, gam2 zau6 ho2 ji5 daai3 do1 bun2 syu1 laa3
+D-S1 | 我想飲杯咖啡。 | ngo5 soeng2 jam2 bui1 gaa3 fe1 | 我想要杯咖啡。 | ngo5 soeng2 jiu3 bui1 gaa3 fe1
+D-S2 | 唔該，一杯凍檸茶。 | m4 goi1, jat1 bui1 dung3 ning4 caa4 | 我要一杯凍檸茶。 | ngo5 jiu3 jat1 bui1 dung3 ning4 caa4
+D-S3 | 你想飲茶定咖啡呀？ | nei5 soeng2 jam2 caa4 ding6 gaa3 fe1 aa3 | 你要茶定係咖啡呀？ | nei5 jiu3 caa4 ding6 hai6 gaa3 fe1 aa3
+D-S4 | 小朋友唔可以飲啤酒。 | siu2 pang4 jau5 m4 ho2 ji5 jam2 be1 zau2 | 細路仔唔可以飲啤酒。 | sai3 lou6 zai2 m4 ho2 ji5 jam2 be1 zau2
+D-S5 | 唔該，一杯奶茶，走糖。 | m4 goi1, jat1 bui1 naai5 caa4, zau2 tong2 | 我要杯奶茶，唔要糖。 | ngo5 jiu3 bui1 naai5 caa4, m4 jiu3 tong2
+D-S6 | 我想飲啲水。 | ngo5 soeng2 jam2 di1 seoi2 | 我想要杯水。 | ngo5 soeng2 jiu3 bui1 seoi2
+D-S7 | 雪櫃有冇果汁呀？ | syut3 gwai6 jau5 mou5 gwo2 zap1 aa3 | 雪櫃入面有冇果汁呀？ | syut3 gwai6 jap6 min6 jau5 mou5 gwo2 zap1 aa3
+D-S8 | 我唔飲汽水。 | ngo5 m4 jam2 hei3 seoi2 | 我唔鍾意飲汽水。 | ngo5 m4 zung1 ji3 jam2 hei3 seoi2
+D-S9 | 我朝早飲豆漿。 | ngo5 ziu1 zou2 jam2 dau6 zoeng1 | 我朝頭早飲豆漿。 | ngo5 ziu1 tau4 zou2 jam2 dau6 zoeng1
+D-S10 | 不如開支紅酒啦。 | bat1 jyu4 hoi1 zi1 hung4 zau2 laa1 | 我哋開支紅酒飲吓啦。 | ngo5 dei6 hoi1 zi1 hung4 zau2 jam2 haa5 laa1
+D-S11 | 啲小朋友想飲熱朱古力。 | di1 siu2 pang4 jau5 soeng2 jam2 jit6 zyu1 gu1 lik1 | 啲細路仔想飲熱朱古力。 | di1 sai3 lou6 zai2 soeng2 jam2 jit6 zyu1 gu1 lik1
+D-C1 | 你想飲咖啡定茶呀？ | nei5 soeng2 jam2 gaa3 fe1 ding6 caa4 aa3 | 你想飲茶定咖啡呀？ | nei5 soeng2 jam2 caa4 ding6 gaa3 fe1 aa3
+D-C2 | 我要咖啡，加少少奶。 | ngo5 jiu3 gaa3 fe1, gaa1 siu2 siu2 naai5 | 我要杯咖啡，落少少奶。 | ngo5 jiu3 bui1 gaa3 fe1, lok6 siu2 siu2 naai5
+D-C3 | 冇奶喇，淨係有豆漿。 | mou5 naai5 laa3, zing6 hai6 jau5 dau6 zoeng1 | 啲奶飲晒喇，而家得豆漿。 | di1 naai5 jam2 saai3 laa3, ji4 gaa1 dak1 dau6 zoeng1
+D-C4 | 咁我飲果汁啦。 | gam2 ngo5 jam2 gwo2 zap1 laa1 | 咁我改飲果汁啦。 | gam2 ngo5 goi2 jam2 gwo2 zap1 laa1
+D-C5 | 啲小朋友想飲熱朱古力喎。 | di1 siu2 pang4 jau5 soeng2 jam2 jit6 zyu1 gu1 lik1 wo3 | 小朋友話想飲熱朱古力喎。 | siu2 pang4 jau5 waa6 soeng2 jam2 jit6 zyu1 gu1 lik1 wo3
+D-C6 | 咁我出去買啲奶啦。 | gam2 ngo5 ceot1 heoi3 maai5 di1 naai5 laa1 | 咁我出去買盒奶先。 | gam2 ngo5 ceot1 heoi3 maai5 hap6 naai5 sin1
+N-S1 | 我有三個蘋果。 | ngo5 jau5 saam1 go3 ping4 gwo2 | 我有三個蘋果喺度。 | ngo5 jau5 saam1 go3 ping4 gwo2 hai2 dou6
+N-S2 | 呢度有十個人。 | ni1 dou6 jau5 sap6 go3 jan4 | 呢度有十個人喺度。 | ni1 dou6 jau5 sap6 go3 jan4 hai2 dou6
+N-S3 | 一加二等於三。 | jat1 gaa1 ji6 dang2 jyu1 saam1 | 一加二係三。 | jat1 gaa1 ji6 hai6 saam1
+N-S4 | 佢九歲。 | keoi5 gau2 seoi3 | 佢今年九歲。 | keoi5 gam1 nin4 gau2 seoi3
+N-S5 | 佢有五個朋友。 | keoi5 jau5 ng5 go3 pang4 jau5 | 佢有五個好朋友。 | keoi5 jau5 ng5 go3 hou2 pang4 jau5
+N-S6 | 我屋企有四個人。 | ngo5 uk1 kei2 jau5 sei3 go3 jan4 | 我屋企總共有四個人。 | ngo5 uk1 kei2 zung2 gung6 jau5 sei3 go3 jan4
+N-S7 | 而家七點。 | ji4 gaa1 cat1 dim2 | 而家七點鐘。 | ji4 gaa1 cat1 dim2 zung1
+N-S8 | 呢個八蚊。 | ni1 go3 baat3 man1 | 呢個八蚊一個。 | ni1 go3 baat3 man1 jat1 go3
+N-S9 | 我住六零八號房。 | ngo5 zyu6 luk6 ling4 baat3 hou6 fong2 | 我間房係六零八號。 | ngo5 gaan1 fong2 hai6 luk6 ling4 baat3 hou6
+N-S10 | 我有兩個小朋友。 | ngo5 jau5 loeng5 go3 siu2 pang4 jau5 | 我有兩個小朋友仔。 | ngo5 jau5 loeng5 go3 siu2 pang4 jau5 zai2
+N-C1 | 可唔可以畀你個電話號碼我呀？ | ho2 m4 ho2 ji5 bei2 nei5 go3 din6 waa2 hou6 maa5 ngo5 aa3 | 你個電話號碼係幾多呀？ | nei5 go3 din6 waa2 hou6 maa5 hai6 gei2 do1 aa3
+N-C2 | 我個電話號碼係九四六八，零七三二。 | ngo5 go3 din6 waa2 hou6 maa5 hai6 gau2 sei3 luk6 baat3, ling4 cat1 saam1 ji6 | 九四六八，零七三二。 | gau2 sei3 luk6 baat3, ling4 cat1 saam1 ji6
+N-C3 | 後面嗰四個數字係零一三二，係咪呀？ | hau6 min6 go2 sei3 go3 sou3 zi6 hai6 ling4 jat1 saam1 ji6, hai6 mai6 aa3 | 你後面嗰四個數字係零一三二？ | nei5 hau6 min6 go2 sei3 go3 sou3 zi6 hai6 ling4 jat1 saam1 ji6
+N-C4 | 唔係呀，係零七三二。 | m4 hai6 aa3, hai6 ling4 cat1 saam1 ji6 | 係零七三二，唔係零一三二。 | hai6 ling4 cat1 saam1 ji6, m4 hai6 ling4 jat1 saam1 ji6
+N-C5 | 等我打畀你確認吓。 | dang2 ngo5 daa2 bei2 nei5 koek3 jing6 haa5 | 我打個電話畀你確認吓。 | ngo5 daa2 go3 din6 waa2 bei2 nei5 koek3 jing6 haa5
+N-C6 | 你打啱喇，我部電話響喇。 | nei5 daa2 ngaam1 laa3, ngo5 bou6 din6 waa2 hoeng2 laa3 | 係呀，冇錯，我部電話響緊。 | hai6 aa3, mou5 co3, ngo5 bou6 din6 waa2 hoeng2 gan2
+R-S1 | 唔該，畀份餐牌我。 | m4 goi1, bei2 fan6 caan1 paai2 ngo5 | 唔該，想睇吓餐牌。 | m4 goi1, soeng2 tai2 haa5 caan1 paai2
+R-S2 | 我要一杯凍檸茶。 | ngo5 jiu3 jat1 bui1 dung3 ning4 caa4 | 唔該，一杯凍檸茶。 | m4 goi1, jat1 bui1 dung3 ning4 caa4
+R-S3 | 我食到好飽呀。 | ngo5 sik6 dou3 hou2 baau2 aa3 | 我真係食到好飽。 | ngo5 zan1 hai6 sik6 dou3 hou2 baau2
+R-S4 | 唔該，埋單。 | m4 goi1, maai4 daan1 | 唔該，我哋埋單呀。 | m4 goi1, ngo5 dei6 maai4 daan1 aa3
+R-S5 | 呢個好好食。 | ni1 go3 hou2 hou2 sik6 | 呢個真係好好食。 | ni1 go3 zan1 hai6 hou2 hou2 sik6
+R-S6 | 唔該，我哋想落單。 | m4 goi1, ngo5 dei6 soeng2 lok6 daan1 | 唔該，可以落單喇。 | m4 goi1, ho2 ji5 lok6 daan1 laa3
+R-S7 | 嗰個侍應真係好好人。 | go2 go3 si6 jing3 zan1 hai6 hou2 hou2 jan4 | 嗰個侍應好有禮貌。 | go2 go3 si6 jing3 hou2 jau5 lai5 maau6
+R-S8 | 呢度啲點心真係好食。 | ni1 dou6 di1 dim2 sam1 zan1 hai6 hou2 sik6 | 呢間舖頭啲點心好好食。 | ni1 gaan1 pou3 tau2 di1 dim2 sam1 hou2 hou2 sik6
+R-S9 | 唔該，一杯熱奶茶。 | m4 goi1, jat1 bui1 jit6 naai5 caa4 | 我要一杯熱奶茶。 | ngo5 jiu3 jat1 bui1 jit6 naai5 caa4
+R-S10 | 唔該，一杯凍奶茶，少冰。 | m4 goi1, jat1 bui1 dung3 naai5 caa4, siu2 bing1 | 我要凍奶茶，少冰。 | ngo5 jiu3 dung3 naai5 caa4, siu2 bing1
+R-C1 | 你想食啲咩點心呀？ | nei5 soeng2 sik6 di1 me1 dim2 sam1 aa3 | 你想叫啲咩點心呀？ | nei5 soeng2 giu3 di1 me1 dim2 sam1 aa3
+R-C2 | 我要蝦餃同燒賣。 | ngo5 jiu3 haa1 gaau2 tung4 siu1 maai6 | 我想食蝦餃同燒賣。 | ngo5 soeng2 sik6 haa1 gaau2 tung4 siu1 maai6
+R-C3 | 啲侍應好忙，冇人過嚟。 | di1 si6 jing3 hou2 mong4, mou5 jan4 gwo3 lai4 | 啲職員太忙喇，冇人理我哋。 | di1 zik1 jyun4 taai3 mong4 laa3, mou5 jan4 lei5 ngo5 dei6
+R-C4 | 唔該，我哋想落單呀！ | m4 goi1, ngo5 dei6 soeng2 lok6 daan1 aa3 | 侍應，唔該過嚟落單呀！ | si6 jing3, m4 goi1 gwo3 lai4 lok6 daan1 aa3
+R-C5 | 啲蝦餃真係好好食！ | di1 haa1 gaau2 zan1 hai6 hou2 hou2 sik6 | 呢啲蝦餃真係好食！ | ni1 di1 haa1 gaau2 zan1 hai6 hou2 sik6
+R-C6 | 係呀，我都食飽喇。 | hai6 aa3, ngo5 dou1 sik6 baau2 laa3 | 係呀，我已經好飽喇。 | hai6 aa3, ngo5 ji5 ging1 hou2 baau2 laa3
+R-C7 | 不如我哋埋單啦。 | bat1 jyu4 ngo5 dei6 maai4 daan1 laa1 | 我哋係咪應該埋單喇？ | ngo5 dei6 hai6 mai6 jing1 goi1 maai4 daan1 laa3
+R-C8 | 今次我埋單啦。 | gam1 ci3 ngo5 maai4 daan1 laa1 | 今次由我畀錢啦。 | gam1 ci3 jau4 ngo5 bei2 cin2 laa1
+T-S1 | 呢個景點幾點開門呀？ | ni1 go3 ging2 dim2 gei2 dim2 hoi1 mun4 aa3 | 呢個景點幾時開放呀？ | ni1 go3 ging2 dim2 gei2 si4 hoi1 fong3 aa3
+T-S2 | 一張門票幾多錢？ | jat1 zoeng1 mun4 piu3 gei2 do1 cin2 | 門票一張幾多錢？ | mun4 piu3 jat1 zoeng1 gei2 do1 cin2
+T-S3 | 不如去影吓相啦。 | bat1 jyu4 heoi3 jing2 haa5 soeng2 laa1 | 不如去拍吓照啦。 | bat1 jyu4 heoi3 paak3 haa5 ziu3 laa1
+T-S4 | 要排幾耐隊呀？ | jiu3 paai4 gei2 noi6 deoi2 aa3 | 我哋要排幾耐隊先入到去？ | ngo5 dei6 jiu3 paai4 gei2 noi6 deoi2 sin1 jap6 dou3 heoi3
+T-S5 | 請問有冇地圖呀？ | cing2 man6 jau5 mou5 dei6 tou4 aa3 | 唔該，有冇地圖可以攞？ | m4 goi1, jau5 mou5 dei6 tou4 ho2 ji5 lo2
+T-S6 | 博物館幾點開門呀？ | bok3 mat6 gun2 gei2 dim2 hoi1 mun4 aa3 | 博物館幾點開放呀？ | bok3 mat6 gun2 gei2 dim2 hoi1 fong3 aa3
+T-S7 | 呢度今日唔開放。 | ni1 dou6 gam1 jat6 m4 hoi1 fong3 | 呢個地方今日唔開放畀遊客。 | ni1 go3 dei6 fong1 gam1 jat6 m4 hoi1 fong3 bei2 jau4 haak3
+T-S8 | 入場要排隊。 | jap6 coeng4 jiu3 paai4 deoi2 | 要排隊先可以入場。 | jiu3 paai4 deoi2 sin1 ho2 ji5 jap6 coeng4
+T-S9 | 我想買啲紀念品。 | ngo5 soeng2 maai5 di1 gei2 nim6 ban2 | 我想買幾件紀念品。 | ngo5 soeng2 maai5 gei2 gin6 gei2 nim6 ban2
+T-S10 | 導遊幾點到呀？ | dou6 jau4 gei2 dim2 dou3 aa3 | 導遊幾點會到呢度？ | dou6 jau4 gei2 dim2 wui5 dou3 ni1 dou6
+T-C1 | 嘩，咁多人排隊嘅！ | waa1, gam3 do1 jan4 paai4 deoi2 ge3 | 嘩，有咁多人等緊入場！ | waa1, jau5 gam3 do1 jan4 dang2 gan2 jap6 coeng4
+T-C2 | 唔使擔心，我哋已經上網買咗門票。 | m4 sai2 daam1 sam1, ngo5 dei6 ji5 ging1 soeng5 mong5 maai5 zo2 mun4 piu3 | 我哋之前已經上網買咗門票喇。 | ngo5 dei6 zi1 cin4 ji5 ging1 soeng5 mong5 maai5 zo2 mun4 piu3 laa3
+T-C3 | 咁我哋可以直接入場喇。 | gam2 ngo5 dei6 ho2 ji5 zik6 zip3 jap6 coeng4 laa3 | 咁就唔使排隊，可以直接入去喇。 | gam2 zau6 m4 sai2 paai4 deoi2, ho2 ji5 zik6 zip3 jap6 heoi3 laa3
+T-C4 | 你睇，個牌寫住入面唔准拍照。 | nei5 tai2, go2 paai4 se2 zyu6 jap6 min6 m4 zeon2 paak3 ziu3 | 你睇吓，入面唔可以影相。 | nei5 tai2 haa5, jap6 min6 m4 ho2 ji5 jing2 soeng2
+T-C5 | 吓？咁而家點算好呀？ | haa5, gam2 ji4 gaa1 dim2 syun3 hou2 aa3 | 咁我哋而家可以做啲咩呀？ | gam2 ngo5 dei6 ji4 gaa1 ho2 ji5 zou6 di1 me1 aa3
+T-C6 | 不如出嚟嗰陣買啲紀念品啦。 | bat1 jyu4 ceot1 lai4 go2 zan6 maai5 di1 gei2 nim6 ban2 laa1 | 我哋參觀完出嚟先買紀念品啦。 | ngo5 dei6 caam1 gun1 jyun4 ceot1 lai4 sin1 maai5 gei2 nim6 ban2 laa1

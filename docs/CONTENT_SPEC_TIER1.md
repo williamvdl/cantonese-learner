@@ -304,7 +304,8 @@ is finished when the lesson would pass if it were being authored new today.
    - *Chats* are filed by line position (`topic-<key>-r1-line03.mp3`). Insert,
      remove or reorder a line and every line after it sits on the wrong
      recording. **After any change to a chat other than adding lines at the
-     end, regenerate the whole chat:** `generate-audio.js --force=<key>`.
+     end, regenerate the whole chat:** `generate-audio.js --force=<key>` —
+     or several scopes in one run, `--force=a,b,c` (since v173).
    - *Sentences* are filed by ID (`<key>-t1-s03.mp3`), and by precedent a
      rewritten sentence keeps the ID of the slot it replaces (v69, v81). So the
      file name does not change, a plain run of the generator sees the file

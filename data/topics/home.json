@@ -190,14 +190,19 @@
         },
         {
           "sid": "home-t1-s04",
-          "c": "我嘅房好細。",
-          "j": "ngo5 ge3 fong2 hou2 sai3.",
+          "c": "我間房好細。",
+          "j": "ngo5 gaan1 fong2 hou2 sai3.",
           "e": "My room is very small.",
           "bd": [
             {
-              "c": "我嘅",
-              "j": "ngo5 ge3",
+              "c": "我",
+              "j": "ngo5",
               "e": "my"
+            },
+            {
+              "c": "間",
+              "j": "gaan1",
+              "e": "(classifier: rooms)"
             },
             {
               "c": "房",
@@ -209,7 +214,8 @@
               "j": "hou2 sai3",
               "e": "very small"
             }
-          ]
+          ],
+          "note": "<strong>間</strong> (gaan1) is the classifier for rooms and buildings. Put between 我 (ngo5) and the noun, it makes \"my\": 我間房 (ngo5 gaan1 fong2) \"my room\" — the everyday way to say it. 我嘅房 (ngo5 ge3 fong2) is also correct."
         },
         {
           "sid": "home-t1-s05",

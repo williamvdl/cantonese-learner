@@ -62,6 +62,9 @@ House list (already ruled on by a native speaker):
 - Readings, as said: 弟弟 dai4 dai2; 嫲嫲 maa4 maa4; 藥房 joek6 fong4; 餐牌 caan1 paai2; 扮 baan6; 散紙 saan2 zi2; 聽歌 teng1 go1; 囉 lo1; 鴨 aap3; 凍檸茶 dung3 ning4 caa4.
 - Fine as they are, do not flag: a question ending in 嗎; 想要; 提款機; 晚上好; and either word of these pairs: 旁邊/側邊 (beside), 椅/櫈 (chair), 蔬菜/菜 (vegetables).
 
+House convention (set by the course owner):
+- A particular thing someone owns takes a classifier for "my"/"your", not 嘅: 我間房, 你個銀包, 我部電話. 嘅 stays right for a relationship after 係 (佢係我嘅朋友), something abstract (我嘅興趣), "mine" with no noun (呢個係我嘅), and set phrases (多謝你嘅邀請).
+
 Codes:
 W  A written-Chinese or Mandarin-style word where speech uses another
 P  A sentence-final particle missing, or the wrong one for the tone

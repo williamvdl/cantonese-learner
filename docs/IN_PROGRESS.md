@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-11-26 · sw.js at v172
+Last updated: 2026-11-26 · sw.js at v173
 
-## Now — the tier-1 retrofit, batch 3 next
+## Now — the tier-1 retrofit, batch 4 next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -16,48 +16,43 @@ app's point of difference.
 each held to its own spec, no native-speaker review step, William approving
 each batch. Since 2026-11-17 it has a fourth review pass, **A2 — the same
 packet run through a second company's AI by William, by hand** — on trial.
+Since v172 pass B also checks each learner line's English as a Recall prompt
+(tier-1 spec rule 8).
 
-**Batch 2 is live** — released at v170 (approved 2026-11-17): Home & Rooms,
-Common Adjectives, Clothing, Fruit & Vegetables, Location & Position, plus two
-Body Parts lines held over from batch 1. Record:
-`docs/review/2026-11-14-batch-2-review.md`. **v171** regenerated one clip that
-v170's audio run missed. The live repo has been checked against both packages:
-data, docs and all 75 clips match.
+**Batch 3 is released at v173** (2026-11-26): Classifiers & Demonstratives,
+Drinks, Numbers, Restaurant & Ordering, Tourist Attractions, plus four existing
+lines William changed by ear. Record: `docs/review/2026-11-17-batch-3-review.md`.
+**Once it is pushed, check the audio:** `python3 tools/content-batch/audio_release_check.py
+--base <the commit before v173>` — 67 clips expected.
 
-**16 of 52 lessons meet the lesson rules; 36 remain.**
+**21 of 52 lessons meet the lesson rules; 31 remain.**
 
-**Waiting on William — none of it blocks batch 3:**
-- **Device QA of v172** (deployed 2026-11-26) — Chat's Read · Speak · Recall selector, *Play whole
+**Waiting on William — none of it blocks batch 4:**
+- **Device QA of v173** — the five lessons, and Home sentence 4, Location
+  sentence 3, Drinks sentence 5 and Restaurant sentence 2 with their new audio.
+- **Device QA of v172** — Chat's Read · Speak · Recall selector, *Play whole
   chat*, the new Recall mode, and Fill-the-Gap gone (DES-66, MOCK-41). The QA
   list is in the v172 delivery note and STATUS.
-- **嘅 (ge3) or a classifier** for "my" and "your" in two existing lines
-  (BACKLOG, Content). Undecided, so both stay.
-- **Whether `generate-audio.js` should take a list in `--force`** before batch
-  3, so a release is one command, not nine (BACKLOG, Content).
 - **QA of v170 and v171** in the app — the five lessons, and Body Parts
   sentence 5 and chat line 3.
+- **Whether to narrow the two-signal rule** to points about meaning, register
+  or word choice (BACKLOG, Content). Batch 3, reviewed twice, showed that two
+  models agreeing on a small point does not survive a second run.
 
-**Batch 3 is being drafted in another chat (2026-11-26).** Its review is being
-redone against the v172 playbook: no Fill-the-Gap options, and pass B now also
-checks each learner line's English as a Recall prompt (tier-1 spec rule 8).
-
-**Next: batch 3, by `CONTENT_PLAYBOOK.md`.** The worklist's worst five are
-Classifiers & Demonstratives, Drinks, Numbers, Restaurant & Ordering and
-Tourist Attractions. **The scripts are in `tools/content-batch/`** — read its
-README first; they did not exist in the repo for batches 1 and 2. What batch 2
-taught, all now written into the playbook:
-- Write each line's purpose so it does not hand over the wording (step 4).
-- Rebuild `char-jyutping.json` when the draft is first injected (step 5).
-- Give William the pass A2 packet when the Claude passes start (step 6).
-- Check the audio against the data once it is pushed (step 10).
-- Two passes agreeing is two signals only if they make the same point and the
-  shared packet did not lead them there (§4).
-
-**Two of batch 3's lessons are not ordinary vocabulary lessons.** Classifiers
-& Demonstratives and Numbers teach function words, and Numbers also has a
-tier-2 round on the pending list. Read each against the spec before assuming
-batch 2's pattern of "seven new sentences and a rebuilt chat" fits — and say so
-in the scoping if it does not.
+**Next: batch 4, by `CONTENT_PLAYBOOK.md`.** The worklist's next five are
+Colors, Cooking & Kitchen, Asking Directions, Emergencies and Feelings &
+Emotions — all ordinary vocabulary lessons, each about 3 sentences and 5 words
+short. **The scripts are in `tools/content-batch/`** — read its README first.
+What batches 2 and 3 taught, now in the playbook or the backlog:
+- Write each line's purpose so it does not hand over the wording (step 4) —
+  batch 3 still lost ten agreements to it ("suggest", "when", "some").
+- Check each learner line's English as a Recall prompt before the review
+  (rule 8), and read pass B's literal translation against it after.
+- Read every failure line of `content-report.js --check`, not only the count:
+  a word-list change also moves `topics_index.json` (STATUS, notes).
+- The release's audio is one `--force=a,b,c` command (since v173).
+- "My" and "your" with a particular owned thing take the classifier
+  (CONTENT_PLAYBOOK.md §5, set by William 2026-11-26).
 
 **Open questions:**
 - A rewritten sentence keeps its ID, so a learner's saved progress follows it
@@ -94,6 +89,9 @@ STATUS § Notes worth carrying forward. Check B is informational and never gates
 All twelve re-run, plus `content-report.js --check` and
 `build-char-jyutping.js --check`: eleven exit 0, Check A 4, Check B structural
 142 — down from 179 with the gap and control-row rules gone.
+**At v173 all twelve re-run, plus `content-report.js --check` and
+`build-char-jyutping.js --check`: eleven exit 0, Check A 4, Check B structural
+142 — unchanged.**
 
 ## Previously
 
