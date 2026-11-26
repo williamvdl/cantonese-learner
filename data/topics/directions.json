@@ -188,16 +188,6 @@
             "c": "唔該，博物館喺邊度？",
             "j": "m4 goi1, bok3 mat6 gun2 hai2 bin1 dou6?",
             "e": "Excuse me, where is the museum?",
-            "opts": [
-              "唔該，博物館喺邊度？",
-              "你好嗎？",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "m4 goi1, bok3 mat6 gun2 hai2 bin1 dou6?",
-              "nei5 hou2 maa3?",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "唔該",
@@ -249,16 +239,6 @@
             "c": "行幾耐？",
             "j": "haang4 gei2 noi6?",
             "e": "How long does it take?",
-            "opts": [
-              "行幾耐？",
-              "好遠嗎？",
-              "唔該。"
-            ],
-            "optsJ": [
-              "haang4 gei2 noi6?",
-              "hou2 jyun5 maa3?",
-              "m4 goi1."
-            ],
             "bd": [
               {
                 "c": "行",
@@ -305,16 +285,6 @@
             "c": "博物館對面有冇餐廳？",
             "j": "bok3 mat6 gun2 deoi3 min6 jau5 mou5 caan1 teng1?",
             "e": "Is there a restaurant opposite the museum?",
-            "opts": [
-              "博物館對面有冇餐廳？",
-              "幾錢？",
-              "唔該。"
-            ],
-            "optsJ": [
-              "bok3 mat6 gun2 deoi3 min6 jau5 mou5 caan1 teng1?",
-              "gei2 cin2?",
-              "m4 goi1."
-            ],
             "bd": [
               {
                 "c": "博物館",
@@ -371,16 +341,6 @@
             "c": "明白，多謝你！",
             "j": "ming4 baak6, do1 ze6 nei5!",
             "e": "Got it, thank you!",
-            "opts": [
-              "明白，多謝你！",
-              "我唔明。",
-              "再見。"
-            ],
-            "optsJ": [
-              "ming4 baak6, do1 ze6 nei5!",
-              "ngo5 m4 ming4.",
-              "zoi3 gin3."
-            ],
             "bd": [
               {
                 "c": "明白",

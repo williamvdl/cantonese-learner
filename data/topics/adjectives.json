@@ -472,16 +472,6 @@
             "c": "係呀，條隊好長。",
             "j": "hai6 aa3, tiu4 deoi2 hou2 coeng4.",
             "e": "Yeah, the queue is really long.",
-            "opts": [
-              "係呀，條隊好長。",
-              "我哋住喺香港。",
-              "唔啱呀，太細喇。"
-            ],
-            "optsJ": [
-              "hai6 aa3, tiu4 deoi2 hou2 coeng4.",
-              "ngo5 dei6 zyu6 hai2 hoeng1 gong2.",
-              "m4 ngaam1 aa3, taai3 sai3 laa3."
-            ],
             "bd": [
               {
                 "c": "係呀",
@@ -542,16 +532,6 @@
             "c": "不過嗰間好慢喎。",
             "j": "bat1 gwo3 go2 gaan1 hou2 maan6 wo3.",
             "e": "But that place is really slow.",
-            "opts": [
-              "不過嗰間好慢喎。",
-              "租金貴唔貴呀？",
-              "我聽日再睇過啦。"
-            ],
-            "optsJ": [
-              "bat1 gwo3 go2 gaan1 hou2 maan6 wo3.",
-              "zou1 gam1 gwai3 m4 gwai3 aa3?",
-              "ngo5 ting1 jat6 zoi3 tai2 gwo3 laa1."
-            ],
             "bd": [
               {
                 "c": "不過",
@@ -612,16 +592,6 @@
             "c": "好快㗎！我哋排呢間啦。",
             "j": "hou2 faai3 gaa3! ngo5 dei6 paai4 ni1 gaan1 laa1.",
             "e": "Very fast! Let's queue here.",
-            "opts": [
-              "好快㗎！我哋排呢間啦。",
-              "我今日唔得閒，對唔住。",
-              "好貴喎，平啲得唔得？"
-            ],
-            "optsJ": [
-              "hou2 faai3 gaa3! ngo5 dei6 paai4 ni1 gaan1 laa1.",
-              "ngo5 gam1 jat6 m4 dak1 haan4, deoi3 m4 zyu6.",
-              "hou2 gwai3 wo3, peng4 di1 dak1 m4 dak1?"
-            ],
             "bd": [
               {
                 "c": "好",

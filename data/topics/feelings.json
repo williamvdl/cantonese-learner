@@ -231,16 +231,6 @@
             "c": "點解呀？發生咗咩事？",
             "j": "dim2 gaai3 aa3? faat3 sang1 zo2 me1 si6?",
             "e": "Why? What happened?",
-            "opts": [
-              "點解呀？發生咗咩事？",
-              "冇所謂啦。",
-              "我唔想知。"
-            ],
-            "optsJ": [
-              "dim2 gaai3 aa3? faat3 sang1 zo2 me1 si6?",
-              "mou5 so2 wai6 laa1.",
-              "ngo5 m4 soeng2 zi1."
-            ],
             "bd": [
               {
                 "c": "點解",
@@ -312,16 +302,6 @@
             "c": "唔好擔心，慢慢嚟。",
             "j": "m4 hou2 daam1 sam1, maan6 maan6 lai4.",
             "e": "Don't worry, take it slow.",
-            "opts": [
-              "唔好擔心，慢慢嚟。",
-              "你應該放棄。",
-              "我唔識。"
-            ],
-            "optsJ": [
-              "m4 hou2 daam1 sam1, maan6 maan6 lai4.",
-              "nei5 jing1 goi1 fong3 hei3.",
-              "ngo5 m4 sik1."
-            ],
             "bd": [
               {
                 "c": "唔好",
@@ -383,16 +363,6 @@
             "c": "唔使客氣，我哋係朋友。",
             "j": "m4 sai2 haak3 hei3, ngo5 dei6 hai6 pang4 jau5.",
             "e": "Don't mention it, we're friends.",
-            "opts": [
-              "唔使客氣，我哋係朋友。",
-              "唔關我事。",
-              "我要走。"
-            ],
-            "optsJ": [
-              "m4 sai2 haak3 hei3, ngo5 dei6 hai6 pang4 jau5.",
-              "m4 gwaan1 ngo5 si6.",
-              "ngo5 jiu3 zau2."
-            ],
             "bd": [
               {
                 "c": "唔使",
@@ -751,16 +721,6 @@
             "c": "佢好嚴肅，但係又好細心。",
             "j": "keoi5 hou2 jim4 suk1, daan6 hai6 jau6 hou2 sai3 sam1.",
             "e": "She is very serious, but also very thorough.",
-            "opts": [
-              "佢好嚴肅，但係又好細心。",
-              "佢好友善，好搞笑。",
-              "唔係好識佢。"
-            ],
-            "optsJ": [
-              "keoi5 hou2 jim4 suk1, daan6 hai6 jau6 hou2 sai3 sam1.",
-              "keoi5 hou2 jau5 sin6, hou2 gaau2 siu3.",
-              "m4 hai6 hou2 sik1 keoi5."
-            ],
             "bd": [
               {
                 "c": "佢",
@@ -827,16 +787,6 @@
             "c": "好聰明，而且好善良，唔係嬲㗎。",
             "j": "hou2 cung1 ming4, ji4 ce2 hou2 sin6 loeng4, m4 hai6 nau1 gaa3.",
             "e": "Very smart, and kind too — not someone who gets angry.",
-            "opts": [
-              "好聰明，而且好善良，唔係嬲㗎。",
-              "好聰明，不過有啲嚴肅。",
-              "唔知，仲未熟。"
-            ],
-            "optsJ": [
-              "hou2 cung1 ming4, ji4 ce2 hou2 sin6 loeng4, m4 hai6 nau1 gaa3.",
-              "hou2 cung1 ming4, bat1 gwo3 jau5 di1 jim4 suk1.",
-              "m4 zi1, zung6 mei6 suk6."
-            ],
             "bd": [
               {
                 "c": "好聰明",
@@ -898,16 +848,6 @@
             "c": "如果你勤力啲，佢一定會幫你㗎。",
             "j": "jyu4 gwo2 nei5 kan4 lik6 di1, keoi5 jat1 ding6 wui5 bong1 nei5 gaa3.",
             "e": "If you work hard, she'll definitely help you.",
-            "opts": [
-              "如果你勤力啲，佢一定會幫你㗎。",
-              "唔好怕醜，去傾啦。",
-              "佢咁嚴肅，我唔敢。"
-            ],
-            "optsJ": [
-              "jyu4 gwo2 nei5 kan4 lik6 di1, keoi5 jat1 ding6 wui5 bong1 nei5 gaa3.",
-              "m4 hou2 paa3 cau2, heoi3 king1 laa1.",
-              "keoi5 gam3 jim4 suk1, ngo5 m4 gam2."
-            ],
             "bd": [
               {
                 "c": "如果",
@@ -974,16 +914,6 @@
             "c": "係呀！因為佢好，所以我哋要更加勤力。",
             "j": "hai6 aa3! jan1 wai6 keoi5 hou2, so2 ji5 ngo5 dei6 jiu3 gang3 gaa1 kan4 lik6.",
             "e": "Yes! Because she is good, we need to work even harder.",
-            "opts": [
-              "係呀！因為佢好，所以我哋要更加勤力。",
-              "係，希望係咁喇。",
-              "我唔係咁覺得。"
-            ],
-            "optsJ": [
-              "hai6 aa3! jan1 wai6 keoi5 hou2, so2 ji5 ngo5 dei6 jiu3 gang3 gaa1 kan4 lik6.",
-              "hai6, hei1 mong6 hai6 gam2 laa3.",
-              "ngo5 m4 hai6 gam2 gok3 dak1."
-            ],
             "bd": [
               {
                 "c": "係呀",

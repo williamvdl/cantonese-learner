@@ -256,16 +256,6 @@
             "c": "我鍾意行山，有時影相。",
             "j": "ngo5 zung1 ji3 haang4 saan1, jau5 si4 jing2 soeng2.",
             "e": "I like hiking, sometimes photography.",
-            "opts": [
-              "我鍾意行山，有時影相。",
-              "瞓覺。",
-              "唔知。"
-            ],
-            "optsJ": [
-              "ngo5 zung1 ji3 haang4 saan1, jau5 si4 jing2 soeng2.",
-              "fan3 gaau3.",
-              "m4 zi1."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -322,16 +312,6 @@
             "c": "你呢？得閒做咩？",
             "j": "nei5 ne1? dak1 haan4 zou6 me1?",
             "e": "And you? What do you do in your free time?",
-            "opts": [
-              "你呢？得閒做咩？",
-              "我唔知。",
-              "得閒？"
-            ],
-            "optsJ": [
-              "nei5 ne1? dak1 haan4 zou6 me1?",
-              "ngo5 m4 zi1.",
-              "dak1 haan4?"
-            ],
             "bd": [
               {
                 "c": "你呢",
@@ -388,16 +368,6 @@
             "c": "下次一齊睇戲啦！",
             "j": "haa6 ci3 jat1 cai4 tai2 hei3 laa1!",
             "e": "Let's watch a movie together sometime!",
-            "opts": [
-              "下次一齊睇戲啦！",
-              "我唔睇戲。",
-              "唔得閒。"
-            ],
-            "optsJ": [
-              "haa6 ci3 jat1 cai4 tai2 hei3 laa1!",
-              "ngo5 m4 tai2 hei3.",
-              "m4 dak1 haan4."
-            ],
             "bd": [
               {
                 "c": "下次",

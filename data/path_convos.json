@@ -35,16 +35,6 @@
           "c": "你好！我想買生果。",
           "j": "nei5 hou2! ngo5 soeng2 maai5 saang1 gwo2.",
           "e": "Hi! I'd like to buy some fruit.",
-          "opts": [
-            "你好！我想買生果。",
-            "再見！",
-            "唔該。"
-          ],
-          "optsJ": [
-            "nei5 hou2! ngo5 soeng2 maai5 saang1 gwo2.",
-            "zoi3 gin3!",
-            "m4 goi1."
-          ],
           "bd": [
             {
               "c": "你好",
@@ -106,16 +96,6 @@
           "c": "幾錢呀？",
           "j": "gei2 cin2 aa3?",
           "e": "How much is it?",
-          "opts": [
-            "幾錢呀？",
-            "唔係。",
-            "我好好。"
-          ],
-          "optsJ": [
-            "gei2 cin2 aa3?",
-            "m4 hai6.",
-            "ngo5 hou2 hou2."
-          ],
           "bd": [
             {
               "c": "幾錢",
@@ -162,16 +142,6 @@
           "c": "唔好意思,我唔係好明,可唔可以講慢啲？",
           "j": "m4 hou2 ji3 si1, ngo5 m4 hai6 hou2 ming4, ho2 m4 ho2 ji5 gong2 maan6 di1?",
           "e": "Sorry, I didn't quite understand — could you speak more slowly?",
-          "opts": [
-            "唔好意思,我唔係好明,可唔可以講慢啲？",
-            "係呀,我明。",
-            "多謝,再見！"
-          ],
-          "optsJ": [
-            "m4 hou2 ji3 si1, ngo5 m4 hai6 hou2 ming4, ho2 m4 ho2 ji5 gong2 maan6 di1?",
-            "hai6 aa3, ngo5 ming4.",
-            "do1 ze6, zoi3 gin3!"
-          ],
           "bd": [
             {
               "c": "唔好意思",
@@ -243,16 +213,6 @@
           "c": "我要三個。",
           "j": "ngo5 jiu3 saam1 go3.",
           "e": "I'll take three.",
-          "opts": [
-            "我要三個。",
-            "唔該講慢啲。",
-            "你好嗎？"
-          ],
-          "optsJ": [
-            "ngo5 jiu3 saam1 go3.",
-            "m4 goi1 gong2 maan6 di1.",
-            "nei5 hou2 maa3?"
-          ],
           "bd": [
             {
               "c": "我",
@@ -304,16 +264,6 @@
           "c": "明白喇,多謝！",
           "j": "ming4 baak6 laa3, do1 ze6!",
           "e": "Got it, thank you!",
-          "opts": [
-            "明白喇,多謝！",
-            "唔好。",
-            "幾多個？"
-          ],
-          "optsJ": [
-            "ming4 baak6 laa3, do1 ze6!",
-            "m4 hou2.",
-            "gei2 do1 go3?"
-          ],
           "bd": [
             {
               "c": "明白",
@@ -4214,16 +4164,6 @@
           "c": "如果天氣好，我哋就去行山。",
           "j": "jyu4 gwo2 tin1 hei3 hou2, ngo5 dei6 zau6 heoi3 haang4 saan1.",
           "e": "If the weather's good, we'll go hiking.",
-          "opts": [
-            "如果天氣好，我哋就去行山。",
-            "我唔知。",
-            "聽日見。"
-          ],
-          "optsJ": [
-            "jyu4 gwo2 tin1 hei3 hou2, ngo5 dei6 zau6 heoi3 haang4 saan1.",
-            "ngo5 m4 zi1.",
-            "ting1 jat6 gin3."
-          ],
           "bd": [
             {
               "c": "如果",
@@ -4300,16 +4240,6 @@
           "c": "咁如果落雨，我哋就去睇戲。",
           "j": "gam2 jyu4 gwo2 lok6 jyu5, ngo5 dei6 zau6 heoi3 tai2 hei3.",
           "e": "Then if it rains, we'll go to a film.",
-          "opts": [
-            "咁如果落雨，我哋就去睇戲。",
-            "咁算啦。",
-            "我鍾意落雨。"
-          ],
-          "optsJ": [
-            "gam2 jyu4 gwo2 lok6 jyu5, ngo5 dei6 zau6 heoi3 tai2 hei3.",
-            "gam2 syun3 laa1.",
-            "ngo5 zung1 ji3 lok6 jyu5."
-          ],
           "bd": [
             {
               "c": "咁",
@@ -4396,16 +4326,6 @@
           "c": "而且睇完戲，我哋仲可以食飯。",
           "j": "ji4 ce2 tai2 jyun4 hei3, ngo5 dei6 zung6 ho2 ji5 sik6 faan6.",
           "e": "And after the film, we can also have a meal.",
-          "opts": [
-            "而且睇完戲，我哋仲可以食飯。",
-            "我唔肚餓。",
-            "唔使喇。"
-          ],
-          "optsJ": [
-            "ji4 ce2 tai2 jyun4 hei3, ngo5 dei6 zung6 ho2 ji5 sik6 faan6.",
-            "ngo5 m4 tou5 ngo6.",
-            "m4 sai2 laa3."
-          ],
           "bd": [
             {
               "c": "而且",
@@ -4487,16 +4407,6 @@
           "c": "咁就決定喇，聽日見！",
           "j": "gam2 zau6 kyut3 ding6 laa3, ting1 jat6 gin3!",
           "e": "Then it's decided — see you tomorrow!",
-          "opts": [
-            "咁就決定喇，聽日見！",
-            "我再諗下。",
-            "唔該晒。"
-          ],
-          "optsJ": [
-            "gam2 zau6 kyut3 ding6 laa3, ting1 jat6 gin3!",
-            "ngo5 zoi3 nam2 haa5.",
-            "m4 goi1 saai3."
-          ],
           "bd": [
             {
               "c": "咁就",
@@ -4572,16 +4482,6 @@
           "c": "好啊！如果想食好嘢，最好訂枱。",
           "j": "hou2 aa3! jyu4 gwo2 soeng2 sik6 hou2 je5, zeoi3 hou2 deng6 toi2.",
           "e": "Great! If we want good food, best to book a table.",
-          "opts": [
-            "好啊！如果想食好嘢，最好訂枱。",
-            "我唔想去。",
-            "隨便啦。"
-          ],
-          "optsJ": [
-            "hou2 aa3! jyu4 gwo2 soeng2 sik6 hou2 je5, zeoi3 hou2 deng6 toi2.",
-            "ngo5 m4 soeng2 heoi3.",
-            "ceoi4 bin2 laa1."
-          ],
           "bd": [
             {
               "c": "好啊",
@@ -4673,16 +4573,6 @@
           "c": "冇問題。我食素，所以想叫啲唔辣嘅餸。",
           "j": "mou5 man6 tai4. ngo5 sik6 sou3, so2 ji5 soeng2 giu3 di1 m4 laat6 ge3 sung3.",
           "e": "No problem. I'm vegetarian, so I want to order some non-spicy dishes.",
-          "opts": [
-            "冇問題。我食素，所以想叫啲唔辣嘅餸。",
-            "我鍾意食辣。",
-            "我乜都食。"
-          ],
-          "optsJ": [
-            "mou5 man6 tai4. ngo5 sik6 sou3, so2 ji5 soeng2 giu3 di1 m4 laat6 ge3 sung3.",
-            "ngo5 zung1 ji3 sik6 laat6.",
-            "ngo5 mat1 dou1 sik6."
-          ],
           "bd": [
             {
               "c": "冇問題",
@@ -4769,16 +4659,6 @@
           "c": "食完飯之後，不如去行街買嘢。",
           "j": "sik6 jyun4 faan6 zi1 hau6, bat1 jyu4 heoi3 haang4 gaai1 maai5 je5.",
           "e": "After we eat, how about going shopping?",
-          "opts": [
-            "食完飯之後，不如去行街買嘢。",
-            "食完就返屋企。",
-            "我唔買嘢。"
-          ],
-          "optsJ": [
-            "sik6 jyun4 faan6 zi1 hau6, bat1 jyu4 heoi3 haang4 gaai1 maai5 je5.",
-            "sik6 jyun4 zau6 faan1 uk1 kei2.",
-            "ngo5 m4 maai5 je5."
-          ],
           "bd": [
             {
               "c": "食完飯",
@@ -4860,16 +4740,6 @@
           "c": "而且好多舖頭特價，可以碌卡或者用八達通。",
           "j": "ji4 ce2 hou2 do1 pou3 tau2 dak6 gaa3, ho2 ji5 luk1 kaat1 waak6 ze2 jung6 baat3 daat6 tung1.",
           "e": "And lots of shops are on sale — we can pay by card or use Octopus.",
-          "opts": [
-            "而且好多舖頭特價，可以碌卡或者用八達通。",
-            "我淨係用現金。",
-            "我冇錢。"
-          ],
-          "optsJ": [
-            "ji4 ce2 hou2 do1 pou3 tau2 dak6 gaa3, ho2 ji5 luk1 kaat1 waak6 ze2 jung6 baat3 daat6 tung1.",
-            "ngo5 zing6 hai6 jung6 jin6 gam1.",
-            "ngo5 mou5 cin2."
-          ],
           "bd": [
             {
               "c": "而且",
@@ -4973,16 +4843,6 @@
           "c": "幾好呀！好掛住你㗎。",
           "j": "gei2 hou2 aa3! hou2 gwaa3 zyu6 nei5 gaa3.",
           "e": "Pretty good! I really missed you.",
-          "opts": [
-            "幾好呀！好掛住你㗎。",
-            "都係咁上下，你呢？",
-            "好忙，冇時間出街。"
-          ],
-          "optsJ": [
-            "gei2 hou2 aa3! hou2 gwaa3 zyu6 nei5 gaa3.",
-            "dou1 hai6 gam2 soeng5 haa5, nei5 ne1?",
-            "hou2 mong4, mou5 si4 gaan3 ceot1 gaai1."
-          ],
           "bd": [
             {
               "c": "幾好",
@@ -5029,16 +4889,6 @@
           "c": "係咩？佢有冇去睇醫生？",
           "j": "hai6 me1? keoi5 jau5 mou5 heoi3 tai2 ji1 sang1?",
           "e": "Really? Did she go see a doctor?",
-          "opts": [
-            "係咩？佢有冇去睇醫生？",
-            "點解病咗？",
-            "佢要去醫院咩？"
-          ],
-          "optsJ": [
-            "hai6 me1? keoi5 jau5 mou5 heoi3 tai2 ji1 sang1?",
-            "dim2 gaai2 beng6 zo2?",
-            "keoi5 jiu3 heoi3 ji1 jyun2 me1?"
-          ],
           "bd": [
             {
               "c": "係咩",
@@ -5100,16 +4950,6 @@
           "c": "雖然佢有啲懶，但係希望佢快啲好返。",
           "j": "seoi1 jin4 keoi5 jau5 di1 laan5, daan6 hai6 hei1 mong6 keoi5 faai3 di1 hou2 faan1.",
           "e": "Although she is a bit lazy, I hope she gets better soon.",
-          "opts": [
-            "雖然佢有啲懶，但係希望佢快啲好返。",
-            "佢好勤力㗎，一定快好。",
-            "我會聯絡佢。"
-          ],
-          "optsJ": [
-            "seoi1 jin4 keoi5 jau5 di1 laan5, daan6 hai6 hei1 mong6 keoi5 faai3 di1 hou2 faan1.",
-            "keoi5 hou2 kan4 lik6 gaa3, jat1 ding6 faai3 hou2.",
-            "ngo5 wui5 lyun4 lok3 keoi5."
-          ],
           "bd": [
             {
               "c": "雖然",
@@ -5176,16 +5016,6 @@
           "c": "因為我好掛住佢，不如計劃下去探佢？",
           "j": "jan1 wai6 ngo5 hou2 gwaa3 zyu6 keoi5, bat1 jyu4 gai3 waak6 haa5 heoi3 taam3 keoi5?",
           "e": "Because I really miss her, how about we plan to go visit her?",
-          "opts": [
-            "因為我好掛住佢，不如計劃下去探佢？",
-            "好呀，我哋一齊去。",
-            "等佢好返先去啦。"
-          ],
-          "optsJ": [
-            "jan1 wai6 ngo5 hou2 gwaa3 zyu6 keoi5, bat1 jyu4 gai3 waak6 haa5 heoi3 taam3 keoi5?",
-            "hou2 aa3, ngo5 dei6 jat1 cai4 heoi3.",
-            "dang2 keoi5 hou2 faan1 sin1 heoi3 laa1."
-          ],
           "bd": [
             {
               "c": "因為",
@@ -5252,16 +5082,6 @@
           "c": "好呀！記住保持聯絡，唔好再爽約㗎。",
           "j": "hou2 aa3! gei3 zyu6 bou2 ci4 lyun4 lok3, m4 hou2 zoi3 song2 joek3 gaa3.",
           "e": "Great! Remember to stay in touch — no cancelling again.",
-          "opts": [
-            "好呀！記住保持聯絡，唔好再爽約㗎。",
-            "好，下次早啲計劃。",
-            "係！幸會你㗎。"
-          ],
-          "optsJ": [
-            "hou2 aa3! gei3 zyu6 bou2 ci4 lyun4 lok3, m4 hou2 zoi3 song2 joek3 gaa3.",
-            "hou2, haa6 ci3 zou2 di1 gai3 waak6.",
-            "hai6! hang6 wui6 nei5 gaa3."
-          ],
           "bd": [
             {
               "c": "好呀",
@@ -5363,16 +5183,6 @@
               "j": "jat1 cai4 heoi3",
               "e": "go together"
             }
-          ],
-          "opts": [
-            "我好想去行山，你肯唔肯一齊去？",
-            "我唔知喎，你有咩計劃？",
-            "我想去，不過要睇吓天氣先。"
-          ],
-          "optsJ": [
-            "ngo5 hou2 soeng2 heoi3 haang4 saan1, nei5 hang2 m4 hang2 jat1 cai4 heoi3?",
-            "ngo5 m4 ji1 wo3, nei5 jau5 me1 gai3 waak6?",
-            "ngo5 soeng2 heoi3, bat1 gwo3 jiu3 tai2 haa5 tin1 hei3 sin1."
           ]
         },
         {
@@ -5459,16 +5269,6 @@
               "j": "daam1 sam1",
               "e": "worry"
             }
-          ],
-          "opts": [
-            "識㗎，我實會帶你去，你唔使擔心。",
-            "識少少，不過我哋可以一齊研究。",
-            "唔係好識，如果你想去，應該問其他人。"
-          ],
-          "optsJ": [
-            "sik1 gaa3, ngo5 sat6 wui5 daai3 nei5 heoi3, nei5 m4 sai2 daam1 sam1.",
-            "sik1 siu2 siu2, bat1 gwo3 ngo5 dei6 ho2 ji5 jat1 cai4 jin4 gau3.",
-            "m4 hai6 hou2 sik1, jyu4 gwo2 nei5 soeng2 heoi3, jing1 goi1 man6 kei4 taa1 jan4."
           ]
         },
         {
@@ -5555,16 +5355,6 @@
               "j": "gaa3",
               "e": "(assertive particle)"
             }
-          ],
-          "opts": [
-            "好呀，雖然我唔係好叻，但係我會努力㗎。",
-            "得㗎，不過我需要買對好啲嘅鞋先。",
-            "好，我實準時，你唔使擔心㗎。"
-          ],
-          "optsJ": [
-            "hou2 aa3, seoi1 jin4 ngo5 m4 hai6 hou2 lek1, daan6 hai6 ngo5 wui5 nou5 lik6 gaa3.",
-            "dak1 gaa3, bat1 gwo3 ngo5 seoi1 jiu3 maai5 deoi3 hou2 di1 ge3 haai4 sin1.",
-            "hou2, ngo5 sat6 zeon2 si4, nei5 m4 sai2 daam1 sam1 gaa3."
           ]
         },
         {
@@ -5646,16 +5436,6 @@
               "j": "gaa3 laa3",
               "e": "(particle — softened assertion)"
             }
-          ],
-          "opts": [
-            "好，咁我哋幾點出發好？你話事㗎喇！",
-            "正！不過我需要早少少準備，八點得唔得？",
-            "好㗎，如果你畀我揀，我想八點半出發。"
-          ],
-          "optsJ": [
-            "hou2, gam2 ngo5 dei6 gei2 dim2 ceot1 faat3 hou2? nei5 waa6 si6 gaa3 laa3!",
-            "zing3! bat1 gwo3 ngo5 seoi1 jiu3 zou2 siu2 siu2 zeon2 bei6, baat3 dim2 dak1 m4 dak1?",
-            "hou2 gaa3, jyu4 gwo2 nei5 bei2 ngo5 gaan2, ngo5 soeng2 baat3 dim2 bun3 ceot1 faat3."
           ]
         }
       ]

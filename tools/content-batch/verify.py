@@ -5,7 +5,6 @@
 Prints one line per finding:
   COUNT        characters and jyutping syllables do not line up — always a fault
   BD-TEXT/BD-J the breakdown does not add up to the line — always a fault
-  OPT-LEN      Fill-the-Gap rule 3 or 4: no option as long as the answer, or one under half
   DIFF         a reading differs from the corpus dictionary — check it
   AMB          the character has more than one reading in the corpus — check it is the right one
   NOT-IN-DICT  a character the app has not used before — a new surrounding word; is it plain enough?
@@ -32,11 +31,7 @@ for key, D in load_draft(a.draft).items():
         if ''.join(b['c'] for b in l['bd']) != ''.join(han(l['c'])): issues.append((tag, 'BD-TEXT', l['c']))
         if ' '.join(b['j'] for b in l['bd']).split() != syllables(l['j']): issues.append((tag, 'BD-J', l['c']))
         for b in l['bd']: chk(tag + ':bd', b['c'], b['j'])
-        for o, oj in zip(l.get('opts', [])[1:], l.get('optsJ', [])[1:]): chk(tag + ':opt', o, oj)
-        if l.get('opts'):
-            n = len(han(l['c'])); ds = [len(han(o)) for o in l['opts'][1:]]
-            if max(ds) < n or min(ds) < n / 2: issues.append((tag, 'OPT-LEN', n, ds))
 for x in issues: print(x)
-hard = [x for x in issues if x[1] in ('COUNT', 'BD-TEXT', 'BD-J', 'OPT-LEN')]
+hard = [x for x in issues if x[1] in ('COUNT', 'BD-TEXT', 'BD-J')]
 print(f'{len(issues)} findings, {len(hard)} of them faults')
 raise SystemExit(1 if hard else 0)

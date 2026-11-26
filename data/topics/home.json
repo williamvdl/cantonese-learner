@@ -554,16 +554,6 @@
             "c": "多謝！呢度係客廳。",
             "j": "do1 ze6! ni1 dou6 hai6 haak3 teng1.",
             "e": "Thanks! This is the living room.",
-            "opts": [
-              "多謝！呢度係客廳。",
-              "多謝，我食飽喇。",
-              "我下次再嚟啦，唔該。"
-            ],
-            "optsJ": [
-              "do1 ze6! ni1 dou6 hai6 haak3 teng1.",
-              "do1 ze6, ngo5 sik6 baau2 laa3.",
-              "ngo5 haa6 ci3 zoi3 lai4 laa1, m4 goi1."
-            ],
             "bd": [
               {
                 "c": "多謝",
@@ -619,16 +609,6 @@
             "c": "未到呀，得一張椅。",
             "j": "mei6 dou3 aa3, dak1 jat1 zoeng1 ji2.",
             "e": "It hasn't arrived — there's only one chair.",
-            "opts": [
-              "未到呀，得一張椅。",
-              "今日天氣好熱呀。",
-              "唔係，呢度好近。"
-            ],
-            "optsJ": [
-              "mei6 dou3 aa3, dak1 jat1 zoeng1 ji2.",
-              "gam1 jat6 tin1 hei3 hou2 jit6 aa3.",
-              "m4 hai6, ni1 dou6 hou2 kan5."
-            ],
             "bd": [
               {
                 "c": "未到",
@@ -694,16 +674,6 @@
             "c": "電視同雪櫃都到咗。",
             "j": "din6 si6 tung4 syut3 gwai6 dou1 dou3 zo2.",
             "e": "The TV and the fridge have both arrived.",
-            "opts": [
-              "電視同雪櫃都到咗。",
-              "我今日唔得閒，對唔住。",
-              "唔係，我唔鍾意食魚。"
-            ],
-            "optsJ": [
-              "din6 si6 tung4 syut3 gwai6 dou1 dou3 zo2.",
-              "ngo5 gam1 jat6 m4 dak1 haan4, deoi3 m4 zyu6.",
-              "m4 hai6, ngo5 m4 zung1 ji3 sik6 jyu2."
-            ],
             "bd": [
               {
                 "c": "電視",
@@ -779,16 +749,6 @@
             "c": "好呀！廚房有汽水。",
             "j": "hou2 aa3! cyu4 fong2 jau5 hei3 seoi2.",
             "e": "Great! There's soda in the kitchen.",
-            "opts": [
-              "好呀！廚房有汽水。",
-              "我聽日再嚟買啦。",
-              "唔該，我要呢個。"
-            ],
-            "optsJ": [
-              "hou2 aa3! cyu4 fong2 jau5 hei3 seoi2.",
-              "ngo5 ting1 jat6 zoi3 lai4 maai5 laa1.",
-              "m4 goi1, ngo5 jiu3 ni1 go3."
-            ],
             "bd": [
               {
                 "c": "好呀",

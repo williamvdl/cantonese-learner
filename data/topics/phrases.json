@@ -213,16 +213,6 @@
             "c": "唔該，地鐵站喺邊度？",
             "j": "m4 goi1, dei6 tit3 zaam6 hai2 bin1 dou6?",
             "e": "Excuse me, where is the MTR?",
-            "opts": [
-              "唔該，地鐵站喺邊度？",
-              "你好嗎？",
-              "幾錢？"
-            ],
-            "optsJ": [
-              "m4 goi1, dei6 tit3 zaam6 hai2 bin1 dou6?",
-              "nei5 hou2 maa3?",
-              "gei2 cin2?"
-            ],
             "bd": [
               {
                 "c": "唔該",
@@ -279,16 +269,6 @@
             "c": "唔係好明，可唔可以講慢啲？",
             "j": "m4 hai6 hou2 ming4, ho2 m4 ho2 ji5 gong2 maan6 di1?",
             "e": "I didn't quite understand, can you speak more slowly?",
-            "opts": [
-              "唔係好明，可唔可以講慢啲？",
-              "唔該，再見。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "m4 hai6 hou2 ming4, ho2 m4 ho2 ji5 gong2 maan6 di1?",
-              "m4 goi1, zoi3 gin3.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "唔係好明",
@@ -345,16 +325,6 @@
             "c": "明白喇，多謝你！",
             "j": "ming4 baak6 laa3, do1 ze6 nei5!",
             "e": "I understand, thank you!",
-            "opts": [
-              "明白喇，多謝你！",
-              "我唔明。",
-              "對唔住。"
-            ],
-            "optsJ": [
-              "ming4 baak6 laa3, do1 ze6 nei5!",
-              "ngo5 m4 ming4.",
-              "deoi3 m4 zyu6."
-            ],
             "bd": [
               {
                 "c": "明白",

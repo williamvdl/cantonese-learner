@@ -11,7 +11,7 @@ rebuilding batch 2 from its draft and getting the live data back byte for byte.
 
 | Script | Playbook step | What it does |
 |---|---|---|
-| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, that every breakdown adds up to its line, and the Fill-the-Gap length rules |
+| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, and that every breakdown adds up to its line |
 | `inject.py` | 5 | Writes the draft into `data/topics/*.json` so the Node checks can read it |
 | `packets.py` | 6 | Builds the packets for passes A, A2, B and C, with the fixed instruction texts |
 | `compare.py` | 7 | Sets pass A's and pass A2's versions beside the draft, by the playbook's matching rule |
@@ -26,7 +26,7 @@ python3 tools/content-batch/verify.py  --draft <draft.py>
 python3 tools/content-batch/inject.py  --draft <draft.py>
 node tools/mint-sentence-ids.js          # then revert any topic file it touched that is not in the batch
 node tools/build-char-jyutping.js        # BEFORE the review, not at release (see STATUS, v170)
-node tools/validate.js && node tools/jyutping-check.js && node tools/gap-opts-check.js
+node tools/validate.js && node tools/jyutping-check.js
 node tools/content-report.js --check     # then read the Lesson rules and Tier-1 shape tables
 
 # 2. Review
@@ -59,7 +59,7 @@ One Python file defining `DRAFT`, a dict keyed by topic file name. Copy
 | `keepP` | A **purpose** for every existing sentence that is kept, keyed by its `sid` — kept lines go to the reviewers too |
 | `rewrite` | Existing sentences to replace, keyed by `sid`: `(line, reason)`. The line keeps its ID, so its audio must be forced |
 | `new` | New sentences, appended in order |
-| `chat` | The whole chat, in order. A learner's line is built with `U(...)` and carries two Fill-the-Gap distractors |
+| `chat` | The whole chat, in order. A learner's line is built with `U(...)`, which takes the same arguments as `L(...)` without `note` |
 
 Each line is `L(chinese, jyutping, english, breakdown, purpose, note=...)`. The
 breakdown is a list of `"characters|jyutping|gloss"` strings that must add up

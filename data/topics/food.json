@@ -282,16 +282,6 @@
             "c": "我想食粥，有冇？",
             "j": "ngo5 soeng2 sik6 zuk1, jau5 mou5?",
             "e": "I'd like congee — do you have it?",
-            "opts": [
-              "我想食粥，有冇？",
-              "飯同麵都要。",
-              "有冇點心？"
-            ],
-            "optsJ": [
-              "ngo5 soeng2 sik6 zuk1, jau5 mou5?",
-              "faan6 tung4 min6 dou1 jiu3.",
-              "jau5 mou5 dim2 sam1?"
-            ],
             "bd": [
               {
                 "c": "我想食",
@@ -343,16 +333,6 @@
             "c": "好，要粥同餃子。我好餓㗎！",
             "j": "hou2, jiu3 zuk1 tung4 gaau2 zi2. ngo5 hou2 ngo6 gaa3!",
             "e": "OK, congee and dumplings. I'm starving!",
-            "opts": [
-              "好，要粥同餃子。我好餓㗎！",
-              "我要飯，唔要麵。",
-              "得粥就夠喇。"
-            ],
-            "optsJ": [
-              "hou2, jiu3 zuk1 tung4 gaau2 zi2. ngo5 hou2 ngo6 gaa3!",
-              "ngo5 jiu3 faan6, m4 jiu3 min6.",
-              "dak1 zuk1 zau6 gau3 laa3."
-            ],
             "bd": [
               {
                 "c": "好",
@@ -429,16 +409,6 @@
             "c": "唔該畀個湯我，甜品唔使喇。",
             "j": "m4 goi1 bei2 go3 tong1 ngo5, tim4 ban2 m4 sai2 laa3.",
             "e": "A soup please — no dessert thanks.",
-            "opts": [
-              "唔該畀個湯我，甜品唔使喇。",
-              "要湯同甜品！",
-              "湯唔使，甜品要！"
-            ],
-            "optsJ": [
-              "m4 goi1 bei2 go3 tong1 ngo5, tim4 ban2 m4 sai2 laa3.",
-              "jiu3 tong1 tung4 tim4 ban2!",
-              "tong1 m4 sai2, tim4 ban2 jiu3!"
-            ],
             "bd": [
               {
                 "c": "唔該",
@@ -925,16 +895,6 @@
             "c": "我而家好肚餓，想食多啲。",
             "j": "ngo5 ji4 gaa1 hou2 tou5 ngo6, soeng2 sik6 do1 di1.",
             "e": "I'm really hungry now, I want to eat a lot.",
-            "opts": [
-              "我而家好肚餓，想食多啲。",
-              "求其啦。",
-              "我唔餓。"
-            ],
-            "optsJ": [
-              "ngo5 ji4 gaa1 hou2 tou5 ngo6, soeng2 sik6 do1 di1.",
-              "kau4 kei4 laa1.",
-              "ngo5 m4 ngo6."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -1001,16 +961,6 @@
             "c": "係呀，所以唔好叫魚同雞。",
             "j": "hai6 aa3, so2 ji5 m4 hou2 giu3 jyu2 tung4 gai1.",
             "e": "Yes, so don't order fish or chicken.",
-            "opts": [
-              "係呀，所以唔好叫魚同雞。",
-              "係呀，叫多啲肉。",
-              "唔係。"
-            ],
-            "optsJ": [
-              "hai6 aa3, so2 ji5 m4 hou2 giu3 jyu2 tung4 gai1.",
-              "hai6 aa3, giu3 do1 di1 juk6.",
-              "m4 hai6."
-            ],
             "bd": [
               {
                 "c": "係呀",
@@ -1107,16 +1057,6 @@
             "c": "好呀！我鍾意食辣。",
             "j": "hou2 aa3! ngo5 zung1 ji3 sik6 laat6.",
             "e": "Great! I like spicy food.",
-            "opts": [
-              "好呀！我鍾意食辣。",
-              "唔好喇，太辣。",
-              "隨便。"
-            ],
-            "optsJ": [
-              "hou2 aa3! ngo5 zung1 ji3 sik6 laat6.",
-              "m4 hou2 laa3, taai3 laat6.",
-              "ceoi4 bin2."
-            ],
             "bd": [
               {
                 "c": "好呀",
@@ -1188,16 +1128,6 @@
             "c": "好！食飽先返屋企。",
             "j": "hou2! sik6 baau2 sin1 faan1 uk1 kei2.",
             "e": "Good! Let's eat our fill before heading home.",
-            "opts": [
-              "好！食飽先返屋企。",
-              "我想走喇。",
-              "唔使食咁多。"
-            ],
-            "optsJ": [
-              "hou2! sik6 baau2 sin1 faan1 uk1 kei2.",
-              "ngo5 soeng2 zau2 laa3.",
-              "m4 sai2 sik6 gam3 do1."
-            ],
             "bd": [
               {
                 "c": "好",

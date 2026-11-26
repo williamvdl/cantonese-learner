@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat Recall, replacing Fill-the-Gap — mockup 41, on v171</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    /* Tokens transcribed from styles.css v171 — only the ones this page uses. */
+    --font-serif:   'Noto Serif TC', 'Noto Serif CJK TC', 'Fraunces', Georgia, serif;
+    --font-ui:      'Inter', 'Noto Serif TC', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    --font-display: 'Fraunces', 'Noto Serif TC', 'Noto Serif CJK TC', Georgia, serif;
+    --fs-micro: 11px; --fs-meta: 12px; --fs-small: 13px; --fs-lead: 17px; --fs-h2: 28px;
+    --fw-medium: 500; --fw-semi: 600; --fw-bold: 700;
+    --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+    --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-pill: 999px; --tap-min: 44px;
+    --elev-1: 0 1px 2px rgba(58, 42, 30, 0.04), 0 1px 3px rgba(58, 42, 30, 0.06);
+    --elev-3: 0 4px 8px rgba(58, 42, 30, 0.06), 0 8px 20px rgba(58, 42, 30, 0.10);
+    --ink: #1C1917; --ink-soft: #292524;
+    --parchment: #FFFFFF; --parchment-warm: #FAF8F5; --parchment-deep: #F0EBE4; --parchment-border: #EAE4DC;
+    --brand: #C2410C; --brand-tint: #FEF0E9; --brand-edge: #F5D9C9; --brand-text-dark: #9A3412;
+    --jade: #15803D; --feedback-good-tint: #DCFCE7; --feedback-good-text: #15803D;
+    --feedback-bad: #B42318; --feedback-bad-tint: #FEF3F2; --feedback-bad-edge: #F5CFCB;
+    --muted: #A8A29E; --muted-dark: #78716C;
+    --border: 1px solid var(--parchment-border); --border-soft: 1px solid var(--parchment-deep);
+}
+body { margin:0; background:var(--parchment-deep); font-family:var(--font-ui); color:var(--ink); padding:24px 16px 64px; }
+.wrap { max-width:1300px; margin:0 auto; }
+h1 { font-family:var(--font-display); font-size:var(--fs-h2); font-weight:var(--fw-medium); margin:0 0 6px; }
+h2 { font-family:var(--font-display); font-size:var(--fs-lead); font-weight:var(--fw-medium); margin:44px 0 4px; }
+.lede { font-size:var(--fs-small); line-height:1.55; color:var(--muted-dark); margin:0 0 8px; max-width:78ch; }
+.note { font-size:var(--fs-meta); line-height:1.6; color:var(--muted-dark); margin:6px 0 0; max-width:78ch; }
+.note b, .lede b, .why b { color:var(--ink-soft); }
+.note ul { margin:6px 0 0; padding-left:18px; }
+.frames { display:flex; gap:22px; flex-wrap:wrap; align-items:flex-start; margin-top:14px; }
+.frame { width:360px; max-width:100%; background:var(--parchment-warm); padding:14px 14px 4px; border-radius:var(--r-md); box-sizing:border-box; }
+.frame > .cap { font-size:var(--fs-micro); font-weight:var(--fw-semi); letter-spacing:.1em; text-transform:uppercase; color:var(--muted-dark); margin:0 0 10px; }
+.frame > .cap em { font-style:normal; color:var(--brand); }
+.frame > .why { font-size:var(--fs-meta); line-height:1.5; color:var(--muted-dark); margin:8px 2px 12px; }
+.screen { background:var(--parchment); border-radius:var(--r-md); padding:14px 14px 4px; box-shadow:var(--elev-1); }
+.tag-new { display:inline-block; background:var(--brand-tint); color:var(--brand-text-dark); font:var(--fw-semi) 9px var(--font-ui); letter-spacing:.1em; text-transform:uppercase; padding:3px 6px; border-radius:4px; vertical-align:2px; }
+.tag-same { display:inline-block; background:#EDE7DE; color:var(--muted-dark); font:var(--fw-semi) 9px var(--font-ui); letter-spacing:.1em; text-transform:uppercase; padding:3px 6px; border-radius:4px; vertical-align:2px; }
+.tag-gone { display:inline-block; background:var(--feedback-bad-tint); color:var(--feedback-bad); font:var(--fw-semi) 9px var(--font-ui); letter-spacing:.1em; text-transform:uppercase; padding:3px 6px; border-radius:4px; vertical-align:2px; }
+code { font-family:ui-monospace,Menlo,monospace; font-size:11px; background:var(--parchment-deep); padding:1px 5px; border-radius:4px; }
+.icon-label { display:inline-flex; align-items:center; gap:6px; }
+svg.i { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+svg.i.sm { width:15px; height:15px; }
+.zh { font-family:var(--font-serif); }
+
+/* ══ Transcribed from styles.css v171 ══ */
+.convo-scenario { font-size:var(--fs-meta); color:var(--muted-dark); margin-bottom:14px; font-style:italic; }
+.convo-controls { display:flex; gap:8px; margin-bottom:18px; flex-wrap:wrap; }
+.convo-ctrl-btn { padding:7px 14px; min-height:var(--tap-min); border-radius:var(--r-pill); border:var(--border); background:var(--parchment); color:var(--muted-dark); font-size:var(--fs-meta); font-weight:var(--fw-medium); font-family:var(--font-ui); }
+.convo-ctrl-btn.on { background:var(--brand); border-color:var(--brand); color:#fff; }
+.btn-icon { position:relative; width:var(--tap-min); height:var(--tap-min); padding:0; border-radius:var(--r-pill); border:var(--border); background:transparent; color:var(--muted-dark); display:inline-flex; align-items:center; justify-content:center; }
+.btn-icon--brand { border-color:var(--brand-edge); color:var(--brand); }
+.btn-icon--compact { width:32px; height:32px; }
+.bubble-row { display:flex; margin-bottom:14px; }
+.bubble-row.left { justify-content:flex-start; } .bubble-row.right { justify-content:flex-end; }
+.bubble-wrap { max-width:80%; }
+.bubble-name { font-size:var(--fs-micro); font-weight:var(--fw-semi); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; padding:0 4px; }
+.bubble-row.right .bubble-name { text-align:right; }
+.bubble { border-radius:var(--r-md); padding:var(--sp-3) var(--sp-4); box-shadow:var(--elev-1); position:relative; }
+.bubble-row.left .bubble { background:var(--parchment); border:var(--border); border-left:3px solid var(--parchment-border); border-bottom-left-radius:4px; }
+.bubble-row.right .bubble { background:var(--brand-tint); border:1px solid var(--brand-edge); border-right:3px solid var(--brand); border-bottom-right-radius:4px; }
+.bubble-row .bubble.bubble--gap { background:var(--brand-tint); border:2px dashed var(--brand-edge); }
+.bubble-chinese { font-family:var(--font-serif); font-size:var(--fs-lead); margin-bottom:var(--sp-1); }
+.bubble-jyutping { font-size:var(--fs-micro); margin:var(--sp-1) 0 3px; }
+.bubble-eng-hint { font-size:var(--fs-micro); opacity:.5; margin-top:4px; font-style:italic; }
+.bubble-play-row { display:flex; align-items:center; justify-content:flex-start; gap:var(--sp-3); margin-top:8px; }
+.gap-prompt { font-size:var(--fs-meta); color:var(--muted-dark); margin-bottom:8px; font-style:italic; }
+.gap-options { display:flex; flex-direction:column; gap:7px; }
+.gap-btn { padding:10px 14px; min-height:var(--tap-min); border-radius:var(--r-sm); border:var(--border); background:var(--parchment); font-size:var(--fs-small); font-weight:var(--fw-semi); text-align:left; line-height:1.5; font-family:var(--font-ui); }
+.speak-nav { display:flex; justify-content:space-between; align-items:center; font-size:var(--fs-meta); color:var(--muted); margin-bottom:12px; }
+.speak-turn { color:var(--brand); font-weight:var(--fw-semi); }
+.speak-card { background:var(--parchment); border-radius:var(--r-lg); padding:24px 20px; border:var(--border); box-shadow:var(--elev-1); margin-bottom:16px; text-align:center; }
+.speak-prompt { font-size:var(--fs-micro); color:var(--muted); text-transform:uppercase; letter-spacing:1.5px; margin:0; }
+.speak-card-head { display:grid; grid-template-columns:var(--tap-min) 1fr var(--tap-min); align-items:center; margin:-14px -8px 6px; }
+.speak-target-zh { font-family:var(--font-serif); font-size:var(--fs-h2); margin-bottom:8px; color:var(--ink); }
+.speak-target-jp { font-size:14px; margin-bottom:6px; }
+.speak-target-en { font-size:var(--fs-meta); color:var(--muted-dark); margin-bottom:18px; }
+.mic-btn { width:80px; height:80px; border-radius:var(--r-pill); border:1px solid var(--brand-edge); background:var(--brand-tint); color:var(--brand); display:flex; align-items:center; justify-content:center; margin:0 auto 14px; box-shadow:var(--elev-3); }
+.speak-status { font-size:var(--fs-small); color:var(--muted-dark); min-height:20px; margin-bottom:14px; }
+.speak-heard { background:var(--parchment-warm); border-radius:var(--r-sm); padding:10px 14px; margin-bottom:14px; font-size:18px; color:var(--ink); }
+.speak-heard strong { font-family:var(--font-serif); }
+.speak-heard-jp { font-size:var(--fs-meta); color:var(--muted-dark); margin-top:2px; }
+.speak-result-good { background:var(--feedback-good-tint); border:1px solid var(--jade); color:var(--feedback-good-text); padding:12px 16px; border-radius:var(--r-sm); font-weight:var(--fw-bold); margin-bottom:14px; font-size:var(--fs-small); }
+.speak-result-close { background:var(--parchment-warm); border:1px solid var(--parchment-border); color:var(--ink-soft); padding:12px 16px; border-radius:var(--r-sm); margin-bottom:14px; font-size:var(--fs-small); text-align:left; }
+.speak-result-close strong { font-family:var(--font-serif); }
+.speak-actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
+.speak-action-btn { padding:10px 22px; min-height:var(--tap-min); border-radius:var(--r-pill); border:none; font-size:var(--fs-small); font-weight:var(--fw-medium); display:inline-flex; align-items:center; justify-content:center; font-family:var(--font-ui); }
+.speak-action-btn.primary { flex:1; min-width:120px; background:var(--brand); color:#fff; }
+.speak-action-btn.secondary { flex:1; min-width:120px; background:transparent; border:var(--border); color:var(--muted-dark); }
+.sr-hidden { background:var(--parchment-deep); border:1px dashed var(--parchment-border); border-radius:var(--r-sm); padding:18px 14px; margin-bottom:12px; color:var(--muted); font-size:var(--fs-meta); font-style:italic; }
+.sr-prompt-lbl { font-size:10px; font-weight:var(--fw-bold); letter-spacing:1px; text-transform:uppercase; color:var(--muted); margin-bottom:8px; }
+.sr-prompt-en { font-family:var(--font-display); font-size:20px; line-height:1.35; color:var(--ink); margin-bottom:14px; }
+.sr-skip { width:100%; background:transparent; border:none; color:var(--muted-dark); font-size:var(--fs-meta); padding:12px 0; min-height:var(--tap-min); margin-top:2px; text-decoration:underline; font-family:var(--font-ui); }
+.breakdown-btn { display:inline-flex; align-items:center; gap:4px; margin-top:6px; background:transparent; border:none; color:var(--brand); font-size:var(--fs-micro); font-weight:var(--fw-medium); padding:0; font-family:var(--font-ui); }
+
+.pill { display:inline-flex; align-items:center; justify-content:center; gap:5px; min-height:var(--tap-min); padding:var(--sp-2) var(--sp-4); border-radius:var(--r-pill); border:var(--border); background:transparent; color:var(--muted-dark); font-family:var(--font-ui); font-size:var(--fs-small); font-weight:var(--fw-medium); line-height:1; }
+.pill--on { border-color:var(--brand); color:var(--brand); }
+.quiz-dir-toggle { display:flex; gap:6px; justify-content:center; margin-bottom:12px; }
+.btn-listen { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:var(--tap-min); padding:9px 15px; border-radius:var(--r-pill); border:1px solid var(--brand-edge); background:transparent; color:var(--brand); font-family:var(--font-ui); font-size:var(--fs-meta); font-weight:var(--fw-medium); line-height:1; }
+
+/* §1b options for Play all. */
+.play-link { display:inline-flex; align-items:center; gap:5px; min-height:var(--tap-min); background:transparent; border:none; padding:0; color:var(--brand); font:var(--fw-medium) var(--fs-meta) var(--font-ui); }
+.scene-strip { display:flex; align-items:center; justify-content:space-between; gap:var(--sp-3); background:var(--parchment-warm); border:var(--border); border-radius:var(--r-sm); padding:6px 6px 6px 12px; margin-bottom:14px; }
+.scene-strip-t { font-size:var(--fs-meta); color:var(--ink-soft); }
+.scene-strip-k { font-size:10px; font-weight:var(--fw-bold); letter-spacing:1px; text-transform:uppercase; color:var(--muted); margin-bottom:2px; }
+.chosen { display:inline-block; background:var(--feedback-good-tint); color:var(--feedback-good-text); font:var(--fw-semi) 9px var(--font-ui); letter-spacing:.1em; text-transform:uppercase; padding:3px 6px; border-radius:4px; vertical-align:2px; }
+
+/* ══ NEW in this mockup ══ */
+/* The scene line in Read mode: the title on the left, Play all on the right.
+   Play all is an action, not a mode, so it leaves the selector row. */
+.convo-head { display:flex; align-items:center; justify-content:space-between; gap:var(--sp-3); margin-bottom:14px; }
+.convo-head .convo-scenario { margin:0; }
+/* The cue: the other speaker's line, in view on YOUR card, so the reply has
+   something to answer. Same ground and edge as their bubble (.bubble-row.left
+   .bubble), so it reads as "their line", not as a new kind of panel. Left-aligned
+   inside the centred card, because it is a quote, not a prompt. */
+.recall-cue { display:flex; align-items:flex-start; gap:10px; text-align:left; background:var(--parchment-warm); border:var(--border); border-left:3px solid var(--parchment-border); border-radius:var(--r-sm); padding:10px 10px 10px 12px; margin:0 0 16px; }
+.recall-cue-body { flex:1; min-width:0; }
+.recall-cue-name { font-size:var(--fs-micro); font-weight:var(--fw-semi); letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:3px; }
+.recall-cue-zh { font-family:var(--font-serif); font-size:var(--fs-lead); color:var(--ink); line-height:1.35; }
+.recall-cue-jp { font-size:var(--fs-micro); margin-top:2px; }
+.recall-cue-en { font-size:var(--fs-micro); color:var(--muted-dark); margin-top:3px; }
+/* MOCK-41-selfmark only: the self-mark row. Two ghosts, neither filled —
+   Next stays the one filled button (§3.1). */
+.selfmark { display:flex; gap:8px; justify-content:center; align-items:center; margin:2px 0 4px; font-size:var(--fs-meta); color:var(--muted-dark); flex-wrap:wrap; }
+.selfmark button { min-height:36px; padding:6px 14px; border-radius:var(--r-pill); border:var(--border); background:transparent; color:var(--muted-dark); font:var(--fw-medium) var(--fs-meta) var(--font-ui); }
+/* MOCK-41-thread only: the hidden reply inside the transcript. */
+.thread-actions { display:flex; gap:8px; margin-top:10px; }
+.thread-actions button { flex:1; min-height:var(--tap-min); border-radius:var(--r-pill); font:var(--fw-medium) var(--fs-meta) var(--font-ui); display:inline-flex; align-items:center; justify-content:center; gap:6px; }
+.thread-actions .say { background:var(--brand); color:#fff; border:none; }
+.thread-actions .show { background:transparent; border:var(--border); color:var(--muted-dark); }
+.thread-en { font-family:var(--font-display); font-size:var(--fs-lead); line-height:1.35; color:var(--ink); }
+.thread-lbl { font-size:10px; font-weight:var(--fw-bold); letter-spacing:1px; text-transform:uppercase; color:var(--muted); margin-bottom:6px; }
+.strike { text-decoration:line-through; opacity:.55; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Recall in Chat, replacing Fill-the-Gap</h1>
+<p class="lede"><b>Why this exists.</b> Chat already has a mode for learning and one for pronouncing. <b>Read</b> lets you
+take a line in: audio, word breakdown, English on tap. <b>Speak</b> lets you pronounce it, with the line on screen.
+<b>Nothing makes you produce a line from memory.</b> Fill-the-Gap was meant to, but it is recognition, not recall. You pick
+one of three options. As authored it is also winnable without reading Chinese: the right answer is strictly the longest
+option in 128 of the 141 older turns (<code>gap-opts-check.js</code>, BACKLOG). Fixing that means rewriting 141 turns,
+and keeping it costs a distractor step on every future batch.</p>
+<p class="lede"><b>The proposal.</b> A <b>Recall</b> mode that is the checkpoint's <i>Say it in Cantonese</i> card (DES-44,
+DES-59) brought into Chat. The difference is that the other speaker's line stays in view as the thing you are answering.
+You see the English of your reply, and say it or tap <i>Show me the answer</i> without speaking. That second path makes
+it usable on a train. <b>It needs no new content</b>, measured on v171: all 173 learner turns across the 52 chats already
+carry English and a word breakdown. Fill-the-Gap is retired in the same release that ships this, not before.</p>
+<p class="note"><span class="tag-new">new</span> marks what this mockup adds. <span class="tag-same">unchanged</span> marks
+what is shown only for context. <span class="tag-gone">removed</span> marks what goes. There are two real choices, each
+offered as two options: the layout (<b>MOCK-41-card</b> or <b>MOCK-41-thread</b>) and whether you mark yourself after a
+reveal (<b>MOCK-41-nomark</b> or <b>MOCK-41-selfmark</b>). Everything else is a single proposal. The example is the Family chat,
+<i>Who's in the photo?</i>, verbatim from <code>data/topics/family.json</code>.</p>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>1 · The mode selector <span class="tag-new">revised 2026-11-26</span></h2>
+<p class="note"><b>Raised by William.</b> Today Speak and Fill-the-Gap are buttons that switch a mode on. Read is what
+you get when neither is on, so the plain chat never shows as selected. Play All sits in the same row, although it is
+an action, not a mode. <b>Proposed: a three-way selector, Read · Speak · Recall, with exactly one always on and Read as
+the default.</b> It is the quiz's direction selector reused (<code>.pill</code> / <code>.pill--on</code> in a centred row),
+so it looks and behaves the same as the three quiz directions. Text labels only, as the quiz's are. The order runs from
+easiest to hardest.</p>
+<p class="note"><b>Play All leaves the row</b> and goes on the scene line as a labelled <code>.btn-listen</code>, the
+app's existing labelled listen control. It appears in Read only: Speak and Recall play one line at a time from their
+own cards, so it has nothing to do there. <b>It also fixes a design-system slip:</b> today an active Speak is a brand
+<i>fill</i>. §3.1 says a selector takes a brand edge and text, never a fill, because a fill marks the screen's next
+action (DES-19 for tabs, <code>.seg</code> for Settings). <b>In a checkpoint conversation the selector has two pills,
+Read · Speak</b> (DES-52), with the milestone colour the quiz already uses there (<code>.quiz-ms .pill--on</code>).</p>
+<div class="frames">
+  <div class="frame"><p class="cap">Today <span class="tag-gone">row replaced</span></p>
+    <div class="screen">
+      <div class="convo-scenario">Who's in the photo?</div>
+      <div class="convo-controls">
+        <button class="convo-ctrl-btn"><span class="icon-label" data-ic-label="play-sm">Play All</span></button>
+        <button class="convo-ctrl-btn"><span class="icon-label" data-ic-label="quiz-sm">Fill-the-Gap</span></button>
+        <button class="convo-ctrl-btn on"><span class="icon-label" data-ic-label="mic-sm">Speak</span></button>
+      </div>
+    </div>
+    <p class="why">Three different kinds of control in one row: an action (Play All) and two on/off modes. The default
+    mode, Read, has no control of its own. Speak's "on" is a fill.</p>
+  </div>
+  <div class="frame"><p class="cap">Proposed · Read <span class="tag-new">selector</span></p>
+    <div class="screen">
+      <div class="quiz-dir-toggle" role="tablist">
+        <button class="pill pill--on">Read</button><button class="pill">Speak</button><button class="pill">Recall</button>
+      </div>
+      <div class="convo-head">
+        <div class="convo-scenario">Who's in the photo?</div>
+        <button class="btn-listen"><span data-ic="play-sm"></span> Play all</button>
+      </div>
+      <div class="bubble-row left"><div class="bubble-wrap"><div class="bubble-name">Friend</div>
+        <div class="bubble"><div class="bubble-chinese" data-zh="0"></div><div class="bubble-jyutping" data-jp="0"></div>
+          <div class="bubble-eng-hint">tap to see English</div>
+          <div class="bubble-play-row"><button class="breakdown-btn">▾ word breakdown</button><button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm"></button></div></div></div></div>
+    </div>
+    <p class="why">Read is on when you open Chat, so the plain chat is something you can see is selected and can go back
+    to with one tap. While the chat plays, Play all reads Stop, as it does today. The transcript below is unchanged.</p>
+  </div>
+  <div class="frame"><p class="cap">Proposed · Recall <span class="tag-new">selector</span></p>
+    <div class="screen">
+      <div class="quiz-dir-toggle" role="tablist">
+        <button class="pill">Read</button><button class="pill">Speak</button><button class="pill pill--on">Recall</button>
+      </div>
+      <div class="convo-scenario">Who's in the photo?</div>
+      <div class="speak-nav"><span>Reply 1 of 4</span><span class="speak-turn">Your turn</span></div>
+      <div class="speak-card" style="padding-bottom:10px">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><span></span></div>
+        <div class="recall-cue" data-cue="0"></div>
+        <div class="sr-prompt-lbl">Reply in Cantonese</div>
+        <div class="sr-prompt-en" data-en="1"></div>
+      </div>
+    </div>
+    <p class="why">Same row, another pill on. The scene title stays, without Play all. Switching mode keeps today's
+    behaviour: a mode starts from its first line.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>1b · Where Play all goes <span class="chosen">chosen: MOCK-41-play-link, 2026-11-26</span></h2>
+<p class="note"><b>Raised by William:</b> drawn as a <code>.btn-listen</code> (§1, middle frame), Play all is an outlined pill right under a row of outlined pills, so it reads as a fourth option. Four alternatives follow. Each keeps the selector exactly as it is and changes only Play all. In every one, Play all becomes Stop while the chat plays, and it appears in Read only.</p>
+<div class="frames">
+  <div class="frame"><p class="cap"><em>MOCK-41-play-icon</em> · Round play button <span class="tag-new">recommended</span></p>
+    <div class="screen">
+      <div class="quiz-dir-toggle" role="tablist">
+        <button class="pill pill--on">Read</button><button class="pill">Speak</button><button class="pill">Recall</button>
+      </div>
+      <div class="convo-head">
+        <div class="convo-scenario">Who's in the photo?</div>
+        <button class="btn-icon btn-icon--brand" data-ic="play-sm" aria-label="Play the whole chat"></button>
+      </div>
+      <div class="bubble-row left"><div class="bubble-wrap"><div class="bubble-name">Friend</div>
+        <div class="bubble"><div class="bubble-chinese" data-zh="0"></div><div class="bubble-jyutping" data-jp="0"></div>
+          <div class="bubble-play-row"><button class="breakdown-btn">▾ word breakdown</button><button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm"></button></div></div></div></div>
+    </div>
+    <p class="why"><b>For:</b> a circle cannot be mistaken for a pill, and it is the play symbol Chat already uses on every line, one size up (44px against the bubbles' 32px), so it reads as "play all of it". No new primitive: <code>.btn-icon--brand</code>. <b>Against:</b> no visible word. It needs an <code>aria-label</code> and a <code>title</code>, and you learn once what it does.</p>
+  </div>
+  <div class="frame"><p class="cap"><em>MOCK-41-play-link</em> · Text link</p>
+    <div class="screen">
+      <div class="quiz-dir-toggle" role="tablist">
+        <button class="pill pill--on">Read</button><button class="pill">Speak</button><button class="pill">Recall</button>
+      </div>
+      <div class="convo-head">
+        <div class="convo-scenario">Who's in the photo?</div>
+        <button class="play-link"><span data-ic="play-sm"></span> Play whole chat</button>
+      </div>
+      <div class="bubble-row left"><div class="bubble-wrap"><div class="bubble-name">Friend</div>
+        <div class="bubble"><div class="bubble-chinese" data-zh="0"></div><div class="bubble-jyutping" data-jp="0"></div>
+          <div class="bubble-play-row"><button class="breakdown-btn">▾ word breakdown</button><button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm"></button></div></div></div></div>
+    </div>
+    <p class="why"><b>For:</b> keeps a label, and with no border it cannot read as a selector. It matches "word breakdown", the other text control in Chat. <b>Against:</b> one new small rule, <code>.play-link</code>, unless the breakdown button's style is generalised to serve both, which is the better build. It is the quietest of the four.</p>
+  </div>
+  <div class="frame"><p class="cap"><em>MOCK-41-play-strip</em> · In a scene strip</p>
+    <div class="screen">
+      <div class="quiz-dir-toggle" role="tablist">
+        <button class="pill pill--on">Read</button><button class="pill">Speak</button><button class="pill">Recall</button>
+      </div>
+      <div class="scene-strip">
+        <div><div class="scene-strip-k">Scene</div><div class="scene-strip-t">Who's in the photo?</div></div>
+        <button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm" aria-label="Play the whole chat"></button>
+      </div>
+      <div class="bubble-row left"><div class="bubble-wrap"><div class="bubble-name">Friend</div>
+        <div class="bubble"><div class="bubble-chinese" data-zh="0"></div><div class="bubble-jyutping" data-jp="0"></div>
+          <div class="bubble-play-row"><button class="breakdown-btn">▾ word breakdown</button><button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm"></button></div></div></div></div>
+    </div>
+    <p class="why"><b>For:</b> the title and its play button sit in a box of their own, clearly a different thing from the selector, and the box gives the scene title a firmer place. <b>Against:</b> a new container, <code>.scene-strip</code>, and one more box above the bubbles. The checkpoint already has a header card of its own, so it would need a rule for there too.</p>
+  </div>
+  <div class="frame"><p class="cap"><em>MOCK-41-play-below</em> · Title above, selector below</p>
+    <div class="screen">
+      <div class="convo-head">
+        <div class="convo-scenario">Who's in the photo?</div>
+        <button class="btn-icon btn-icon--brand" data-ic="play-sm" aria-label="Play the whole chat"></button>
+      </div>
+      <div class="quiz-dir-toggle" role="tablist">
+        <button class="pill pill--on">Read</button><button class="pill">Speak</button><button class="pill">Recall</button>
+      </div>
+      <div class="bubble-row left"><div class="bubble-wrap"><div class="bubble-name">Friend</div>
+        <div class="bubble"><div class="bubble-chinese" data-zh="0"></div><div class="bubble-jyutping" data-jp="0"></div>
+          <div class="bubble-play-row"><button class="breakdown-btn">▾ word breakdown</button><button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm"></button></div></div></div></div>
+    </div>
+    <p class="why"><b>For:</b> the order runs from the general to the specific: the scene and its audio, then how you want to practise it. <b>Against:</b> the selector moves down whenever a title wraps to two lines, and in Speak and Recall, where Play all is hidden, the row above it changes height. It also departs from the quiz, where the selector is the first thing on the screen.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>2 · One reply, start to finish (MOCK-41-card, MOCK-41-nomark)</h2>
+<p class="note"><b>Recall steps only through your turns</b>: four cards for this eight-line chat, where Speak walks all
+eight. The other speaker's line is not a step of its own. It sits at the top of your card and <b>plays once as the card
+opens</b>; the tap on Recall or Next is the gesture the browser needs to allow audio. It can be replayed from its own
+button, which is disabled while recording, as every replay is. Recording and checking are exactly Speak's (MOCK-40-B,
+timer and level), so they are not redrawn here. On the last reply, Next becomes Restart, as in Speak.</p>
+<div class="frames">
+
+  <div class="frame"><p class="cap">1 · Your turn <span class="tag-new">the cue</span></p>
+    <div class="screen">
+      <div class="speak-nav"><span>Reply 2 of 4</span><span class="speak-turn">Your turn</span></div>
+      <div class="speak-card">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><span></span></div>
+        <div class="recall-cue" data-cue="2"></div>
+        <div class="sr-prompt-lbl">Reply in Cantonese</div>
+        <div class="sr-prompt-en" data-en="3"></div>
+        <div class="sr-hidden">Your line is hidden: say it, then check</div>
+        <div class="mic-btn" data-ic="mic"></div>
+        <div class="speak-status">Press the mic and say your reply</div>
+        <button class="sr-skip">Show me the answer</button>
+      </div>
+    </div>
+    <p class="why">Below the cue it is the checkpoint's <i>Say it in Cantonese</i> card, with "Say this" changed to "Reply",
+    because it is a reply. <b>No replay of your own line</b> before you try (DES-59): it would hand over the answer. The
+    cue carries its English, so a learner who did not follow the question is not stuck.</p>
+  </div>
+
+  <div class="frame"><p class="cap">2 · Said as written <span class="tag-same">Speak's result</span></p>
+    <div class="screen">
+      <div class="speak-nav"><span>Reply 2 of 4</span><span class="speak-turn">Result</span></div>
+      <div class="speak-card">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><button class="btn-icon btn-icon--brand" data-ic="play-sm"></button></div>
+        <div class="recall-cue" data-cue="2"></div>
+        <div class="speak-target-zh" data-zh="3"></div><div class="speak-target-jp" data-jp="3"></div><div class="speak-target-en" data-en="3"></div>
+        <div class="mic-btn" data-ic="mic"></div>
+        <div class="speak-heard">You said: <strong data-zh="3"></strong><div class="speak-heard-jp" data-jp="3"></div></div>
+        <div class="speak-result-good">✓ Great! You said it correctly.</div>
+        <button class="breakdown-btn">▾ word breakdown</button>
+        <div class="speak-actions"><button class="speak-action-btn secondary">Try again</button><button class="speak-action-btn primary">Next ›</button></div>
+      </div>
+    </div>
+    <p class="why">Your line takes the hidden panel's place. Replay appears top right (MOCK-38-corner) now that you have
+    tried. <span class="tag-new">new here</span> The line's <b>word breakdown</b> is offered under the result, since it
+    already exists on every turn and this is when you most want it. The breakdown is collapsed until tapped.</p>
+  </div>
+
+  <div class="frame"><p class="cap">3 · Said it differently <span class="tag-same">DES-44, no verdict</span></p>
+    <div class="screen">
+      <div class="speak-nav"><span>Reply 2 of 4</span><span class="speak-turn">Result</span></div>
+      <div class="speak-card">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><button class="btn-icon btn-icon--brand" data-ic="play-sm"></button></div>
+        <div class="recall-cue" data-cue="2"></div>
+        <div class="mic-btn" data-ic="mic"></div>
+        <div class="speak-heard">You said: <strong>唔係，佢係我太太。</strong><div class="speak-heard-jp" data-jp-raw="m4 hai6, keoi5 hai6 ngo5 taai3 taai2."></div></div>
+        <div class="speak-result-close"><div style="font-weight:700;margin-bottom:4px">Here's the line we had</div>
+          <div><strong data-zh="3"></strong> (<span data-jp="3"></span>)</div></div>
+        <button class="breakdown-btn">▾ word breakdown</button>
+        <div class="speak-actions"><button class="speak-action-btn secondary">Try again</button><button class="speak-action-btn primary">Next ›</button></div>
+      </div>
+    </div>
+    <p class="why">When you recall from English, what you say can be good Cantonese without matching the script. 太太 (taai3
+    taai2) for 老婆 (lou5 po4) is a real case. So a mismatch gets the neutral panel and states no verdict, exactly as the
+    checkpoint does. <b>This is not what Speak does today</b>: Speak says "didn't quite match" and is right to, because
+    there you were reading the line.</p>
+  </div>
+
+  <div class="frame"><p class="cap">4 · Shown, not said <span class="tag-same">checkpoint copy</span></p>
+    <div class="screen">
+      <div class="speak-nav"><span>Reply 2 of 4</span><span class="speak-turn">Result</span></div>
+      <div class="speak-card">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><button class="btn-icon btn-icon--brand" data-ic="play-sm"></button></div>
+        <div class="recall-cue" data-cue="2"></div>
+        <div class="speak-target-zh" data-zh="3"></div><div class="speak-target-jp" data-jp="3"></div><div class="speak-target-en" data-en="3"></div>
+        <div class="mic-btn" data-ic="mic"></div>
+        <div class="speak-result-close"><div>Shown, not graded. Have a go when you're ready.</div></div>
+        <button class="breakdown-btn">▾ word breakdown</button>
+        <div class="speak-actions"><button class="speak-action-btn secondary">Try again</button><button class="speak-action-btn primary">Next ›</button></div>
+      </div>
+    </div>
+    <p class="why">The quiet path: recall it in your head, tap <i>Show me the answer</i>, compare. The mic stays available,
+    so you can still say it once you've seen it. Nothing is recorded either way.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>3 · When you speak first</h2>
+<p class="note">Measured on v171: <b>2 of 52 chats open with your line</b> (Phrases, <i>Asking for directions</i>; Directions,
+<i>Asking the way to the museum</i>). No chat has two of your lines in a row, so every other reply has exactly one cue
+line before it.</p>
+<div class="frames">
+  <div class="frame"><p class="cap">Reply 1, no line before it <span class="tag-new">scene as cue</span></p>
+    <div class="screen">
+      <div class="speak-nav"><span>Reply 1 of 4</span><span class="speak-turn">Your turn</span></div>
+      <div class="speak-card">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><span></span></div>
+        <div class="recall-cue"><div class="recall-cue-body"><div class="recall-cue-name">You start</div>
+          <div class="recall-cue-en" style="font-size:var(--fs-small);color:var(--ink-soft)">Asking the way to the museum</div></div></div>
+        <div class="sr-prompt-lbl">Say this in Cantonese</div>
+        <div class="sr-prompt-en">Excuse me, where is the museum?</div>
+        <div class="sr-hidden">Your line is hidden: say it, then check</div>
+        <div class="mic-btn" data-ic="mic"></div>
+        <div class="speak-status">Press the mic and say your line</div>
+        <button class="sr-skip">Show me the answer</button>
+      </div>
+    </div>
+    <p class="why">The cue slot shows the chat's title instead, so the card keeps its shape, and the label goes back to the
+    checkpoint's "Say this", since nobody has spoken yet. No play button, as there is nothing to hear.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>4 · Choice one: a card, or the transcript <span class="chosen">chosen: MOCK-41-card, 2026-11-26</span></h2>
+<p class="note">Fill-the-Gap worked inside the transcript. Recall could too. The question is whether the reply happens on
+Speak's card, one turn at a time, or in place in the chat, scrolling.</p>
+<div class="frames">
+  <div class="frame"><p class="cap"><em>MOCK-41-card</em> · Speak's card <span class="tag-new">recommended</span></p>
+    <div class="screen">
+      <div class="speak-nav"><span>Reply 2 of 4</span><span class="speak-turn">Your turn</span></div>
+      <div class="speak-card" style="padding-bottom:10px">
+        <div class="speak-card-head"><span></span><div class="speak-prompt">You</div><span></span></div>
+        <div class="recall-cue" data-cue="2"></div>
+        <div class="sr-prompt-lbl">Reply in Cantonese</div>
+        <div class="sr-prompt-en" data-en="3"></div>
+        <div class="mic-btn" data-ic="mic"></div>
+        <button class="sr-skip">Show me the answer</button>
+      </div>
+    </div>
+    <p class="why"><b>For:</b> nearly every part already exists and has been through device QA: the mic, the recording and
+    checking states, the result panels and the no-verdict rule. The one new piece is <code>.recall-cue</code>. One thing at
+    a time suits a phone. <b>Against:</b> you see one exchange, not the whole chat.</p>
+  </div>
+  <div class="frame"><p class="cap"><em>MOCK-41-thread</em> · In the transcript</p>
+    <div class="screen">
+      <div class="bubble-row left"><div class="bubble-wrap"><div class="bubble-name">Friend</div>
+        <div class="bubble"><div class="bubble-chinese" data-zh="2"></div><div class="bubble-jyutping" data-jp="2"></div>
+          <div class="bubble-play-row"><button class="btn-icon btn-icon--brand btn-icon--compact" data-ic="play-sm"></button></div></div></div></div>
+      <div class="bubble-row right"><div class="bubble-wrap" style="max-width:88%"><div class="bubble-name">You</div>
+        <div class="bubble bubble--gap"><div class="thread-lbl">Reply in Cantonese</div><div class="thread-en" data-en="3"></div>
+          <div class="thread-actions"><button class="show">Show me</button><button class="say"><span data-ic="mic-sm"></span> Say it</button></div></div></div></div>
+    </div>
+    <p class="why"><b>For:</b> it feels like a chat, and earlier lines stay on screen above. <b>Against:</b> the mic has no
+    home in a bubble. <i>Say it</i> would have to open a sheet or grow the bubble to hold the recording state, the "You
+    said" line and the result panels. That means a new layout for all of them at 80% width, not reuse. It also keeps
+    <code>.bubble--gap</code>, which the card option deletes.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>5 · Choice two: do you mark yourself after a reveal? <span class="chosen">chosen: MOCK-41-nomark, 2026-11-26</span></h2>
+<p class="note">After <i>Show me the answer</i>, the app has no idea whether you knew it. A self-mark would record that.
+It only pays off once something reads it, such as a review queue that brings back the replies you missed. Nothing like
+that exists today.</p>
+<div class="frames">
+  <div class="frame"><p class="cap"><em>MOCK-41-nomark</em> · No mark <span class="tag-new">recommended</span></p>
+    <div class="speak-card" style="margin:0 0 4px">
+      <div class="speak-target-zh" data-zh="3"></div><div class="speak-target-jp" data-jp="3"></div>
+      <div class="speak-result-close"><div>Shown, not graded. Have a go when you're ready.</div></div>
+      <div class="speak-actions"><button class="speak-action-btn secondary">Try again</button><button class="speak-action-btn primary">Next ›</button></div>
+    </div>
+    <p class="why"><b>For:</b> nothing to store, nothing to migrate later, one less tap per reply. The same as frame 4 above.
+    <b>Against:</b> if a review queue arrives, Recall has no history to feed it and starts from nothing.</p>
+  </div>
+  <div class="frame"><p class="cap"><em>MOCK-41-selfmark</em> · Mark yourself</p>
+    <div class="speak-card" style="margin:0 0 4px">
+      <div class="speak-target-zh" data-zh="3"></div><div class="speak-target-jp" data-jp="3"></div>
+      <div class="selfmark">Did you have it? <button>✓ Got it</button><button>Not yet</button></div>
+      <div class="speak-actions"><button class="speak-action-btn secondary">Try again</button><button class="speak-action-btn primary">Next ›</button></div>
+    </div>
+    <p class="why"><b>For:</b> it starts collecting history now, through the storage layer, so it moves with Supabase.
+    <b>Against:</b> it adds a decision to every reveal, stored data that nothing reads, and an optional control that people
+    learn to skip.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<h2>6 · What retires with Fill-the-Gap, in the same release</h2>
+<p class="note">Listed so the build is sized honestly. None of it changes what a learner sees beyond the mode bar.</p>
+<ul class="note">
+  <li><b>Data:</b> <code>opts</code> and <code>optsJ</code> on every learner turn, in every topic file.</li>
+  <li><b>Code:</b> the gap branch of the Chat renderer, <code>gapAnswers</code> state, the gap handlers, and the
+  <code>.bubble--gap</code>, <code>.bubble--correct</code>, <code>.bubble--wrong</code> and <code>.gap-*</code> rules (with
+  MOCK-41-card). With the selector, <code>.convo-controls</code>, <code>.convo-ctrl-btn</code> and the checkpoint's
+  <code>.cp-convo .convo-ctrl-btn.on</code> go too. <code>.quiz-dir-toggle</code> becomes a shared row with a neutral
+  name rather than being copied. <code>styleguide.html</code> in the same commit.</li>
+  <li><b>Tools:</b> <code>gap-opts-check.js</code> leaves the standing checks. <code>content-report.js</code>,
+  <code>wiring-check.js</code>, <code>dead-css.js</code> and the <code>tools/content-batch/</code> scripts lose their gap
+  references.</li>
+  <li><b>Docs:</b> the BACKLOG item to retrofit 141 turns closes. The distractor rules leave CONTENT.md §3, the tier specs and
+  <code>CONTENT_PLAYBOOK.md</code>, which removes one authoring step from every future batch.</li>
+</ul>
+
+<h2>What William decided</h2>
+<p class="note"><b>Settled 2026-11-26 and built at v172:</b> the Read · Speak · Recall selector (§1, William's own suggestion),
+MOCK-41-play-link (Play all as a borderless text control on the scene line), MOCK-41-card (the reply on Speak's card) and
+MOCK-41-nomark (no self-mark after a reveal). Recorded as DES-66 and the three MOCK-41 rows in
+<code>docs/DESIGN_DECISIONS.md</code>. The single proposals went in as drawn: the name <i>Recall</i>, the cue playing on
+its own as the card opens, stepping through your turns only, and the word breakdown under the result.</p>
+
+</div>
+<script>
+// Lines verbatim from data/topics/family.json, round 1 convo ("Who's in the photo?").
+// Index = line position in the chat (0-based): even = Friend, odd = You.
+const L = [
+  { zh:'呢張相有邊個呀？', jp:'ni1 zoeng1 soeng2 jau5 bin1 go3 aa3?', en:'Who’s in this photo?' },
+  { zh:'呢兩個係我爸爸媽媽。', jp:'ni1 loeng5 go3 hai6 ngo5 baa4 baa1 maa4 maa1.', en:'These two are my mum and dad.' },
+  { zh:'呢個係咪你姐姐呀？', jp:'ni1 go3 hai6 mai6 nei5 ze4 ze1 aa3?', en:'Is this your older sister?' },
+  { zh:'唔係，佢係我老婆！', jp:'m4 hai6, keoi5 hai6 ngo5 lou5 po4!', en:'No, she’s my wife!' },
+];
+const TONE = { 1:'#E74C3C', 2:'#E67E22', 3:'#c8a200', 4:'#27AE60', 5:'#2980B9', 6:'#8E44AD' };   // TONES, app.js
+const colour = j => j.replace(/[a-z]+([1-6])/g, (m, t) => `<span style="color:${TONE[t]};font-weight:700">${m}</span>`);
+const ICONS = {   // ICON_PATHS, data.js v171
+  mic:'<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>',
+  play:'<polygon points="6 3 20 12 6 21 6 3"/>',
+  quiz:'<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
+  brain:'<path d="M12 5a3 3 0 1 0-5.997.142M12 5a3 3 0 1 1 5.997.142M12 5v13a3 3 0 0 0 5.997.142M12 18a3 3 0 0 1-5.997.142M6.003 5.142A4 4 0 0 0 4 9a4 4 0 0 0 .064 4M18 5.142A4 4 0 0 1 20 9a4 4 0 0 1-.064 4"/>',
+};
+const svg = (name) => { const [n, sz] = name.split('-'); return `<svg class="i${sz ? ' sm' : ''}" viewBox="0 0 24 24">${ICONS[n]}</svg>`; };
+document.querySelectorAll('[data-zh]').forEach(e => e.textContent = L[e.dataset.zh].zh);
+document.querySelectorAll('[data-jp]').forEach(e => e.innerHTML = colour(L[e.dataset.jp].jp));
+document.querySelectorAll('[data-jp-raw]').forEach(e => e.innerHTML = colour(e.dataset.jpRaw));
+document.querySelectorAll('[data-en]').forEach(e => e.textContent = L[e.dataset.en].en);
+document.querySelectorAll('[data-cue]').forEach(e => {
+  const l = L[e.dataset.cue];
+  e.innerHTML = `<div class="recall-cue-body"><div class="recall-cue-name">Friend</div>
+    <div class="recall-cue-zh">${l.zh}</div><div class="recall-cue-jp">${colour(l.jp)}</div>
+    <div class="recall-cue-en">${l.en}</div></div>
+    <button class="btn-icon btn-icon--brand btn-icon--compact">${svg('play-sm')}</button>`;
+});
+document.querySelectorAll('[data-ic]').forEach(e => e.innerHTML = svg(e.dataset.ic));
+document.querySelectorAll('[data-ic-label]').forEach(e => e.innerHTML = svg(e.dataset.icLabel) + ' ' + e.textContent);
+</script>
+</body>
+</html>

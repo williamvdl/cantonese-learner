@@ -4,7 +4,7 @@
 IN_PROGRESS.md when it's picked up; delete it from here once it's shipped and
 folded into STATUS.md.*
 
-Last updated: 2026-11-17 · sw.js at v171
+Last updated: 2026-11-26 · sw.js at v172
 
 ## Product
 - **Runtime Azure TTS for the Translate screen — gated on the A2 proxy.** Agreed
@@ -93,21 +93,6 @@ are pointers only — detail goes there, not here.*
   genuine gaps and the cases that are deliberately note-free are separated in
   CONTENT.md §2 — do not work from a raw percentage, several rounds are complete
   at 5/8 by design.
-- **Retrofit the 141 older Fill-the-Gap turns to the distractor rule.** *(The 27
-  new ones authored at v146 already comply; these are the ones that predate the
-  rule.)* The
-  activity is currently winnable without reading Chinese: measured by
-  `tools/gap-opts-check.js`, the correct answer is strictly the longest of the
-  three options in **128 of 141 turns (91%)**, and **120 of 141 (85%)** break
-  rule 3 or rule 4. For an audience assumed not to read characters, tapping the
-  longest option scores about nine in ten — so the activity is largely measuring
-  nothing. Not urgent and not a defect in the code; it is content debt with a
-  known size. **The nine new conversations are done** — use them before rewriting 141 turns
-  against the rule, since they are the evidence for whether it reads better in
-  practice or merely longer. Promote rules 3 and 4 in
-  `gap-opts-check.js` from report to exit code in the same commit as the
-  retrofit — not before, or the check joins the ones that always fail and stop
-  being read.
 - **`clothing` tier 2.** The sizing vocabulary displaced when `shopping` tier 2
   was refocused onto bargaining. Reserved home in chapter I-4. CONTENT.md §5.4.
 - **Per-stage checkpoint watermark.** The checkpoint hero carries a fixed
@@ -148,6 +133,17 @@ are pointers only — detail goes there, not here.*
 
 ## Features
 
+- **A listen-only mode for Chat** (raised 2026-11-26, from the Fill-the-Gap
+  discussion). The other speaker's text stays hidden until their line has been
+  heard, then it can be revealed. It is the one skill none of Read, Speak or
+  Recall trains — understanding speech without the text. No new content. Kept
+  out of v172 deliberately: two new modes at once would have brought back the
+  clutter the selector removed (DES-66). Would be a fourth pill on the selector.
+- **Recall from the scene alone** (raised 2026-11-26). The advanced form of
+  Recall: only the scene's goal and hitch, no English per line, and the learner
+  holds their side of the whole chat. Needs the scene card in the data — at v172
+  it lives only in the authoring drafts. Natural to unlock once Recall has been
+  done on that chat.
 - **Save every clip for offline, ahead of time** (raised v161). Since v161 a
   clip plays offline once it has been played online; one never played still
   can't. All 1,376 clips are 24MB. A Settings action — *Save audio for offline* —
@@ -553,6 +549,17 @@ are pointers only — detail goes there, not here.*
 
 *The rollout is complete — phases 1–6, v95 to v120, plus the v121 convergence
 pass. These are the loose ends they left or surfaced.*
+
+- **Chat's Speak mode shows two filled buttons on the other speaker's lines**
+  (seen 2026-11-26 in v172's screenshots, pre-existing). *Listen* and *Next* are
+  both `.speak-action-btn.primary`, against §3.1's one fill per screen. Next is
+  the next action once the line is heard; Listen could be the ghost. Not touched
+  at v172, which kept Speak unchanged on purpose.
+- **Fold `.breakdown-btn` into `.btn-text`** (raised at v172). Both are borderless
+  brand-text controls; `.breakdown-btn` is `--fs-micro` with no tap height, so it
+  is under the 44px minimum on every bubble. Folding it in changes every bubble's
+  layout and wants a look on the device first, which is why v172 added `.btn-text`
+  beside it rather than generalising it.
 
 - **Cross-rule duplicate declarations — 41 selectors, needs a script and a sweep.**
   Standing check 1 inspects one rule at a time, so it is structurally blind to the

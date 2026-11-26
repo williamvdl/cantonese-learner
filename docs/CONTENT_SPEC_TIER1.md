@@ -167,9 +167,12 @@ drift. Everything else in this file is the part that is particular to tier 1.
 7. **Words earn their place in the scene.** The chat must use half the lesson's
    words (a lesson rule), but never by bending the scene. A word that will not
    fit naturally goes in a sentence instead. *Decided 2026-11-12.*
-8. **Every learner turn has `opts` and `optsJ`**, three each, the first the
-   canonical line. *As built:* all 41. The four Fill-the-Gap rules are in
-   CONTENT.md §3.
+8. **A learner turn's English is a fair prompt for the line.** Since v172 Chat's
+   Recall mode shows that English, with the line before it, and asks for the
+   Cantonese (DES-66), so the English has to carry what the line says — not a
+   looser paraphrase that several different replies would fit, and not a gloss
+   that gives the wording away. *Proposed 2026-11-26 with Recall; for William to
+   confirm.* Replaces the `opts`/`optsJ` rule, retired with Fill-the-Gap.
 9. **A named speaker matches the voice that reads the part.** CONTENT.md §3.
    *As built.*
 10. **Each scene declares its setting** — home and family, everyday life,

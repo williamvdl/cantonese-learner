@@ -250,16 +250,6 @@
             "c": "得呀，做咩？",
             "j": "dak1 aa3, zou6 me1?",
             "e": "Yes, what's up?",
-            "opts": [
-              "得呀，做咩？",
-              "唔得閒。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "dak1 aa3, zou6 me1?",
-              "m4 dak1 haan4.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "得呀",
@@ -306,16 +296,6 @@
             "c": "好呀！幾點？",
             "j": "hou2 aa3! gei2 dim2?",
             "e": "Sure! What time?",
-            "opts": [
-              "好呀！幾點？",
-              "唔好。",
-              "改日啦。"
-            ],
-            "optsJ": [
-              "hou2 aa3! gei2 dim2?",
-              "m4 hou2.",
-              "goi2 jat6 laa1."
-            ],
             "bd": [
               {
                 "c": "好呀",
@@ -362,16 +342,6 @@
             "c": "OK！見！",
             "j": "OK! gin3!",
             "e": "OK! See you!",
-            "opts": [
-              "OK！見！",
-              "我去唔到。",
-              "點解？"
-            ],
-            "optsJ": [
-              "OK! gin3!",
-              "ngo5 heoi3 m4 dou3.",
-              "dim2 gaai2?"
-            ],
             "bd": [
               {
                 "c": "OK",
@@ -767,16 +737,6 @@
             "c": "幾好呀，好掛住你㗎！",
             "j": "gei2 hou2 aa3, hou2 gwaa3 zyu6 nei5 gaa3!",
             "e": "Pretty good — I've really missed you!",
-            "opts": [
-              "幾好呀，好掛住你㗎！",
-              "都係咁上下。",
-              "好忙，冇時間出街。"
-            ],
-            "optsJ": [
-              "gei2 hou2 aa3, hou2 gwaa3 zyu6 nei5 gaa3!",
-              "dou1 hai6 gam2 soeng5 haa5.",
-              "hou2 mong4, mou5 si4 gaan3 ceot1 gaai1."
-            ],
             "bd": [
               {
                 "c": "幾好",
@@ -823,16 +783,6 @@
             "c": "唔記得喇！不如計劃下，去敘舊？",
             "j": "m4 gei3 dak1 laa3! bat1 jyu4 gai3 waak6 haa5, heoi3 zeoi6 gau6?",
             "e": "Can't remember! How about we make plans to catch up?",
-            "opts": [
-              "唔記得喇！不如計劃下，去敘舊？",
-              "可能半年前？",
-              "係你爽約嗰次囉。"
-            ],
-            "optsJ": [
-              "m4 gei3 dak1 laa3! bat1 jyu4 gai3 waak6 haa5, heoi3 zeoi6 gau6?",
-              "ho2 nang4 bun3 nin4 cin4?",
-              "hai6 nei5 song2 joek3 go2 ci3 lo1."
-            ],
             "bd": [
               {
                 "c": "唔記得",
@@ -884,16 +834,6 @@
             "c": "如果你週末得閒，不如一齊出街？仲可以叫埋同學。",
             "j": "jyu4 gwo2 nei5 zau1 mut3 dak1 haan4, bat1 jyu4 jat1 cai4 ceot1 gaai1? zung6 ho2 ji5 giu3 maai4 tung4 hok6.",
             "e": "If you're free on the weekend, how about hanging out? We can invite classmates too.",
-            "opts": [
-              "如果你週末得閒，不如一齊出街？仲可以叫埋同學。",
-              "我星期六得閒。",
-              "你決定啦，我跟你。"
-            ],
-            "optsJ": [
-              "jyu4 gwo2 nei5 zau1 mut3 dak1 haan4, bat1 jyu4 jat1 cai4 ceot1 gaai1? zung6 ho2 ji5 giu3 maai4 tung4 hok6.",
-              "ngo5 sing1 kei4 luk6 dak1 haan4.",
-              "nei5 kyut3 ding6 laa1, ngo5 gan1 nei5."
-            ],
             "bd": [
               {
                 "c": "如果",
@@ -965,16 +905,6 @@
             "c": "係！記住之後保持聯絡㗎。",
             "j": "hai6! gei3 zyu6 zi1 hau6 bou2 ci4 lyun4 lok3 gaa3.",
             "e": "Yes! Remember to stay in touch after.",
-            "opts": [
-              "係！記住之後保持聯絡㗎。",
-              "好，下次唔好爽約。",
-              "好主意！"
-            ],
-            "optsJ": [
-              "hai6! gei3 zyu6 zi1 hau6 bou2 ci4 lyun4 lok3 gaa3.",
-              "hou2, haa6 ci3 m4 hou2 song2 joek3.",
-              "hou2 zyu2 ji3!"
-            ],
             "bd": [
               {
                 "c": "係",

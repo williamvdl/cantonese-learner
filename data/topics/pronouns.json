@@ -339,16 +339,6 @@
             "c": "我係阿玲。",
             "j": "ngo5 hai6 aa3 ling4.",
             "e": "I'm Ah Ling.",
-            "opts": [
-              "我係阿玲。",
-              "我係你嘅朋友。",
-              "佢係阿玲。"
-            ],
-            "optsJ": [
-              "ngo5 hai6 aa3 ling4.",
-              "ngo5 hai6 nei5 ge3 pang4 jau5.",
-              "keoi5 hai6 aa3 ling4."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -405,16 +395,6 @@
             "c": "你哋係朋友？",
             "j": "nei5 dei6 hai6 pang4 jau5?",
             "e": "You two are friends?",
-            "opts": [
-              "你哋係朋友？",
-              "佢係你嘅朋友？",
-              "你係阿明？"
-            ],
-            "optsJ": [
-              "nei5 dei6 hai6 pang4 jau5?",
-              "keoi5 hai6 nei5 ge3 pang4 jau5?",
-              "nei5 hai6 aa3 ming4?"
-            ],
             "bd": [
               {
                 "c": "你哋",
@@ -466,16 +446,6 @@
             "c": "你哋係我嘅朋友！",
             "j": "nei5 dei6 hai6 ngo5 ge3 pang4 jau5!",
             "e": "You're my friends!",
-            "opts": [
-              "你哋係我嘅朋友！",
-              "佢哋係朋友。",
-              "我係朋友。"
-            ],
-            "optsJ": [
-              "nei5 dei6 hai6 ngo5 ge3 pang4 jau5!",
-              "keoi5 dei6 hai6 pang4 jau5.",
-              "ngo5 hai6 pang4 jau5."
-            ],
             "bd": [
               {
                 "c": "你哋",

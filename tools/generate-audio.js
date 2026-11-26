@@ -98,9 +98,6 @@
  *   audio/sentences/{sid}.mp3                   e.g. audio/sentences/greetings-t1-s01.mp3
  *   audio/convos/topic-{topicKey}-r{round}-line{NN}.mp3
  *   audio/convos/{convoKey}-line{NN}.mp3        e.g. audio/convos/beginner-s1-line01.mp3
- *
- * NOTE: conversation lines' `opts` (alternate multiple-choice answers in
- * Fill-the-Gap mode) are NOT included — only the canonical `c` line per turn.
  */
 'use strict';
 

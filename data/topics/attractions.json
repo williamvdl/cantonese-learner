@@ -244,16 +244,6 @@
             "c": "兩位，一個大人一個細路。",
             "j": "loeng5 wai2, jat1 go3 daai6 jan4 jat1 go3 sai3 lou6.",
             "e": "Two, one adult and one child.",
-            "opts": [
-              "兩位，一個大人一個細路。",
-              "得我一個。",
-              "唔買。"
-            ],
-            "optsJ": [
-              "loeng5 wai2, jat1 go3 daai6 jan4 jat1 go3 sai3 lou6.",
-              "dak1 ngo5 jat1 go3.",
-              "m4 maai5."
-            ],
             "bd": [
               {
                 "c": "兩位",
@@ -305,16 +295,6 @@
             "c": "開幾點呀？",
             "j": "hoi1 gei2 dim2 aa3?",
             "e": "What time do you open?",
-            "opts": [
-              "開幾點呀？",
-              "幾耐排隊？",
-              "唔該。"
-            ],
-            "optsJ": [
-              "hoi1 gei2 dim2 aa3?",
-              "gei2 noi6 paai4 deoi2?",
-              "m4 goi1."
-            ],
             "bd": [
               {
                 "c": "開",
@@ -361,16 +341,6 @@
             "c": "好，畀兩張。",
             "j": "hou2, bei2 loeng5 zoeng1.",
             "e": "OK, give me two.",
-            "opts": [
-              "好，畀兩張。",
-              "太貴喇。",
-              "改日先。"
-            ],
-            "optsJ": [
-              "hou2, bei2 loeng5 zoeng1.",
-              "taai3 gwai3 laa3.",
-              "goi2 jat6 sin1."
-            ],
             "bd": [
               {
                 "c": "好",

@@ -221,16 +221,6 @@
             "c": "唔該，我想睇吓。",
             "j": "m4 goi1, ngo5 soeng2 tai2 haa5.",
             "e": "Excuse me, I'd like to look around.",
-            "opts": [
-              "唔該，我想睇吓。",
-              "唔好，多謝。",
-              "幾錢？"
-            ],
-            "optsJ": [
-              "m4 goi1, ngo5 soeng2 tai2 haa5.",
-              "m4 hou2, do1 ze6.",
-              "gei2 cin2?"
-            ],
             "bd": [
               {
                 "c": "唔該",
@@ -287,16 +277,6 @@
             "c": "請問呢個係咩？",
             "j": "cing2 man6 ni1 go3 hai6 me1?",
             "e": "Excuse me, what is this?",
-            "opts": [
-              "請問呢個係咩？",
-              "唔該，再見。",
-              "唔要喇。"
-            ],
-            "optsJ": [
-              "cing2 man6 ni1 go3 hai6 me1?",
-              "m4 goi1, zoi3 gin3.",
-              "m4 jiu3 laa3."
-            ],
             "bd": [
               {
                 "c": "請問",
@@ -353,16 +333,6 @@
             "c": "多謝！我諗吓先。",
             "j": "do1 ze6! ngo5 lam2 haa5 sin1.",
             "e": "Thanks! Let me think first.",
-            "opts": [
-              "多謝！我諗吓先。",
-              "唔該，再見。",
-              "好，我買。"
-            ],
-            "optsJ": [
-              "do1 ze6! ngo5 lam2 haa5 sin1.",
-              "m4 goi1, zoi3 gin3.",
-              "hou2, ngo5 maai5."
-            ],
             "bd": [
               {
                 "c": "多謝",

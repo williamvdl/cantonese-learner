@@ -21,8 +21,6 @@ def line(l):
     o = {}
     if l.get('u'): o['u'] = True
     o.update(c=l['c'], j=l['j'], e=l['e'])
-    if l.get('opts'):
-        o['opts'] = l['opts']; o['optsJ'] = l['optsJ']
     o['bd'] = l['bd']
     return o
 

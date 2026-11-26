@@ -251,16 +251,6 @@
             "c": "未呀，仲未食。",
             "j": "mei6 aa3, zung6 mei6 sik6.",
             "e": "Not yet, haven't eaten.",
-            "opts": [
-              "未呀，仲未食。",
-              "食咗喇。",
-              "我唔餓。"
-            ],
-            "optsJ": [
-              "mei6 aa3, zung6 mei6 sik6.",
-              "sik6 zo2 laa3.",
-              "ngo5 m4 ngo6."
-            ],
             "bd": [
               {
                 "c": "未",
@@ -327,16 +317,6 @@
             "c": "好呀！你食過呢間嗎？",
             "j": "hou2 aa3! nei5 sik6 gwo3 ni1 gaan1 maa3?",
             "e": "Sure! Have you tried this place?",
-            "opts": [
-              "好呀！你食過呢間嗎？",
-              "唔得，我冇空。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "hou2 aa3! nei5 sik6 gwo3 ni1 gaan1 maa3?",
-              "m4 dak1, ngo5 mou5 hung1.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "好呀",
@@ -398,16 +378,6 @@
             "c": "咁我哋而家就去啦。",
             "j": "gam2 ngo5 dei6 ji4 gaa1 zau6 heoi3 laa1.",
             "e": "Then let's go now.",
-            "opts": [
-              "咁我哋而家就去啦。",
-              "聽日先去。",
-              "我唔想去。"
-            ],
-            "optsJ": [
-              "gam2 ngo5 dei6 ji4 gaa1 zau6 heoi3 laa1.",
-              "ting1 jat6 sin1 heoi3.",
-              "ngo5 m4 soeng2 heoi3."
-            ],
             "bd": [
               {
                 "c": "咁",

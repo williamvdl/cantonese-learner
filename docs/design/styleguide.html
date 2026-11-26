@@ -217,6 +217,9 @@ code{ background:#DAD4CA; padding:1px 5px; border-radius:4px; font-size:11.5px; 
 /* pills */
 .pill{ display:inline-flex; align-items:center; justify-content:center; gap:5px; min-height:var(--tap-min); font:var(--fw-medium) var(--fs-small)/1 var(--font-ui); padding:9px 18px; border-radius:var(--r-pill); border:var(--border); background:transparent; color:var(--muted-dark); cursor:pointer; }
 .pill--on{ border-color:var(--brand); color:var(--brand); }
+.pill-row{ display:flex; gap:6px; justify-content:center; }
+.btn-text{ display:inline-flex; align-items:center; gap:5px; min-height:var(--tap-min); padding:0; background:transparent; border:none; color:var(--brand); font:var(--fw-medium) var(--fs-meta)/1 var(--font-ui); cursor:pointer; white-space:nowrap; }
+.btn-text svg{ width:12px; height:12px; }
 .tag{ display:inline-block; font:var(--fw-medium) 9.5px/1 var(--font-ui); letter-spacing:.14em; text-transform:uppercase; color:var(--muted); border:var(--border); padding:4px 8px; border-radius:var(--r-pill); }
 .tag--brand{ color:var(--brand); border-color:var(--brand-edge); }
 .tag--milestone{ color:var(--milestone); border-color:var(--milestone-edge); }
@@ -653,6 +656,12 @@ table.spec tr:last-child td{ border-bottom:none; }
 <section id="pills">
   <h2>Pills &amp; tags</h2>
   <p class="note">Pills are interactive (filters, the quiz direction toggle). Tags are not (metadata, status). Only <code>.pill-solid</code> fills, reserved for the single most important thing on a screen. <b>Note the tier selector is no longer a pill</b> — see the tier ladder below.</p>
+  <p class="note"><b><code>.pill-row</code> <span class="tag-new">built &middot; v172</span></b> — a centred row of pills that choose one of several, exactly one on. It serves the quiz's three directions and Chat's <b>Read · Speak · Recall</b> (DES-66, MOCK-41 §1). It was <code>.quiz-dir-toggle</code> until v172, renamed when Chat began to use it rather than copied. An active pill is a brand edge and brand text, never a fill — a selector is not the screen's next action. Inside <code>.cp-convo</code> and <code>.quiz-ms</code> the on state is <code>--milestone</code>.</p>
+  <div class="stage pill-row" style="margin-bottom:var(--sp-3)">
+    <button class="pill pill--on">Read</button>
+    <button class="pill">Speak</button>
+    <button class="pill">Recall</button>
+  </div>
   <div class="stage row" style="align-items:center">
     <button class="pill">EN → 中</button>
     <button class="pill pill--on">中 → EN</button>
@@ -675,6 +684,7 @@ table.spec tr:last-child td{ border-bottom:none; }
 <section id="buttons">
   <h2>Buttons</h2>
   <p class="note"><b>One filled button on screen at a time.</b> Everything else is a ghost. This is the rule that most of the restraint in the system rests on — if two things are filled, one of them is wrong.</p>
+  <p class="note"><b><code>.btn-text</code> <span class="tag-new">built &middot; v172</span></b> — brand text, no border, no fill, a 44px tap height. For an action that has to sit beside other controls without reading as one of them: Chat's <i>Play whole chat</i> beside the mode pills (MOCK-41-play-link), where an outlined <code>.btn-listen</code> read as a fourth pill. <code>.breakdown-btn</code> is the same idea at <code>--fs-micro</code> with no tap height, and could fold into it (BACKLOG).</p>
   <div class="stage row" style="align-items:center" id="btndemo"></div>
 </section>
 
@@ -791,6 +801,9 @@ table.spec tr:last-child td{ border-bottom:none; }
   <div class="stage" style="max-width:390px" id="srdemo-produce"></div>
   <div class="stage" style="max-width:390px;margin-top:12px" id="srdemo-summary"></div>
   <div class="cls">.sr-listen · .sr-hidden · .sr-prompt-lbl / .sr-prompt-en · .sr-skip · .sr-note &nbsp;·&nbsp; .sr-tally / .sr-rows / .sr-row / .sr-row-body / .sr-milestone</div>
+  <h3>Chat: Read · Speak · Recall <span class="tag-new">built &middot; v172</span></h3>
+  <p class="note">Chat's three modes on one <code>.pill-row</code> (DES-66), Read the default. <b>Read</b> is the transcript, with <code>.convo-head</code> holding the scene title and <i>Play whole chat</i> as a <code>.btn-text</code> (MOCK-41-play-link). <b>Speak</b> is unchanged. <b>Recall</b> is the checkpoint's <i>Say it in Cantonese</i> card above, brought into Chat (MOCK-41-card): it steps through the learner's turns only, shows the English of the reply under <code>.recall-cue</code> — the other speaker's line, on the same ground and edge as their bubble, playing once as the card opens — and on a mismatch states no verdict, by DES-44's rule. <i>Show me the answer</i> is <code>.sr-skip</code> and records nothing (MOCK-41-nomark). Not offered in a checkpoint conversation (DES-52). Drawn in <code>mockups/41-chat-recall.html</code>; not drawn here, because the <code>.sr-*</code> rules it shares are still absent from this page (BACKLOG).</p>
+  <div class="cls">.pill-row › .pill (.pill--on) &nbsp;·&nbsp; .convo-head › .convo-scenario + .btn-text &nbsp;·&nbsp; .speak-card › .recall-cue › .recall-cue-body (.recall-cue-name · .recall-cue-zh · .recall-cue-jp · .recall-cue-en | .recall-cue-scene) + .btn-icon--compact · .recall-bd › .breakdown-btn + .breakdown-panel</div>
   <div class="cls">.sheet-head-actions &nbsp;·&nbsp; .sheet-wrap › .sheet-scrim + .sheet › .speak-card › .mic-btn (+ .listening) · .speak-status · .speak-heard › .speak-heard-jp (.jp-unknown/.jp-ambiguous) · .speak-actions › .speak-action-btn (.primary/.secondary/.stop) · .speak-result-good/.speak-result-close/.speak-result-bad › .speak-breakdown › .bd-col</div>
 </section>
 
@@ -827,7 +840,7 @@ table.spec tr:last-child td{ border-bottom:none; }
   <p class="note">Three or more sibling items of the same kind go in one card as hairline rows. Cards are for distinct things, not for each item in a set.</p>
   <h3>Conversation bubble &mdash; <code>.bubble</code> <span class="tag-new">built &middot; v125</span></h3>
   <p class="note"><b>Both sides are light grounds (DES-35).</b> The learner's bubble is <code>--brand-tint</code> (<code>--milestone-tint</code> inside <code>.cp-convo</code>), not a saturated fill, because <b>tone colour requires a light ground</b> &mdash; all six tones measured 1.13:1 to 2.13:1 on <code>--brand</code>, against 2.44:1 to 5.87:1 on white elsewhere in the app. Speaker distinction is carried by a 3px outer edge and a small-caps name (DES-36), not by the fill: <code>--brand</code> on the learner's side, <code>--parchment-border</code> on the other. <b>This retired a bug class as well as a defect</b> &mdash; with no white-on-dark state to resolve, <code>.bubble-play.is-playing</code> needs one rule instead of four. <b>That became true at v140, not v125, and the gap is worth keeping visible.</b> v125 removed three of the four but left <code>.bubble-row.right .bubble-play</code>, which restated <code>.btn-icon--brand</code>'s two declarations at 0,3,0 against the state's 0,2,0 &mdash; so the learner's own bubble took the playing <i>background</i> and kept the resting <i>colour</i>, and the icon was brand-on-brand and invisible for the whole of playback. The rule is now genuinely single. A duplicate of a primitive is not inert: it outranks every state that tries to override it.</p>
-  <p class="note"><b>Note the specificity on the state modifiers.</b> <code>.bubble--gap</code>, <code>--correct</code> and <code>--wrong</code> are qualified to <code>.bubble-row .bubble.bubble--gap</code> (0,3,0). A bare single-class modifier is 0,1,0 and loses to <code>.bubble-row.right .bubble</code> at 0,2,0 &mdash; which is exactly what had been happening, silently, since they were written.</p>
+  <p class="note"><b>The state modifiers are gone (v172).</b> <code>.bubble--gap</code>, <code>--correct</code> and <code>--wrong</code> existed only for Fill-the-Gap, retired with it (DES-66). The lesson they taught stays: a bare single-class modifier is 0,1,0 and loses to <code>.bubble-row.right .bubble</code> at 0,2,0, which had silently been happening since they were written. Any future bubble state needs qualifying the same way.</p>
   <div class="stage" style="padding:var(--sp-4);background:var(--parchment-warm)">
     <div style="display:flex;justify-content:flex-start;margin-bottom:12px"><div style="max-width:80%">
       <div style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;padding:0 4px">Vendor</div>
@@ -1043,7 +1056,8 @@ document.getElementById('btndemo').innerHTML=`
   <button class="btn btn--disabled">Finish 1 more</button>
   <button class="btn-icon">${I.menu}</button>
   <button class="btn-listen">${I.play} Listen</button>
-  <button class="btn-listen btn-listen--big">${I.vol}</button>`;
+  <button class="btn-listen btn-listen--big">${I.vol}</button>
+  <button class="btn-text">${I.play} Play whole chat</button>`;
 
 const C=2*Math.PI*43;
 document.getElementById('ringdemo').innerHTML=`

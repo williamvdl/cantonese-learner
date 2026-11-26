@@ -460,16 +460,6 @@
             "c": "我喺地鐵站出面。",
             "j": "ngo5 hai2 dei6 tit3 zaam6 ceot1 min6.",
             "e": "I'm outside the MTR station.",
-            "opts": [
-              "我喺地鐵站出面。",
-              "今日天氣好熱呀。",
-              "唔該，我要呢個。"
-            ],
-            "optsJ": [
-              "ngo5 hai2 dei6 tit3 zaam6 ceot1 min6.",
-              "gam1 jat6 tin1 hei3 hou2 jit6 aa3.",
-              "m4 goi1, ngo5 jiu3 ni1 go3."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -540,16 +530,6 @@
             "c": "我企喺巴士站前面。",
             "j": "ngo5 kei5 hai2 baa1 si2 zaam6 cin4 min6.",
             "e": "I'm standing in front of the bus stop.",
-            "opts": [
-              "我企喺巴士站前面。",
-              "好貴喎，平啲得唔得？",
-              "我聽日再嚟買啦。"
-            ],
-            "optsJ": [
-              "ngo5 kei5 hai2 baa1 si2 zaam6 cin4 min6.",
-              "hou2 gwai3 wo3, peng4 di1 dak1 m4 dak1?",
-              "ngo5 ting1 jat6 zoi3 lai4 maai5 laa1."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -620,16 +600,6 @@
             "c": "睇下後面，我喺呢度呀！",
             "j": "tai2 haa5 hau6 min6, ngo5 hai2 ni1 dou6 aa3!",
             "e": "Look behind you — I'm right here!",
-            "opts": [
-              "睇下後面，我喺呢度呀！",
-              "我今日唔得閒，對唔住。",
-              "我聽日再睇過啦。"
-            ],
-            "optsJ": [
-              "tai2 haa5 hau6 min6, ngo5 hai2 ni1 dou6 aa3!",
-              "ngo5 gam1 jat6 m4 dak1 haan4, deoi3 m4 zyu6.",
-              "ngo5 ting1 jat6 zoi3 tai2 gwo3 laa1."
-            ],
             "bd": [
               {
                 "c": "睇下",

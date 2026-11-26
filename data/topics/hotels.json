@@ -245,16 +245,6 @@
             "c": "訂咗，姓Chan。",
             "j": "deng6 zo2, sing3 Chan.",
             "e": "Yes, the name is Chan.",
-            "opts": [
-              "訂咗，姓Chan。",
-              "未訂。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "deng6 zo2, sing3 Chan.",
-              "mei6 deng6.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "訂咗",
@@ -301,16 +291,6 @@
             "c": "啱，請問幾點退房？",
             "j": "ngaam1, cing2 man6 gei2 dim2 teoi3 fong2?",
             "e": "Right, what's the checkout time?",
-            "opts": [
-              "啱，請問幾點退房？",
-              "唔啱。",
-              "唔該。"
-            ],
-            "optsJ": [
-              "ngaam1, cing2 man6 gei2 dim2 teoi3 fong2?",
-              "m4 ngaam1.",
-              "m4 goi1."
-            ],
             "bd": [
               {
                 "c": "啱",
@@ -372,16 +352,6 @@
             "c": "多謝你！",
             "j": "do1 ze6 nei5!",
             "e": "Thank you!",
-            "opts": [
-              "多謝你！",
-              "我唔住。",
-              "好貴。"
-            ],
-            "optsJ": [
-              "do1 ze6 nei5!",
-              "ngo5 m4 zyu6.",
-              "hou2 gwai3."
-            ],
             "bd": [
               {
                 "c": "多謝",

@@ -991,16 +991,6 @@
             "c": "好啊，不過我而家仲喺公司。",
             "j": "hou2 aa3, bat1 gwo3 ngo5 ji4 gaa1 zung6 hai2 gung1 si1.",
             "e": "Sure, but I'm still at the office.",
-            "opts": [
-              "好啊，不過我而家仲喺公司。",
-              "好啊，我而家得閒。",
-              "唔得，我好忙。"
-            ],
-            "optsJ": [
-              "hou2 aa3, bat1 gwo3 ngo5 ji4 gaa1 zung6 hai2 gung1 si1.",
-              "hou2 aa3, ngo5 ji4 gaa1 dak1 haan4.",
-              "m4 dak1, ngo5 hou2 mong4."
-            ],
             "bd": [
               {
                 "c": "好啊",
@@ -1087,16 +1077,6 @@
             "c": "冇問題。因為我好餓，所以想食多啲。",
             "j": "mou5 man6 tai4. jan1 wai6 ngo5 hou2 ngo6, so2 ji5 soeng2 sik6 do1 di1.",
             "e": "No problem. Because I'm hungry, I want to eat a lot.",
-            "opts": [
-              "冇問題。因為我好餓，所以想食多啲。",
-              "冇問題，幾點見？",
-              "我而家唔係好餓。"
-            ],
-            "optsJ": [
-              "mou5 man6 tai4. jan1 wai6 ngo5 hou2 ngo6, so2 ji5 soeng2 sik6 do1 di1.",
-              "mou5 man6 tai4, gei2 dim2 gin3?",
-              "ngo5 ji4 gaa1 m4 hai6 hou2 ngo6."
-            ],
             "bd": [
               {
                 "c": "冇問題",
@@ -1178,16 +1158,6 @@
             "c": "火鍋啦！雖然有啲貴，但係好暖。",
             "j": "fo2 wo1 laa1! seoi1 jin4 jau5 di1 gwai3, daan6 hai6 hou2 nyun5.",
             "e": "Hotpot! Although a bit pricey, it's warm.",
-            "opts": [
-              "火鍋啦！雖然有啲貴，但係好暖。",
-              "隨便啦。",
-              "我唔鍾意火鍋。"
-            ],
-            "optsJ": [
-              "fo2 wo1 laa1! seoi1 jin4 jau5 di1 gwai3, daan6 hai6 hou2 nyun5.",
-              "ceoi4 bin2 laa1.",
-              "ngo5 m4 zung1 ji3 fo2 wo1."
-            ],
             "bd": [
               {
                 "c": "火鍋",
@@ -1279,16 +1249,6 @@
             "c": "好主意！食完之後仲可以打機。",
             "j": "hou2 zyu2 ji3! sik6 jyun4 zi1 hau6 zung6 ho2 ji5 daa2 gei1.",
             "e": "Great idea! After eating we can also game.",
-            "opts": [
-              "好主意！食完之後仲可以打機。",
-              "好，我帶飲品。",
-              "我食完要走喇。"
-            ],
-            "optsJ": [
-              "hou2 zyu2 ji3! sik6 jyun4 zi1 hau6 zung6 ho2 ji5 daa2 gei1.",
-              "hou2, ngo5 daai3 jam2 ban2.",
-              "ngo5 sik6 jyun4 jiu3 zau2 laa3."
-            ],
             "bd": [
               {
                 "c": "好主意",
@@ -1360,16 +1320,6 @@
             "c": "太好喇，咁就今晚見啦！",
             "j": "taai3 hou2 laa3, gam2 zau6 gam1 maan5 gin3 laa1!",
             "e": "Great, see you tonight then!",
-            "opts": [
-              "太好喇，咁就今晚見啦！",
-              "唔該晒！",
-              "遲啲再講。"
-            ],
-            "optsJ": [
-              "taai3 hou2 laa3, gam2 zau6 gam1 maan5 gin3 laa1!",
-              "m4 goi1 saai3!",
-              "ci4 di1 zoi3 gong2."
-            ],
             "bd": [
               {
                 "c": "太好喇",

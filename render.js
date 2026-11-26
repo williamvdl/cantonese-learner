@@ -494,7 +494,7 @@ function renderTranslate() {
 
 // ── Word Review view ──────────────────────────────────────────────────────────
 // Standalone cross-topic review of words missed in any quiz. Reuses the quiz's
-// CSS classes (quiz-card, choice-btn, quiz-dir-toggle, quiz-wrong-panel) so it
+// CSS classes (quiz-card, choice-btn, pill-row, quiz-wrong-panel) so it
 // reads as part of the same family without refactoring renderQuiz itself.
 // ── Shared quiz UI core ───────────────────────────────────────────────────────
 // The active-question UI is identical between the topic Quiz and Word Review.
@@ -534,7 +534,7 @@ function renderQuizCore(opts) {
     { key:'listen-en',label:`${icon('volume',13)}→EN`, title:'Listen, pick English' },
   ];
   const dirToggle = `
-    <div class="quiz-dir-toggle" role="tablist" aria-label="${ariaLabel}">
+    <div class="pill-row" role="tablist" aria-label="${ariaLabel}">
       ${dirs.map(d => {
         const active = direction === d.key;
         return `<button class="pill${active ? ' pill--on' : ''}" ${dirAttr}="${d.key}" title="${d.title}"
@@ -2195,218 +2195,52 @@ function renderConversation() {
   const cv = state.convo;
   const lines = convo.lines;
 
-  // ── Control bar ──
-  const gapOn    = cv.convMode === 'gap';
-  const speakOn  = cv.convMode === 'speak';
-  // Checkpoint consolidation convo is read + speak only (no Fill-the-Gap), to
-  // keep it feeling distinct from the recall-focused Words activity.
+  // ── Mode selector (MOCK-41 §1, DES-66) ──
+  // Read · Speak · Recall, exactly one always on, Read the default. It is the
+  // quiz's direction selector reused (.pill-row / .pill / .pill--on) — a
+  // selector takes a brand edge and text, never a fill (§3.1). The checkpoint
+  // conversation stays read-and-speak only (DES-52): it already has "Say it in
+  // Cantonese" on its Sentences card, so Recall is not offered there.
   const inCheckpointConvo = !!(state.checkpoint && state.checkpointAct === 'convo');
-  // Only show Fill-the-Gap if at least one user turn has authored opts — pre-spec
-  // convos have u:true lines but no opts array, and trying to render choices for them
-  // throws a TypeError that corrupts the event-listener state for the whole page.
-  const hasGapLines = lines.some(l => l.u && Array.isArray(l.opts) && l.opts.length > 0);
-  const gapBtnHtml = (inCheckpointConvo || !hasGapLines) ? '' : `
-      <button class="convo-ctrl-btn${gapOn?' on':''}" id="gap-mode-btn">
-        <span class="icon-label">${icon('quiz',15)} Fill-the-Gap</span>
-      </button>`;
-  const controls = `
-    <div class="convo-controls">
-      <button class="convo-ctrl-btn${cv.playingLine!==null?' on':''}" id="play-all-btn">
-        <span class="icon-label">${cv.playingLine!==null ? icon('stop',15) : iconPlay(14)} ${cv.playingLine!==null ? 'Stop' : 'Play All'}</span>
-      </button>
-      ${gapBtnHtml}
-      <button class="convo-ctrl-btn${speakOn?' on':''}" id="speak-mode-btn">
-        <span class="icon-label">${icon('mic',15)} Speak</span>
+  const modes = [
+    { key: 'read',   label: 'Read' },
+    { key: 'speak',  label: 'Speak' },
+    ...(inCheckpointConvo ? [] : [{ key: 'recall', label: 'Recall' }]),
+  ];
+  const mode = modes.some(m => m.key === cv.convMode) ? cv.convMode : 'read';
+  const selector = `
+    <div class="pill-row" role="tablist" aria-label="How to practise this chat">
+      ${modes.map(m => `<button class="pill${mode === m.key ? ' pill--on' : ''}" data-convo-mode="${m.key}"
+        aria-pressed="${mode === m.key}">${m.label}</button>`).join('')}
+    </div>`;
+
+  if (mode === 'speak')  return selector + renderConvoSpeak(convo);
+  if (mode === 'recall') return selector + renderConvoRecall(convo);
+
+  // ── Read ──
+  // MOCK-41-play-link: Play all is an action, not a mode, so it left
+  // the selector row for the scene line, as borderless text — an outlined pill
+  // under a row of outlined pills read as a fourth option. Read only: Speak and
+  // Recall play one line at a time from their own cards.
+  const playingAll = cv.playingLine !== null;
+  const head = `
+    <div class="convo-head">
+      <div class="convo-scenario">${convo.title}</div>
+      <button class="btn-text" id="play-all-btn">
+        <span class="icon-label">${playingAll ? icon('stop',14) : iconPlay(13)} ${playingAll ? 'Stop' : 'Play whole chat'}</span>
       </button>
     </div>`;
 
-  // ── Speak mode ──
-  if (speakOn) {
-    // Either engine will do (v160): a saved speech key works on a browser with
-    // no Web Speech at all.
-    if (!speechSupported()) {
-      return `
-        <div class="convo-scenario">${convo.title}</div>
-        ${controls}
-        <div class="speak-unsupported">
-          <strong>Speech recognition not supported</strong><br>
-          Your browser doesn't support voice input. Try Chrome on Android or desktop.
-        </div>`;
-    }
-    const step = Math.min(cv.speakStep, lines.length - 1);
-    const line = lines[step];
-    const isUser = line.u;
-    const spkName = isUser ? convo.speakers[1] : convo.speakers[0];
-    const playing = cv.playingLine === step;
-    const status  = cv.speakStatus;
-    const isLast  = step >= lines.length - 1;
-
-    const statusText = {
-      idle:      isUser ? 'Press the mic and say the line above' : 'Listen, then continue',
-      listening: 'Listening… speak the line, then press Stop',
-      matched:   '',
-      mismatch:  '',
-    }[status] || '';
-
-    const result = status === 'matched'
-      ? (() => {
-          const { html: breakdown, hasDiff } = renderSpeakBreakdown(cv.speakHeard || line.c, line.c, line.j, 'close');
-          return `<div class="${hasDiff ? 'speak-result-close' : 'speak-result-good'}">
-            <div>${hasDiff ? 'Close — here\u2019s what I heard.' : '✓ Great! You said it correctly.'}</div>
-            ${breakdown ? breakdown : ''}
-          </div>`;
-        })()
-      : status === 'mismatch'
-      ? (() => {
-          const { html: breakdown } = renderSpeakBreakdown(cv.speakHeard, line.c, line.j, 'bad');
-          return `<div class="speak-result-bad">
-            <div style="font-weight:700;margin-bottom:4px">Hmm, that didn't quite match.</div>
-            <div>Expected: <strong>${line.c}</strong></div>
-            ${breakdown
-              ? breakdown
-              : `<div class="speak-heard-jp">${colorJyutping(line.j)}</div>`}
-          </div>`;
-        })()
-      : '';
-
-    // Same treatment as the Learn sheet and the checkpoint review (DES-41/43):
-    // show jyutping for whatever the recogniser returned, not bare characters.
-    // A learner who doesn't read Chinese gets nothing from the characters alone,
-    // which is the whole reason charsToJyutping() exists — Chat was simply
-    // missed when that landed.
-    // DES-48 — see renderSentSpeakSheet() for why the fold applies to display
-    // and not only to matching.
-    const heardShown = cv.speakHeard ? foldAsrNumerals(cv.speakHeard) : '';
-    const heardJp = heardShown ? heardJyutping(heardShown, line.c, line.j) : '';
-    const heard = heardShown
-      ? `<div class="speak-heard">You said: <strong>${heardShown}</strong>${heardJp ? `<div class="speak-heard-jp">${heardJp}</div>` : ''}</div>`
-      : '';
-
-    const englishEl = cv.speakRevealed[step]
-      ? `<div class="speak-target-en">${line.e}</div>`
-      : `<div class="speak-target-en speak-eng-hint" data-speak-reveal="${step}">tap to see English</div>`;
-
-    return `
-      <div class="convo-scenario">${convo.title}</div>
-      ${controls}
-      <div class="speak-nav">
-        <span>Line ${step+1} of ${lines.length}</span>
-        <span class="speak-turn">${isUser?'Your turn':'Listen'}</span>
-      </div>
-      <div class="speak-card">
-        <div class="speak-card-head">
-          <span></span>
-          <div class="speak-prompt">${spkName}</div>
-          ${isUser ? `
-          <button class="btn-icon btn-icon--brand" id="speak-line-play" aria-label="Listen to the line"
-            ${speakBusy(status) ? 'disabled aria-disabled="true"' : ''}
-            title="${speakBusy(status) ? 'Not while listening' : 'Listen to the line'}">
-            ${playing ? icon('volume', 18) : iconPlay(16)}
-          </button>` : '<span></span>'}
-        </div>
-        <div class="speak-target-zh">${line.c}</div>
-        <div class="speak-target-jp">${colorJyutping(line.j)}</div>
-        ${englishEl}
-        ${isUser ? `
-          <button class="mic-btn ${speakMicClass(status)}" id="mic-btn" ${speakMicAttrs(status)}>
-            ${speakMicInner(status)}
-          </button>
-          ${renderSpeakLive(status, {
-            idleText: statusText,
-            listeningText: 'Listening… speak the line, then press Stop',
-            stopHtml: `<button class="speak-action-btn stop" id="speak-stop-btn">⏹ Stop & Check</button>`,
-          })}
-          ${heard}
-          ${result}
-          ${renderSpeakNotice(status, cv.speakFail)}
-          ${renderSpeakCapped(cv.speakCapped, status)}
-        ` : `
-          <div class="speak-actions">
-            <button class="speak-action-btn primary${playing?' playing':''}" id="speak-listen-btn">
-              <span class="icon-label">${playing ? icon('volume',16) : iconPlay(14)} ${playing ? 'Playing…' : 'Listen'}</span>
-            </button>
-          </div>
-        `}
-        ${(isUser && (status === 'mismatch' || status === 'matched' || isSpeakNotice(status))) || !isUser ? `
-        <div class="speak-actions">
-          ${isUser && isSpeakNotice(status) ? `
-            <button class="speak-action-btn secondary" id="speak-skip"><span class="icon-label">Skip ${icon('arrowRight',14)}</span></button>
-            <button class="speak-action-btn primary" id="speak-retry"><span class="icon-label">${icon('refresh',14)} Try again</span></button>
-          ` : ''}
-          ${isUser && status === 'mismatch' ? `
-            <button class="speak-action-btn secondary" id="speak-retry"><span class="icon-label">${icon('refresh',14)} Try Again</span></button>
-            <button class="speak-action-btn primary" id="speak-skip"><span class="icon-label">Skip ${icon('arrowRight',14)}</span></button>
-          ` : ''}
-          ${(isUser && status === 'matched') || !isUser ? `
-            <button class="speak-action-btn primary" id="speak-next">
-              ${isLast ? "<span class=\"icon-label\">" + icon('refresh',14) + " Restart</span>" : "<span class=\"icon-label\">Next " + icon('arrowRight',14) + "</span>"}
-            </button>
-          ` : ''}
-        </div>
-        ` : ''}
-      </div>
-      ${isUser ? renderSpeakNote(status) : ''}`;
-  }
-
-  // ── Read / Gap mode ──
   const bubbles = lines.map((line, i) => {
     const isUser   = line.u;
     const side     = isUser ? 'right' : 'left';
     const spkName  = isUser ? convo.speakers[1] : convo.speakers[0];
     const playing  = cv.playingLine === i;
-
-    // Gap mode: hide user lines until answered. Guard against pre-spec convos
-    // where u:true lines have no opts array — those render as normal bubbles.
-    if (gapOn && isUser && Array.isArray(line.opts) && Array.isArray(line.optsJ)) {
-      const answered = cv.gapAnswers[i];
-      if (!answered) {
-        // Show choices
-        const paired = shuffle(line.opts.map((c, k) => ({ c, j: line.optsJ[k] })));
-        const opts = paired.map(opt =>
-            `<button class="gap-btn" data-gap-line="${i}" data-gap-ans="${opt.c}">${colorJyutping(opt.j)}</button>`
-          ).join('');
-        return `
-          <div class="bubble-row ${side}">
-            <div class="bubble-wrap">
-              <div class="bubble-name">${spkName}</div>
-              <div class="bubble bubble--gap">
-                <div class="gap-prompt">What would you say?</div>
-                <div class="gap-options">${opts}</div>
-              </div>
-            </div>
-          </div>`;
-      } else {
-        // Show answered line with result highlight
-        const correct = answered === line.c;
-        return `
-          <div class="bubble-row ${side}">
-            <div class="bubble-wrap">
-              <div class="bubble-name">${spkName} ${correct?'✓':'✗'}</div>
-              <div class="bubble bubble--${correct?'correct':'wrong'}">
-                <div class="bubble-chinese">${line.c}</div>
-                <div class="bubble-jyutping">${colorJyutping(line.j)}</div>
-                <div class="bubble-english">${line.e}</div>
-              </div>
-            </div>
-          </div>`;
-      }
-    }
-
-    // Normal bubble
     const revealed = cv.bubbleRevealed[i];
     const bdOpen   = cv.breakdownOpen[i];
     const engHtml  = revealed
       ? `<div class="bubble-english">${line.e}</div>`
       : `<div class="bubble-eng-hint">tap to see English</div>`;
-    const bdPanel  = (bdOpen && line.bd) ? `
-      <div class="breakdown-panel">
-        ${line.bd.map(w => `
-          <div class="breakdown-row">
-            <span class="breakdown-zh">${w.c}</span>
-            <span class="breakdown-jp">${colorJyutping(w.j)}</span>
-            <span class="breakdown-en">${w.e}</span>
-          </div>`).join('')}
-      </div>` : '';
     const bdBtn = line.bd ? `
       <button class="breakdown-btn" data-breakdown="${i}">
         ${bdOpen ? '▲ hide breakdown' : '▾ word breakdown'}
@@ -2426,15 +2260,318 @@ function renderConversation() {
               </button>
             </div>
           </div>
-          ${bdPanel}
+          ${bdOpen ? renderLineBreakdown(line) : ''}
         </div>
       </div>`;
   }).join('');
 
   return `
-    <div class="convo-scenario">${convo.title}</div>
-    ${controls}
+    ${selector}
+    ${head}
     ${bubbles}`;
+}
+
+// A line's word breakdown panel. Shared by the Read transcript and the Recall
+// card, so the two cannot drift.
+function renderLineBreakdown(line) {
+  if (!line.bd) return '';
+  return `
+      <div class="breakdown-panel">
+        ${line.bd.map(w => `
+          <div class="breakdown-row">
+            <span class="breakdown-zh">${w.c}</span>
+            <span class="breakdown-jp">${colorJyutping(w.j)}</span>
+            <span class="breakdown-en">${w.e}</span>
+          </div>`).join('')}
+      </div>`;
+}
+
+// ── Chat: Speak mode ── (unchanged in behaviour at v172; moved out of
+// renderConversation() so each mode is one function)
+function renderConvoSpeak(convo) {
+  const cv = state.convo;
+  const lines = convo.lines;
+  // Either engine will do (v160): a saved speech key works on a browser with
+  // no Web Speech at all.
+  if (!speechSupported()) {
+    return `
+      <div class="convo-scenario">${convo.title}</div>
+      <div class="speak-unsupported">
+        <strong>Speech recognition not supported</strong><br>
+        Your browser doesn't support voice input. Try Chrome on Android or desktop.
+      </div>`;
+  }
+  const step = Math.min(cv.speakStep, lines.length - 1);
+  const line = lines[step];
+  const isUser = line.u;
+  const spkName = isUser ? convo.speakers[1] : convo.speakers[0];
+  const playing = cv.playingLine === step;
+  const status  = cv.speakStatus;
+  const isLast  = step >= lines.length - 1;
+
+  const statusText = {
+    idle:      isUser ? 'Press the mic and say the line above' : 'Listen, then continue',
+    listening: 'Listening… speak the line, then press Stop',
+    matched:   '',
+    mismatch:  '',
+  }[status] || '';
+
+  const result = status === 'matched'
+    ? (() => {
+        const { html: breakdown, hasDiff } = renderSpeakBreakdown(cv.speakHeard || line.c, line.c, line.j, 'close');
+        return `<div class="${hasDiff ? 'speak-result-close' : 'speak-result-good'}">
+          <div>${hasDiff ? 'Close — here’s what I heard.' : '✓ Great! You said it correctly.'}</div>
+          ${breakdown ? breakdown : ''}
+        </div>`;
+      })()
+    : status === 'mismatch'
+    ? (() => {
+        const { html: breakdown } = renderSpeakBreakdown(cv.speakHeard, line.c, line.j, 'bad');
+        return `<div class="speak-result-bad">
+          <div style="font-weight:700;margin-bottom:4px">Hmm, that didn't quite match.</div>
+          <div>Expected: <strong>${line.c}</strong></div>
+          ${breakdown
+            ? breakdown
+            : `<div class="speak-heard-jp">${colorJyutping(line.j)}</div>`}
+        </div>`;
+      })()
+    : '';
+
+  const heard = renderConvoHeard(line);
+
+  const englishEl = cv.speakRevealed[step]
+    ? `<div class="speak-target-en">${line.e}</div>`
+    : `<div class="speak-target-en speak-eng-hint" data-speak-reveal="${step}">tap to see English</div>`;
+
+  return `
+    <div class="convo-scenario">${convo.title}</div>
+    <div class="speak-nav">
+      <span>Line ${step+1} of ${lines.length}</span>
+      <span class="speak-turn">${isUser?'Your turn':'Listen'}</span>
+    </div>
+    <div class="speak-card">
+      <div class="speak-card-head">
+        <span></span>
+        <div class="speak-prompt">${spkName}</div>
+        ${isUser ? renderConvoLinePlay(status, playing) : '<span></span>'}
+      </div>
+      <div class="speak-target-zh">${line.c}</div>
+      <div class="speak-target-jp">${colorJyutping(line.j)}</div>
+      ${englishEl}
+      ${isUser ? `
+        <button class="mic-btn ${speakMicClass(status)}" id="mic-btn" ${speakMicAttrs(status)}>
+          ${speakMicInner(status)}
+        </button>
+        ${renderSpeakLive(status, {
+          idleText: statusText,
+          listeningText: 'Listening… speak the line, then press Stop',
+          stopHtml: `<button class="speak-action-btn stop" id="speak-stop-btn">⏹ Stop & Check</button>`,
+        })}
+        ${heard}
+        ${result}
+        ${renderSpeakNotice(status, cv.speakFail)}
+        ${renderSpeakCapped(cv.speakCapped, status)}
+      ` : `
+        <div class="speak-actions">
+          <button class="speak-action-btn primary${playing?' playing':''}" id="speak-listen-btn">
+            <span class="icon-label">${playing ? icon('volume',16) : iconPlay(14)} ${playing ? 'Playing…' : 'Listen'}</span>
+          </button>
+        </div>
+      `}
+      ${(isUser && (status === 'mismatch' || status === 'matched' || isSpeakNotice(status))) || !isUser ? `
+      <div class="speak-actions">
+        ${isUser && isSpeakNotice(status) ? `
+          <button class="speak-action-btn secondary" id="speak-skip"><span class="icon-label">Skip ${icon('arrowRight',14)}</span></button>
+          <button class="speak-action-btn primary" id="speak-retry"><span class="icon-label">${icon('refresh',14)} Try again</span></button>
+        ` : ''}
+        ${isUser && status === 'mismatch' ? `
+          <button class="speak-action-btn secondary" id="speak-retry"><span class="icon-label">${icon('refresh',14)} Try Again</span></button>
+          <button class="speak-action-btn primary" id="speak-skip"><span class="icon-label">Skip ${icon('arrowRight',14)}</span></button>
+        ` : ''}
+        ${(isUser && status === 'matched') || !isUser ? `
+          <button class="speak-action-btn primary" id="speak-next">
+            ${isLast ? "<span class=\"icon-label\">" + icon('refresh',14) + " Restart</span>" : "<span class=\"icon-label\">Next " + icon('arrowRight',14) + "</span>"}
+          </button>
+        ` : ''}
+      </div>
+      ` : ''}
+    </div>
+    ${isUser ? renderSpeakNote(status) : ''}`;
+}
+
+// The "You said" line, shared by Speak and Recall. Same treatment as the Learn
+// sheet and the checkpoint review (DES-41/43): jyutping for whatever the
+// recogniser returned, not bare characters — a learner who doesn't read Chinese
+// gets nothing from the characters alone. DES-48 — see renderSentSpeakSheet()
+// for why the numeral fold applies to display and not only to matching.
+function renderConvoHeard(line) {
+  const cv = state.convo;
+  const heardShown = cv.speakHeard ? foldAsrNumerals(cv.speakHeard) : '';
+  const heardJp = heardShown ? heardJyutping(heardShown, line.c, line.j) : '';
+  return heardShown
+    ? `<div class="speak-heard">You said: <strong>${heardShown}</strong>${heardJp ? `<div class="speak-heard-jp">${heardJp}</div>` : ''}</div>`
+    : '';
+}
+
+// MOCK-38-corner (v154): replay the learner's own line, top right of the card.
+// Disabled while recording or checking — played audio would be recorded.
+function renderConvoLinePlay(status, playing) {
+  return `
+        <button class="btn-icon btn-icon--brand" id="speak-line-play" aria-label="Listen to the line"
+          ${speakBusy(status) ? 'disabled aria-disabled="true"' : ''}
+          title="${speakBusy(status) ? 'Not while listening' : 'Listen to the line'}">
+          ${playing ? icon('volume', 18) : iconPlay(16)}
+        </button>`;
+}
+
+// ── Chat: Recall mode (MOCK-41-card, MOCK-41-nomark; DES-66) ──
+// The checkpoint's "Say it in Cantonese" card (DES-44, DES-59) brought into
+// Chat, with one difference: the other speaker's line stays in view as the
+// thing being answered. It steps through the LEARNER's turns only —
+// cv.speakStep is always the index of a learner line here, which is what lets
+// startListening(), the matcher and the onMatch replay serve both modes
+// unchanged. The cue line plays once as each card opens; that is done by the
+// handlers that open a card (recallOpenCard), never by render.
+//
+// No verdict on a mismatch: a reply recalled from English can be good
+// Cantonese without matching the script — 太太 (taai3 taai2) for 老婆 (lou5
+// po4) is a real case — so a mismatch shows what was heard beside the line we
+// had, and asserts nothing (DES-44's rule). Speak, where the line is on screen,
+// keeps its "didn't quite match". Nothing is recorded either way (MOCK-41-nomark).
+//
+// Works without speech recognition: the mic is simply absent and "Show me the
+// answer" is the path, which is also the quiet path on a train.
+function renderConvoRecall(convo) {
+  const cv = state.convo;
+  const lines = convo.lines;
+  const turns = recallTurns(lines);
+  if (!turns.length) return `<div class="convo-scenario">${convo.title}</div><p class="convo-empty">This chat has no lines of yours to recall.</p>`;
+  const step = turns.includes(cv.speakStep) ? cv.speakStep : turns[0];
+  const line = lines[step];
+  const pos = turns.indexOf(step);
+  const isLast = pos === turns.length - 1;
+  const status = cv.speakStatus;
+  const busy = speakBusy(status);
+  const canSpeak = speechSupported();
+  const attempted = status === 'matched' || status === 'mismatch';
+  const shown = attempted || cv.recallShown;          // own line may now be replayed (DES-59)
+  const showTarget = status === 'matched' || cv.recallShown;
+  const playing = cv.playingLine === step;
+  const answering = step > 0;
+
+  // The cue: the line before this one. A chat that opens with the learner's
+  // line (2 of 52 at v171) shows its scene instead, so the card keeps its shape.
+  const prev = answering ? lines[step - 1] : null;
+  const cueName = prev ? (prev.u ? convo.speakers[1] : convo.speakers[0]) : '';
+  const cuePlaying = prev && cv.playingLine === step - 1;
+  const cue = prev ? `
+      <div class="recall-cue">
+        <div class="recall-cue-body">
+          <div class="recall-cue-name">${cueName}</div>
+          <div class="recall-cue-zh">${prev.c}</div>
+          <div class="recall-cue-jp">${colorJyutping(prev.j)}</div>
+          <div class="recall-cue-en">${prev.e}</div>
+        </div>
+        <button class="btn-icon btn-icon--brand btn-icon--compact${cuePlaying ? ' is-playing' : ''}" id="recall-cue-play"
+          aria-label="Listen to ${cueName}" ${busy ? 'disabled aria-disabled="true"' : ''}>
+          ${cuePlaying ? icon('volume', 16) : iconPlay(14)}
+        </button>
+      </div>` : `
+      <div class="recall-cue">
+        <div class="recall-cue-body">
+          <div class="recall-cue-name">You start</div>
+          <div class="recall-cue-scene">${convo.title}</div>
+        </div>
+      </div>`;
+
+  const prompt = showTarget ? `
+      <div class="speak-target-zh">${line.c}</div>
+      <div class="speak-target-jp">${colorJyutping(line.j)}</div>
+      <div class="speak-target-en">${line.e}</div>` : (status === 'mismatch' ? '' : `
+      <div class="sr-prompt-lbl">${answering ? 'Reply in Cantonese' : 'Say this in Cantonese'}</div>
+      <div class="sr-prompt-en">${line.e}</div>
+      <div class="sr-hidden">Your line is hidden: ${canSpeak ? 'say it, then check' : 'recall it, then check'}</div>`);
+
+  let result = '';
+  if (status === 'matched') {
+    const bd = renderSpeakBreakdown(cv.speakHeard || line.c, line.c, line.j, 'close');
+    result = `<div class="${bd.hasDiff ? 'speak-result-close' : 'speak-result-good'}">
+        <div>${bd.hasDiff ? 'Close — here’s what I heard.' : '✓ Great! You said it correctly.'}</div>
+        ${bd.html}</div>`;
+  } else if (status === 'mismatch') {
+    result = `<div class="speak-result-close">
+        <div style="font-weight:700;margin-bottom:4px">Here's the line we had</div>
+        <div><strong>${line.c}</strong> (${colorJyutping(line.j)})</div></div>`;
+  } else if (cv.recallShown) {
+    result = `<div class="speak-result-close"><div>Shown, not graded. Have a go when you're ready.</div></div>`;
+  }
+
+  const bdOpen = cv.breakdownOpen[step];
+  const breakdown = shown && line.bd ? `
+      <div class="recall-bd">
+        <button class="breakdown-btn" data-breakdown="${step}">${bdOpen ? '▲ hide breakdown' : '▾ word breakdown'}</button>
+      </div>
+      ${bdOpen ? renderLineBreakdown(line) : ''}` : '';
+
+  let actions = '';
+  if (shown) {
+    actions = `
+      <div class="speak-actions">
+        <button class="speak-action-btn secondary" id="speak-retry">Try again</button>
+        <button class="speak-action-btn primary" id="speak-next">${isLast
+          ? `<span class="icon-label">${icon('refresh',14)} Restart</span>`
+          : `<span class="icon-label">Next ${icon('arrowRight',14)}</span>`}</button>
+      </div>`;
+  } else if (isSpeakNotice(status)) {
+    actions = `
+      <div class="speak-actions">
+        <button class="speak-action-btn primary" id="speak-retry"><span class="icon-label">${icon('refresh',14)} Try again</span></button>
+      </div>
+      <button class="sr-skip" id="recall-show">Show me the answer</button>`;
+  } else if (!busy) {
+    actions = `<button class="sr-skip" id="recall-show">Show me the answer</button>`;
+  }
+
+  const turnLabel = status === 'listening' ? 'Listening…' : status === 'checking' ? 'Checking…'
+    : shown ? 'Result' : 'Your turn';
+  const idleText = canSpeak ? `Press the mic and say your ${answering ? 'reply' : 'line'}` : '';
+
+  return `
+    <div class="convo-scenario">${convo.title}</div>
+    <div class="speak-nav">
+      <span>Reply ${pos + 1} of ${turns.length}</span>
+      <span class="speak-turn">${turnLabel}</span>
+    </div>
+    <div class="speak-card">
+      <div class="speak-card-head">
+        <span></span>
+        <div class="speak-prompt">${convo.speakers[1]}</div>
+        ${shown ? renderConvoLinePlay(status, playing) : '<span></span>'}
+      </div>
+      ${cue}
+      ${prompt}
+      ${canSpeak ? `
+        <button class="mic-btn ${speakMicClass(status)}" id="mic-btn" ${speakMicAttrs(status)}>
+          ${speakMicInner(status)}
+        </button>
+        ${renderSpeakLive(status, {
+          idleText: shown ? '' : idleText,
+          listeningText: 'Listening… say your line, then press Stop',
+          stopHtml: `<button class="speak-action-btn stop" id="speak-stop-btn">⏹ Stop & Check</button>`,
+        })}` : `<p class="speak-mic-note">Speaking isn't available in this browser, so recall it in your head, then check.</p>`}
+      ${renderConvoHeard(line)}
+      ${result}
+      ${renderSpeakNotice(status, cv.speakFail)}
+      ${renderSpeakCapped(cv.speakCapped, status)}
+      ${breakdown}
+      ${actions}
+    </div>
+    ${canSpeak && !shown ? renderSpeakNote(status) : ''}`;
+}
+
+// The learner's turns, in order — the steps Recall walks.
+function recallTurns(lines) {
+  return lines.reduce((acc, l, i) => (l.u ? (acc.push(i), acc) : acc), []);
 }
 
 function renderSentences(topic) {
@@ -3112,22 +3249,29 @@ const CLICK_ACTIONS = {
     }
   },
 
-  '#gap-mode-btn': () => {
-    state.convo.convMode = state.convo.convMode === 'gap' ? 'read' : 'gap';
-    state.convo.gapAnswers = {};
-    state.convo.breakdownOpen = {};
-    render();
-  },
-
-  '#speak-mode-btn': () => {
+  // MOCK-41 §1 (DES-66): Read · Speak · Recall, one always on. Tapping the
+  // mode already on does nothing, as the quiz's direction pills do. Any switch
+  // stops whatever is playing or listening and starts the new mode at its
+  // first line, which is what the Speak button always did.
+  'data-convo-mode': el => {
+    const next = el.dataset.convoMode;
+    if (state.convo.convMode === next) return;
     stopListening();
     window.speechSynthesis.cancel();
     stopAudioFile();
-    state.convo.convMode = state.convo.convMode === 'speak' ? 'read' : 'speak';
-    state.convo.speakStep = 0;
-    state.convo.speakStatus = 'idle';
-    state.convo.speakHeard = '';
-    state.convo.playingLine = null;
+    const cv = state.convo;
+    cv.convMode = next;
+    cv.playingLine = null;
+    cv.speakStatus = 'idle';
+    cv.speakHeard = '';
+    cv.recallShown = false;
+    cv.breakdownOpen = {};
+    if (next === 'recall') {
+      cv.speakStep = recallTurns(activeConvoSource().lines)[0] ?? 0;
+      recallOpenCard();
+    } else {
+      cv.speakStep = 0;
+    }
     render();
   },
 
@@ -3153,16 +3297,27 @@ const CLICK_ACTIONS = {
     stopListening();
     window.speechSynthesis.cancel();
     stopAudioFile();
-    state.convo.playingLine = null;
-    state.convo.speakStatus = 'idle';
-    state.convo.speakHeard = '';
-    advanceSpeakStep();
+    const cv = state.convo;
+    cv.playingLine = null;
+    cv.speakStatus = 'idle';
+    cv.speakHeard = '';
+    if (cv.convMode === 'recall') {
+      cv.recallShown = false;
+      cv.breakdownOpen = {};
+      advanceRecallStep();
+      recallOpenCard();
+    } else {
+      advanceSpeakStep();
+    }
     render();
   },
 
+  // Try again keeps the card: Recall hides the line again, so the next attempt
+  // is from memory too.
   '#speak-retry': () => {
     state.convo.speakStatus = 'idle';
     state.convo.speakHeard = '';
+    state.convo.recallShown = false;
     render();
   },
 
@@ -3170,6 +3325,20 @@ const CLICK_ACTIONS = {
     state.convo.speakStatus = 'idle';
     state.convo.speakHeard = '';
     advanceSpeakStep();
+    render();
+  },
+
+  // Recall's quiet path: no attempt, no grade (MOCK-41-nomark).
+  '#recall-show': () => {
+    if (speakBusy(state.convo.speakStatus)) return;
+    state.convo.recallShown = true;
+    render();
+  },
+
+  // Replay the cue — the other speaker's line on a Recall card.
+  '#recall-cue-play': () => {
+    if (speakBusy(state.convo.speakStatus)) return;
+    recallOpenCard();
     render();
   },
 
@@ -3191,14 +3360,6 @@ const CLICK_ACTIONS = {
     render();
     speakConvoLine(i, () => { state.convo.playingLine = null; render(); });
     setTimeout(() => { if (state.convo.playingLine === i) { state.convo.playingLine = null; render(); } }, 6000);
-  },
-
-  'data-gap-line': el => {
-    const lineIdx = parseInt(el.dataset.gapLine);
-    const chosen = el.dataset.gapAns;
-    state.convo.gapAnswers[lineIdx] = chosen;
-    if (chosen === activeConvoSource().lines[lineIdx].c) speakConvoLine(lineIdx);
-    render();
   },
 
   'data-speak-reveal': el => {
@@ -3817,9 +3978,9 @@ function autoPlayListenPrompts() {
 // literal now.
 function freshConvoState() {
   return {
-    convMode: 'read', playingLine: null, gapAnswers: {}, bubbleRevealed: {},
+    convMode: 'read', playingLine: null, bubbleRevealed: {},
     breakdownOpen: {}, speakStep: 0, speakStatus: 'idle', speakHeard: '',
-    speakAutoPlayed: false, speakRevealed: {},
+    speakRevealed: {}, recallShown: false,
   };
 }
 
@@ -3828,6 +3989,30 @@ function freshConvoState() {
 function advanceSpeakStep() {
   const lines = activeConvoSource().lines;
   state.convo.speakStep = state.convo.speakStep >= lines.length - 1 ? 0 : state.convo.speakStep + 1;
+}
+
+// Recall's walk: the learner's next turn, wrapping to the first after the last
+// ("Restart", as in Speak).
+function advanceRecallStep() {
+  const turns = recallTurns(activeConvoSource().lines);
+  if (!turns.length) return;
+  const pos = turns.indexOf(state.convo.speakStep);
+  state.convo.speakStep = turns[pos < 0 || pos >= turns.length - 1 ? 0 : pos + 1];
+}
+
+// Opening a Recall card plays its cue — the line before the learner's — once.
+// Called from the tap that opened the card, which is the gesture the browser
+// needs before it will play audio; render never starts playback. Also the
+// cue's own replay button. A first line has no cue, so nothing plays.
+function recallOpenCard() {
+  const cv = state.convo;
+  const cueIdx = cv.speakStep - 1;
+  if (cueIdx < 0) return;
+  cv.playingLine = cueIdx;
+  speakConvoLine(cueIdx, () => { if (cv.playingLine === cueIdx) { cv.playingLine = null; render(); } });
+  // The same 6-second safety net as a bubble's play button (data-bubble): if a
+  // clip never reports its end, the playing state must not stick.
+  setTimeout(() => { if (cv.playingLine === cueIdx) { cv.playingLine = null; render(); } }, 6000);
 }
 
 function currentReviewItem() {

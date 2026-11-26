@@ -333,12 +333,30 @@ that wants these metrics uses one of these classes rather than copying them —
 ### Note — `.lesson-note` › `.eyebrow` + `.lesson-note-body`
 Teaching notes only. 2px brand left rule, not a tinted card and not a shadow.
 
-### Pills & tags — `.pill` `.pill--on` / `.tag` / `.pill-solid`
+### Pills & tags — `.pill` `.pill--on` / `.pill-row` / `.tag` / `.pill-solid`
 Pills are interactive (tier selectors). Tags are not (metadata, status). Only
 `.pill-solid` fills — reserved for the single most important thing on a screen.
 
-### Buttons — `.btn` + `--primary` `--milestone` `--good` `--disabled`, `.btn-icon`
+**`.pill-row` (v172)** is a centred row of pills that choose one of several, with
+exactly one on: the quiz's three directions, and Chat's **Read · Speak · Recall**
+(DES-66, MOCK-41 §1). It was `.quiz-dir-toggle` until Chat needed it, and was
+renamed rather than copied. The on state is a brand edge and brand text, never a
+fill (§3.1) — a selector is not the screen's next action; `--milestone` inside
+`.quiz-ms` and `.cp-convo`. **Chat's modes were three different kinds of control
+in one row before v172** — an action (Play All) and two on/off buttons whose "on"
+was a brand fill, with the default mode, Read, having no control at all. That is
+what a selector replaces.
+
+### Buttons — `.btn` + `--primary` `--milestone` `--good` `--disabled`, `.btn-icon`, `.btn-text`
 See §3.1. Disabled state uses muted colour, never opacity.
+
+**`.btn-text` (v172, MOCK-41-play-link)** — brand text, no border, no fill, a 44px
+tap height. For an action that must sit beside other controls without reading as
+one of them: Chat's *Play whole chat* on the scene line, under the mode pills,
+where an outlined `.btn-listen` read as a fourth pill. `--milestone` inside
+`.cp-convo`. `.breakdown-btn` is the same idea at `--fs-micro` without the tap
+height; folding it in would change every bubble's layout, so it is a BACKLOG item
+rather than part of v172.
 
 ### Progress — `.track` / `.segs` / `.ring` / `.mk`
 Four forms, each for a different shape of fact: hairline for continuous
@@ -366,7 +384,7 @@ but never changes shape; unchosen options fade rather than restyle.
 Three quiz directions, one card. Subject centred and large; the label above
 states the task.
 
-### Bubble — `.bubble-row.left/.right` › `.bubble` (+ `--gap` `--correct` `--wrong` `--tappable` `.is-playing`)
+### Bubble — `.bubble-row.left/.right` › `.bubble` (+ `--tappable` `.is-playing`)
 **The side carries an edge, not a fill** (DES-35, DES-36 — v125). Both bubbles sit
 on a light ground: the learner's is `--brand-tint` with a 3px `--brand` right edge,
 the other speaker's is `--parchment` with a 3px `--parchment-border` left edge. The
@@ -384,11 +402,12 @@ learner is meant to produce. Lighting the ground removed the need for the overri
 rather than overriding the override. **Before adding any dark surface that will
 carry jyutping, this is the constraint to check first.**
 
-**Watch the specificity on the state modifiers.** `--gap`, `--correct` and
-`--wrong` are qualified to `.bubble-row .bubble.bubble--gap` (0,3,0). A bare
-single-class modifier is 0,1,0 and loses to `.bubble-row.right .bubble` at 0,2,0 —
-which is what had silently been happening since they were written, because these
-three are always emitted on the user side.
+**Any future bubble state needs qualifying.** `--gap`, `--correct` and `--wrong`
+were retired with Fill-the-Gap at v172 (DES-66), and the lesson they taught
+stays: a bare single-class modifier is 0,1,0 and loses to `.bubble-row.right
+.bubble` at 0,2,0 — which had silently been happening since they were written,
+because they were always emitted on the user side. They were qualified to 0,3,0
+at v125.
 
 ### Subtabs & tab bar — `.tabs` › `.tab` (+ `--on`) · `.tabs--top` *(subtabs built v114; `.tabs--top` built v117 with the tab bar)*
 **One primitive, two consumers.** The topic's view switch (Learn / Chat / Quiz) and
@@ -637,6 +656,31 @@ is the one moment in this activity that is unambiguously an achievement rather
 than a verdict. The tally is shown and then discarded — feedback for the run,
 never a stored score (a recogniser with a measured false-reject history should
 not be writing a permanent grade).
+
+### Chat Recall — `.recall-cue` › `.recall-cue-body` · `.recall-bd`
+Chat's third mode. **Built v172** (DES-66, MOCK-41-card, MOCK-41-nomark). It is
+the checkpoint review's *Say it in Cantonese* card above, inside Chat: the same
+`.speak-card`, `.sr-prompt-lbl` / `.sr-prompt-en`, `.sr-hidden`, mic, result
+panels and `.sr-skip`, and the same two rules — **no replay of the learner's own
+line before an attempt or a reveal** (DES-59), and **no verdict on a mismatch**
+(DES-44), because a reply recalled from English can be good Cantonese without
+matching the script. It walks the learner's turns only.
+
+**`.recall-cue`** is the one new part: the other speaker's line, in view on the
+learner's card so the reply has something to answer, with its own compact play
+button. Same ground and 3px left edge as that speaker's bubble, so it reads as
+*their line*, not as a new kind of panel; left-aligned inside the centred card,
+because it is a quote, not a prompt. It plays once as each card opens — started
+by the tap that opened the card, never by render, since a browser will not play
+audio without a gesture. A chat that opens with the learner's line shows the
+scene's title in the same slot (`.recall-cue-scene`), so the card keeps its
+shape. **`.recall-bd`** centres the bubble's own `.breakdown-btn` under the result;
+the panel is `.breakdown-panel`, shared with the transcript through
+`renderLineBreakdown()`.
+
+**Works without speech recognition.** With neither engine available the mic is
+absent and *Show me the answer* is the path — which is also the quiet path on a
+train. Not offered in a checkpoint conversation (DES-52).
 
 ### Docked bar — `.bar` › `.bar-inner`
 Fixed above the tab bar, contents capped to `--measure`. **Built v118** (DES-22,
@@ -929,7 +973,7 @@ Four states. Each means exactly one thing anywhere in the app.
 | **Current** | `--brand` | The thing to do next | Next-up step, active tier, active subtab, primary button, progress fill |
 | **Done** | `--jade` / `--feedback-good` | Finished | Completed steps, correct answers, ticks |
 | **Milestone** | `--milestone` | A checkpoint — an event, not a lesson | Checkpoint nodes, cards, hub, diamond progress |
-| **Error** | `--feedback-bad` | A wrong answer | Quiz choices, gap answers, quiz review rows |
+| **Error** | `--feedback-bad` | A wrong answer | Quiz choices, quiz review rows |
 
 Nothing else gets a colour. **If a new element seems to need a fifth state, it is
 almost certainly one of these four under a different name.**

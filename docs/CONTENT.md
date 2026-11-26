@@ -6,7 +6,7 @@ the visual rules in DESIGN_SYSTEM.md, the UX decisions in DESIGN_DECISIONS.md,
 the authoring rules in CONTENT_SPEC_TIER1.md and CONTENT_SPEC_TIER2.md, and the
 procedure in CONTENT_PLAYBOOK.md, which serves every tier.*
 
-Last updated: 2026-11-17 · sw.js at v170 · inventory derived from
+Last updated: 2026-11-26 · sw.js at v172 · inventory derived from
 `node tools/content-report.js` (§2 not re-run since v156, except *Tier-2 spec compliance* and *Lesson rules*, run 2026-11-11; §3, §4, §6, §7 updated at v165–v166; lesson rules added to §2–§6 on 2026-11-11)
 
 ---
@@ -101,15 +101,17 @@ does in four places (§4).
   rounds: { "1": { note,
                    words:     [{id, c, j, e}],
                    sentences: [{sid, c, j, e, note?, bd:[{c,j,e}]}],
-                   convo:     {title, speakers:[], lines:[{u, c, j, e, bd, opts?, optsJ?}]} } } }
+                   convo:     {title, speakers:[], lines:[{u, c, j, e, bd}]} } } }
 ```
 
 - Word IDs `topickey-NNN`; sentence IDs `topickey-tROUND-sNN`; drill IDs
   `drill-NNN`. Mint with `tools/mint-ids.js` / `tools/mint-sentence-ids.js`.
   Never by hand, never reuse a retired ID.
-- **User conversation turns (`u: true`) must carry `opts` and `optsJ`** — three
-  strings each, first is canonical. Without them the Fill-the-Gap activity is
-  hidden for that whole conversation.
+- **Every conversation line carries `e` and `bd`.** Chat's Recall mode (v172,
+  DES-66) shows a learner turn's `e` as the prompt and its `bd` after the reveal,
+  and the cue line above it with its own `e`. All 173 learner turns had both when
+  it shipped. Learner turns no longer carry `opts`/`optsJ`: Fill-the-Gap was
+  retired at v172 and its 390 option arrays were removed from the data.
 
 ---
 
@@ -319,36 +321,11 @@ something to teach. Worst first, at v170:
 > sentence. The genuine gaps are the tier-1 rounds at 60–80% and `numbers` tier 2
 > at zero.
 
-### Fill-the-Gap coverage
+### Fill-the-Gap coverage — retired at v172
 
-The activity is hidden for any conversation whose user turns lack `opts`.
-
-| Set | With opts | Without |
-|---|---|---|
-| Topic conversations | 43 | 9 |
-| Checkpoint conversations | 5 | 10 |
-
-Topic conversations without: `adjectives`, `classifiers`, `clothing`,
-`comparisons` tier 1, `drinks`, `fruitveg`, `location`, `meatseafood`, `modals`
-tier 1 — all tier 1, all pre-spec.
-
-**Checkpoint conversations without: every Beginner checkpoint except s1.** That
-is ten of the eleven Beginner checkpoints. Every Intermediate checkpoint has
-opts, so the shape is chronological: the practice was established after
-Beginner's checkpoints were authored.
-
-**Closed 2026-09-12 at v146 — all nine authored, 168 of 168 topic user turns now
-carry `opts`.** The nine below are kept as the record of what was missing, not as
-outstanding work.
-
-**But none of the checkpoint numbers in this table describe a user-visible gap,
-and this row has been read the wrong way since it was written.** Fill-the-Gap is
-never offered on a checkpoint conversation — `renderConversation()` suppresses
-the control whenever the checkpoint convo activity is active (DES-52), and
-`path_convos.json` is reachable from nowhere else. So the ten Beginner
-checkpoints lose nothing by lacking `opts`, and the five that have them are
-carrying data the app never reads. **The real gap is nine topic conversations,
-not nineteen.** Authoring the checkpoint ten would produce dead data.
+Fill-the-Gap was removed at v172 (DES-66), replaced by Chat's Recall mode, which
+needs no authored options. Coverage had reached 168/168 topic user turns at v146;
+the table that tracked it is gone with the activity.
 
 ---
 
@@ -401,41 +378,15 @@ a labelled reference: it cannot produce a bare syllabic nasal, so 唔 (m4) and
 not just a pipeline one** — it affected 207 of 1,376 files and would silently
 mispronounce any new sentence containing either character.
 
-**Fill-the-Gap distractors — the rule, and why the existing ones fail it.**
-A user turn carries `opts` and `optsJ`: three strings each, positionally
-parallel, and `opts[0]` is the line verbatim. That much is already invariant
-across all 141 authored turns and is simply recorded here rather than decided.
-Four rules govern the other two:
-
-1. **A distractor is a whole turn, not a damaged answer.** Every one must be
-   grammatical Cantonese a real speaker could say. The activity asks *which
-   reply fits*, not *spot the error* — and a deliberately broken sentence put
-   in front of a beginner is as likely to be learned as rejected.
-2. **It is wrong at the level of the conversation, not the sentence.** The test
-   is that it would be a fine thing to say somewhere else and a wrong answer to
-   *this* question.
-3. **At least one distractor is at least as long as the correct answer**, and
-   neither is shorter than half of it, counted in Chinese characters.
-   **This is the rule the existing content breaks.** Measured across the 141
-   authored turns: the correct answer is strictly the longest of the three
-   options in **128 of them (91%)**, and the median answer is **1.83×** the mean
-   length of its distractors. A learner who reads no Chinese at all scores about
-   nine in ten by tapping the longest option — which is most learners, since the
-   audience is assumed not to read characters. Only 21 turns (15%) already
-   satisfy this rule.
-4. **At most one of the two may be a contentless fallback.** 我唔知 (ngo5 m4 zi1),
-   唔該 (m4 goi1), 再見 (zoi3 gin3) and 唔知 (m4 zi1) are the house fallbacks;
-   我唔知 (ngo5 m4 zi1) alone appears as a distractor in **25 of 141 turns**. One
-   is fine — a learner really might not know. Two makes the answer the only
-   option carrying any content, which is rule 3 arriving by a different route.
-   The other distractor must engage with what was actually asked.
-
-`tools/gap-opts-check.js` reports against all four. It is a **report, not a
-standing check**, until the retrofit in BACKLOG.md lands, because rules 3 and 4
-fail most of the corpus today and a check that always fails is a check nobody
-reads.
-
-**Checkpoint conversations do not use `opts` at all** — see §2.
+**Fill-the-Gap distractors — retired at v172.** The four distractor rules that
+stood here went with the activity (DES-66). The finding that ended it is worth
+keeping: across the 141 turns authored before the rules, the correct answer was
+strictly the longest option in 128 (91%), so a learner who read no Chinese
+scored about nine in ten by tapping the longest. Fixing it meant rewriting 141
+turns, and keeping it meant a distractor step in every batch, for an exercise
+that tested recognition rather than recall. **If a choose-the-reply exercise ever
+returns, start from that number:** any distractor set has to survive a
+length-only guesser before it measures anything.
 
 **One word, one spelling — 畀 (bei2), not 俾 (bei2).** Standardised at v148 across
 46 occurrences in ten files. Until then the corpus taught the same word both
@@ -530,8 +481,8 @@ out.
 **The rule: every Chinese term is written as its characters, then its jyutping
 in brackets.** 有冇散紙？ (jau5 mou5 saan3 zi2?). Never the reading alone, never
 the characters alone. It applies to every string a learner can see — sentences,
-breakdowns, sentence notes, topic intro notes, conversations, Fill-the-Gap
-options, and `patterns.json` if it is ever revived. It applies to the docs too.
+breakdowns, sentence notes, topic intro notes, conversations, and
+`patterns.json` if it is ever revived. It applies to the docs too.
 
 **How the pair is written:**
 - **Where the gloss goes depends on the kind of note, and each kind is
@@ -804,16 +755,8 @@ numbering gap.
 was refocused onto bargaining: 試吓 (si3 haa5), 尺碼 (cek3 maa5), 緊 (gan2), 鬆
 (sung1), 大碼 (daai6 maa5), 細碼 (sai3 maa5). It has a reserved home in I-4.
 
-**Fill-the-Gap `opts`** — **done at v146.** All nine topic conversations, 27 user
-turns, authored against the §3 rule; topic coverage is 168/168. What follows is
-the record of what the gap was. *(This was recorded as 19 until 2026-09-11. The ten Beginner checkpoints in
-that figure are not a gap: Fill-the-Gap is suppressed on checkpoint
-conversations entirely, so authoring them would produce data nothing renders —
-see §2.)* All nine are tier 1 and pre-spec: `adjectives`, `classifiers`,
-`clothing`, `comparisons`, `drinks`, `fruitveg`, `location`, `meatseafood`,
-`modals`. Three user turns each. The distractor rule is in §3 and is no longer
-"no design question attached" — it was, and that is how the corpus ended up
-gameable by option length.
+**Fill-the-Gap `opts`** — done at v146, then removed with the activity at v172
+(DES-66). Nothing queued.
 
 **Note-authoring** — the genuine gaps from §2, once the design-by-omission cases
 are excluded. `numbers` tier 2 (0/5) resolves with its I-2 retrofit; the tier-1
@@ -935,10 +878,7 @@ then joined §10 at zero. It stays in `tools/` because `patterns.json` would nee
 the same measurement before any revival — it still reports that file's 81 gaps
 in a separate DORMANT bucket. Exits 0; `--list` for every finding in context.
 
-**`tools/gap-opts-check.js`** — reports every topic user turn against the four
-Fill-the-Gap rules in §3. Structural faults (three options, `opts[0]` verbatim,
-`optsJ` parallel, no duplicates) fail the run; rules 3 and 4 report only, until
-the retrofit in BACKLOG.md lands. `--summary` for counts, `--topic=<key>` for one.
+**`tools/gap-opts-check.js`** — deleted at v172 with Fill-the-Gap (DES-66).
 
 `node tools/content-report.js --check` asserts nine properties and exits 1 on
 failure. It is **standing check 9**, joining the eight in IN_PROGRESS.md, and is
@@ -975,8 +915,9 @@ the lesson STATUS.md already records about standing check 3 — both sit in an
 hidden, each with a comment naming what removes it. **Delete the entries when I-2
 is built and the checks start failing again.**
 
-The script also prints two things it does **not** enforce: tier-2 spec compliance
-and Fill-the-Gap coverage. Both are content debt rather than data defects. And
+The script also prints one thing it does **not** enforce: tier-2 spec compliance,
+which is content debt rather than a data defect. (Its Fill-the-Gap coverage table
+went with the activity at v172.) And
 it marks a lesson *long* past 12 sentences (14 for 13+ words) without failing
 it — only a person can say whether a thirteenth sentence earns its place. The
 **Tier-1 shape** table is the same kind of thing: it lists long sentences and

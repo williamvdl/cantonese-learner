@@ -80,7 +80,7 @@ not come yet", not "says it has not been *delivered*"). §6 has why.
 
 **5. Run the scripted checks on the draft.** *(Author)* The draft goes into a
 working copy of the data so the scripts can read it: `validate.js`,
-`jyutping-check.js`, `gap-opts-check.js` and `content-report.js --check`, then
+`jyutping-check.js` and `content-report.js --check`, then
 read the **Lesson rules** table and the tier's shape table for the lesson.
 Check every line against the house list. **Rebuild `data/char-jyutping.json`
 here too** (`build-char-jyutping.js`) before `jyutping-check.js` — new content

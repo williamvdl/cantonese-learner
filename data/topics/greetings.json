@@ -251,16 +251,6 @@
             "c": "你好！我叫William。",
             "j": "nei5 hou2! ngo5 giu3 William.",
             "e": "Hi! I'm William.",
-            "opts": [
-              "你好！我叫William。",
-              "對唔住，我唔知。",
-              "再見！"
-            ],
-            "optsJ": [
-              "nei5 hou2! ngo5 giu3 William.",
-              "deoi3 m4 zyu6, ngo5 m4 zi1.",
-              "zoi3 gin3!"
-            ],
             "bd": [
               {
                 "c": "你好",
@@ -317,16 +307,6 @@
             "c": "我好好，多謝！你呢？",
             "j": "ngo5 hou2 hou2, do1 ze6! nei5 ne1?",
             "e": "I'm great, thanks! And you?",
-            "opts": [
-              "我好好，多謝！你呢？",
-              "唔係，我唔好。",
-              "我唔識。"
-            ],
-            "optsJ": [
-              "ngo5 hou2 hou2, do1 ze6! nei5 ne1?",
-              "m4 hai6, ngo5 m4 hou2.",
-              "ngo5 m4 sik1."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -383,16 +363,6 @@
             "c": "再見！多謝！",
             "j": "zoi3 gin3! do1 ze6!",
             "e": "Goodbye! Thank you!",
-            "opts": [
-              "再見！多謝！",
-              "唔該，對唔住。",
-              "你好嗎？"
-            ],
-            "optsJ": [
-              "zoi3 gin3! do1 ze6!",
-              "m4 goi1, deoi3 m4 zyu6.",
-              "nei5 hou2 maa3?"
-            ],
             "bd": [
               {
                 "c": "再見",
@@ -737,16 +707,6 @@
             "c": "幾好呀，多謝。你呢？",
             "j": "gei2 hou2 aa3, do1 ze6. nei5 ne1?",
             "e": "Pretty good, thanks. And you?",
-            "opts": [
-              "幾好呀，多謝。你呢？",
-              "都係，你呢？",
-              "唔係好好，好忙。"
-            ],
-            "optsJ": [
-              "gei2 hou2 aa3, do1 ze6. nei5 ne1?",
-              "dou1 hai6, nei5 ne1?",
-              "m4 hai6 hou2 hou2, hou2 mong4."
-            ],
             "bd": [
               {
                 "c": "幾好",
@@ -813,16 +773,6 @@
             "c": "雖然換工辛苦，但係新開始係好事！",
             "j": "seoi1 jin4 wun6 gung1 san1 fu2, daan6 hai6 san1 hoi1 ci2 hai6 hou2 si6!",
             "e": "Although changing jobs is tough, a new start is a good thing!",
-            "opts": [
-              "雖然換工辛苦，但係新開始係好事！",
-              "係咩，辛唔辛苦？",
-              "加油呀！"
-            ],
-            "optsJ": [
-              "seoi1 jin4 wun6 gung1 san1 fu2, daan6 hai6 san1 hoi1 ci2 hai6 hou2 si6!",
-              "hai6 me1, san1 m4 san1 fu2?",
-              "gaa1 jau4 aa3!"
-            ],
             "bd": [
               {
                 "c": "雖然",
@@ -894,16 +844,6 @@
             "c": "幸會幸會！久仰大名，請多關照。",
             "j": "hang6 wui6 hang6 wui6! gau2 joeng5 daai6 ming4, cing2 do1 gwaan1 ziu3.",
             "e": "A pleasure! I have heard so much — please look out for me.",
-            "opts": [
-              "幸會幸會！久仰大名，請多關照。",
-              "你好！",
-              "幸會，認識你好開心。"
-            ],
-            "optsJ": [
-              "hang6 wui6 hang6 wui6! gau2 joeng5 daai6 ming4, cing2 do1 gwaan1 ziu3.",
-              "nei5 hou2!",
-              "hang6 wui6, jing6 sik1 nei5 hou2 hoi1 sam1."
-            ],
             "bd": [
               {
                 "c": "幸會幸會",
@@ -960,16 +900,6 @@
             "c": "好㗎！放工之後，不如一齊食飯？",
             "j": "hou2 gaa3! fong3 gung1 zi1 hau6, bat1 jyu4 jat1 cai4 sik6 faan6?",
             "e": "Great! After work, how about dinner together?",
-            "opts": [
-              "好㗎！放工之後，不如一齊食飯？",
-              "好！幾時返工？",
-              "今日唔得喇，改日啦。"
-            ],
-            "optsJ": [
-              "hou2 gaa3! fong3 gung1 zi1 hau6, bat1 jyu4 jat1 cai4 sik6 faan6?",
-              "hou2! gei2 si4 faan1 gung1?",
-              "gam1 jat6 m4 dak1 laa3, goi2 jat6 laa1."
-            ],
             "bd": [
               {
                 "c": "好㗎",

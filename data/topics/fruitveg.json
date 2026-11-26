@@ -488,16 +488,6 @@
             "c": "好呀！有咩生果呀？",
             "j": "hou2 aa3! jau5 me1 saang1 gwo2 aa3?",
             "e": "Lovely! What fruit is there?",
-            "opts": [
-              "好呀！有咩生果呀？",
-              "今日天氣好熱呀。",
-              "唔係，呢度好近。"
-            ],
-            "optsJ": [
-              "hou2 aa3! jau5 me1 saang1 gwo2 aa3?",
-              "gam1 jat6 tin1 hei3 hou2 jit6 aa3.",
-              "m4 hai6, ni1 dou6 hou2 kan5."
-            ],
             "bd": [
               {
                 "c": "好呀",
@@ -563,16 +553,6 @@
             "c": "有冇士多啤梨呀？",
             "j": "jau5 mou5 si6 do1 be1 lei2 aa3?",
             "e": "Are there any strawberries?",
-            "opts": [
-              "有冇士多啤梨呀？",
-              "租金貴唔貴呀？",
-              "我唔記得放咗邊。"
-            ],
-            "optsJ": [
-              "jau5 mou5 si6 do1 be1 lei2 aa3?",
-              "zou1 gam1 gwai3 m4 gwai3 aa3?",
-              "ngo5 m4 gei3 dak1 fong3 zo2 bin1."
-            ],
             "bd": [
               {
                 "c": "有冇",
@@ -623,16 +603,6 @@
             "c": "咁我食提子啦。",
             "j": "gam2 ngo5 sik6 tai4 zi2 laa1.",
             "e": "Then I'll have grapes.",
-            "opts": [
-              "咁我食提子啦。",
-              "我幫你搵過啦。",
-              "我哋住喺香港。"
-            ],
-            "optsJ": [
-              "gam2 ngo5 sik6 tai4 zi2 laa1.",
-              "ngo5 bong1 nei5 wan2 gwo3 laa1.",
-              "ngo5 dei6 zyu6 hai2 hoeng1 gong2."
-            ],
             "bd": [
               {
                 "c": "咁",
@@ -708,16 +678,6 @@
             "c": "多謝！我最鍾意食橙。",
             "j": "do1 ze6! ngo5 zeoi3 zung1 ji3 sik6 caang2.",
             "e": "Thanks! Oranges are my favourite.",
-            "opts": [
-              "多謝！我最鍾意食橙。",
-              "唔係，我今日要返工。",
-              "唔啱呀，太細喇。"
-            ],
-            "optsJ": [
-              "do1 ze6! ngo5 zeoi3 zung1 ji3 sik6 caang2.",
-              "m4 hai6, ngo5 gam1 jat6 jiu3 faan1 gung1.",
-              "m4 ngaam1 aa3, taai3 sai3 laa3."
-            ],
             "bd": [
               {
                 "c": "多謝",

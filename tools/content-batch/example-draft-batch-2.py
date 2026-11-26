@@ -1,37 +1,13 @@
 # Batch 2 draft — Home, Common Adjectives, Clothing, Fruit & Vegetables, Location. Tier 1.
+# v172: the two Fill-the-Gap distractors each learner line carried are gone with the activity (DES-66).
 # Each line: c, j, e, bd as "chars|jyutping|gloss" items; p = purpose (pass A sees this, not e).
 def L(c,j,e,bd,p,note=None,**k):
     d=dict(c=c,j=j,e=e,p=p,bd=[dict(zip(('c','j','e'),x.split('|'))) for x in bd])
     if note: d['note']=note
     d.update(k); return d
-def U(c,j,e,bd,p,o1,o2):
+def U(c,j,e,bd,p):
     d=L(c,j,e,bd,p); d['u']=True
-    d['opts']=[c,o1[0],o2[0]]; d['optsJ']=[j,o1[1],o2[1]]; d['optsE']=[e,o1[2],o2[2]]
     return d
-# stock distractors — whole turns that already exist in the corpus
-P=dict(
- a=("我今日唔得閒，對唔住。","ngo5 gam1 jat6 m4 dak1 haan4, deoi3 m4 zyu6.","I'm not free today, sorry."),
- b=("我哋住喺香港。","ngo5 dei6 zyu6 hai2 hoeng1 gong2.","We live in Hong Kong."),
- c=("唔係，我唔鍾意食魚。","m4 hai6, ngo5 m4 zung1 ji3 sik6 jyu2.","No, I don't like eating fish."),
- d=("多謝，我食飽喇。","do1 ze6, ngo5 sik6 baau2 laa3.","Thanks, I'm full."),
- e=("唔係，我今日要返工。","m4 hai6, ngo5 gam1 jat6 jiu3 faan1 gung1.","No, I have to work today."),
- f=("唔該，我要呢個。","m4 goi1, ngo5 jiu3 ni1 go3.","Please, I want this one."),
- g=("係呀，我哋聽日朝早十點見。","hai6 aa3, ngo5 dei6 ting1 jat6 ziu1 zou2 sap6 dim2 gin3.","Yes, see you at ten tomorrow morning."),
- h=("唔係，呢度好近。","m4 hai6, ni1 dou6 hou2 kan5.","No, it's very close."),
- i=("我下次再嚟啦，唔該。","ngo5 haa6 ci3 zoi3 lai4 laa1, m4 goi1.","I'll come back next time, thanks."),
- j=("唔啱呀，太細喇。","m4 ngaam1 aa3, taai3 sai3 laa3.","It doesn't fit — too small."),
- k=("我聽日再嚟買啦。","ngo5 ting1 jat6 zoi3 lai4 maai5 laa1.","I'll come and buy it tomorrow."),
- l=("我唔記得放咗邊。","ngo5 m4 gei3 dak1 fong3 zo2 bin1.","I can't remember where I put it."),
- m=("租金貴唔貴呀？","zou1 gam1 gwai3 m4 gwai3 aa3?","Is the rent expensive?"),
- n=("我想買對鞋。","ngo5 soeng2 maai5 deoi3 haai4.","I want to buy a pair of shoes."),
- o=("我聽日再睇過啦。","ngo5 ting1 jat6 zoi3 tai2 gwo3 laa1.","I'll have another look tomorrow."),
- p=("今日天氣好熱呀。","gam1 jat6 tin1 hei3 hou2 jit6 aa3.","The weather is very hot today."),
- q=("好貴喎，平啲得唔得？","hou2 gwai3 wo3, peng4 di1 dak1 m4 dak1?","That's pricey — can it be cheaper?"),
- r=("咁你自己搵下啦。","gam2 nei5 zi6 gei2 wan2 haa5 laa1.","Then look for it yourself."),
- s=("我幫你搵過啦。","ngo5 bong1 nei5 wan2 gwo3 laa1.","I'll look again for you."),
- t=("有冇大啲嘅碼？","jau5 mou5 daai6 di1 ge3 maa5?","Do you have a bigger size?"),
- v=("喺嗰邊，行入去就見到。","hai2 go2 bin1, haang4 jap6 heoi3 zau6 gin3 dou2.","Over there — walk in and you'll see it."),
-)
 DRAFT={
 'home':dict(
   name='Home & Rooms', pre='H',
@@ -82,19 +58,19 @@ DRAFT={
    L("嘩，你屋企好靚呀！","waa3, nei5 uk1 kei2 hou2 leng3 aa3!","Wow, your place is lovely!",["嘩|waa3|wow","你|nei5|your","屋企|uk1 kei2|home","好|hou2|very","靚|leng3|nice, pretty","呀|aa3|(exclamation)"],
      "Walking in, the friend admires your home."),
    U("多謝！呢度係客廳。","do1 ze6! ni1 dou6 hai6 haak3 teng1.","Thanks! This is the living room.",["多謝|do1 ze6|thank you","呢度|ni1 dou6|here","係|hai6|is","客廳|haak3 teng1|living room"],
-     "You thank them and say this room is the living room.",P['d'],P['i']),
+     "You thank them and say this room is the living room."),
    L("梳化喺邊度呀？","so1 faa2 hai2 bin1 dou6 aa3?","Where's the sofa?",["梳化|so1 faa2|sofa","喺|hai2|is at","邊度|bin1 dou6|where","呀|aa3|(question particle)"],
      "The friend looks around and asks where the sofa is."),
    U("未到呀，得一張椅。","mei6 dou3 aa3, dak1 jat1 zoeng1 ji2.","It hasn't arrived — there's only one chair.",["未到|mei6 dou3|not arrived yet","呀|aa3|(softener)","得|dak1|only have","一張|jat1 zoeng1|one (classifier)","椅|ji2|chair"],
-     "You say it has not been delivered yet, and that there is only one chair.",P['p'],P['h']),
+     "You say it has not been delivered yet, and that there is only one chair."),
    L("咁有咩到咗呀？","gam2 jau5 me1 dou3 zo2 aa3?","So what has arrived?",["咁|gam2|so","有|jau5|there is","咩|me1|what","到咗|dou3 zo2|has arrived","呀|aa3|(question particle)"],
      "The friend asks what has been delivered, then."),
    U("電視同雪櫃都到咗。","din6 si6 tung4 syut3 gwai6 dou1 dou3 zo2.","The TV and the fridge have both arrived.",["電視|din6 si6|TV","同|tung4|and","雪櫃|syut3 gwai6|fridge","都|dou1|both","到咗|dou3 zo2|have arrived"],
-     "You say the TV and the fridge have both been delivered.",P['a'],P['c']),
+     "You say the TV and the fridge have both been delivered."),
    L("咁我哋坐地下睇電視啦。","gam2 ngo5 dei6 co5 dei6 haa2 tai2 din6 si6 laa1.","Then let's sit on the floor and watch TV.",["咁|gam2|then","我哋|ngo5 dei6|we","坐|co5|sit","地下|dei6 haa2|the floor, the ground","睇|tai2|watch","電視|din6 si6|TV","啦|laa1|(suggestion)"],
      "The friend suggests the two of you sit on the floor and watch TV."),
    U("好呀！廚房有汽水。","hou2 aa3! cyu4 fong2 jau5 hei3 seoi2.","Great! There's soda in the kitchen.",["好呀|hou2 aa3|great","廚房|cyu4 fong2|kitchen","有|jau5|has","汽水|hei3 seoi2|soft drinks"],
-     "You agree happily and say there are soft drinks in the kitchen.",P['k'],P['f']),
+     "You agree happily and say there are soft drinks in the kitchen."),
   ]),
 'adjectives':dict(
   name='Common Adjectives', pre='J',
@@ -135,15 +111,15 @@ DRAFT={
    L("嘩，呢間好多人呀！","waa3, ni1 gaan1 hou2 do1 jan4 aa3!","Wow, this place is packed!",["嘩|waa3|wow","呢間|ni1 gaan1|this place","好多|hou2 do1|very many","人|jan4|people","呀|aa3|(exclamation)"],
      "Looking at the first lunch place, the colleague is struck by how crowded it is."),
    U("係呀，條隊好長。","hai6 aa3, tiu4 deoi2 hou2 coeng4.","Yeah, the queue is really long.",["係呀|hai6 aa3|yes","條|tiu4|(classifier: long things)","隊|deoi2|queue","好|hou2|very","長|coeng4|long"],
-     "You agree, and point out how long the queue is.",P['b'],P['j']),
+     "You agree, and point out how long the queue is."),
    L("嗰間少人啲，條隊短啲。","go2 gaan1 siu2 jan4 di1, tiu4 deoi2 dyun2 di1.","That one has fewer people, and a shorter queue.",["嗰間|go2 gaan1|that place","少人啲|siu2 jan4 di1|fewer people","條隊|tiu4 deoi2|the queue","短啲|dyun2 di1|a bit shorter"],
      "The colleague points at the other place: fewer people there and a shorter queue."),
    U("不過嗰間好慢喎。","bat1 gwo3 go2 gaan1 hou2 maan6 wo3.","But that place is really slow.",["不過|bat1 gwo3|but","嗰間|go2 gaan1|that place","好|hou2|very","慢|maan6|slow","喎|wo3|(reminding)"],
-     "You object that the other place is very slow.",P['m'],P['o']),
+     "You object that the other place is very slow."),
    L("咁呢間快唔快呀？","gam2 ni1 gaan1 faai3 m4 faai3 aa3?","So is this one fast?",["咁|gam2|so","呢間|ni1 gaan1|this place","快唔快|faai3 m4 faai3|fast or not","呀|aa3|(question particle)"],
      "The colleague asks whether the crowded place is quick."),
    U("好快㗎！我哋排呢間啦。","hou2 faai3 gaa3! ngo5 dei6 paai4 ni1 gaan1 laa1.","Very fast! Let's queue here.",["好|hou2|very","快|faai3|fast","㗎|gaa3|(assuring)","我哋|ngo5 dei6|we","排|paai4|queue","呢間|ni1 gaan1|this place","啦|laa1|(suggestion)"],
-     "You assure them it is very quick, and suggest joining this queue.",P['a'],P['q']),
+     "You assure them it is very quick, and suggest joining this queue."),
   ]),
 'clothing':dict(
   name='Clothing', pre='C',
@@ -186,15 +162,15 @@ DRAFT={
    L("你今晚著咩衫呀？","nei5 gam1 maan5 zoek3 me1 saam1 aa3?","What are you wearing tonight?",["你|nei5|you","今晚|gam1 maan5|tonight","著|zoek3|wear","咩衫|me1 saam1|what clothes","呀|aa3|(question particle)"],
      "The friend asks what you will wear to the dinner tonight."),
    U("我著西裝同白色恤衫。","ngo5 zoek3 sai1 zong1 tung4 baak6 sik1 seot1 saam1.","A suit and a white shirt.",["我|ngo5|I","著|zoek3|wear","西裝|sai1 zong1|suit","同|tung4|and","白色|baak6 sik1|white","恤衫|seot1 saam1|shirt"],
-     "You answer: a suit with a white shirt.",P['v'],P['c']),
+     "You answer: a suit with a white shirt."),
    L("好靚喎！著邊對鞋呀？","hou2 leng3 wo3! zoek3 bin1 deoi3 haai4 aa3?","Nice! Which shoes?",["好靚|hou2 leng3|very nice","喎|wo3|(approving)","著|zoek3|wear","邊對|bin1 deoi3|which pair","鞋|haai4|shoes","呀|aa3|(question particle)"],
      "The friend approves, then asks which shoes you will wear."),
    U("黑色嗰對。我隻手錶呢？","hak1 sik1 go2 deoi3. ngo5 zek3 sau2 biu1 ne1?","The black ones. Where's my watch?",["黑色|hak1 sik1|black","嗰對|go2 deoi3|that pair","我|ngo5|my","隻|zek3|(classifier)","手錶|sau2 biu1|watch","呢|ne1|(where is…?)"],
-     "You say the black pair — then notice your watch is missing and ask where it is.",P['a'],P['t']),
+     "You say the black pair — then notice your watch is missing and ask where it is."),
    L("喺枱上面。今晚好凍㗎。","hai2 toi2 soeng6 min6. gam1 maan5 hou2 dung3 gaa3.","On the table. It's cold tonight, you know.",["喺|hai2|at","枱|toi2|table","上面|soeng6 min6|on top","今晚|gam1 maan5|tonight","好凍|hou2 dung3|very cold","㗎|gaa3|(you should know)"],
      "The friend tells you it is on the table, and warns you that tonight is cold."),
    U("咁我帶埋外套同頸巾。","gam2 ngo5 daai3 maai4 ngoi6 tou3 tung4 geng2 gan1.","Then I'll bring a coat and a scarf too.",["咁|gam2|then","我|ngo5|I","帶埋|daai3 maai4|bring along as well","外套|ngoi6 tou3|coat","同|tung4|and","頸巾|geng2 gan1|scarf"],
-     "You decide to take a coat and a scarf with you as well.",P['g'],P['r']),
+     "You decide to take a coat and a scarf with you as well."),
   ]),
 'fruitveg':dict(
   name='Fruit & Vegetables', pre='V',
@@ -246,19 +222,19 @@ DRAFT={
    L("食飽未？食啲生果啦。","sik6 baau2 mei6? sik6 di1 saang1 gwo2 laa1.","Had enough? Have some fruit.",["食飽|sik6 baau2|eaten your fill","未|mei6|yet?","食|sik6|eat","啲|di1|some","生果|saang1 gwo2|fruit","啦|laa1|(urging)"],
      "After the meal, the friend checks you have had enough and offers fruit."),
    U("好呀！有咩生果呀？","hou2 aa3! jau5 me1 saang1 gwo2 aa3?","Lovely! What fruit is there?",["好呀|hou2 aa3|yes please","有|jau5|there is","咩|me1|what","生果|saang1 gwo2|fruit","呀|aa3|(question particle)"],
-     "You accept gladly and ask what fruit they have.",P['p'],P['h']),
+     "You accept gladly and ask what fruit they have."),
    L("有西瓜，蘋果同提子。","jau5 sai1 gwaa1, ping4 gwo2 tung4 tai4 zi2.","There's watermelon, apples and grapes.",["有|jau5|there is","西瓜|sai1 gwaa1|watermelon","蘋果|ping4 gwo2|apple","同|tung4|and","提子|tai4 zi2|grapes"],
      "The friend lists what there is: watermelon, apples and grapes."),
    U("有冇士多啤梨呀？","jau5 mou5 si6 do1 be1 lei2 aa3?","Are there any strawberries?",["有冇|jau5 mou5|is there any","士多啤梨|si6 do1 be1 lei2|strawberry","呀|aa3|(question particle)"],
-     "You ask hopefully whether there are any strawberries.",P['m'],P['l']),
+     "You ask hopefully whether there are any strawberries."),
    L("冇喇，我個女食晒喇。","mou5 laa3, ngo5 go3 neoi2 sik6 saai3 laa3.","None left — my daughter ate them all.",["冇喇|mou5 laa3|none left","我個女|ngo5 go3 neoi2|my daughter","食晒|sik6 saai3|ate all of them","喇|laa3|(already)"],
      "The friend says there are none left because her daughter finished them."),
    U("咁我食提子啦。","gam2 ngo5 sik6 tai4 zi2 laa1.","Then I'll have grapes.",["咁|gam2|then","我|ngo5|I","食|sik6|eat, have","提子|tai4 zi2|grapes","啦|laa1|(settling on it)"],
-     "You settle for grapes instead.",P['s'],P['b']),
+     "You settle for grapes instead."),
    L("好甜㗎。攞啲橙返屋企啦。","hou2 tim4 gaa3. lo2 di1 caang2 faan1 uk1 kei2 laa1.","They're really sweet. Take some oranges home.",["好甜|hou2 tim4|very sweet","㗎|gaa3|(assuring)","攞|lo2|take","啲|di1|some","橙|caang2|oranges","返屋企|faan1 uk1 kei2|back home","啦|laa1|(urging)"],
      "The friend promises the grapes are sweet, and tells you to take some oranges home with you."),
    U("多謝！我最鍾意食橙。","do1 ze6! ngo5 zeoi3 zung1 ji3 sik6 caang2.","Thanks! Oranges are my favourite.",["多謝|do1 ze6|thank you","我|ngo5|I","最|zeoi3|most","鍾意|zung1 ji3|like","食|sik6|to eat","橙|caang2|oranges"],
-     "You thank them and say oranges are the fruit you like best.",P['e'],P['j']),
+     "You thank them and say oranges are the fruit you like best."),
   ]),
 'location':dict(
   name='Location & Position', pre='L',
@@ -300,14 +276,14 @@ DRAFT={
    L("喂，你喺邊度呀？","wai2, nei5 hai2 bin1 dou6 aa3?","Hello, where are you?",["喂|wai2|hello (on the phone)","你|nei5|you","喺|hai2|are at","邊度|bin1 dou6|where","呀|aa3|(question particle)"],
      "Answering the phone, the friend asks where you are."),
    U("我喺地鐵站出面。","ngo5 hai2 dei6 tit3 zaam6 ceot1 min6.","I'm outside the MTR station.",["我|ngo5|I","喺|hai2|am at","地鐵站|dei6 tit3 zaam6|MTR station","出面|ceot1 min6|outside"],
-     "You say you are outside the MTR station.",P['p'],P['f']),
+     "You say you are outside the MTR station."),
    L("我都喺出面，見唔到你喎。","ngo5 dou1 hai2 ceot1 min6, gin3 m4 dou2 nei5 wo3.","I'm outside too — I can't see you.",["我|ngo5|I","都|dou1|also","喺|hai2|am at","出面|ceot1 min6|outside","見唔到|gin3 m4 dou2|can't see","你|nei5|you","喎|wo3|(puzzled)"],
      "The friend says she is outside as well, but cannot see you."),
    U("我企喺巴士站前面。","ngo5 kei5 hai2 baa1 si2 zaam6 cin4 min6.","I'm standing in front of the bus stop.",["我|ngo5|I","企|kei5|stand","喺|hai2|at","巴士站|baa1 si2 zaam6|bus stop","前面|cin4 min6|in front"],
-     "You say you are standing in front of the bus stop.",P['q'],P['k']),
+     "You say you are standing in front of the bus stop."),
    L("我就喺巴士站隔籬喎！","ngo5 zau6 hai2 baa1 si2 zaam6 gaak3 lei4 wo3!","I'm right next to the bus stop!",["我|ngo5|I","就|zau6|right, just","喺|hai2|am at","巴士站|baa1 si2 zaam6|bus stop","隔籬|gaak3 lei4|next to","喎|wo3|(surprised)"],
      "Surprised, the friend says she is right beside the bus stop."),
    U("睇下後面，我喺呢度呀！","tai2 haa5 hau6 min6, ngo5 hai2 ni1 dou6 aa3!","Look behind you — I'm right here!",["睇下|tai2 haa5|have a look","後面|hau6 min6|behind","我|ngo5|I","喺|hai2|am at","呢度|ni1 dou6|here","呀|aa3|(exclamation)"],
-     "You spot her, tell her to look behind her, and say you are right here.",P['a'],P['o']),
+     "You spot her, tell her to look behind her, and say you are right here."),
   ]),
 }

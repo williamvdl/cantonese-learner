@@ -446,16 +446,6 @@
             "c": "我想睇熊貓同大象。",
             "j": "ngo5 soeng2 tai2 hung4 maau1 tung4 daai6 zoeng6.",
             "e": "I want to see the pandas and the elephants.",
-            "opts": [
-              "我想睇熊貓同大象。",
-              "我今晚想早啲瞓覺。",
-              "我唔鍾意食魚。"
-            ],
-            "optsJ": [
-              "ngo5 soeng2 tai2 hung4 maau1 tung4 daai6 zoeng6.",
-              "ngo5 gam1 maan5 soeng2 zou2 di1 fan3 gaau3.",
-              "ngo5 m4 zung1 ji3 sik6 jyu2."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -536,16 +526,6 @@
             "c": "嘩，隻老虎好大呀！",
             "j": "waa3, zek3 lou5 fu2 hou2 daai6 aa3!",
             "e": "Wow, that tiger is huge!",
-            "opts": [
-              "嘩，隻老虎好大呀！",
-              "嘩，呢碗麵好好食！",
-              "唔該，幾多錢呀？"
-            ],
-            "optsJ": [
-              "waa3, zek3 lou5 fu2 hou2 daai6 aa3!",
-              "waa3, ni1 wun2 min6 hou2 hou2 sik6!",
-              "m4 goi1, gei2 do1 cin2 aa3?"
-            ],
             "bd": [
               {
                 "c": "嘩",
@@ -621,16 +601,6 @@
             "c": "驚呀！我唔想睇蛇。",
             "j": "geng1 aa3! ngo5 m4 soeng2 tai2 se4.",
             "e": "I am! I don't want to see the snakes.",
-            "opts": [
-              "驚呀！我唔想睇蛇。",
-              "唔係，我哥哥係老師。",
-              "係呀！我住喺呢度。"
-            ],
-            "optsJ": [
-              "geng1 aa3! ngo5 m4 soeng2 tai2 se4.",
-              "m4 hai6, ngo5 go4 go1 hai6 lou5 si1.",
-              "hai6 aa3! ngo5 zyu6 hai2 ni1 dou6."
-            ],
             "bd": [
               {
                 "c": "驚呀",
@@ -701,16 +671,6 @@
             "c": "好呀！馬騮同熊貓都好可愛。",
             "j": "hou2 aa3! maa5 lau1 tung4 hung4 maau1 dou1 hou2 ho2 oi3.",
             "e": "OK! Monkeys and pandas are both so cute.",
-            "opts": [
-              "好呀！馬騮同熊貓都好可愛。",
-              "好呀！我哋聽日朝早十點見。",
-              "唔好意思，我唔明。"
-            ],
-            "optsJ": [
-              "hou2 aa3! maa5 lau1 tung4 hung4 maau1 dou1 hou2 ho2 oi3.",
-              "hou2 aa3! ngo5 dei6 ting1 jat6 ziu1 zou2 sap6 dim2 gin3.",
-              "m4 hou2 ji3 si3, ngo5 m4 ming4."
-            ],
             "bd": [
               {
                 "c": "好呀",

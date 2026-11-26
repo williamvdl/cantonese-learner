@@ -211,16 +211,6 @@
             "c": "有交通意外，有人受傷。",
             "j": "jau5 gaau1 tung1 ji3 ngoi6, jau5 jan4 sau6 soeng1.",
             "e": "There's a traffic accident, someone is hurt.",
-            "opts": [
-              "有交通意外，有人受傷。",
-              "我唔知。",
-              "冇事。"
-            ],
-            "optsJ": [
-              "jau5 gaau1 tung1 ji3 ngoi6, jau5 jan4 sau6 soeng1.",
-              "ngo5 m4 zi1.",
-              "mou5 si6."
-            ],
             "bd": [
               {
                 "c": "有",
@@ -267,16 +257,6 @@
             "c": "我喺中環，皇后大道。",
             "j": "ngo5 hai2 zung1 waan4, wong4 hau6 daai6 dou6.",
             "e": "I'm in Central, Queen's Road.",
-            "opts": [
-              "我喺中環，皇后大道。",
-              "我唔知。",
-              "我喺屋企。"
-            ],
-            "optsJ": [
-              "ngo5 hai2 zung1 waan4, wong4 hau6 daai6 dou6.",
-              "ngo5 m4 zi1.",
-              "ngo5 hai2 uk1 kei2."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -333,16 +313,6 @@
             "c": "好，多謝你！",
             "j": "hou2, do1 ze6 nei5!",
             "e": "OK, thank you!",
-            "opts": [
-              "好，多謝你！",
-              "唔得。",
-              "走啦！"
-            ],
-            "optsJ": [
-              "hou2, do1 ze6 nei5!",
-              "m4 dak1.",
-              "zau2 laa1!"
-            ],
             "bd": [
               {
                 "c": "好",

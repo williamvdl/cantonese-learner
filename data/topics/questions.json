@@ -241,16 +241,6 @@
             "c": "我叫David。你呢？",
             "j": "ngo5 giu3 David. nei5 ne1?",
             "e": "I'm David. And you?",
-            "opts": [
-              "我叫David。你呢？",
-              "我食緊飯。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "ngo5 giu3 David. nei5 ne1?",
-              "ngo5 sik6 gan2 faan6.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -322,16 +312,6 @@
             "c": "我住喺香港。你呢？",
             "j": "ngo5 zyu6 hai2 hoeng1 gong2. nei5 ne1?",
             "e": "I live in Hong Kong. And you?",
-            "opts": [
-              "我住喺香港。你呢？",
-              "我食緊飯。",
-              "我去街。"
-            ],
-            "optsJ": [
-              "ngo5 zyu6 hai2 hoeng1 gong2. nei5 ne1?",
-              "ngo5 sik6 gan2 faan6.",
-              "ngo5 heoi3 gaai1."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -398,16 +378,6 @@
             "c": "我嚟做嘢。",
             "j": "ngo5 lai4 zou6 je5.",
             "e": "I came for work.",
-            "opts": [
-              "我嚟做嘢。",
-              "我唔知。",
-              "你係邊個？"
-            ],
-            "optsJ": [
-              "ngo5 lai4 zou6 je5.",
-              "ngo5 m4 zi1.",
-              "nei5 hai6 bin1 go3?"
-            ],
             "bd": [
               {
                 "c": "我",

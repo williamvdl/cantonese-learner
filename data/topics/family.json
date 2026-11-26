@@ -474,16 +474,6 @@
             "c": "呢兩個係我爸爸媽媽。",
             "j": "ni1 loeng5 go3 hai6 ngo5 baa4 baa1 maa4 maa1.",
             "e": "These two are my mum and dad.",
-            "opts": [
-              "呢兩個係我爸爸媽媽。",
-              "我今日唔得閒，對唔住。",
-              "我哋住喺香港。"
-            ],
-            "optsJ": [
-              "ni1 loeng5 go3 hai6 ngo5 baa4 baa1 maa4 maa1.",
-              "ngo5 gam1 jat6 m4 dak1 haan4, deoi3 m4 zyu6.",
-              "ngo5 dei6 zyu6 hai2 hoeng1 gong2."
-            ],
             "bd": [
               {
                 "c": "呢兩個",
@@ -549,16 +539,6 @@
             "c": "唔係，佢係我老婆！",
             "j": "m4 hai6, keoi5 hai6 ngo5 lou5 po4!",
             "e": "No, she's my wife!",
-            "opts": [
-              "唔係，佢係我老婆！",
-              "唔係，我唔鍾意食魚。",
-              "多謝，我食飽喇。"
-            ],
-            "optsJ": [
-              "m4 hai6, keoi5 hai6 ngo5 lou5 po4!",
-              "m4 hai6, ngo5 m4 zung1 ji3 sik6 jyu2.",
-              "do1 ze6, ngo5 sik6 baau2 laa3."
-            ],
             "bd": [
               {
                 "c": "唔係",
@@ -624,16 +604,6 @@
             "c": "唔係，佢係我哥哥。",
             "j": "m4 hai6, keoi5 hai6 ngo5 go4 go1.",
             "e": "No, he's my older brother.",
-            "opts": [
-              "唔係，佢係我哥哥。",
-              "唔係，我今日要返工。",
-              "唔該，我要呢個。"
-            ],
-            "optsJ": [
-              "m4 hai6, keoi5 hai6 ngo5 go4 go1.",
-              "m4 hai6, ngo5 gam1 jat6 jiu3 faan1 gung1.",
-              "m4 goi1, ngo5 jiu3 ni1 go3."
-            ],
             "bd": [
               {
                 "c": "唔係",
@@ -694,16 +664,6 @@
             "c": "係呀！仲有，呢個係我個女。",
             "j": "hai6 aa3! zung6 jau5, ni1 go3 hai6 ngo5 go3 neoi2.",
             "e": "Yes! And this is my daughter.",
-            "opts": [
-              "係呀！仲有，呢個係我個女。",
-              "係呀，我哋聽日朝早十點見。",
-              "唔係，呢度好近。"
-            ],
-            "optsJ": [
-              "hai6 aa3! zung6 jau5, ni1 go3 hai6 ngo5 go3 neoi2.",
-              "hai6 aa3, ngo5 dei6 ting1 jat6 ziu1 zou2 sap6 dim2 gin3.",
-              "m4 hai6, ni1 dou6 hou2 kan5."
-            ],
             "bd": [
               {
                 "c": "係呀",

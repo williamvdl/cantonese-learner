@@ -261,12 +261,21 @@
      competes with the screen's single filled action (§3.1). */
   .pill { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: var(--tap-min); padding: var(--sp-2) var(--sp-4); border-radius: var(--r-pill); border: var(--border); background: transparent; color: var(--muted-dark); font-family: var(--font-ui); font-size: var(--fs-small); font-weight: var(--fw-medium); line-height: 1; cursor: pointer; transition: transform var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease); }
   .pill--on { border-color: var(--brand); color: var(--brand); }
+  /* A centred row of pills that choose one of several — the quiz's direction
+     and Chat's Read · Speak · Recall (DES-66). Was .quiz-dir-toggle until v172,
+     renamed when Chat began to use it rather than copied. */
+  .pill-row { display: flex; gap: 6px; justify-content: center; margin-bottom: 12px; }
   .pill:active { transform: scale(0.96); }
 
   /* Tag — metadata or status. Never interactive; no tap target needed. */
   .tag { display: inline-block; font-family: var(--font-ui); font-size: 9.5px; font-weight: var(--fw-medium); line-height: 1; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); border: var(--border); padding: 4px 8px; border-radius: var(--r-pill); }
   .tag--done { color: var(--jade); border-color: var(--jade-edge); }
 
+  /* A text-only control: brand text, no border, no fill. For an action that
+     should sit quietly beside other controls without reading as one of them —
+     Chat's "Play whole chat" next to the mode pills (MOCK-41-play-link).
+     The 44px height is the tap target; the text is what you see. */
+  .btn-text { display: inline-flex; align-items: center; gap: 5px; min-height: var(--tap-min); padding: 0; background: transparent; border: none; color: var(--brand); font-family: var(--font-ui); font-size: var(--fs-meta); font-weight: var(--fw-medium); line-height: 1; cursor: pointer; white-space: nowrap; }
   /* Labelled listen control. The circular sibling is .btn-icon--brand. */
   .btn-listen { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: var(--tap-min); padding: 9px 15px; border-radius: var(--r-pill); border: 1px solid var(--brand-edge); background: transparent; color: var(--brand); font-family: var(--font-ui); font-size: var(--fs-meta); font-weight: var(--fw-medium); line-height: 1; cursor: pointer; }
   .btn-icon { position: relative; flex: 0 0 auto; width: var(--tap-min); height: var(--tap-min); padding: 0; border-radius: var(--r-pill); border: var(--border); background: transparent; color: var(--muted-dark); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: transform var(--dur-fast) var(--ease), box-shadow var(--dur-base) var(--ease), background-color var(--dur-base) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease); }
@@ -715,9 +724,9 @@
      primitive in the primitive block above (MOCK-17-fill, DES-19). */
 
   .convo-scenario { font-size: var(--fs-meta); color: var(--muted-dark); margin-bottom: 14px; font-style: italic; }
-  .convo-controls { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
-  .convo-ctrl-btn { padding: 7px 14px; min-height: var(--tap-min); border-radius: var(--r-pill); border: var(--border); background: var(--parchment); color: var(--muted-dark); font-size: var(--fs-meta); font-weight: var(--fw-medium); cursor: pointer; transition: all 0.15s; }
-  .convo-ctrl-btn.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+  /* Read mode's scene line: the title, and Play whole chat on the right (MOCK-41-play-link). */
+  .convo-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); margin-bottom: 14px; }
+  .convo-head .convo-scenario { margin-bottom: 0; }
   .convo-empty { color: var(--muted); padding: var(--sp-5) 0; }
   .bubble-row { display: flex; margin-bottom: 14px; }
   .bubble-row.left  { justify-content: flex-start; }
@@ -738,21 +747,6 @@
   .bubble-row.right .bubble { background: var(--brand-tint); border: 1px solid var(--brand-edge); border-right: 3px solid var(--brand); border-bottom-right-radius: 4px; color: var(--ink); }
   .bubble--tappable { cursor: pointer; }
   .bubble.is-playing { box-shadow: 0 0 0 3px var(--brand-edge); }
-  /* SPECIFICITY, found at v125 while re-checking these against a light ground:
-     these three are emitted on the USER side (the gap is the learner's line to
-     produce), where `.bubble-row.right .bubble` is 0,2,0 and a bare
-     `.bubble--gap` was 0,1,0 — so their background and border NEVER applied and
-     the answered states have been rendering in the plain user-bubble skin since
-     they were written. Not caused by the redesign; exposed by it. Qualified to
-     0,3,0 so they outrank both side rules unambiguously rather than tying and
-     depending on source order.
-     Each also cancels the 3px emphasis edge: the dashed border and the feedback
-     colours are the signal here, and a brand edge alongside a jade fill would be
-     two states claiming the same bubble. */
-  .bubble-row .bubble.bubble--gap { background: var(--brand-tint); border: 2px dashed var(--brand-edge); }
-  .bubble-row .bubble.bubble--correct { background: var(--feedback-good-tint); border: 1px solid var(--jade-edge); color: var(--feedback-good-text); }
-  .bubble-row .bubble.bubble--wrong { background: var(--feedback-bad-tint); border: 1px solid var(--feedback-bad-edge); color: var(--feedback-bad); }
-  .bubble--correct .bubble-chinese, .bubble--wrong .bubble-chinese { color: var(--ink); }
   .bubble-chinese  { font-size: var(--fs-lead); margin-bottom: var(--sp-1); }
   .bubble-jyutping { font-size: var(--fs-micro); margin-bottom: 3px; }
   /* opacity, not a colour, so one rule serves both bubble sides — it was tuned
@@ -787,7 +781,8 @@
         than a colour argument (§3.5). ── */
   .cp-convo .bubble-row.right .bubble { background: var(--milestone-tint); border-color: var(--milestone-edge); border-right-color: var(--milestone); }
   .cp-convo .bubble.is-playing        { box-shadow: 0 0 0 3px var(--milestone-edge); }
-  .cp-convo .convo-ctrl-btn.on        { background: var(--milestone); border-color: var(--milestone); }
+  .cp-convo .pill--on,
+  .cp-convo .btn-text                 { border-color: var(--milestone); color: var(--milestone); }
   .cp-convo .bubble-play,
   .cp-convo .breakdown-btn,
   .cp-convo .speak-card-head .btn-icon { border-color: var(--milestone-edge); color: var(--milestone); }
@@ -808,12 +803,6 @@
   .cp-convo .speak-turn               { color: var(--milestone); }
   .cp-convo .speak-action-btn.primary { background: var(--milestone); }
   .cp-convo .mic-btn.idle             { background: var(--milestone-tint); border-color: var(--milestone-edge); color: var(--milestone); }
-  .gap-prompt { font-size: var(--fs-meta); color: var(--muted-dark); margin-bottom: 8px; font-style: italic; }
-  .gap-options { display: flex; flex-direction: column; gap: 7px; }
-  .gap-btn { padding: 10px 14px; min-height: var(--tap-min); border-radius: var(--r-sm); border: var(--border); background: var(--parchment); color: var(--ink); font-size: var(--fs-small); font-weight: var(--fw-semi); cursor: pointer; text-align: left; transition: all 0.15s; white-space: normal; overflow-wrap: break-word; word-break: break-word; line-height: 1.5; }
-  .gap-btn.correct { background: var(--feedback-good-tint); border-color: var(--jade-edge); color: var(--feedback-good-text); }
-  .gap-btn.wrong   { background: var(--feedback-bad-tint); border-color: var(--feedback-bad-edge); color: var(--feedback-bad); }
-  .gap-btn:disabled { cursor: default; }
 
   /* Speak mode */
   .speak-card { background: var(--parchment); border-radius: var(--r-lg); padding: 24px 20px; border: var(--border); box-shadow: var(--elev-1); margin-bottom: 16px; text-align: center; }
@@ -825,6 +814,21 @@
      margin pulls the row into the card's padding so the button sits near the
      corner without the card growing by a full 44px. */
   .speak-card-head { display: grid; grid-template-columns: var(--tap-min) 1fr var(--tap-min); align-items: center; margin: -14px -8px 6px; }
+  /* Chat's Recall card (MOCK-41-card, DES-66). The cue is the other speaker's
+     line, in view on the learner's card so the reply has something to answer.
+     Same ground and edge as their bubble (.bubble-row.left .bubble), so it reads
+     as "their line" rather than as a new kind of panel; left-aligned inside the
+     centred card because it is a quote, not a prompt. */
+  .recall-cue { display: flex; align-items: flex-start; gap: 10px; text-align: left; background: var(--parchment-warm); border: var(--border); border-left: 3px solid var(--parchment-border); border-radius: var(--r-sm); padding: 10px 10px 10px 12px; margin: 0 0 16px; }
+  .recall-cue-body { flex: 1; min-width: 0; }
+  .recall-cue-name { font-size: var(--fs-micro); font-weight: var(--fw-semi); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+  .recall-cue-zh { font-size: var(--fs-lead); color: var(--ink); }   /* face, weight and line-height come from the shared Chinese-text group below */
+  .recall-cue-jp { font-size: var(--fs-micro); margin-top: 2px; }
+  .recall-cue-en { font-size: var(--fs-micro); color: var(--muted-dark); margin-top: 3px; }
+  .recall-cue-scene { font-size: var(--fs-small); color: var(--ink-soft); }
+  /* The word breakdown under a Recall result: the bubble's own toggle, centred. */
+  .recall-bd { display: flex; justify-content: center; margin-bottom: 4px; }
+  .recall-bd + .breakdown-panel { text-align: left; margin-bottom: 4px; }
   .speak-target-zh { font-size: var(--fs-h2); margin-bottom: 8px; color: var(--ink); }
   .speak-target-jp { font-size: 14px; margin-bottom: 6px; }
   .speak-target-en { font-size: var(--fs-meta); color: var(--muted-dark); margin-bottom: 18px; }
@@ -979,8 +983,6 @@
   .choice-btn:disabled:not(.correct):not(.wrong) { opacity: 0.45; }
   .choice-btn:disabled { cursor: default; }
 
-  /* Direction toggle — sits above the prompt card */
-  .quiz-dir-toggle { display: flex; gap: 6px; justify-content: center; margin-bottom: 12px; }
 
   /* Listen-mode prompt card variant */
   .quiz-card-listen { padding: var(--sp-7) var(--sp-4); display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); }
@@ -1183,6 +1185,7 @@
   .quiz-chinese,
   .sentence-chinese,
   .bubble-chinese,
+  .recall-cue-zh,
   .quiz-review-chinese,
   .quiz-wrong-chinese,
   .speak-target-zh,
@@ -1209,7 +1212,7 @@
   }
 
   /* Jyutping pronunciation — slightly nicer, weight up */
-  .card-jyutping, .sentence-jyutping, .bubble-jyutping,
+  .card-jyutping, .sentence-jyutping, .bubble-jyutping, .recall-cue-jp,
   .quiz-jyutping, .quiz-review-jp, .quiz-wrong-jp,
   .translate-jp, .breakdown-jp {
     font-family: var(--font-ui);

@@ -262,16 +262,6 @@
             "c": "我想買蘋果。有幾多個？",
             "j": "ngo5 soeng2 maai5 ping4 gwo2. jau5 gei2 do1 go3?",
             "e": "I'd like apples. How many are there?",
-            "opts": [
-              "我想買蘋果。有幾多個？",
-              "我想食飯。",
-              "唔該，再見。"
-            ],
-            "optsJ": [
-              "ngo5 soeng2 maai5 ping4 gwo2. jau5 gei2 do1 go3?",
-              "ngo5 soeng2 sik6 faan6.",
-              "m4 goi1, zoi3 gin3."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -333,16 +323,6 @@
             "c": "我要三個，多謝。",
             "j": "ngo5 jiu3 saam1 go3, do1 ze6.",
             "e": "I'll take three, thank you.",
-            "opts": [
-              "我要三個，多謝。",
-              "我要一百個。",
-              "唔要，太貴。"
-            ],
-            "optsJ": [
-              "ngo5 jiu3 saam1 go3, do1 ze6.",
-              "ngo5 jiu3 jat1 baak3 go3.",
-              "m4 jiu3, taai3 gwai3."
-            ],
             "bd": [
               {
                 "c": "我要",
@@ -394,16 +374,6 @@
             "c": "好呀，多謝！",
             "j": "hou2 aa3, do1 ze6!",
             "e": "Great, thank you!",
-            "opts": [
-              "好呀，多謝！",
-              "我唔明。",
-              "再買多一個。"
-            ],
-            "optsJ": [
-              "hou2 aa3, do1 ze6!",
-              "ngo5 m4 ming4.",
-              "zoi3 maai5 do1 jat1 go3."
-            ],
             "bd": [
               {
                 "c": "好呀",
@@ -666,16 +636,6 @@
             "c": "我要五個，幾錢呀？",
             "j": "ngo5 jiu3 ng5 go3, gei2 cin2 aa3?",
             "e": "I'll take five, how much?",
-            "opts": [
-              "我要五個，幾錢呀？",
-              "我要一千個。",
-              "太貴啦。"
-            ],
-            "optsJ": [
-              "ngo5 jiu3 ng5 go3, gei2 cin2 aa3?",
-              "ngo5 jiu3 jat1 cin1 go3.",
-              "taai3 gwai3 laa1."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -737,16 +697,6 @@
             "c": "三十五蚊得唔得？",
             "j": "saam1 sap6 ng5 man1 dak1 m4 dak1?",
             "e": "Thirty-five dollars, OK?",
-            "opts": [
-              "三十五蚊得唔得？",
-              "好貴啦。",
-              "唔買喇。"
-            ],
-            "optsJ": [
-              "saam1 sap6 ng5 man1 dak1 m4 dak1?",
-              "hou2 gwai3 laa1.",
-              "m4 maai5 laa3."
-            ],
             "bd": [
               {
                 "c": "三十五",
@@ -803,16 +753,6 @@
             "c": "成交！多謝！",
             "j": "sing4 gaau1! do1 ze6!",
             "e": "Deal! Thanks!",
-            "opts": [
-              "成交！多謝！",
-              "唔要喇。",
-              "太貴！"
-            ],
-            "optsJ": [
-              "sing4 gaau1! do1 ze6!",
-              "m4 jiu3 laa3.",
-              "taai3 gwai3!"
-            ],
             "bd": [
               {
                 "c": "成交",

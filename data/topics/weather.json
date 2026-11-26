@@ -241,16 +241,6 @@
             "c": "係呀！我好唔鍾意熱天。",
             "j": "hai6 aa3! ngo5 hou2 m4 zung1 ji3 jit6 tin1.",
             "e": "Yeah! I really don't like hot weather.",
-            "opts": [
-              "係呀！我好唔鍾意熱天。",
-              "我鍾意熱天。",
-              "今日落雨。"
-            ],
-            "optsJ": [
-              "hai6 aa3! ngo5 hou2 m4 zung1 ji3 jit6 tin1.",
-              "ngo5 zung1 ji3 jit6 tin1.",
-              "gam1 jat6 lok6 jyu5."
-            ],
             "bd": [
               {
                 "c": "係呀",
@@ -307,16 +297,6 @@
             "c": "真係？我要帶遮喇。",
             "j": "zan1 hai6? ngo5 jiu3 daai3 ze1 laa3.",
             "e": "Really? I'll need to bring an umbrella.",
-            "opts": [
-              "真係？我要帶遮喇。",
-              "我鍾意落雨。",
-              "唔緊要。"
-            ],
-            "optsJ": [
-              "zan1 hai6? ngo5 jiu3 daai3 ze1 laa3.",
-              "ngo5 zung1 ji3 lok6 jyu5.",
-              "m4 gan2 jiu3."
-            ],
             "bd": [
               {
                 "c": "真係",
@@ -383,16 +363,6 @@
             "c": "係囉！希望天氣快啲好番。",
             "j": "hai6 lo1! hei1 mong6 tin1 hei3 faai3 di1 hou2 faan1.",
             "e": "Right! I hope the weather improves soon.",
-            "opts": [
-              "係囉！希望天氣快啲好番。",
-              "我鍾意颱風。",
-              "唔緊要。"
-            ],
-            "optsJ": [
-              "hai6 lo1! hei1 mong6 tin1 hei3 faai3 di1 hou2 faan1.",
-              "ngo5 zung1 ji3 toi4 fung1.",
-              "m4 gan2 jiu3."
-            ],
             "bd": [
               {
                 "c": "係囉",

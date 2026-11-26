@@ -4,7 +4,7 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-11-17 · sw.js at v171
+Last updated: 2026-11-26 · sw.js at v172
 
 ## Now — the tier-1 retrofit, batch 3 next
 
@@ -27,6 +27,12 @@ data, docs and all 75 clips match.
 **16 of 52 lessons meet the lesson rules; 36 remain.**
 
 **Waiting on William — none of it blocks batch 3:**
+- **Device QA of v172** — Chat's Read · Speak · Recall selector, *Play whole
+  chat*, the new Recall mode, and Fill-the-Gap gone (DES-66, MOCK-41). The QA
+  list is in the v172 delivery note and STATUS.
+- **Tier-1 spec rule 8, proposed with Recall:** a learner turn's English has to
+  be a fair prompt for its line, now that Recall shows it as one. Confirm or
+  reword (CONTENT_SPEC_TIER1.md).
 - **嘅 (ge3) or a classifier** for "my" and "your" in two existing lines
   (BACKLOG, Content). Undecided, so both stay.
 - **Whether `generate-audio.js` should take a list in `--force`** before batch
@@ -59,12 +65,12 @@ in the scoping if it does not.
   different (BACKLOG, Content).
 
 **Next candidate work (everything else):** saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
-for the standing checks, the 169 Check B structural candidates from
+for the standing checks, the 142 Check B structural candidates from
 `dup-css.js` (needs William's judgement), the 4 remaining Check A rule-splits,
 the open particle-rule question, and the `char-jyutping.json` coverage
 measurement. All in BACKLOG.md.
 
-### Standing checks — thirteen: twelve exit 0, `dup-css.js` exits 1 on four known
+### Standing checks — twelve: eleven exit 0, `dup-css.js` exits 1 on four known
 
 `validate.js` (now also asserting the chrome colours), `jyutping-check.js`,
 `wiring-check.js`, `nav-harness.js`, `tier-harness.js`, `dead-css.js`,
@@ -83,6 +89,10 @@ contextual margin. **At v161 all thirteen were re-run: twelve exit 0, Check A
 4, Check B structural 179 — unchanged. At v163 the same: all thirteen re-run,
 twelve exit 0, `dup-css.js` output identical to v161.** This section used to say *"all green"*, which was wrong; see
 STATUS § Notes worth carrying forward. Check B is informational and never gates.
+**At v172 `gap-opts-check.js` was deleted with Fill-the-Gap, leaving twelve.**
+All twelve re-run, plus `content-report.js --check` and
+`build-char-jyutping.js --check`: eleven exit 0, Check A 4, Check B structural
+142 — down from 179 with the gap and control-row rules gone.
 
 ## Previously
 

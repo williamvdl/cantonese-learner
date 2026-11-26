@@ -622,17 +622,18 @@ let state = {
   checkpointQuiz: null,
   // Cached {liveCount, everUsed} for the menu badge — refreshed by refreshReviewBadge().
   reviewBadge: { liveCount: 0, everUsed: false },
+  // The shape freshConvoState() in render.js returns — written out here only
+  // because render.js has not loaded yet when this object is built.
   convo: {
-    convMode: 'read',
+    convMode: 'read',        // 'read' | 'speak' | 'recall' (MOCK-41, DES-66)
     playingLine: null,
-    gapAnswers: {},
     bubbleRevealed: {},
     breakdownOpen: {},
-    speakStep: 0,
-    speakStatus: 'idle',     // 'idle' | 'listening' | 'matched' | 'mismatch'
+    speakStep: 0,            // Speak: any line. Recall: always a learner line.
+    speakStatus: 'idle',     // 'idle' | 'listening' | 'checking' | 'matched' | 'mismatch' | 'nothing' | 'failed'
     speakHeard: '',
-    speakAutoPlayed: false,
     speakRevealed: {},
+    recallShown: false,      // Recall: "Show me the answer" tapped, not graded
   },
 };
 
@@ -1693,7 +1694,7 @@ function resetLessonViewState() {
   state.sentenceBreakdownOpen = {};
   state.sentenceRevealed = {};
   state.sentenceNoteClosed = {};
-  state.convo        = { convMode:'read', playingLine:null, gapAnswers:{}, bubbleRevealed:{}, breakdownOpen:{}, speakStep:0, speakStatus:'idle', speakHeard:'', speakAutoPlayed:false, speakRevealed:{} };
+  state.convo        = freshConvoState();
 }
 
 function openPathLesson(topicKey, tier) {

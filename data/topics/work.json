@@ -224,16 +224,6 @@
             "c": "好忙，老闆叫我加班。",
             "j": "hou2 mong4, lou5 baan2 giu3 ngo5 gaa1 baan1.",
             "e": "Very busy, the boss told me to do overtime.",
-            "opts": [
-              "好忙，老闆叫我加班。",
-              "好得閒。",
-              "唔知。"
-            ],
-            "optsJ": [
-              "hou2 mong4, lou5 baan2 giu3 ngo5 gaa1 baan1.",
-              "hou2 dak1 haan4.",
-              "m4 zi1."
-            ],
             "bd": [
               {
                 "c": "好忙",
@@ -285,16 +275,6 @@
             "c": "聽日朝早。",
             "j": "ting1 jat6 ziu1 zou2.",
             "e": "Tomorrow morning.",
-            "opts": [
-              "聽日朝早。",
-              "下星期。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "ting1 jat6 ziu1 zou2.",
-              "haa6 sing1 kei4.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "聽日",
@@ -331,16 +311,6 @@
             "c": "多謝你！",
             "j": "do1 ze6 nei5!",
             "e": "Thanks!",
-            "opts": [
-              "多謝你！",
-              "唔係。",
-              "你呢？"
-            ],
-            "optsJ": [
-              "do1 ze6 nei5!",
-              "m4 hai6.",
-              "nei5 ne1?"
-            ],
             "bd": [
               {
                 "c": "多謝",

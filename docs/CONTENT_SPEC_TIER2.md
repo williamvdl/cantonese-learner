@@ -120,10 +120,9 @@ dialogue is where connectives and register live most naturally.
    it consolidates rather than introducing yet more.
 3. **Register-true** — a doctor's visit, a formal greeting and haggling with a
    vendor should not sound alike.
-4. **Every user turn (`u: true`) needs `opts` and `optsJ`, three each, first =
-   canonical.** Without them the Fill-the-Gap activity is hidden for the whole
-   conversation. See `CONTENT.md` §4 for the 19 conversations this already
-   affects.
+4. ~~Every user turn needs `opts` and `optsJ`.~~ *Retired v172* with
+   Fill-the-Gap (DES-66). A learner turn's English is now Recall's prompt — see
+   tier-1 rule 8, which applies here too.
 
 ---
 

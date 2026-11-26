@@ -230,16 +230,6 @@
             "c": "去中環，唔該。",
             "j": "heoi3 zung1 waan4, m4 goi1.",
             "e": "To Central, please.",
-            "opts": [
-              "去中環，唔該。",
-              "我想坐地鐵。",
-              "去機場。"
-            ],
-            "optsJ": [
-              "heoi3 zung1 waan4, m4 goi1.",
-              "ngo5 soeng2 co5 dei6 tit3.",
-              "heoi3 gei1 coeng4."
-            ],
             "bd": [
               {
                 "c": "去",
@@ -291,16 +281,6 @@
             "c": "大概幾錢？",
             "j": "daai6 koi3 gei2 cin2?",
             "e": "About how much will it cost?",
-            "opts": [
-              "大概幾錢？",
-              "幾遠？",
-              "幾時到？"
-            ],
-            "optsJ": [
-              "daai6 koi3 gei2 cin2?",
-              "gei2 jyun5?",
-              "gei2 si4 dou3?"
-            ],
             "bd": [
               {
                 "c": "大概",
@@ -347,16 +327,6 @@
             "c": "好，多謝！到咗叫我。",
             "j": "hou2, do1 ze6! dou3 zo2 giu3 ngo5.",
             "e": "OK thanks! Let me know when we arrive.",
-            "opts": [
-              "好，多謝！到咗叫我。",
-              "太貴喇，唔坐。",
-              "可唔可以快啲？"
-            ],
-            "optsJ": [
-              "hou2, do1 ze6! dou3 zo2 giu3 ngo5.",
-              "taai3 gwai3 laa3, m4 co5.",
-              "ho2 m4 ho2 ji5 faai3 di1?"
-            ],
             "bd": [
               {
                 "c": "好",

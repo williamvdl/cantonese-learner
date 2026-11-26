@@ -285,16 +285,6 @@
                 "j": "faai3 di1",
                 "e": "faster"
               }
-            ],
-            "opts": [
-              "呢部平啲，不過嗰部快啲。",
-              "兩部都好貴，我買唔起。",
-              "我唔識用電話，你教我啦。"
-            ],
-            "optsJ": [
-              "ni1 bou6 peng4 di1, bat1 gwo3 go2 bou6 faai3 di1.",
-              "loeng5 bou6 dou1 hou2 gwai3, ngo5 maai5 m4 hei2.",
-              "ngo5 m4 sik1 jung6 din6 waa2, nei5 gaau3 ngo5 laa1."
             ]
           },
           {
@@ -336,16 +326,6 @@
                 "j": "caa1 m4 do1",
                 "e": "about the same"
               }
-            ],
-            "opts": [
-              "兩部差唔多。",
-              "我唔鍾意呢兩部。",
-              "邊部平啲呀？"
-            ],
-            "optsJ": [
-              "loeng5 bou6 caa1 m4 do1.",
-              "ngo5 m4 zung1 ji3 ni1 loeng5 bou6.",
-              "bin1 bou6 peng4 di1 aa3?"
             ]
           },
           {
@@ -402,16 +382,6 @@
                 "j": "ng5 baak3 man1",
                 "e": "500 dollars"
               }
-            ],
-            "opts": [
-              "呢部比嗰部平五百蚊。",
-              "兩部價錢一樣，冇分別。",
-              "我唔知價錢，你問下佢啦。"
-            ],
-            "optsJ": [
-              "ni1 bou6 bei2 go2 bou6 peng4 ng5 baak3 man1.",
-              "loeng5 bou6 gaa3 cin4 jat1 joeng6, mou5 fan1 bit6.",
-              "ngo5 m4 zi1 gaa3 cin4, nei5 man6 haa5 keoi5 laa1."
             ]
           }
         ]
@@ -865,16 +835,6 @@
                 "j": "dou1 gei2 hou2",
                 "e": "quite good"
               }
-            ],
-            "opts": [
-              "瑜伽比普拉提易啲，但係兩個都幾好。",
-              "兩個差唔多，其實都幾難㗎。",
-              "我唔知喎，我兩個都未試過。"
-            ],
-            "optsJ": [
-              "jyu4 gaa1 bei2 pou2 laa1 tai4 ji6 di1, daan6 hai6 loeng5 go3 dou1 gei2 hou2.",
-              "loeng5 go3 caa1 m4 do1, kei4 sat6 dou1 gei2 naan4 gaa3.",
-              "ngo5 m4 zi1 wo3, ngo5 loeng5 go3 dou1 mei6 si3 gwo3."
             ]
           },
           {
@@ -961,16 +921,6 @@
                 "j": "hou2 do1 hat6 sam1",
                 "e": "a lot of core"
               }
-            ],
-            "opts": [
-              "係㗎，普拉提反而比瑜伽難好多，要用好多核心。",
-              "唔係喎，我覺得其實差唔多㗎。",
-              "係有啲唔同，不過睇你點練法。"
-            ],
-            "optsJ": [
-              "hai6 gaa3, pou2 laa1 tai4 faan2 ji4 bei2 jyu4 gaa1 naan4 hou2 do1, jiu3 jung6 hou2 do1 hat6 sam1.",
-              "m4 hai6 wo3, ngo5 gok3 dak1 kei4 sat6 caa1 m4 do1 gaa3.",
-              "hai6 jau5 di1 m4 tung4, bat1 gwo3 tai2 nei5 dim2 lin6 faat3."
             ]
           },
           {
@@ -1052,16 +1002,6 @@
                 "j": "gaa3",
                 "e": "(assertive particle)"
               }
-            ],
-            "opts": [
-              "唔使擔心，你有冇我咁叻都係可以學㗎。",
-              "冇問題㗎，瑜伽比你想像易好多。",
-              "係喎，不如由易嗰個開始？"
-            ],
-            "optsJ": [
-              "m4 sai2 daam1 sam1, nei5 jau5 mou5 ngo5 gam3 lek1 dou1 hai6 ho2 ji5 hok6 gaa3.",
-              "mou5 man6 tai4 gaa3, jyu4 gaa1 bei2 nei5 soeng2 zoeng6 ji6 hou2 do1.",
-              "hai6 wo3, bat1 jyu4 jau4 ji6 go2 go3 hoi1 ci2?"
             ]
           },
           {
@@ -1143,16 +1083,6 @@
                 "j": "leng3 hou2 do1",
                 "e": "much nicer"
               }
-            ],
-            "opts": [
-              "係囉，瑜伽易好多，而且動作比普拉提靚好多。",
-              "啱㗎，不過其實兩個我都推薦㗎。",
-              "係，瑜伽最啱初學者，比普拉提易得多。"
-            ],
-            "optsJ": [
-              "hai6 lo1, jyu4 gaa1 ji6 hou2 do1, ji4 ce2 dung6 zok3 bei2 pou2 laa1 tai4 leng3 hou2 do1.",
-              "ngaam1 gaa3, bat1 gwo3 kei4 sat6 loeng5 go3 ngo5 dou1 teoi1 zin3 gaa3.",
-              "hai6, jyu4 gaa1 zeoi3 ngaam1 co1 hok6 ze2, bei2 pou2 laa1 tai4 ji6 dak1 do1."
             ]
           },
           {

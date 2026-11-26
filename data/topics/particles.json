@@ -226,16 +226,6 @@
             "c": "係囉，我都係。",
             "j": "hai6 lo1, ngo5 dou1 hai6.",
             "e": "Yeah, me too.",
-            "opts": [
-              "係囉，我都係。",
-              "唔係，我好精神。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "hai6 lo1, ngo5 dou1 hai6.",
-              "m4 hai6, ngo5 hou2 zing1 san4.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "係",
@@ -297,16 +287,6 @@
             "c": "好呀！睇咩戲？",
             "j": "hou2 aa3! tai2 me1 hei3?",
             "e": "Sure! What movie?",
-            "opts": [
-              "好呀！睇咩戲？",
-              "唔得，我要瞓。",
-              "下次先。"
-            ],
-            "optsJ": [
-              "hou2 aa3! tai2 me1 hei3?",
-              "m4 dak1, ngo5 jiu3 fan3.",
-              "haa6 ci3 sin1."
-            ],
             "bd": [
               {
                 "c": "好",
@@ -373,16 +353,6 @@
             "c": "咁睇喜劇喎！",
             "j": "gam2 tai2 hei2 kek6 wo3!",
             "e": "Then let's watch a comedy!",
-            "opts": [
-              "咁睇喜劇喎！",
-              "睇驚悚片。",
-              "我唔知。"
-            ],
-            "optsJ": [
-              "gam2 tai2 hei2 kek6 wo3!",
-              "tai2 ging1 sung2 pin2.",
-              "ngo5 m4 zi1."
-            ],
             "bd": [
               {
                 "c": "咁",

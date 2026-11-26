@@ -613,29 +613,6 @@ console.log(sep(2));
   }
 }
 
-// Fill-the-Gap coverage. A user turn without `opts` cannot be a gap line, and
-// render.js hides the whole activity for a conversation with none. Not a
-// defect — the guard is deliberate — but it is a silently missing activity,
-// which is worth a number rather than a memory.
-const noOpts = [];
-tiers.forEach(t => {
-  const cv = topics[t.key].rounds[String(t.tier)].convo;
-  if (!cv) return;
-  const u = (cv.lines || []).filter(l => l.u);
-  if (u.length && !u.some(l => Array.isArray(l.opts) && l.opts.length)) noOpts.push(`${t.key} tier ${t.tier}`);
-});
-const cpNoOpts = Object.entries(convos).filter(([, c]) => {
-  const u = (c.lines || []).filter(l => l.u);
-  return u.length && !u.some(l => Array.isArray(l.opts) && l.opts.length);
-}).map(([k]) => k);
-console.log(MD ? '\n### Fill-the-Gap coverage\n' : '\n=== FILL-THE-GAP COVERAGE ===');
-console.log(row(['Conversation set', 'With opts', 'Without opts']));
-console.log(sep(3));
-console.log(row(['Topic conversations', String(tiers.length - noOpts.length), String(noOpts.length)]));
-console.log(row(['Checkpoint conversations', String(totals.cpConvos - cpNoOpts.length), String(cpNoOpts.length)]));
-if (noOpts.length) console.log((MD ? '\n' : '') + 'Topic, no opts: ' + noOpts.join(', '));
-if (cpNoOpts.length) console.log('Checkpoint, no opts: ' + cpNoOpts.join(', '));
-
 const gaps = tiers.filter(t => t.notes < t.sentences)
   .sort((a, b) => (a.notes / a.sentences) - (b.notes / b.sentences));
 console.log(MD ? '\n### Note-coverage gaps\n' : '\n=== NOTE-COVERAGE GAPS ===');

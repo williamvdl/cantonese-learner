@@ -465,16 +465,6 @@
             "c": "唔係，我腳好痛呀。",
             "j": "m4 hai6, ngo5 goek3 hou2 tung3 aa3.",
             "e": "No, my legs really hurt.",
-            "opts": [
-              "唔係，我腳好痛呀。",
-              "唔係，我唔識游水。",
-              "係呀，今日好熱。"
-            ],
-            "optsJ": [
-              "m4 hai6, ngo5 goek3 hou2 tung3 aa3.",
-              "m4 hai6, ngo5 m4 sik1 jau4 seoi2.",
-              "hai6 aa3, gam1 jat6 hou2 jit6."
-            ],
             "bd": [
               {
                 "c": "唔係",
@@ -550,16 +540,6 @@
             "c": "琴日搬屋，膝頭好痛。",
             "j": "kam4 jat6 bun1 uk1, sat1 tau4 hou2 tung3.",
             "e": "I moved house yesterday — my knees really hurt.",
-            "opts": [
-              "琴日搬屋，膝頭好痛。",
-              "聽日朝早十點，喺呢度見。",
-              "唔該，我要一杯水。"
-            ],
-            "optsJ": [
-              "kam4 jat6 bun1 uk1, sat1 tau4 hou2 tung3.",
-              "ting1 jat6 ziu1 zou2 sap6 dim2, hai2 ni1 dou6 gin3.",
-              "m4 goi1, ngo5 jiu3 jat1 bui1 seoi2."
-            ],
             "bd": [
               {
                 "c": "琴日",
@@ -620,16 +600,6 @@
             "c": "痛呀，膊頭同頸都痛。",
             "j": "tung3 aa3, bok3 tau4 tung4 geng2 dou1 tung3.",
             "e": "They do — my shoulders and neck hurt too.",
-            "opts": [
-              "痛呀，膊頭同頸都痛。",
-              "好呀，我哋一齊去啦。",
-              "多謝，我唔使喇。"
-            ],
-            "optsJ": [
-              "tung3 aa3, bok3 tau4 tung4 geng2 dou1 tung3.",
-              "hou2 aa3, ngo5 dei6 jat1 cai4 heoi3 laa1.",
-              "do1 ze6, ngo5 m4 sai2 laa3."
-            ],
             "bd": [
               {
                 "c": "痛呀",
@@ -695,16 +665,6 @@
             "c": "好呀！我手臂都好攰。",
             "j": "hou2 aa3! ngo5 sau2 bei3 dou1 hou2 gui6.",
             "e": "Sure! My arms are tired too.",
-            "opts": [
-              "好呀！我手臂都好攰。",
-              "唔係，呢個唔係我嘅。",
-              "係呀，佢係我朋友。"
-            ],
-            "optsJ": [
-              "hou2 aa3! ngo5 sau2 bei3 dou1 hou2 gui6.",
-              "m4 hai6, ni1 go3 m4 hai6 ngo5 ge3.",
-              "hai6 aa3, keoi5 hai6 ngo5 pang4 jau5."
-            ],
             "bd": [
               {
                 "c": "好呀",
@@ -1091,16 +1051,6 @@
             "c": "我頭痛，而且有啲發燒。",
             "j": "ngo5 tau4 tung3, ji4 ce2 jau5 di1 faat3 siu1.",
             "e": "I have a headache and a slight fever.",
-            "opts": [
-              "我頭痛，而且有啲發燒。",
-              "我咳咗幾日。",
-              "我肚痛，食唔落嘢。"
-            ],
-            "optsJ": [
-              "ngo5 tau4 tung3, ji4 ce2 jau5 di1 faat3 siu1.",
-              "ngo5 kat1 zo2 gei2 jat6.",
-              "ngo5 tou5 tung3, sik6 m4 lok6 je5."
-            ],
             "bd": [
               {
                 "c": "我",
@@ -1147,16 +1097,6 @@
             "c": "兩日喇，而且越嚟越差。",
             "j": "loeng5 jat6 laa3, ji4 ce2 jyut6 lai4 jyut6 caa3.",
             "e": "Two days now, and getting worse and worse.",
-            "opts": [
-              "兩日喇，而且越嚟越差。",
-              "昨日先開始。",
-              "唔係好清楚。"
-            ],
-            "optsJ": [
-              "loeng5 jat6 laa3, ji4 ce2 jyut6 lai4 jyut6 caa3.",
-              "kam4 jat6 sin1 hoi1 ci2.",
-              "m4 hai6 hou2 cing1 co2."
-            ],
             "bd": [
               {
                 "c": "兩日喇",
@@ -1218,16 +1158,6 @@
             "c": "要唔要食藥？係咪要去醫院？",
             "j": "jiu3 m4 jiu3 sik6 joek6? hai6 mai6 jiu3 heoi3 ji1 jyun2?",
             "e": "Do I need medicine? Do I need to go to hospital?",
-            "opts": [
-              "要唔要食藥？係咪要去醫院？",
-              "藥房喺邊？",
-              "好，我明。"
-            ],
-            "optsJ": [
-              "jiu3 m4 jiu3 sik6 joek6? hai6 mai6 jiu3 heoi3 ji1 jyun2?",
-              "joek6 fong4 hai2 bin1?",
-              "hou2, ngo5 ming4."
-            ],
             "bd": [
               {
                 "c": "要唔要",
@@ -1294,16 +1224,6 @@
             "c": "好，唔該。藥房係唔係喺附近？",
             "j": "hou2, m4 goi1. joek6 fong4 hai6 m4 hai6 hai2 fu6 gan6?",
             "e": "OK, thanks. Is the pharmacy nearby?",
-            "opts": [
-              "好，唔該。藥房係唔係喺附近？",
-              "好，我會注意。",
-              "我唔想食藥。"
-            ],
-            "optsJ": [
-              "hou2, m4 goi1. joek6 fong4 hai6 m4 hai6 hai2 fu6 gan6?",
-              "hou2, ngo5 wui5 zyu3 ji3.",
-              "ngo5 m4 soeng2 sik6 joek6."
-            ],
             "bd": [
               {
                 "c": "好",
