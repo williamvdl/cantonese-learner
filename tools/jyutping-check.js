@@ -236,8 +236,17 @@ console.log('\n— every "You said" surface folds recogniser numerals —');
   if (folds < checked) fail(`${checked} "You said" renderers but only ${folds} foldAsrNumerals() calls in render.js`);
   else if (!unfolded) ok(`all ${checked} "You said" renderers fold via foldAsrNumerals() before display`);
 
+  // DES-67: the fold reads digits the way the target does, and matching passes
+  // the target. A renderer that folds WITHOUT it falls back to the value fold,
+  // so the line would show 六百零八 above a grid that marked 六零八 correct —
+  // the two disagreeing about a number again, silently. Every call passes one.
+  const calls = [...renderSrc.matchAll(/foldAsrNumerals\(([^()]+)\)/g)].map(m => m[1]);
+  const noTarget = calls.filter(a => !a.includes(','));
+  if (noTarget.length) fail(`foldAsrNumerals() called without a target in render.js: ${noTarget.join(' | ')} (DES-67)`);
+  else ok(`all ${calls.length} render.js folds pass the target, as matching does (DES-67)`);
+
   const appSrc = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
-  if (!/function normalizeChinese[\s\S]{0,240}foldAsrNumerals\(/.test(appSrc))
+  if (!/function normalizeChinese[\s\S]{0,480}foldAsrNumerals\(/.test(appSrc))
     fail('normalizeChinese() no longer folds via foldAsrNumerals() — matching and display can now disagree about a number');
   else ok('matching and display fold through the same function, so they cannot drift');
 }

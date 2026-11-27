@@ -4,7 +4,7 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-11-26 · sw.js at v173
+Last updated: 2026-11-26 · sw.js at v174
 
 ## Now — the tier-1 retrofit, batch 4 next
 
@@ -27,7 +27,14 @@ lines William changed by ear. Record: `docs/review/2026-11-17-batch-3-review.md`
 
 **21 of 52 lessons meet the lesson rules; 31 remain.**
 
+**v174 fixed a speech defect before batch 4 starts (DES-67):** Say it back
+now reads a written 2 as 兩 (loeng5) where the line says 兩, and room and phone
+numbers digit by digit. **Batch 4 waits for William's approval of v174.**
+
 **Waiting on William — none of it blocks batch 4:**
+- **Device QA of v174** — 我有兩個細路 (ngo5 jau5 loeng5 go3 sai3 lou6) in Say
+  it back, Numbers sentence 9, and the Numbers chat's lines 2 and 4 in Speak and
+  Recall. The QA list is in the v174 delivery note.
 - **Device QA of v173** — the five lessons, and Home sentence 4, Location
   sentence 3, Drinks sentence 5 and Restaurant sentence 2 with their new audio.
 - **Device QA of v172** — Chat's Read · Speak · Recall selector, *Play whole
@@ -103,6 +110,9 @@ All twelve re-run, plus `content-report.js --check` and
 **At v173 all twelve re-run, plus `content-report.js --check` and
 `build-char-jyutping.js --check`: eleven exit 0, Check A 4, Check B structural
 142 — unchanged.**
+**At v174 the same: all twelve re-run, plus the two `--check` runs; eleven exit
+0, Check A 4.** `asr-replay-harness.js` gains §7 (DES-67) and `jyutping-check.js`
+one assertion, so a fold without a target now fails the checks.
 
 ## Previously
 

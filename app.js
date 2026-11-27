@@ -532,7 +532,7 @@ function heardReadingsFromTarget(heard, targetC, targetJ) {
   const hChars = [...heard];
   const pos = [];
   hChars.forEach((c, p) => { if (!SPEAK_PUNCT_ONE.test(c)) pos.push(p); });
-  const heardClean = normalizeChinese(heard);
+  const heardClean = normalizeChinese(heard, targetC);
   const targetClean = tChars.join('');
   if (heardClean !== pos.map(p => hChars[p]).join('') || heardClean.length !== pos.length
       || targetClean.length !== tChars.length) return fixed;
@@ -2003,12 +2003,29 @@ let _recognition = null;
 // Runs of 5+ digits keep the per-digit fold, because that IS the case where a
 // value reading would be a guess: a long number is read digit by digit.
 //
-// KNOWN GAP, deliberately not closed: 兩 (loeng5) is the second most common
-// numeral in the corpus (12 occurrences) and a value fold of 2 gives 二 (ji6).
-// The digit 2 is the recogniser declining to choose between them, so this is a
-// transcription ambiguity rather than a learner error — but no probe has yet
-// shown the recogniser returning 2 where 兩 was said, so a rule for it would be
-// built against an imagined problem. Tracked in BACKLOG.md.
+// TARGET-AWARE since v174 (DES-67, revising DES-48). Two things broke the
+// "no target needed" finding above. (1) 兩 (loeng5): on a device, a correctly
+// spoken 我有兩個細路 (ngo5 jau5 loeng5 go3 sai3 lou6) came back as 我有2個細路
+// and the fold made the 2 into 二 (ji6), so it was marked wrong. The digit 2 is
+// the recogniser declining to choose between 二 and 兩; it is not a learner
+// error. (2) v173 added lines read digit by digit — 我住六零八號房 (ngo5 zyu6
+// luk6 ling4 baat3 hou6 fong2) and the phone numbers in the Numbers chat — so
+// 608 folded to 六百零八 (luk6 baak3 ling4 baat3) and could never match.
+//
+// So, when the caller knows the target, each digit run is read the way the
+// target reads it: the value form, then the digit-by-digit form, each allowed
+// to have any 二 read as 兩, and the first one the target contains wins. With
+// no match — the learner said a different number, or there is no target — the
+// value form above is used, exactly as before. Only digits the recogniser
+// WROTE are ever read this way. A recognised 二 character is left alone, so
+// 二個 (ji6 go3) said for 兩個 (loeng5 go3) still counts as an error — an edit
+// against the allowance, and a mark on the grid — whenever the recogniser
+// commits to a character. What is accepted is the case where it did not
+// commit: there the learner gets the benefit of the doubt.
+//
+// Every caller that compares or displays heard text passes the target, so the
+// "You said" line and the grid below it still fold identically (DES-48).
+// tools/jyutping-check.js asserts every render.js call passes one.
 const ASR_DIGITS = { '0':'零', '1':'一', '2':'二', '3':'三', '4':'四',
                      '5':'五', '6':'六', '7':'七', '8':'八', '9':'九' };
 // Index = power of ten, so ASR_PLACES[2] is the marker for the hundreds column.
@@ -2019,9 +2036,13 @@ const ASR_PLACES = ['', '十', '百', '千'];
 // use for DISPLAY as well as for comparison — and it is used for both, from
 // this one function, so the "You said" line and the breakdown grid can never
 // disagree about what a number was (DES-48).
-function foldAsrNumerals(text) {
-  return (text || '').replace(/[0-9]+/g, run => {
-    if (run.length > 4) return [...run].map(d => ASR_DIGITS[d]).join('');
+//
+// `target` is the line the learner was asked to say (characters, punctuation
+// allowed). Optional: without it the fold is the plain value fold.
+function foldAsrNumerals(text, target) {
+  const perDigit = run => [...run].map(d => ASR_DIGITS[d]).join('');
+  const valueForm = run => {
+    if (run.length > 4) return perDigit(run);
     const n = parseInt(run, 10);
     if (n === 0) return '零';
     const digits = String(n).split('').map(Number);
@@ -2040,6 +2061,21 @@ function foldAsrNumerals(text) {
       out += ASR_PLACES[place];
     }
     return out;
+  };
+  // The target's characters only, so a number the target splits with
+  // punctuation (九四六八，零七三二) is still found when the recogniser ran it
+  // together. Every numeral is in the basic CJK block.
+  const t = (target || '').replace(/[^一-鿿]/g, '');
+  return (text || '').replace(/[0-9]+/g, run => {
+    const value = valueForm(run);
+    if (!t) return value;
+    // Each candidate with every 二 allowed to be 兩, as a pattern, so the
+    // target supplies the spelling: whichever of 二 / 兩 it has at that place.
+    for (const cand of [value, perDigit(run)]) {
+      const m = t.match(new RegExp(cand.replace(/二/g, '[二兩]')));
+      if (m) return m[0];
+    }
+    return value;
   });
 }
 
@@ -2068,10 +2104,11 @@ function speakTargetParts(targetC, targetJ) {
   return { chars, syls, aligned: chars.length > 0 && chars.length === syls.length };
 }
 
-function normalizeChinese(text) {
+function normalizeChinese(text, target) {
   // Strip whitespace and Chinese punctuation, and fold Arabic digits to their
-  // Chinese numerals, for comparison
-  return foldAsrNumerals((text || '').replace(SPEAK_PUNCT_ALL, ''));
+  // Chinese numerals, for comparison. Pass the target when normalising HEARD
+  // text, so digits are read the way the target reads them (DES-67).
+  return foldAsrNumerals((text || '').replace(SPEAK_PUNCT_ALL, ''), target);
 }
 
 // Edit-distance (Levenshtein) between two strings. Order-sensitive.
@@ -2284,7 +2321,7 @@ function fuzzyMatch(heard, target) {
   // the app was catching anyway.
   //
   // Two rules, each earning its place against the probe's captured cases:
-  let h = normalizeChinese(heard);
+  let h = normalizeChinese(heard, target);
   let t = normalizeChinese(target);
   if (!h || !t) return false;
   if (h === t) return true;
@@ -2414,7 +2451,7 @@ function renderSpeakBreakdown(heard, targetC, targetJ, variant) {
   const { chars: charArr, syls: jpArr, aligned } = speakTargetParts(targetC, targetJ);
   if (!aligned) return { html: '', hasDiff: false };   // alignment-impossible — caller handles fallback
 
-  const heardClean = normalizeChinese(heard);
+  const heardClean = normalizeChinese(heard, targetC);
   const targetClean = charArr.join('');
   // Same eq, same two strings the matcher compares — this is what makes the grid
   // incapable of marking a character the matcher already forgave (DES-57).
@@ -2491,7 +2528,7 @@ function renderSpeakBreakdown(heard, targetC, targetJ, variant) {
 // repair.
 function resolveHeard(accumulated, segments, target) {
   const t = normalizeChinese(target);
-  const score = s => editDistance(normalizeChinese(s), t);
+  const score = s => editDistance(normalizeChinese(s, target), t);
   let best = null;
   if (fuzzyMatch(accumulated, target)) best = { heard: accumulated, matched: true, d: score(accumulated) };
   for (const seg of (segments || [])) {

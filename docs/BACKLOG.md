@@ -4,7 +4,7 @@
 IN_PROGRESS.md when it's picked up; delete it from here once it's shipped and
 folded into STATUS.md.*
 
-Last updated: 2026-11-26 · sw.js at v172
+Last updated: 2026-11-26 · sw.js at v174
 
 ## Product
 - **Runtime Azure TTS for the Translate screen — gated on the A2 proxy.** Agreed
@@ -334,12 +334,10 @@ are pointers only — detail goes there, not here.*
   `docs/PROBE_METHOD.md` applies before any of it becomes a rule. Systematic
   means more than one sentence, the bar inherited from the variant-fold
   proposal.
-  - **Digits fold to 二 (ji6), never 兩 (loeng5).** 我兩歲 (ngo5 loeng5 seoi3)
-    came back as 我2歲 (ngo5 2 seoi3) on both endpoints and both voices, and `foldAsrNumerals()`
-    turned the 2 into 二 (ji6), so all four were rejected. Seen in 2 sentences. Not an
-    Azure problem: the fold has no way to know a counted 2 is said 兩 (loeng5). **Worth
-    checking whether Chrome already returns 2 here**, which would make it a live
-    false reject today.
+  - ~~**Digits fold to 二 (ji6), never 兩 (loeng5).**~~ **Closed at v174 (DES-67).**
+    Chrome does return 2 here: a device showed it on 我有兩個細路 (ngo5 jau5 loeng5
+    go3 sai3 lou6). The fold now reads a written 2 as whichever of 二 (ji6) and
+    兩 (loeng5) the target has.
   - **啲 (di1) written as the letter D**, the informal Hong Kong spelling. 3
     sentences, forgiven by the edit allowance every time so far; a short
     sentence with 啲 (di1) would not be.
@@ -350,6 +348,20 @@ are pointers only — detail goes there, not here.*
     below, which this adds evidence to.
   - Not systematic (one sentence each): 加 (gaa1) written as +, 咳 (kat1)
     written as the English word "high".
+
+- **Matching strips punctuation before it folds digits, so a list of numbers
+  becomes one number (found 2026-11-26, v174).** `normalizeChinese()` removes
+  punctuation and spaces, then folds, so a recogniser's `7、8、9、10` is read as
+  one run, 78910, digit by digit — 七八九一零 (cat1 baat3 gau2 jat1 ling4) — and
+  never matches the line, 七 (cat1)、八 (baat3)、九 (gau2)、十 (sap6). The "You said" line folds
+  the raw text instead, so there the two halves of a split number fold apart.
+  DES-67 hides this wherever the target reads the joined digits too (the phone
+  numbers do), but not for a list. **Not reachable today:** the only such line
+  is a pattern-drill example that no screen renders, pinned as a known limit in
+  `tools/asr-replay-harness.js` §7. **The fix is to fold before stripping**, which
+  makes matching and display see the same runs — but a recogniser that writes
+  `1,000` would then split it into 一 (jat1) and 零 (ling4). Worth doing when a
+  lesson counts aloud, after checking how Chrome writes a number over 999.
 
 - **Should the sentence-final particle rule extend beyond the final position?**
   Open question, raised 2026-09-11 by a device screenshot and confirmed by two
@@ -586,19 +598,6 @@ pass. These are the loose ends they left or surfaced.*
   no known victim — and note the scope it implies: the 41 selectors counted were
   same-rule duplicates, whereas this one was a *cross-rule* override, which is the
   harder and more damaging half. The script needs to cover both.
-
-- **兩 (loeng5) and the digit `2` — needs a probe, not a rule.** DES-48's numeral
-  fold is value-aware, so `2` becomes 二 (ji6). 兩 (loeng5) is the **second most common
-  numeral in the corpus at 12 occurrences**, and the digit `2` is the recogniser
-  declining to choose between the two — a transcription ambiguity, not a learner
-  error, and so the same shape as the 十 (sap6)/一零 (jat1 ling4) fault DES-48 fixed. **No probe has
-  shown it actually happening**, which is why no rule was written: building for it
-  now would be guessing at a problem that may not exist, and the cheap version
-  (treat 二 (ji6) and 兩 (loeng5) as equivalent) also excuses a genuine error, since 兩個 (loeng5 go3) and 二個 (ji6 go3)
-  are not interchangeable. What would settle it is a handful of device attempts on
-  sentences containing 兩 (loeng5), recorded as a fixture the way
-  `tail-probe-numbers-t1-s03.json` was. If it does bite, it will look exactly like
-  the 十 (sap6) fault: a correct utterance marked wrong on one character.
 
 - **Row-type icons on the path timeline — now judgeable.** With emoji gone (DES-09)
   the lesson rows have no glyph at all. Not per topic: 42 would be needed and they

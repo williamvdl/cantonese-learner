@@ -237,7 +237,7 @@ function grade(M, text, target) {
   const g = M.resolveHeard(text, [], target);
   // The substitution table reads the same normalised strings and the same
   // same-sound test the matcher uses, so a fold never shows up as a substitution.
-  const h = M.normalizeChinese(text), t = M.normalizeChinese(target);
+  const h = M.normalizeChinese(text, target), t = M.normalizeChinese(target);   // DES-67
   const marks = M.alignChars(h, t, M.speakEqFor(h, t));
   const subs = [], missing = [];
   marks.forEach((m, j) => {

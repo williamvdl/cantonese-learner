@@ -18,6 +18,9 @@
 //      earlier one, which plain appending destroys.
 //   3. Arabic-digit folding works on the attempt that actually produced one.
 //   4. The pass rate does not silently regress.
+//   5–6. (see below) the limit of code fixes, and same-sound equality.
+//   7. Digits are read the way the target reads them (DES-67): 2 as 兩 or 二,
+//      608 digit by digit — checked by case and across every corpus line.
 //
 // Usage: node tools/asr-replay-harness.js
 
@@ -311,6 +314,133 @@ console.log('\n— 6. same-sound equality forgives the recogniser, not the learn
   if (!bd) ok('(breakdown not lifted into this harness — covered by sentence-review-harness)');
   else if (bd.hasDiff) fail('the grid still marks 蕃 wrong while the matcher passes it — panel and matcher disagree');
   else ok('the grid marks every character correct on the reported case, matching the matcher');
+}
+
+// ── 7. The fold reads digits the way the target does (DES-67, v174) ─────────
+// DES-48 measured that no line read a number digit by digit, so the fold could
+// ignore the target. Two things broke that. A device returned 我有2個細路 for a
+// correctly spoken 我有兩個細路 (ngo5 jau5 loeng5 go3 sai3 lou6), and the value
+// fold made the 2 into 二 (ji6). And v173 added 我住六零八號房 and the phone
+// numbers in the Numbers chat, which a value fold turns into 六百零八 and
+// 七百三十二. Every case below passes the target, as every caller in the app
+// now does; the DES-48 table above, with no target, is the fallback and must
+// still hold exactly.
+console.log('\n— 7. the fold reads digits the way the target does (DES-67) —');
+{
+  // [heard, target, expected fold, note]
+  const cases = [
+    ['我有2個細路', '我有兩個細路。', '我有兩個細路', 'reported: 2 is 兩 (loeng5) where the target says 兩'],
+    ['一加2係三',   '一加二係三',     '一加二係三',   '2 stays 二 (ji6) where the target says 二'],
+    ['2位',         '兩位，唔該。',   '兩位',         '2 before a classifier, two-character line'],
+    ['200蚊',       '兩百蚊',         '兩百蚊',       '兩 inside a value form, where the target has it'],
+    ['200蚊',       '二百蚊',         '二百蚊',       '…and 二 there where the target has that'],
+    ['22歲',        '二十二歲',       '二十二歲',     'a value form with two 二 is read as authored'],
+    ['我住608號房', '我住六零八號房。', '我住六零八號房', 'Numbers sentence 9: a room number, digit by digit'],
+    ['唔係，係0732', '唔係，係零七三二。', '唔係，係零七三二', 'Numbers chat line 4: the leading 0 is read, not dropped'],
+    ['9468，0732', '九四六八，零七三二。', '九四六八，零七三二', 'Numbers chat line 2, split as the target splits it'],
+    ['9468 0732',  '九四六八，零七三二。', '九四六八 零七三二', '…split by a space instead'],
+    ['94680732',   '九四六八，零七三二。', '九四六八零七三二', '…run together: the target is read without its punctuation'],
+    ['我生日係3月10號', '我生日係三月十號。', '我生日係三月十號', 'DES-48\'s case: value forms win where the target has them'],
+    ['一百80蚊',    '一百八十蚊',     '一百八十蚊',   'a value run inside a line'],
+    // Fallbacks: no target, or a number the target does not contain.
+    ['我住608號房', '',               '我住六百零八號房', 'no target: the plain value fold, as before'],
+    ['我住609號房', '我住六零八號房。', '我住六百零九號房', 'a different number is not rescued — it folds by value and stays wrong'],
+    ['我有2個細路', '我有三個細路。', '我有二個細路', '2 against a target with neither 二 nor 兩 folds to 二, as before'],
+    // A character the recogniser committed to is never touched.
+    ['我有二個細路', '我有兩個細路。', '我有二個細路', 'a recognised 二 stays 二 — only written digits are read by target'],
+  ];
+  for (const [heard, target, expected, note] of cases) {
+    const got = env.foldAsrNumerals(heard, target);
+    if (got !== expected) fail(`fold(${heard}, ${target}) → "${got}", expected "${expected}" — ${note}`);
+    else ok(note);
+  }
+
+  // Verdicts, not just folds: the reported line and the v173 lines pass, a
+  // recognised 二 on a short line still fails, and a wrong number still fails.
+  const verdicts = [
+    ['我有2個細路', '我有兩個細路。', true,  'the reported attempt now passes'],
+    ['我住608號房', '我住六零八號房。', true, 'Numbers sentence 9 passes with digits'],
+    ['唔係，係0732', '唔係，係零七三二。', true, 'Numbers chat line 4 passes with digits'],
+    ['9468 0732',   '九四六八，零七三二。', true, 'Numbers chat line 2 passes with digits'],
+    ['二位',         '兩位，唔該。',   false, '二 (ji6) recognised as a character for 兩 (loeng5) is still a real error'],
+    ['我住609號房', '我住六零八號房。', false, 'the wrong room number still fails'],
+  ];
+  for (const [heard, target, want, note] of verdicts) {
+    const got = env.fuzzyMatch(heard, target);
+    if (got !== want) fail(`${heard} vs ${target} → ${got}, expected ${want} — ${note}`);
+    else ok(note);
+  }
+
+  // DES-48's invariant, on the case that used to break it: the "You said" line
+  // folds the RAW transcript, while matching strips punctuation first, so the
+  // two see different digit runs whenever the recogniser splits a number. They
+  // must still agree once punctuation is set aside.
+  const strip = s => s.replace(new RegExp(`[${'\\s，。！？、；,!?.;\\-'}]`, 'g'), '');
+  for (const raw of ['9468 0732', '9468，0732', '94680732']) {
+    const tgt = '九四六八，零七三二。';
+    const shown = strip(env.foldAsrNumerals(raw, tgt)), compared = env.normalizeChinese(raw, tgt);
+    if (shown !== compared) fail(`"You said" shows ${shown} but matching compares ${compared} for "${raw}"`);
+    else ok(`display and matching agree on "${raw}"`);
+  }
+
+  // The whole corpus, measured rather than recalled. Every "c" line with a
+  // numeral is rewritten the way a recogniser would write it — each numeral run
+  // as digits, by value or digit by digit as the line reads it — and must fold
+  // back to exactly its own characters. Every line with 兩 is also rewritten
+  // with a recognised 二, which must NOT fold back.
+  const D = { 零: 0, 一: 1, 二: 2, 兩: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
+  const P = { 十: 10, 百: 100, 千: 1000 };
+  const asDigits = run => {
+    if (!/[十百千]/.test(run)) return [...run].map(c => D[c]).join('');
+    let total = 0, cur = 0;
+    for (const c of run) {
+      if (c in P) { total += (cur || 1) * P[c]; cur = 0; }
+      else cur = D[c];
+    }
+    return String(total + cur);
+  };
+  const lines = new Set();
+  (function walk(dir) {
+    for (const f of fs.readdirSync(dir)) {
+      const p = path.join(dir, f);
+      if (fs.statSync(p).isDirectory()) walk(p);
+      else if (f.endsWith('.json') && f !== 'char-jyutping.json') (function grabC(o) {
+        if (Array.isArray(o)) o.forEach(grabC);
+        else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) {
+          if (k === 'c' && typeof v === 'string') lines.add(v); else grabC(v);
+        }
+      })(JSON.parse(fs.readFileSync(p, 'utf8')));
+    }
+  })(path.join(ROOT, 'data'));
+  const NUM = /[零一二兩三四五六七八九十百千]+/g;
+  // KNOWN LIMIT, asserted rather than skipped. Matching strips punctuation
+  // BEFORE folding, so 7、8、9、10 becomes one five-digit run, 78910, read digit
+  // by digit as 七八九一零. Older than DES-67 and not caused by it. The line is
+  // a dormant pattern-drill example that no screen renders, so no learner can
+  // reach it; folding before stripping would fix it but changes what matching
+  // sees as a run (a recogniser's "1,000" would split), so it waits for
+  // evidence (BACKLOG, Quality). If this line starts passing, take it off.
+  const KNOWN = new Set(['七、八、九、十']);
+  let withNum = 0, withLoeng = 0, digitRead = 0;
+  const bad = [];
+  for (const c of lines) {
+    if (!/[零一二兩三四五六七八九十百千]/.test(c)) continue;   // not NUM: a /g regex's .test() keeps state
+    withNum++;
+    const heard = c.replace(NUM, asDigits);
+    const folds = env.normalizeChinese(heard, c) === env.normalizeChinese(c);
+    if (KNOWN.has(c)) {
+      if (folds) bad.push(`${c} now folds back — remove it from KNOWN and close the BACKLOG entry`);
+      else ok(`KNOWN LIMIT: ${heard} folds as one run, ${env.normalizeChinese(heard, c)} — dormant drill line`);
+    } else if (!folds) bad.push(`${c} heard as ${heard} → ${env.normalizeChinese(heard, c)}`);
+    if ((c.match(NUM) || []).some(r => r.length > 1 && !/[十百千]/.test(r))) digitRead++;
+    if (c.includes('兩')) {
+      withLoeng++;
+      const slip = c.replace(/兩/g, '二');
+      if (env.normalizeChinese(slip, c) === env.normalizeChinese(c)) bad.push(`${slip} folded into ${c} — a recognised 二 was rewritten`);
+    }
+  }
+  if (bad.length) bad.forEach(b => fail(b));
+  else ok(`all ${withNum} corpus lines with a numeral fold back from digits, incl. ${withLoeng} with 兩 and ${digitRead} read digit by digit; none with 兩 accepts a recognised 二`);
 }
 
 console.log('');
