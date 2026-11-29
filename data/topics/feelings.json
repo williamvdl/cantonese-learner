@@ -58,8 +58,8 @@
         },
         {
           "id": "feelings-009",
-          "c": "無聊",
-          "j": "mou4 liu4",
+          "c": "悶",
+          "j": "mun6",
           "e": "Bored"
         },
         {
@@ -168,14 +168,14 @@
         },
         {
           "sid": "feelings-t1-s05",
-          "c": "點解你嬲？",
-          "j": "dim2 gaai3 nei5 nau1?",
+          "c": "點解你嬲呀？",
+          "j": "dim2 gaai2 nei5 nau1 aa3?",
           "e": "Why are you angry?",
-          "note": "嬲 (nau1) is the Cantonese for \"angry / annoyed\" — 你嬲咩？(nei5 nau1 me1?) \"are you angry?\". Another distinctively Cantonese character (Mandarin would use 生氣 (saang1 hei3)).",
+          "note": "嬲 (nau1) is the Cantonese for \"angry, annoyed\" — 你嬲咩？ (nei5 nau1 me1?) \"are you angry?\". Another distinctively Cantonese character: Mandarin would use 生氣 (saang1 hei3).",
           "bd": [
             {
               "c": "點解",
-              "j": "dim2 gaai3",
+              "j": "dim2 gaai2",
               "e": "why"
             },
             {
@@ -187,22 +187,184 @@
               "c": "嬲",
               "j": "nau1",
               "e": "angry"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "feelings-t1-s13",
+          "c": "佢今日唔開心。",
+          "j": "keoi5 gam1 jat6 m4 hoi1 sam1.",
+          "e": "She's unhappy today.",
+          "note": "<strong>唔開心</strong> (m4 hoi1 sam1) \"unhappy\" is 開心 (hoi1 sam1) \"happy\" with 唔 (m4) \"not\" in front.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "唔開心",
+              "j": "m4 hoi1 sam1",
+              "e": "unhappy"
+            }
+          ]
+        },
+        {
+          "sid": "feelings-t1-s14",
+          "c": "我好驚狗。",
+          "j": "ngo5 hou2 geng1 gau2.",
+          "e": "I'm really scared of dogs.",
+          "note": "<strong>驚</strong> (geng1) \"be scared of\" takes the thing straight after it, with no word for \"of\": 驚狗 (geng1 gau2) \"scared of dogs\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "驚",
+              "j": "geng1",
+              "e": "am scared of"
+            },
+            {
+              "c": "狗",
+              "j": "gau2",
+              "e": "dogs"
+            }
+          ]
+        },
+        {
+          "sid": "feelings-t1-s15",
+          "c": "啲細路好興奮。",
+          "j": "di1 sai3 lou6 hou2 hing1 fan5.",
+          "e": "The kids are really excited.",
+          "note": "<strong>興奮</strong> (hing1 fan5) is \"excited\", in the good sense.",
+          "bd": [
+            {
+              "c": "啲",
+              "j": "di1",
+              "e": "the"
+            },
+            {
+              "c": "細路",
+              "j": "sai3 lou6",
+              "e": "kids"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "興奮",
+              "j": "hing1 fan5",
+              "e": "excited"
+            }
+          ]
+        },
+        {
+          "sid": "feelings-t1-s16",
+          "c": "我好悶。",
+          "j": "ngo5 hou2 mun6.",
+          "e": "I'm so bored.",
+          "note": "<strong>悶</strong> (mun6) is the everyday word for \"bored\" — and, about a thing, \"boring\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "so"
+            },
+            {
+              "c": "悶",
+              "j": "mun6",
+              "e": "bored"
+            }
+          ]
+        },
+        {
+          "sid": "feelings-t1-s17",
+          "c": "唔好傷心啦。",
+          "j": "m4 hou2 soeng1 sam1 laa1.",
+          "e": "Don't be sad.",
+          "note": "<strong>傷心</strong> (soeng1 sam1), literally \"hurt heart\", is \"sad, upset\" — stronger than 唔開心 (m4 hoi1 sam1) \"unhappy\".",
+          "bd": [
+            {
+              "c": "唔好",
+              "j": "m4 hou2",
+              "e": "don't"
+            },
+            {
+              "c": "傷心",
+              "j": "soeng1 sam1",
+              "e": "be sad"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(gently)"
             }
           ]
         }
       ],
       "convo": {
-        "title": "Comforting a friend",
+        "title": "Exam nerves",
         "speakers": [
           "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "我今日好唔開心。",
-            "j": "ngo5 gam1 jat6 hou2 m4 hoi1 sam1.",
-            "e": "I'm really unhappy today.",
+            "c": "你做咩唔開心呀？",
+            "j": "nei5 zou6 me1 m4 hoi1 sam1 aa3?",
+            "e": "Why are you unhappy?",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "做咩",
+                "j": "zou6 me1",
+                "e": "why"
+              },
+              {
+                "c": "唔開心",
+                "j": "m4 hoi1 sam1",
+                "e": "unhappy"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我聽日考試，好緊張。",
+            "j": "ngo5 ting1 jat6 haau2 si5, hou2 gan2 zoeng1.",
+            "e": "I've got an exam tomorrow. I'm really nervous.",
             "bd": [
               {
                 "c": "我",
@@ -210,9 +372,46 @@
                 "e": "I"
               },
               {
-                "c": "今日",
-                "j": "gam1 jat6",
-                "e": "today"
+                "c": "聽日",
+                "j": "ting1 jat6",
+                "e": "tomorrow"
+              },
+              {
+                "c": "考試",
+                "j": "haau2 si5",
+                "e": "have an exam"
+              },
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "really"
+              },
+              {
+                "c": "緊張",
+                "j": "gan2 zoeng1",
+                "e": "nervous"
+              }
+            ]
+          },
+          {
+            "c": "唔使驚，你好努力㗎。",
+            "j": "m4 sai2 geng1, nei5 hou2 nou5 lik6 gaa3.",
+            "e": "Nothing to be scared of — you've worked really hard.",
+            "bd": [
+              {
+                "c": "唔使",
+                "j": "m4 sai2",
+                "e": "no need to"
+              },
+              {
+                "c": "驚",
+                "j": "geng1",
+                "e": "be scared"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
                 "c": "好",
@@ -220,88 +419,54 @@
                 "e": "very"
               },
               {
-                "c": "唔開心",
-                "j": "m4 hoi1 sam1",
-                "e": "unhappy"
+                "c": "努力",
+                "j": "nou5 lik6",
+                "e": "hard-working"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
               }
             ]
           },
           {
             "u": true,
-            "c": "點解呀？發生咗咩事？",
-            "j": "dim2 gaai3 aa3? faat3 sang1 zo2 me1 si6?",
-            "e": "Why? What happened?",
+            "c": "我驚唔記得啲答案。",
+            "j": "ngo5 geng1 m4 gei3 dak1 di1 daap3 on3.",
+            "e": "I'm scared I'll forget the answers.",
             "bd": [
               {
-                "c": "點解",
-                "j": "dim2 gaai3",
-                "e": "why"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(soft particle)"
+                "c": "驚",
+                "j": "geng1",
+                "e": "am scared"
               },
               {
-                "c": "發生",
-                "j": "faat3 sang1",
-                "e": "happen"
+                "c": "唔記得",
+                "j": "m4 gei3 dak1",
+                "e": "forget"
               },
               {
-                "c": "咗",
-                "j": "zo2",
-                "e": "(completed)"
+                "c": "啲",
+                "j": "di1",
+                "e": "the"
               },
               {
-                "c": "咩事",
-                "j": "me1 si6",
-                "e": "what thing"
+                "c": "答案",
+                "j": "daap3 on3",
+                "e": "answers"
               }
             ]
           },
           {
-            "u": false,
-            "c": "工作好辛苦，又有好多嘢做。",
-            "j": "gung1 zok3 hou2 san1 fu2, jau6 jau5 hou2 do1 je5 zou6.",
-            "e": "Work is exhausting, and so much to do.",
-            "bd": [
-              {
-                "c": "工作",
-                "j": "gung1 zok3",
-                "e": "work"
-              },
-              {
-                "c": "好辛苦",
-                "j": "hou2 san1 fu2",
-                "e": "very tough"
-              },
-              {
-                "c": "又",
-                "j": "jau6",
-                "e": "and"
-              },
-              {
-                "c": "有",
-                "j": "jau5",
-                "e": "there is"
-              },
-              {
-                "c": "好多",
-                "j": "hou2 do1",
-                "e": "a lot of"
-              },
-              {
-                "c": "嘢做",
-                "j": "je5 zou6",
-                "e": "things to do"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "唔好擔心，慢慢嚟。",
-            "j": "m4 hou2 daam1 sam1, maan6 maan6 lai4.",
-            "e": "Don't worry, take it slow.",
+            "c": "唔好擔心，你一定得嘅。",
+            "j": "m4 hou2 daam1 sam1, nei5 jat1 ding6 dak1 ge3.",
+            "e": "Don't worry — you'll be fine.",
             "bd": [
               {
                 "c": "唔好",
@@ -314,27 +479,37 @@
                 "e": "worry"
               },
               {
-                "c": "慢慢",
-                "j": "maan6 maan6",
-                "e": "slowly"
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
-                "c": "嚟",
-                "j": "lai4",
-                "e": "(come / do it)"
+                "c": "一定",
+                "j": "jat1 ding6",
+                "e": "definitely"
+              },
+              {
+                "c": "得",
+                "j": "dak1",
+                "e": "will be fine"
+              },
+              {
+                "c": "嘅",
+                "j": "ge3",
+                "e": "(assuring)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "多謝你聽我講。",
-            "j": "do1 ze6 nei5 teng1 ngo5 gong2.",
-            "e": "Thanks for listening to me.",
+            "u": true,
+            "c": "多謝你，我開心咗啲。",
+            "j": "do1 ze6 nei5, ngo5 hoi1 sam1 zo2 di1.",
+            "e": "Thanks — I feel a bit happier now.",
             "bd": [
               {
                 "c": "多謝",
                 "j": "do1 ze6",
-                "e": "thank you"
+                "e": "thank"
               },
               {
                 "c": "你",
@@ -342,52 +517,14 @@
                 "e": "you"
               },
               {
-                "c": "聽",
-                "j": "teng1",
-                "e": "listen"
-              },
-              {
                 "c": "我",
                 "j": "ngo5",
-                "e": "me"
+                "e": "I"
               },
               {
-                "c": "講",
-                "j": "gong2",
-                "e": "talk / speak"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "唔使客氣，我哋係朋友。",
-            "j": "m4 sai2 haak3 hei3, ngo5 dei6 hai6 pang4 jau5.",
-            "e": "Don't mention it, we're friends.",
-            "bd": [
-              {
-                "c": "唔使",
-                "j": "m4 sai2",
-                "e": "no need"
-              },
-              {
-                "c": "客氣",
-                "j": "haak3 hei3",
-                "e": "polite / formal"
-              },
-              {
-                "c": "我哋",
-                "j": "ngo5 dei6",
-                "e": "we"
-              },
-              {
-                "c": "係",
-                "j": "hai6",
-                "e": "are"
-              },
-              {
-                "c": "朋友",
-                "j": "pang4 jau5",
-                "e": "friends"
+                "c": "開心咗啲",
+                "j": "hoi1 sam1 zo2 di1",
+                "e": "feel a bit happier"
               }
             ]
           }
@@ -957,5 +1094,5 @@
     }
   },
   "_idSeq": 20,
-  "_sidSeq": 12
+  "_sidSeq": 17
 }

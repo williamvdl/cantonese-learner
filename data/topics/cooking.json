@@ -72,10 +72,10 @@
       "sentences": [
         {
           "sid": "cooking-t1-s01",
-          "c": "我喺度煮飯。",
-          "j": "ngo5 hai2 dou6 zyu2 faan6.",
+          "c": "我煮緊飯。",
+          "j": "ngo5 zyu2 gan2 faan6.",
           "e": "I'm cooking.",
-          "note": "喺度 (hai2 dou6), literally \"at here\", placed before a verb signals you're in the middle of doing it — 喺度煮飯 (hai2 dou6 zyu2 faan6) \"(I'm) cooking right now\". A common alternative to the 緊 (gan2) \"-ing\" marker. 煮飯 (zyu2 faan6) is \"to cook\".",
+          "note": "<strong>煮</strong> (zyu2) is \"cook\", and 緊 (gan2) after a verb marks it as happening now: 煮緊飯 (zyu2 gan2 faan6) \"cooking\". 煮飯 (zyu2 faan6), literally \"cook rice\", is making any meal.",
           "bd": [
             {
               "c": "我",
@@ -83,14 +83,14 @@
               "e": "I"
             },
             {
-              "c": "喺度",
-              "j": "hai2 dou6",
-              "e": "am here / currently"
+              "c": "煮緊",
+              "j": "zyu2 gan2",
+              "e": "am cooking"
             },
             {
-              "c": "煮飯",
-              "j": "zyu2 faan6",
-              "e": "cook"
+              "c": "飯",
+              "j": "faan6",
+              "e": "(a meal)"
             }
           ]
         },
@@ -194,160 +194,257 @@
               "e": "fried rice"
             }
           ]
+        },
+        {
+          "sid": "cooking-t1-s06",
+          "c": "呢個鑊好重。",
+          "j": "ni1 go3 wok6 hou2 cung5.",
+          "e": "This wok is heavy.",
+          "note": "<strong>鑊</strong> (wok6) is the word English borrowed as \"wok\". It takes the all-purpose classifier 個 (go3).",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this"
+            },
+            {
+              "c": "鑊",
+              "j": "wok6",
+              "e": "wok"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "重",
+              "j": "cung5",
+              "e": "heavy"
+            }
+          ]
+        },
+        {
+          "sid": "cooking-t1-s07",
+          "c": "落少少油。",
+          "j": "lok6 siu2 siu2 jau4.",
+          "e": "Put in a little oil.",
+          "note": "<strong>油</strong> (jau4) is oil. It goes in with 落 (lok6), literally \"drop\" — the everyday word for putting something into the pot or wok.",
+          "bd": [
+            {
+              "c": "落",
+              "j": "lok6",
+              "e": "put in"
+            },
+            {
+              "c": "少少",
+              "j": "siu2 siu2",
+              "e": "a little"
+            },
+            {
+              "c": "油",
+              "j": "jau4",
+              "e": "oil"
+            }
+          ]
+        },
+        {
+          "sid": "cooking-t1-s08",
+          "c": "唔好落太多糖。",
+          "j": "m4 hou2 lok6 taai3 do1 tong4.",
+          "e": "Don't put in too much sugar.",
+          "note": "<strong>糖</strong> (tong4) is sugar. 太 (taai3) \"too\" goes before an amount: 太多 (taai3 do1) \"too much\".",
+          "bd": [
+            {
+              "c": "唔好",
+              "j": "m4 hou2",
+              "e": "don't"
+            },
+            {
+              "c": "落",
+              "j": "lok6",
+              "e": "put in"
+            },
+            {
+              "c": "太多",
+              "j": "taai3 do1",
+              "e": "too much"
+            },
+            {
+              "c": "糖",
+              "j": "tong4",
+              "e": "sugar"
+            }
+          ]
+        },
+        {
+          "sid": "cooking-t1-s09",
+          "c": "啲食材好新鮮。",
+          "j": "di1 sik6 coi4 hou2 san1 sin1.",
+          "e": "The ingredients are really fresh.",
+          "note": "<strong>食材</strong> (sik6 coi4) is everything that goes into a dish — literally \"eating materials\".",
+          "bd": [
+            {
+              "c": "啲",
+              "j": "di1",
+              "e": "the"
+            },
+            {
+              "c": "食材",
+              "j": "sik6 coi4",
+              "e": "ingredients"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "新鮮",
+              "j": "san1 sin1",
+              "e": "fresh"
+            }
+          ]
+        },
+        {
+          "sid": "cooking-t1-s10",
+          "c": "醬油喺邊度？",
+          "j": "zoeng3 jau4 hai2 bin1 dou6?",
+          "e": "Where's the soy sauce?",
+          "note": "<strong>醬油</strong> (zoeng3 jau4) is soy sauce. You will also hear 豉油 (si6 jau4) for the same bottle; both are fine.",
+          "bd": [
+            {
+              "c": "醬油",
+              "j": "zoeng3 jau4",
+              "e": "soy sauce"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "is at"
+            },
+            {
+              "c": "邊度",
+              "j": "bin1 dou6",
+              "e": "where"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Cooking together",
+        "title": "Making fried rice",
         "speakers": [
           "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你今晚煮咩呀？",
-            "j": "nei5 gam1 maan5 zyu2 me1 aa3?",
-            "e": "What are you cooking tonight?",
+            "c": "個鑊熱咗，落油啦。",
+            "j": "go3 wok6 jit6 zo2, lok6 jau4 laa1.",
+            "e": "The wok's hot — put the oil in.",
             "bd": [
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "個",
+                "j": "go3",
+                "e": "the"
               },
               {
-                "c": "今晚",
-                "j": "gam1 maan5",
-                "e": "tonight"
+                "c": "鑊",
+                "j": "wok6",
+                "e": "wok"
               },
               {
-                "c": "煮",
-                "j": "zyu2",
-                "e": "cook"
+                "c": "熱咗",
+                "j": "jit6 zo2",
+                "e": "has got hot"
               },
               {
-                "c": "咩",
-                "j": "me1",
-                "e": "what"
+                "c": "落",
+                "j": "lok6",
+                "e": "put in"
+              },
+              {
+                "c": "油",
+                "j": "jau4",
+                "e": "oil"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(go ahead)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "落幾多油呀？",
+            "j": "lok6 gei2 do1 jau4 aa3?",
+            "e": "How much oil?",
+            "bd": [
+              {
+                "c": "落",
+                "j": "lok6",
+                "e": "put in"
+              },
+              {
+                "c": "幾多",
+                "j": "gei2 do1",
+                "e": "how much"
+              },
+              {
+                "c": "油",
+                "j": "jau4",
+                "e": "oil"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(soft particle)"
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "少少得喇，跟住落飯。",
+            "j": "siu2 siu2 dak1 laa3, gan1 zyu6 lok6 faan6.",
+            "e": "Just a little. Then the rice.",
+            "bd": [
+              {
+                "c": "少少",
+                "j": "siu2 siu2",
+                "e": "a little"
+              },
+              {
+                "c": "得",
+                "j": "dak1",
+                "e": "will do"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(that's it)"
+              },
+              {
+                "c": "跟住",
+                "j": "gan1 zyu6",
+                "e": "then"
+              },
+              {
+                "c": "落",
+                "j": "lok6",
+                "e": "put in"
+              },
+              {
+                "c": "飯",
+                "j": "faan6",
+                "e": "rice"
               }
             ]
           },
           {
             "u": true,
-            "c": "我想炒個菜，蒸條魚。",
-            "j": "ngo5 soeng2 caau2 go3 coi3, zing1 tiu4 jyu2.",
-            "e": "I want to stir-fry vegetables and steam a fish.",
-            "bd": [
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
-              },
-              {
-                "c": "想",
-                "j": "soeng2",
-                "e": "want to"
-              },
-              {
-                "c": "炒",
-                "j": "caau2",
-                "e": "stir-fry"
-              },
-              {
-                "c": "個菜",
-                "j": "go3 coi3",
-                "e": "vegetables"
-              },
-              {
-                "c": "蒸",
-                "j": "zing1",
-                "e": "steam"
-              },
-              {
-                "c": "條魚",
-                "j": "tiu4 jyu2",
-                "e": "a fish"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "要幫手嗎？",
-            "j": "jiu3 bong1 sau2 maa3?",
-            "e": "Need help?",
-            "bd": [
-              {
-                "c": "要",
-                "j": "jiu3",
-                "e": "need"
-              },
-              {
-                "c": "幫手",
-                "j": "bong1 sau2",
-                "e": "help"
-              },
-              {
-                "c": "嗎",
-                "j": "maa3",
-                "e": "(yes/no)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好呀，幫我切啲菜。",
-            "j": "hou2 aa3, bong1 ngo5 cit3 di1 coi3.",
-            "e": "Sure, help me cut some vegetables.",
-            "bd": [
-              {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "sure"
-              },
-              {
-                "c": "幫我",
-                "j": "bong1 ngo5",
-                "e": "help me"
-              },
-              {
-                "c": "切",
-                "j": "cit3",
-                "e": "cut"
-              },
-              {
-                "c": "啲菜",
-                "j": "di1 coi3",
-                "e": "some vegetables"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "加唔加醬油？",
-            "j": "gaa1 m4 gaa1 zoeng3 jau4?",
-            "e": "Add soy sauce or not?",
-            "bd": [
-              {
-                "c": "加唔加",
-                "j": "gaa1 m4 gaa1",
-                "e": "add or not"
-              },
-              {
-                "c": "醬油",
-                "j": "zoeng3 jau4",
-                "e": "soy sauce"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "加少少，唔該。",
-            "j": "gaa1 siu2 siu2, m4 goi1.",
-            "e": "A little, thanks.",
+            "c": "加啲鹽，係咪？",
+            "j": "gaa1 di1 jim4, hai6 mai6?",
+            "e": "Add some salt, right?",
             "bd": [
               {
                 "c": "加",
@@ -355,13 +452,133 @@
                 "e": "add"
               },
               {
-                "c": "少少",
-                "j": "siu2 siu2",
-                "e": "a little"
+                "c": "啲",
+                "j": "di1",
+                "e": "some"
               },
               {
-                "c": "唔該",
-                "j": "m4 goi1",
+                "c": "鹽",
+                "j": "jim4",
+                "e": "salt"
+              },
+              {
+                "c": "係咪",
+                "j": "hai6 mai6",
+                "e": "right?"
+              }
+            ]
+          },
+          {
+            "c": "等陣！嗰樽係糖嚟㗎！",
+            "j": "dang2 zan6! go2 zeon1 hai6 tong4 lai4 gaa3!",
+            "e": "Wait! That jar's sugar!",
+            "bd": [
+              {
+                "c": "等陣",
+                "j": "dang2 zan6",
+                "e": "wait"
+              },
+              {
+                "c": "嗰",
+                "j": "go2",
+                "e": "that"
+              },
+              {
+                "c": "樽",
+                "j": "zeon1",
+                "e": "jar"
+              },
+              {
+                "c": "係",
+                "j": "hai6",
+                "e": "is"
+              },
+              {
+                "c": "糖",
+                "j": "tong4",
+                "e": "sugar"
+              },
+              {
+                "c": "嚟㗎",
+                "j": "lai4 gaa3",
+                "e": "(it really is)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "吓？咁鹽喺邊度？",
+            "j": "haa2? gam2 jim4 hai2 bin1 dou6?",
+            "e": "What? So where's the salt?",
+            "bd": [
+              {
+                "c": "吓",
+                "j": "haa2",
+                "e": "what?"
+              },
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "so"
+              },
+              {
+                "c": "鹽",
+                "j": "jim4",
+                "e": "salt"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "is at"
+              },
+              {
+                "c": "邊度",
+                "j": "bin1 dou6",
+                "e": "where"
+              }
+            ]
+          },
+          {
+            "c": "喺醬油旁邊。",
+            "j": "hai2 zoeng3 jau4 pong4 bin1.",
+            "e": "Next to the soy sauce.",
+            "bd": [
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "it's at"
+              },
+              {
+                "c": "醬油",
+                "j": "zoeng3 jau4",
+                "e": "soy sauce"
+              },
+              {
+                "c": "旁邊",
+                "j": "pong4 bin1",
+                "e": "beside"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "搵到喇，多謝！",
+            "j": "wan2 dou2 laa3, do1 ze6!",
+            "e": "Found it — thanks!",
+            "bd": [
+              {
+                "c": "搵到",
+                "j": "wan2 dou2",
+                "e": "found it"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              },
+              {
+                "c": "多謝",
+                "j": "do1 ze6",
                 "e": "thanks"
               }
             ]
@@ -371,5 +588,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

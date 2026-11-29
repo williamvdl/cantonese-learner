@@ -1,0 +1,86 @@
+# Batch 4 pass A2 — ChatGPT (free tier, default model; William could not see the model name), 2026-11-28.
+# Reply arrived as one line; split back into one line per ID, text otherwise unchanged.
+O-S1 | 我鍾意紅色。 | ngo5 zung1 ji3 hung4 sik1 | 我好鍾意紅色。 | ngo5 hou2 zung1 ji3 hung4 sik1
+O-S2 | 我架車係藍色。 | ngo5 gaa3 ce1 hai6 laam4 sik1 | |
+O-S3 | 呢件衫係白色。 | ni1 gin6 saam1 hai6 baak6 sik1 | 呢件上衣係白色。 | ni1 gin6 soeng6 ji1 hai6 baak6 sik1
+O-S4 | 佢着住綠色嘅褲。 | keoi5 zoek3 zyu6 luk6 sik1 ge3 fu3 | 佢着緊綠色褲。 | keoi5 zoek3 gan2 luk6 sik1 fu3
+O-S5 | 我唔鍾意黃色。 | ngo5 m4 zung1 ji3 wong4 sik1 | 我唔係咁鍾意黃色。 | ngo5 m4 hai6 gam3 zung1 ji3 wong4 sik1
+O-S6 | 我要橙色嗰個。 | ngo5 jiu3 caang2 sik1 go2 go3 | 我想要橙色嗰個。 | ngo5 soeng2 jiu3 caang2 sik1 go2 go3
+O-S7 | 請問有冇紫色？ | cing2 man6 jau5 mou5 zi2 sik1 | 有冇紫色呀？ | jau5 mou5 zi2 sik1 aa3
+O-S8 | 我隻貓係黑色。 | ngo5 zek3 maau1 hai6 hak1 sik1 | |
+O-S9 | 佢好鍾意粉紅色。 | keoi5 hou2 zung1 ji3 fan2 hung4 sik1 | 佢非常鍾意粉紅色。 | keoi5 fei1 soeng4 zung1 ji3 fan2 hung4 sik1
+O-S10 | 我想買對啡色鞋。 | ngo5 soeng2 maai5 deoi3 fe1 sik1 haai4 | 我想買啡色嘅鞋。 | ngo5 soeng2 maai5 fe1 sik1 ge3 haai4
+O-C1 | 爸爸，我要粉紅色嘅顏色呀！ | baa4 baa1, ngo5 jiu3 fan2 hung4 sik1 ge3 ngaan4 sik1 aa3 | 爸爸，我要粉紅色呀！ | baa4 baa1, ngo5 jiu3 fan2 hung4 sik1 aa3
+O-C2 | 冇粉紅色喎，不如用紫色啦。 | mou5 fan2 hung4 sik1 wo3, bat1 jyu4 jung6 zi2 sik1 laa1 | 冇粉紅色呀，用紫色好唔好？ | mou5 fan2 hung4 sik1 aa3, jung6 zi2 sik1 hou2 m4 hou2
+O-C3 | 唔得呀，條魚一定要粉紅色！ | m4 dak1 aa3, tiu4 jyu2 jat1 ding6 jiu3 fan2 hung4 sik1 | 唔得，我條魚要粉紅色㗎！ | m4 dak1, ngo5 tiu4 jyu2 jiu3 fan2 hung4 sik1 gaa3
+O-C4 | 我哋溝紅色同白色，就會變粉紅色。 | ngo5 dei6 kau1 hung4 sik1 tung4 baak6 sik1, zau6 wui5 bin3 fan2 hung4 sik1 | 將紅色加白色，就會變粉紅色。 | zoeng1 hung4 sik1 gaa1 baak6 sik1, zau6 wui5 bin3 fan2 hung4 sik1
+O-C5 | 嘩！真係變咗粉紅色呀！ | waa1, zan1 hai6 bin3 zo2 fan2 hung4 sik1 aa3 | 嘩！真係得咗！ | waa1, zan1 hai6 dak1 zo2
+O-C6 | 畫得好靚呀！隻眼畫黑色啦。 | waa6 dak1 hou2 leng3 aa3, zek3 ngaan5 waa6 hak1 sik1 laa1 | 好靚呀！不如用黑色畫隻眼啦。 | hou2 leng3 aa3, bat1 jyu4 jung6 hak1 sik1 waa6 zek3 ngaan5 laa1
+K-S1 | 我而家煮緊飯。 | ngo5 ji4 gaa1 zyu2 gan2 faan6 | 我而家煮緊嘢食。 | ngo5 ji4 gaa1 zyu2 gan2 je5 sik6
+K-S2 | 加多啲鹽呀。 | gaa1 do1 di1 jim4 aa3 | 落多啲鹽呀。 | lok6 do1 di1 jim4 aa3
+K-S3 | 我鍾意食蒸魚。 | ngo5 zung1 ji3 sik6 zing1 jyu2 | 蒸魚係我鍾意食嘅餸。 | zing1 jyu2 hai6 ngo5 zung1 ji3 sik6 ge3 sung3
+K-S4 | 切啲菜呀。 | cit3 di1 coi3 aa3 | 幫手切啲菜呀。 | bong1 sau2 cit3 di1 coi3 aa3
+K-S5 | 你識唔識整炒飯呀？ | nei5 sik1 m4 sik1 zing2 caau2 faan6 aa3 | 你知唔知點整炒飯呀？ | nei5 zi1 m4 zi1 dim2 zing2 caau2 faan6 aa3
+K-S6 | 呢隻鑊好重。 | ni1 zek3 wok6 hou2 cung5 | 呢個鑊好重呀。 | ni1 go3 wok6 hou2 cung5
+K-S7 | 落少少油落鑊呀。 | lok6 siu2 siu2 jau4 lok6 wok6 aa3 | 加少少油就得啦。 | gaa1 siu2 siu2 jau4 zau6 dak1 laa1
+K-S8 | 糖唔好落咁多呀。 | tong4 m4 hou2 lok6 gam3 do1 aa3 | 糖唔好落太多呀。 | tong4 m4 hou2 lok6 taai3 do1 aa3
+K-S9 | 啲食材好新鮮，今朝買㗎。 | di1 sik6 coi4 hou2 san1 sin1, gam1 ziu1 maai5 gaa3 | 啲食材好靚，今朝先買㗎。 | di1 sik6 coi4 hou2 leng3, gam1 ziu1 sin1 maai5 gaa3
+K-S10 | 醬油喺邊度呀？ | zoeng3 jau4 hai2 bin1 dou6 aa3 | 醬油放咗喺邊呀？ | zoeng3 jau4 fong3 zo2 hai2 bin1 aa3
+K-C1 | 個鑊熱好喇，先落油。 | go3 wok6 jit6 hou2 laa3, sin1 lok6 jau4 | 鑊準備好喇，先落油。 | wok6 zeon2 bei6 hou2 laa3, sin1 lok6 jau4
+K-C2 | 要落幾多油呀？ | jiu3 lok6 gei2 do1 jau4 aa3 | 落幾多先啱呀？ | lok6 gei2 do1 sin1 ngaam1 aa3
+K-C3 | 落少少就夠喇，跟住落飯。 | lok6 siu2 siu2 zau6 gau3 laa3, gan1 zyu6 lok6 faan6 | 少少就得喇，之後落飯。 | siu2 siu2 zau6 dak1 laa3, zi1 hau6 lok6 faan6
+K-C4 | 跟住落鹽，係咪呀？ | gan1 zyu6 lok6 jim4, hai6 mai6 aa3 | 之後係咪落鹽呀？ | zi1 hau6 hai6 mai6 lok6 jim4 aa3
+K-C5 | 等陣！你攞住嗰樽係糖嚟㗎！ | dang2 zan6, nei5 lo2 zyu6 go2 zeon1 hai6 tong4 lai4 gaa3 | 唔係呀！嗰樽係糖嚟㗎！ | m4 hai6 aa3, go2 zeon1 hai6 tong4 lai4 gaa3
+K-C6 | 吓？咁鹽喺邊度呀？ | haa5, gam3 jim4 hai2 bin1 dou6 aa3 | 咦？鹽喺邊呀？ | ji2, jim4 hai2 bin1 aa3
+K-C7 | 喺嗰支樽隔籬。 | hai2 go2 zi1 zeon1 gaak3 lei4 | 喺另一支樽隔籬呀。 | hai2 ling6 jat1 zi1 zeon1 gaak3 lei4 aa3
+K-C8 | 搵到喇，唔該晒！ | wan2 dou2 laa3, m4 goi1 saai3 | 搵到喇，多謝你呀！ | wan2 dou2 laa3, do1 ze6 nei5 aa3
+R-S1 | 向左轉。 | hoeng3 zo2 zyun3 | 轉左呀。 | zyun3 zo2 aa3
+R-S2 | 你一直行就會到。 | nei5 jat1 zik6 haang4 zau6 wui5 dou3 | 一直行就到喇。 | jat1 zik6 haang4 zau6 dou3 laa3
+R-S3 | 再行前啲，喺前面。 | zoi3 haang4 cin4 di1, hai2 cin4 min6 | 喺前面再行前少少。 | hai2 cin4 min6 zoi3 haang4 cin4 siu2 siu2
+R-S4 | 好近，行一陣就到。 | hou2 kan5, haang4 jat1 zan6 zau6 dou3 | 好近，行幾分鐘就到。 | hou2 kan5, haang4 gei2 fan1 zung1 zau6 dou3
+R-S5 | 就喺呢度對面。 | zau6 hai2 ni1 dou6 deoi3 min6 | 喺馬路對面。 | hai2 maa5 lou6 deoi3 min6
+R-S6 | 洗手間喺左邊。 | sai2 sau2 gaan1 hai2 zo2 bin1 | 廁所喺左邊。 | ci3 so2 hai2 zo2 bin1
+R-S7 | 火車站喺右邊。 | fo2 ce1 zaam6 hai2 jau6 bin1 | 車站喺右邊。 | ce1 zaam6 hai2 jau6 bin1
+R-S8 | 喺酒店後面。 | hai2 zau2 dim3 hau6 min6 | 喺酒店後邊。 | hai2 zau2 dim3 hau6 bin1
+R-S9 | 附近有冇便利店呀？ | fu6 gan6 jau5 mou5 bin6 lei6 dim3 aa3 | 呢附近有冇士多呀？ | ni1 fu6 gan6 jau5 mou5 si6 do1 aa3
+R-S10 | 要行好遠嗎？ | jiu3 haang4 hou2 jyun5 maa3 | 係咪要行好耐呀？ | hai6 mai6 jiu3 haang4 hou2 noi6 aa3
+R-C1 | 唔該，附近有冇車站呀？ | m4 goi1, fu6 gan6 jau5 mou5 ce1 zaam6 aa3 | 唔該，呢附近有冇地鐵站呀？ | m4 goi1, ni1 fu6 gan6 jau5 mou5 dei6 tit3 zaam6 aa3
+R-C2 | 有呀，喺銀行後面。 | jau5 aa3, hai2 ngan4 hong4 hau6 min6 | 有，喺銀行後邊。 | jau5, hai2 ngan4 hong4 hau6 bin1
+R-C3 | 銀行喺邊度呀？ | ngan4 hong4 hai2 bin1 dou6 aa3 | 請問銀行喺邊呀？ | cing2 man6 ngan4 hong4 hai2 bin1 aa3
+R-C4 | 一直行，銀行喺左邊。 | jat1 zik6 haang4, ngan4 hong4 hai2 zo2 bin1 | 你一直行，銀行喺左手邊。 | nei5 jat1 zik6 haang4, ngan4 hong4 hai2 zo2 sau2 bin1
+R-C5 | 你話喺右邊呀？ | nei5 waa6 hai2 jau6 bin1 aa3 | 係咪喺右邊呀？ | hai6 mai6 hai2 jau6 bin1 aa3
+R-C6 | 唔係，喺左邊呀。 | m4 hai6, hai2 zo2 bin1 aa3 | 唔係呀，係左邊。 | m4 hai6 aa3, hai6 zo2 bin1
+R-C7 | 明白喇，唔該晒你呀！ | ming4 baak6 laa3, m4 goi1 saai3 nei5 aa3 | 知道喇，多謝你呀！ | zi1 dou6 laa3, do1 ze6 nei5 aa3
+R-C8 | 唔使客氣。 | m4 sai2 haak3 hei3 | 小事啫。 | siu2 si6 ze1
+E-S1 | 救命呀！ | gau3 meng6 aa3 | 救命！ | gau3 meng6
+E-S2 | 快啲叫救護車呀！ | faai3 di1 giu3 gau3 wu6 ce1 aa3 | 幫手叫救護車呀！ | bong1 sau2 giu3 gau3 wu6 ce1 aa3
+E-S3 | 有人受傷呀。 | jau5 jan4 sau6 soeng1 aa3 | 有人整親呀。 | jau5 jan4 zing2 can1 aa3
+E-S4 | 快啲報警呀！ | faai3 di1 bou3 ging2 aa3 | 你報警啦！ | nei5 bou3 ging2 laa1
+E-S5 | 急症室喺邊度呀？ | gap1 zing3 sat1 hai2 bin1 dou6 aa3 | 醫院急症室喺邊呀？ | ji1 jyun2 gap1 zing3 sat1 hai2 bin1 aa3
+E-S6 | 廚房有火呀！ | cyu4 fong2 jau5 fo2 aa3 | 廚房着火呀！ | cyu4 fong2 zoek6 fo2 aa3
+E-S7 | 呢度好危險！ | ni1 dou6 hou2 ngai4 him2 | 呢度唔安全！ | ni1 dou6 m4 on1 cyun4
+E-S8 | 大家快啲走！ | daai6 gaa1 faai3 di1 zau2 | 快啲離開呢度！ | faai3 di1 lei4 hoi1 ni1 dou6
+E-S9 | 警察到咗喇。 | ging2 caat3 dou3 zo2 laa3 | 警察嚟咗喇。 | ging2 caat3 lai4 zo2 laa3
+E-S10 | 我已經打咗999。 | ngo5 ji5 ging1 daa2 zo2 gau2 gau2 gau2 | 我已經打咗緊急電話。 | ngo5 ji5 ging1 daa2 zo2 gan2 gap1 din6 waa2
+E-C1 | 999，請問有咩事？ | gau2 gau2 gau2, cing2 man6 jau5 me1 si6 | 你好，呢度係999，有咩可以幫到你？ | nei5 hou2, ni1 dou6 hai6 gau2 gau2 gau2, jau5 me1 ho2 ji5 bong1 dou2 nei5
+E-C2 | 隔籬屋着火呀！ | gaak3 lei4 uk1 zoek6 fo2 aa3 | 我隔籬嗰間屋着火呀！ | ngo5 gaak3 lei4 go2 gaan1 uk1 zoek6 fo2 aa3
+E-C3 | 有冇人受傷呀？ | jau5 mou5 jan4 sau6 soeng1 aa3 | 有冇人整親呀？ | jau5 mou5 jan4 zing2 can1 aa3
+E-C4 | 我睇唔清楚，周圍都係煙。 | ngo5 tai2 m4 cing1 co2, zau1 wai4 dou1 hai6 jin1 | 煙太大，我唔知有冇人受傷。 | jin1 taai3 daai6, ngo5 m4 zi1 jau5 mou5 jan4 sau6 soeng1
+E-C5 | 好危險，請你即刻離開！ | hou2 ngai4 him2, cing2 nei5 zik1 hak1 lei4 hoi1 | 快啲走，唔好留喺入面！ | faai3 di1 zau2, m4 hou2 lau4 hai2 jap6 min6
+E-C6 | 好，我而家走！ | hou2, ngo5 ji4 gaa1 zau2 | 知道喇，我即刻出去！ | zi1 dou6 laa3, ngo5 zik1 hak1 ceot1 heoi3
+F-S1 | 我真係好開心。 | ngo5 zan1 hai6 hou2 hoi1 sam1 | 我開心死喇。 | ngo5 hoi1 sam1 sei2 laa3
+F-S2 | 佢攰到不得了。 | keoi5 gui6 dou3 bat1 dak1 liu5 | 佢好攰呀。 | keoi5 hou2 gui6 aa3
+F-S3 | 唔使擔心。 | m4 sai2 daam1 sam1 | 唔好擔心呀。 | m4 hou2 daam1 sam1 aa3
+F-S4 | 我好緊張。 | ngo5 hou2 gan2 zoeng1 | 我覺得好緊張。 | ngo5 gok3 dak1 hou2 gan2 zoeng1
+F-S5 | 你做咩咁嬲呀？ | nei5 zou6 me1 gam3 nau1 aa3 | 點解你咁嬲呀？ | dim2 gaai2 nei5 gam3 nau1 aa3
+F-S6 | 佢今日唔開心。 | keoi5 gam1 jat6 m4 hoi1 sam1 | 佢今日心情唔好。 | keoi5 gam1 jat6 sam1 cing4 m4 hou2
+F-S7 | 我驚狗。 | ngo5 geng1 gau2 | 我好驚狗。 | ngo5 hou2 geng1 gau2
+F-S8 | 啲小朋友好興奮，等唔切喇。 | di1 siu2 pang4 jau5 hou2 hing1 fan5, dang2 m4 cit3 laa3 | 啲小朋友興奮到等唔切。 | di1 siu2 pang4 jau5 hing1 fan5 dou3 dang2 m4 cit3
+F-S9 | 我冇嘢做，好無聊。 | ngo5 mou5 je5 zou6, hou2 mou4 liu4 | 我悶到死喇。 | ngo5 mun6 dou3 sei2 laa3
+F-S10 | 唔好唔開心啦。 | m4 hou2 m4 hoi1 sam1 laa1 | 唔好傷心啦。 | m4 hou2 soeng1 sam1 laa1
+F-C1 | 你點解咁唔開心呀？ | nei5 dim2 gaai2 gam3 m4 hoi1 sam1 aa3 | 你睇落好似唔開心，發生咩事呀？ | nei5 tai2 lok6 hou2 ci5 m4 hoi1 sam1, faat3 sang1 me1 si6 aa3
+F-C2 | 聽日有考試，我好緊張。 | ting1 jat6 jau5 haau2 si3, ngo5 hou2 gan2 zoeng1 | 聽日要考試，我有啲驚。 | ting1 jat6 jiu3 haau2 si3, ngo5 jau5 di1 geng1
+F-C3 | 唔使驚，你已經好努力喇。 | m4 sai2 geng1, nei5 ji5 ging1 hou2 nou5 lik6 laa3 | 唔使擔心，你準備得好好喇。 | m4 sai2 daam1 sam1, nei5 zeon2 bei6 dak1 hou2 hou2 laa3
+F-C4 | 我驚考試嗰陣會乜都唔記得。 | ngo5 geng1 haau2 si3 go2 zan6 wui5 mat1 dou1 m4 gei3 dak1 | 我驚一入考場就乜都唔記得。 | ngo5 geng1 jat1 jap6 haau2 coeng4 zau6 mat1 dou1 m4 gei3 dak1
+F-C5 | 唔好擔心，一定會順利㗎。 | m4 hou2 daam1 sam1, jat1 ding6 wui5 seon6 lei6 gaa3 | 放心啦，你一定考得好㗎。 | fong3 sam1 laa1, nei5 jat1 ding6 haau2 dak1 hou2 gaa3
+F-C6 | 多謝你呀，我而家好啲喇。 | do1 ze6 nei5 aa3, ngo5 ji4 gaa1 hou2 di1 laa3 | 聽你咁講，我安心咗啲喇。 | teng1 nei5 gam3 gong2, ngo5 on1 sam1 zo2 di1 laa3

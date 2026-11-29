@@ -174,10 +174,125 @@
               "e": "opposite"
             }
           ]
+        },
+        {
+          "sid": "directions-t1-s06",
+          "c": "洗手間喺左邊。",
+          "j": "sai2 sau2 gaan1 hai2 zo2 bin1.",
+          "e": "The toilets are on the left.",
+          "note": "<strong>左邊</strong> (zo2 bin1) is \"the left side\" — 喺左邊 (hai2 zo2 bin1) \"on the left\". For a turn, the 邊 (bin1) drops: 轉左 (zyun3 zo2) \"turn left\".",
+          "bd": [
+            {
+              "c": "洗手間",
+              "j": "sai2 sau2 gaan1",
+              "e": "toilets"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "are on"
+            },
+            {
+              "c": "左邊",
+              "j": "zo2 bin1",
+              "e": "the left"
+            }
+          ]
+        },
+        {
+          "sid": "directions-t1-s07",
+          "c": "地鐵站喺右邊。",
+          "j": "dei6 tit3 zaam6 hai2 jau6 bin1.",
+          "e": "The MTR station is on the right.",
+          "note": "<strong>右邊</strong> (jau6 bin1) is \"the right side\". 地鐵 (dei6 tit3), literally \"ground iron\", is Hong Kong's MTR, and 站 (zaam6) is a station or stop.",
+          "bd": [
+            {
+              "c": "地鐵站",
+              "j": "dei6 tit3 zaam6",
+              "e": "MTR station"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "is on"
+            },
+            {
+              "c": "右邊",
+              "j": "jau6 bin1",
+              "e": "the right"
+            }
+          ]
+        },
+        {
+          "sid": "directions-t1-s08",
+          "c": "喺酒店後面。",
+          "j": "hai2 zau2 dim3 hau6 min6.",
+          "e": "It's behind the hotel.",
+          "note": "<strong>後面</strong> (hau6 min6) \"behind\" goes after the thing it is behind: 酒店後面 (zau2 dim3 hau6 min6) \"behind the hotel\".",
+          "bd": [
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "it's at"
+            },
+            {
+              "c": "酒店",
+              "j": "zau2 dim3",
+              "e": "the hotel"
+            },
+            {
+              "c": "後面",
+              "j": "hau6 min6",
+              "e": "behind"
+            }
+          ]
+        },
+        {
+          "sid": "directions-t1-s09",
+          "c": "附近有冇便利店？",
+          "j": "fu6 gan6 jau5 mou5 bin6 lei6 dim3?",
+          "e": "Is there a convenience store nearby?",
+          "note": "<strong>附近</strong> (fu6 gan6) \"nearby\" comes first: 附近有冇…？ (fu6 gan6 jau5 mou5…?) \"is there a … nearby?\" works for anything you need to find.",
+          "bd": [
+            {
+              "c": "附近",
+              "j": "fu6 gan6",
+              "e": "nearby"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "is there"
+            },
+            {
+              "c": "便利店",
+              "j": "bin6 lei6 dim3",
+              "e": "convenience store"
+            }
+          ]
+        },
+        {
+          "sid": "directions-t1-s10",
+          "c": "遠唔遠呀？",
+          "j": "jyun5 m4 jyun5 aa3?",
+          "e": "Is it far?",
+          "note": "<strong>遠</strong> (jyun5) \"far\" makes its own question as 遠唔遠 (jyun5 m4 jyun5), \"far or not far?\" — the same shape as 識唔識 (sik1 m4 sik1) \"know how or not?\".",
+          "bd": [
+            {
+              "c": "遠唔遠",
+              "j": "jyun5 m4 jyun5",
+              "e": "far or not"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Asking the way to the museum",
+        "title": "Finding the MTR",
         "speakers": [
           "Local",
           "You"
@@ -185,9 +300,9 @@
         "lines": [
           {
             "u": true,
-            "c": "唔該，博物館喺邊度？",
-            "j": "m4 goi1, bok3 mat6 gun2 hai2 bin1 dou6?",
-            "e": "Excuse me, where is the museum?",
+            "c": "唔該，附近有冇地鐵站？",
+            "j": "m4 goi1, fu6 gan6 jau5 mou5 dei6 tit3 zaam6?",
+            "e": "Excuse me, is there an MTR station nearby?",
             "bd": [
               {
                 "c": "唔該",
@@ -195,167 +310,176 @@
                 "e": "excuse me"
               },
               {
-                "c": "博物館",
-                "j": "bok3 mat6 gun2",
-                "e": "museum"
-              },
-              {
-                "c": "喺邊度",
-                "j": "hai2 bin1 dou6",
-                "e": "is where"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "直行，然後轉左。",
-            "j": "zik6 haang4, jin4 hau6 zyun3 zo2.",
-            "e": "Go straight, then turn left.",
-            "bd": [
-              {
-                "c": "直行",
-                "j": "zik6 haang4",
-                "e": "go straight"
-              },
-              {
-                "c": "然後",
-                "j": "jin4 hau6",
-                "e": "then"
-              },
-              {
-                "c": "轉",
-                "j": "zyun3",
-                "e": "turn"
-              },
-              {
-                "c": "左",
-                "j": "zo2",
-                "e": "left"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "行幾耐？",
-            "j": "haang4 gei2 noi6?",
-            "e": "How long does it take?",
-            "bd": [
-              {
-                "c": "行",
-                "j": "haang4",
-                "e": "walk"
-              },
-              {
-                "c": "幾耐",
-                "j": "gei2 noi6",
-                "e": "how long"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "大概十分鐘，唔係好遠。",
-            "j": "daai6 koi3 sap6 fan1 zung1, m4 hai6 hou2 jyun5.",
-            "e": "About ten minutes, not very far.",
-            "bd": [
-              {
-                "c": "大概",
-                "j": "daai6 koi3",
-                "e": "about"
-              },
-              {
-                "c": "十分鐘",
-                "j": "sap6 fan1 zung1",
-                "e": "ten minutes"
-              },
-              {
-                "c": "唔係",
-                "j": "m4 hai6",
-                "e": "not"
-              },
-              {
-                "c": "好遠",
-                "j": "hou2 jyun5",
-                "e": "very far"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "博物館對面有冇餐廳？",
-            "j": "bok3 mat6 gun2 deoi3 min6 jau5 mou5 caan1 teng1?",
-            "e": "Is there a restaurant opposite the museum?",
-            "bd": [
-              {
-                "c": "博物館",
-                "j": "bok3 mat6 gun2",
-                "e": "museum"
-              },
-              {
-                "c": "對面",
-                "j": "deoi3 min6",
-                "e": "opposite"
-              },
-              {
-                "c": "有冇",
-                "j": "jau5 mou5",
-                "e": "is there?"
-              },
-              {
-                "c": "餐廳",
-                "j": "caan1 teng1",
-                "e": "restaurant"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "有，附近有幾間餐廳。",
-            "j": "jau5, fu6 gan6 jau5 gei2 gaan1 caan1 teng1.",
-            "e": "Yes, there are a few restaurants nearby.",
-            "bd": [
-              {
-                "c": "有",
-                "j": "jau5",
-                "e": "yes / there is"
-              },
-              {
                 "c": "附近",
                 "j": "fu6 gan6",
                 "e": "nearby"
               },
               {
-                "c": "幾間",
-                "j": "gei2 gaan1",
-                "e": "a few"
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "is there"
               },
               {
-                "c": "餐廳",
-                "j": "caan1 teng1",
-                "e": "restaurants"
+                "c": "地鐵站",
+                "j": "dei6 tit3 zaam6",
+                "e": "MTR station"
+              }
+            ]
+          },
+          {
+            "c": "有，喺銀行後面。",
+            "j": "jau5, hai2 ngan4 hong4 hau6 min6.",
+            "e": "Yes — behind the bank.",
+            "bd": [
+              {
+                "c": "有",
+                "j": "jau5",
+                "e": "there is"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "it's at"
+              },
+              {
+                "c": "銀行",
+                "j": "ngan4 hong4",
+                "e": "the bank"
+              },
+              {
+                "c": "後面",
+                "j": "hau6 min6",
+                "e": "behind"
               }
             ]
           },
           {
             "u": true,
-            "c": "明白，多謝你！",
-            "j": "ming4 baak6, do1 ze6 nei5!",
-            "e": "Got it, thank you!",
+            "c": "銀行喺邊度呀？",
+            "j": "ngan4 hong4 hai2 bin1 dou6 aa3?",
+            "e": "Where's the bank?",
             "bd": [
               {
-                "c": "明白",
-                "j": "ming4 baak6",
-                "e": "understand"
+                "c": "銀行",
+                "j": "ngan4 hong4",
+                "e": "the bank"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "喺",
+                "j": "hai2",
+                "e": "is at"
+              },
+              {
+                "c": "邊度",
+                "j": "bin1 dou6",
+                "e": "where"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "直行，喺你右邊。",
+            "j": "zik6 haang4, hai2 nei5 jau6 bin1.",
+            "e": "Go straight on — it's on your right.",
+            "bd": [
+              {
+                "c": "直行",
+                "j": "zik6 haang4",
+                "e": "go straight on"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "it's on"
               },
               {
                 "c": "你",
                 "j": "nei5",
-                "e": "you"
+                "e": "your"
+              },
+              {
+                "c": "右邊",
+                "j": "jau6 bin1",
+                "e": "right"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "左邊？",
+            "j": "zo2 bin1?",
+            "e": "On the left?",
+            "bd": [
+              {
+                "c": "左邊",
+                "j": "zo2 bin1",
+                "e": "the left"
+              }
+            ]
+          },
+          {
+            "c": "唔係，喺右邊呀！",
+            "j": "m4 hai6, hai2 jau6 bin1 aa3!",
+            "e": "No — it's on the right!",
+            "bd": [
+              {
+                "c": "唔係",
+                "j": "m4 hai6",
+                "e": "no"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "it's on"
+              },
+              {
+                "c": "右邊",
+                "j": "jau6 bin1",
+                "e": "the right"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(stressing it)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "明白，唔該晒！",
+            "j": "ming4 baak6, m4 goi1 saai3!",
+            "e": "Got it — thanks so much!",
+            "bd": [
+              {
+                "c": "明白",
+                "j": "ming4 baak6",
+                "e": "got it"
+              },
+              {
+                "c": "唔該晒",
+                "j": "m4 goi1 saai3",
+                "e": "thanks so much"
+              }
+            ]
+          },
+          {
+            "c": "唔使客氣。",
+            "j": "m4 sai2 haak3 hei3.",
+            "e": "You're welcome.",
+            "bd": [
+              {
+                "c": "唔使",
+                "j": "m4 sai2",
+                "e": "no need"
+              },
+              {
+                "c": "客氣",
+                "j": "haak3 hei3",
+                "e": "to be polite"
               }
             ]
           }
@@ -364,5 +488,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

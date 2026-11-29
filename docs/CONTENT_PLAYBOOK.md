@@ -341,8 +341,8 @@ word may be used.
 **Set by William — conventions, not a native speaker's ruling**
 
 Kept apart from the list above, which is only for what a native speaker ruled
-on. Each was settled where both AI models kept making the same point across
-batches, and William chose by ear.
+on. Each was settled where the AI models made the same point, and William chose
+by ear.
 
 - **A particular thing someone owns takes the classifier for "my" or "your",
   not 嘅 (ge3):** 我間房 (ngo5 gaan1 fong2) "my room", 你個銀包 (nei5 go3 ngan4
@@ -353,6 +353,11 @@ batches, and William chose by ear.
   ngo5 ge3), and in set phrases like 多謝你嘅邀請 (do1 ze6 nei5 ge3 jiu1 cing2).
   *2026-11-26, batch 3: Home sentence 4 and Location sentence 3 changed at
   v173. Three more lines fit the pattern and are listed in BACKLOG.*
+- **悶 (mun6), not 無聊 (mou4 liu4), for "bored".** 我好無聊 (ngo5 hou2 mou4
+  liu4) can also be heard as "I'm being silly" or "I'm boring"; 悶 (mun6) is the
+  everyday word, and about a thing it means "boring". *2026-11-29, batch 4:
+  pass B's note and A2's second version; the Feelings word, Feelings 9 and drill
+  21 changed at v175.*
 
 ---
 

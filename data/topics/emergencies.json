@@ -174,20 +174,129 @@
               "e": "where"
             }
           ]
+        },
+        {
+          "sid": "emergencies-t1-s06",
+          "c": "廚房著火呀！",
+          "j": "cyu4 fong2 zoek6 fo2 aa3!",
+          "e": "The kitchen's on fire!",
+          "note": "<strong>火</strong> (fo2) is fire, and 著火 (zoek6 fo2) \"catch fire\" is how you say something is on fire. Here 著 (zoek6) is not the 著 (zoek3) of \"wear\".",
+          "bd": [
+            {
+              "c": "廚房",
+              "j": "cyu4 fong2",
+              "e": "the kitchen"
+            },
+            {
+              "c": "著火",
+              "j": "zoek6 fo2",
+              "e": "has caught fire"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(alarm)"
+            }
+          ]
+        },
+        {
+          "sid": "emergencies-t1-s07",
+          "c": "呢度好危險。",
+          "j": "ni1 dou6 hou2 ngai4 him2.",
+          "e": "It's dangerous here.",
+          "note": "<strong>危險</strong> (ngai4 him2) is \"dangerous\". 呢度 (ni1 dou6) is \"here\" — 呢 (ni1) \"this\" with 度 (dou6) \"place\".",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "危險",
+              "j": "ngai4 him2",
+              "e": "dangerous"
+            }
+          ]
+        },
+        {
+          "sid": "emergencies-t1-s08",
+          "c": "快啲走！",
+          "j": "faai3 di1 zau2!",
+          "e": "Get out, quick!",
+          "note": "<strong>走</strong> (zau2) is \"leave\" in everyday speech; in danger it means \"get out, run\". 快啲 (faai3 di1) is \"quickly\".",
+          "bd": [
+            {
+              "c": "快啲",
+              "j": "faai3 di1",
+              "e": "quickly"
+            },
+            {
+              "c": "走",
+              "j": "zau2",
+              "e": "get out"
+            }
+          ]
+        },
+        {
+          "sid": "emergencies-t1-s09",
+          "c": "警察嚟咗。",
+          "j": "ging2 caat3 lai4 zo2.",
+          "e": "The police are here.",
+          "note": "<strong>警察</strong> (ging2 caat3) is \"police\" — the 警 (ging2) of 報警 (bou3 ging2) \"call the police\".",
+          "bd": [
+            {
+              "c": "警察",
+              "j": "ging2 caat3",
+              "e": "the police"
+            },
+            {
+              "c": "嚟咗",
+              "j": "lai4 zo2",
+              "e": "have come"
+            }
+          ]
+        },
+        {
+          "sid": "emergencies-t1-s10",
+          "c": "我打咗999。",
+          "j": "ngo5 daa2 zo2 gau2 gau2 gau2.",
+          "e": "I've called 999.",
+          "note": "<strong>999</strong> (gau2 gau2 gau2) is read digit by digit. 打 (daa2), \"hit\", is also \"to phone\": 打電話 (daa2 din6 waa2) \"make a call\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "打咗",
+              "j": "daa2 zo2",
+              "e": "have called"
+            },
+            {
+              "c": "999",
+              "j": "gau2 gau2 gau2",
+              "e": "999"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Reporting an accident",
+        "title": "A fire next door",
         "speakers": [
           "999 Operator",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "999，咩事呀？",
-            "j": "gau2 gau2 gau2, me1 si6 aa3?",
-            "e": "999, what's happening?",
+            "c": "999，有咩事？",
+            "j": "gau2 gau2 gau2, jau5 me1 si6?",
+            "e": "999 — what's happened?",
             "bd": [
               {
                 "c": "999",
@@ -195,68 +304,67 @@
                 "e": "999"
               },
               {
+                "c": "有",
+                "j": "jau5",
+                "e": "is there"
+              },
+              {
                 "c": "咩事",
                 "j": "me1 si6",
                 "e": "what's the matter"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "隔籬屋著火呀！",
+            "j": "gaak3 lei4 uk1 zoek6 fo2 aa3!",
+            "e": "The flat next door is on fire!",
+            "bd": [
+              {
+                "c": "隔籬屋",
+                "j": "gaak3 lei4 uk1",
+                "e": "the flat next door"
+              },
+              {
+                "c": "著火",
+                "j": "zoek6 fo2",
+                "e": "is on fire"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(soft)"
+                "e": "(alarm)"
               }
             ]
           },
           {
-            "u": true,
-            "c": "有交通意外，有人受傷。",
-            "j": "jau5 gaau1 tung1 ji3 ngoi6, jau5 jan4 sau6 soeng1.",
-            "e": "There's a traffic accident, someone is hurt.",
+            "c": "有冇人受傷？",
+            "j": "jau5 mou5 jan4 sau6 soeng1?",
+            "e": "Is anyone hurt?",
             "bd": [
               {
-                "c": "有",
-                "j": "jau5",
-                "e": "there is"
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "is there"
               },
               {
-                "c": "交通意外",
-                "j": "gaau1 tung1 ji3 ngoi6",
-                "e": "traffic accident"
-              },
-              {
-                "c": "有人",
-                "j": "jau5 jan4",
-                "e": "someone"
+                "c": "人",
+                "j": "jan4",
+                "e": "anyone"
               },
               {
                 "c": "受傷",
                 "j": "sau6 soeng1",
-                "e": "is hurt"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "喺邊度？",
-            "j": "hai2 bin1 dou6?",
-            "e": "Where?",
-            "bd": [
-              {
-                "c": "喺",
-                "j": "hai2",
-                "e": "at"
-              },
-              {
-                "c": "邊度",
-                "j": "bin1 dou6",
-                "e": "where"
+                "e": "hurt"
               }
             ]
           },
           {
             "u": true,
-            "c": "我喺中環，皇后大道。",
-            "j": "ngo5 hai2 zung1 waan4, wong4 hau6 daai6 dou6.",
-            "e": "I'm in Central, Queen's Road.",
+            "c": "我睇唔到，啲煙好大。",
+            "j": "ngo5 tai2 m4 dou2, di1 jin1 hou2 daai6.",
+            "e": "I can't see — there's a lot of smoke.",
             "bd": [
               {
                 "c": "我",
@@ -264,55 +372,64 @@
                 "e": "I"
               },
               {
-                "c": "喺",
-                "j": "hai2",
-                "e": "am at"
+                "c": "睇唔到",
+                "j": "tai2 m4 dou2",
+                "e": "can't see"
               },
               {
-                "c": "中環",
-                "j": "zung1 waan4",
-                "e": "Central"
+                "c": "啲",
+                "j": "di1",
+                "e": "the"
               },
               {
-                "c": "皇后大道",
-                "j": "wong4 hau6 daai6 dou6",
-                "e": "Queen's Road"
+                "c": "煙",
+                "j": "jin1",
+                "e": "smoke"
+              },
+              {
+                "c": "好大",
+                "j": "hou2 daai6",
+                "e": "is very thick"
               }
             ]
           },
           {
-            "u": false,
-            "c": "留喺度，救護車快到。",
-            "j": "lau4 hai2 dou6, gau3 wu6 ce1 faai3 dou3.",
-            "e": "Stay there, ambulance is on the way.",
+            "c": "好危險，你即刻走！",
+            "j": "hou2 ngai4 him2, nei5 zik1 hak1 zau2!",
+            "e": "That's dangerous — get out now!",
             "bd": [
               {
-                "c": "留",
-                "j": "lau4",
-                "e": "stay"
+                "c": "好",
+                "j": "hou2",
+                "e": "very"
               },
               {
-                "c": "喺度",
-                "j": "hai2 dou6",
-                "e": "here"
+                "c": "危險",
+                "j": "ngai4 him2",
+                "e": "dangerous"
               },
               {
-                "c": "救護車",
-                "j": "gau3 wu6 ce1",
-                "e": "ambulance"
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
-                "c": "快到",
-                "j": "faai3 dou3",
-                "e": "arriving soon"
+                "c": "即刻",
+                "j": "zik1 hak1",
+                "e": "right now"
+              },
+              {
+                "c": "走",
+                "j": "zau2",
+                "e": "get out"
               }
             ]
           },
           {
             "u": true,
-            "c": "好，多謝你！",
-            "j": "hou2, do1 ze6 nei5!",
-            "e": "OK, thank you!",
+            "c": "好，我而家走。",
+            "j": "hou2, ngo5 ji4 gaa1 zau2.",
+            "e": "OK, I'm leaving now.",
             "bd": [
               {
                 "c": "好",
@@ -320,14 +437,19 @@
                 "e": "OK"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "而家",
+                "j": "ji4 gaa1",
+                "e": "now"
+              },
+              {
+                "c": "走",
+                "j": "zau2",
+                "e": "leave"
               }
             ]
           }
@@ -336,5 +458,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

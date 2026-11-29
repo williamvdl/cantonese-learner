@@ -41,3 +41,22 @@ def norm(s):
     while s and s[-1] in FINAL_PARTICLES:
         s = s[:-1]
     return s
+
+# The batch-4 trial list (IN_PROGRESS.md, William 2026-11-26), fixed before the review.
+# Longest first, so 我哋 goes before 我. Used only by compare.py --filler-trial.
+FILLER = ('唔該', '真係', '我哋', '你哋', '佢哋', '我', '你', '佢', '啲', '咁', '都')
+
+def filler_norm(s):
+    # Drop a final particle from EVERY clause (not just the last), then the listed words.
+    clauses = re.split(r'[，。！？、,.!?\s～~…—\-]+', s)
+    out = []
+    for c in clauses:
+        while c and c[-1] in FINAL_PARTICLES:
+            c = c[:-1]
+        out.append(c)
+    s = ''.join(out)
+    for a, b in VARIANTS:
+        s = s.replace(a, b)
+    for w in FILLER:
+        s = s.replace(w, '')
+    return s

@@ -64,6 +64,7 @@ House list (already ruled on by a native speaker):
 
 House convention (set by the course owner):
 - A particular thing someone owns takes a classifier for "my"/"your", not 嘅: 我間房, 你個銀包, 我部電話. 嘅 stays right for a relationship after 係 (佢係我嘅朋友), something abstract (我嘅興趣), "mine" with no noun (呢個係我嘅), and set phrases (多謝你嘅邀請).
+- "Bored" is 悶, not 無聊 (which can be heard as "silly" or "boring" about yourself).
 
 Codes:
 W  A written-Chinese or Mandarin-style word where speech uses another

@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-11-26 · sw.js at v174
+Last updated: 2026-11-29 · sw.js at v175
 
-## Now — the tier-1 retrofit, batch 4 next
+## Now — the tier-1 retrofit, batch 5 next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -19,58 +19,70 @@ packet run through a second company's AI by William, by hand** — on trial.
 Since v172 pass B also checks each learner line's English as a Recall prompt
 (tier-1 spec rule 8).
 
-**Batch 3 is released at v173** (2026-11-26): Classifiers & Demonstratives,
-Drinks, Numbers, Restaurant & Ordering, Tourist Attractions, plus four existing
-lines William changed by ear. Record: `docs/review/2026-11-17-batch-3-review.md`.
-**The audio is checked:** `audio_release_check.py` against the pushed release —
-67 clips expected, 67 changed.
+**Batch 4 is released at v175** (2026-11-29): Colors, Cooking & Kitchen,
+Asking Directions, Emergencies, Feelings & Emotions, plus William's three
+rulings — Cooking 1 and Feelings 5 by ear, and the Feelings word 無聊 (mou4
+liu4) changed to 悶 (mun6). Record: `docs/review/2026-11-28-batch-4-review.md`.
+**The audio check is still to run:** after William pushes, the author runs
+`audio_release_check.py --base 3637e28` (v174's commit) — 63 clips expected.
 
-**21 of 52 lessons meet the lesson rules; 31 remain.**
+**26 of 52 lessons meet the lesson rules; 26 remain — 23 tier-1, and the
+tier-2 rounds of `feelings`, `greetings` and `numbers`.**
 
-**v174 fixed a speech defect before batch 4 starts (DES-67):** Say it back
-now reads a written 2 as 兩 (loeng5) where the line says 兩, and room and phone
-numbers digit by digit. **Batch 4 waits for William's approval of v174.**
+**v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
+number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks batch 4:**
-- **Device QA of v174** — 我有兩個細路 (ngo5 jau5 loeng5 go3 sai3 lou6) in Say
-  it back, Numbers sentence 9, and the Numbers chat's lines 2 and 4 in Speak and
-  Recall. The QA list is in the v174 delivery note.
+**Waiting on William — none of it blocks batch 5:**
+- **Device QA of v175** — the five lessons, and Cooking 1, Feelings 5 and
+  Feelings 9 with their new audio, and the word 悶 (mun6).
 - **Device QA of v173** — the five lessons, and Home sentence 4, Location
   sentence 3, Drinks sentence 5 and Restaurant sentence 2 with their new audio.
 - **Device QA of v172** — Chat's Read · Speak · Recall selector, *Play whole
-  chat*, the new Recall mode, and Fill-the-Gap gone (DES-66, MOCK-41). The QA
-  list is in the v172 delivery note and STATUS.
+  chat*, the new Recall mode, and Fill-the-Gap gone (DES-66, MOCK-41).
 - **QA of v170 and v171** in the app — the five lessons, and Body Parts
   sentence 5 and chat line 3.
 
-**Next: batch 4, by `CONTENT_PLAYBOOK.md`.** The worklist's next five are
-Colors, Cooking & Kitchen, Asking Directions, Emergencies and Feelings &
-Emotions — all ordinary vocabulary lessons, each about 3 sentences and 5 words
-short.
+**The remaining tier-1 batches** (proposed 2026-11-27; the order is not a
+decision, and batch 8 may run as three while grammar lessons are new):
 
-**Batch 4 carries a one-batch trial of the settling rule (William,
-2026-11-26) — not a change to the playbook.** Batch 3, reviewed twice by fresh
-sessions, showed that A and A2 agreeing on a small point often does not survive
-a second run (`docs/review/2026-11-17-batch-3-review.md` §4). For batch 4 only:
-an agreement whose sole point is adding or dropping one of a fixed list — 唔該
-(m4 goi1), a pronoun, 啲 (di1), 咁 (gam2), 都 (dou1), 真係 (zan1 hai6), or a
-final particle — does not count as a signal. It is logged, not applied, and
-every other agreement settles by playbook §4 as written. The list is fixed
-before the review, not judged line by line. The trial is applied in the batch
-4 review document and an optional `compare.py` flag; CONTENT_PLAYBOOK.md §4
-stays as it is. **After batch 4, compare** — how many agreements the list
-removed, and whether any removed point looked real — **and William decides**
-whether it becomes a rule, is dropped, or runs one more batch. **The scripts are in `tools/content-batch/`** — read its README first.
-What batches 2 and 3 taught, now in the playbook or the backlog:
-- Write each line's purpose so it does not hand over the wording (step 4) —
-  batch 3 still lost ten agreements to it ("suggest", "when", "some").
+| Batch | Lessons | Worth knowing |
+|---|---|---|
+| **5 — next** | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Shopping swaps 找換 (zaau2 wun6) for 唱錢 (coeng3 cin2), per the house list; Greetings has older named speakers to check against the voices; Greetings and Hotels each have a sentence with no lesson word |
+| 6 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Ordinary vocabulary |
+| 7 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Ordinary vocabulary and phrases |
+| 8 | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
+| 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
+
+**The filler trial runs again in batch 5 (William, 2026-11-29) — still not a
+playbook rule.** An agreement whose sole point is adding or dropping 唔該 (m4
+goi1), a pronoun, 啲 (di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6) or a final
+particle is logged, not counted. **New exception: a question with no final
+particle at all** — adding one there counts. Batch 4 is why: the trial stopped
+five changes, four cosmetic, but the fifth was the bare 點解你嬲？ (dim2 gaai2
+nei5 nau1?), which three reviewers softened with 呀 (aa3) and William then
+ruled by ear. `compare.py --filler-trial` carries the exception. After batch 5,
+William decides whether it becomes a rule in playbook §4.
+
+**The scripts are in `tools/content-batch/`** — read its README first.
+What batches 2 to 4 taught, now in the playbook or the backlog:
+- **Write each line's purpose so it does not hand over the wording** (step 4).
+  It has failed two batches running — batch 3 lost ten agreements to it, batch
+  4 twelve ("already", "everyone", "must", "mixing"). BACKLOG proposes a
+  scripted warning; until it exists, read each purpose for any English word
+  whose obvious translation is a Cantonese word, before building the packets.
+- **Fix in the card any detail the chat turns on** — batch 4's directions hitch
+  was left-for-right, and both models built the mirror image.
+- **A2 is one standard ChatGPT run.** A second run with "think deeper" on
+  matched pass A no better and swung three outcomes (review §6).
+- **The A2 reply may arrive as one line**; split it on the IDs before
+  `compare.py` (BACKLOG has the script change).
 - Check each learner line's English as a Recall prompt before the review
   (rule 8), and read pass B's literal translation against it after.
-- Read every failure line of `content-report.js --check`, not only the count:
-  a word-list change also moves `topics_index.json` (STATUS, notes).
-- The release's audio is one `--force=a,b,c` command (since v173).
-- "My" and "your" with a particular owned thing take the classifier
-  (CONTENT_PLAYBOOK.md §5, set by William 2026-11-26).
+- Read every failure line of `content-report.js --check`, not only the count.
+- The release's audio is one `--force=a,b,c` command (since v173); a changed
+  word's clip is forced by its ID, e.g. `feelings-009`.
+- House list additions set by William: the classifier for "my" and "your"
+  (2026-11-26), and 悶 (mun6) for "bored" (2026-11-29).
 
 **Open questions:**
 - A rewritten sentence keeps its ID, so a learner's saved progress follows it
@@ -113,6 +125,9 @@ All twelve re-run, plus `content-report.js --check` and
 **At v174 the same: all twelve re-run, plus the two `--check` runs; eleven exit
 0, Check A 4.** `asr-replay-harness.js` gains §7 (DES-67) and `jyutping-check.js`
 one assertion, so a fold without a target now fails the checks.
+**At v175 the same: all twelve, plus the two `--check` runs; eleven exit 0,
+Check A 4, Check B structural 142.** Batch 4 is content only, and the ASR
+harness's corpus sweep passes with the new lines.
 
 ## Previously
 

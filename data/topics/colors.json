@@ -96,14 +96,25 @@
         },
         {
           "sid": "colors-t1-s02",
-          "c": "天空係藍色。",
-          "j": "tin1 hung1 hai6 laam4 sik1.",
-          "e": "The sky is blue.",
+          "c": "我架車係藍色嘅。",
+          "j": "ngo5 gaa3 ce1 hai6 laam4 sik1 ge3.",
+          "e": "My car is blue.",
+          "note": "<strong>係…嘅</strong> (hai6…ge3) is how a colour describes a thing: 係藍色嘅 (hai6 laam4 sik1 ge3) \"is blue\". 架 (gaa3), the classifier for vehicles, does the work of \"my\" here: 我架車 (ngo5 gaa3 ce1) \"my car\".",
           "bd": [
             {
-              "c": "天空",
-              "j": "tin1 hung1",
-              "e": "sky"
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "架",
+              "j": "gaa3",
+              "e": "(classifier: vehicles)"
+            },
+            {
+              "c": "車",
+              "j": "ce1",
+              "e": "car"
             },
             {
               "c": "係",
@@ -114,6 +125,11 @@
               "c": "藍色",
               "j": "laam4 sik1",
               "e": "blue"
+            },
+            {
+              "c": "嘅",
+              "j": "ge3",
+              "e": "(one)"
             }
           ]
         },
@@ -207,190 +223,371 @@
               "e": "yellow"
             }
           ]
+        },
+        {
+          "sid": "colors-t1-s06",
+          "c": "我想要橙色嗰個。",
+          "j": "ngo5 soeng2 jiu3 caang2 sik1 go2 go3.",
+          "e": "I'd like the orange one.",
+          "note": "<strong>橙色</strong> (caang2 sik1) \"orange\" is named after 橙 (caang2), the fruit. A colour goes straight before 嗰個 (go2 go3) \"that one\" to pick it out.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "想要",
+              "j": "soeng2 jiu3",
+              "e": "would like"
+            },
+            {
+              "c": "橙色",
+              "j": "caang2 sik1",
+              "e": "orange"
+            },
+            {
+              "c": "嗰個",
+              "j": "go2 go3",
+              "e": "that one"
+            }
+          ]
+        },
+        {
+          "sid": "colors-t1-s07",
+          "c": "有冇紫色呀？",
+          "j": "jau5 mou5 zi2 sik1 aa3?",
+          "e": "Have you got it in purple?",
+          "note": "<strong>紫色</strong> (zi2 sik1) is purple. 有冇 (jau5 mou5), literally \"have, not have\", asks whether there is any — in a shop, whether it comes in that colour.",
+          "bd": [
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "have or not"
+            },
+            {
+              "c": "紫色",
+              "j": "zi2 sik1",
+              "e": "purple"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "colors-t1-s08",
+          "c": "我隻貓係黑色嘅。",
+          "j": "ngo5 zek3 maau1 hai6 hak1 sik1 ge3.",
+          "e": "My cat is black.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "隻",
+              "j": "zek3",
+              "e": "(classifier: animals)"
+            },
+            {
+              "c": "貓",
+              "j": "maau1",
+              "e": "cat"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "黑色",
+              "j": "hak1 sik1",
+              "e": "black"
+            },
+            {
+              "c": "嘅",
+              "j": "ge3",
+              "e": "(one)"
+            }
+          ]
+        },
+        {
+          "sid": "colors-t1-s09",
+          "c": "佢好鍾意粉紅色。",
+          "j": "keoi5 hou2 zung1 ji3 fan2 hung4 sik1.",
+          "e": "She loves pink.",
+          "note": "<strong>粉紅色</strong> (fan2 hung4 sik1) \"pink\" is literally \"powder red\". 好鍾意 (hou2 zung1 ji3), \"like a lot\", is how Cantonese says \"love\" about things.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "鍾意",
+              "j": "zung1 ji3",
+              "e": "likes"
+            },
+            {
+              "c": "粉紅色",
+              "j": "fan2 hung4 sik1",
+              "e": "pink"
+            }
+          ]
+        },
+        {
+          "sid": "colors-t1-s10",
+          "c": "我想買對啡色鞋。",
+          "j": "ngo5 soeng2 maai5 deoi3 fe1 sik1 haai4.",
+          "e": "I want to buy a pair of brown shoes.",
+          "note": "<strong>啡色</strong> (fe1 sik1) \"brown\" is coffee colour — 啡 (fe1) as in 咖啡 (gaa3 fe1) \"coffee\". 對 (deoi3) counts pairs: 對鞋 (deoi3 haai4) \"a pair of shoes\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "想",
+              "j": "soeng2",
+              "e": "want to"
+            },
+            {
+              "c": "買",
+              "j": "maai5",
+              "e": "buy"
+            },
+            {
+              "c": "對",
+              "j": "deoi3",
+              "e": "(classifier: pairs)"
+            },
+            {
+              "c": "啡色",
+              "j": "fe1 sik1",
+              "e": "brown"
+            },
+            {
+              "c": "鞋",
+              "j": "haai4",
+              "e": "shoes"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Shopping for clothes",
+        "title": "Painting a pink fish",
         "speakers": [
-          "Shop assistant",
+          "Daughter",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好，你想搵咩顏色？",
-            "j": "nei5 hou2, nei5 soeng2 wan2 me1 ngaan4 sik1?",
-            "e": "Hello, what colour are you looking for?",
+            "c": "爸爸，我要粉紅色。",
+            "j": "baa4 baa1, ngo5 jiu3 fan2 hung4 sik1.",
+            "e": "Dad, I need pink.",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "爸爸",
+                "j": "baa4 baa1",
+                "e": "Dad"
               },
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "想",
-                "j": "soeng2",
-                "e": "want to"
+                "c": "要",
+                "j": "jiu3",
+                "e": "need"
               },
               {
-                "c": "搵",
-                "j": "wan2",
-                "e": "look for / find"
-              },
-              {
-                "c": "咩顏色",
-                "j": "me1 ngaan4 sik1",
-                "e": "what colour"
+                "c": "粉紅色",
+                "j": "fan2 hung4 sik1",
+                "e": "pink"
               }
             ]
           },
           {
             "u": true,
-            "c": "我想要藍色或者黑色。",
-            "j": "ngo5 soeng2 jiu3 laam4 sik1 waak6 ze2 hak1 sik1.",
-            "e": "I'd like blue or black.",
+            "c": "冇粉紅色喎，用紫色好唔好？",
+            "j": "mou5 fan2 hung4 sik1 wo3, jung6 zi2 sik1 hou2 m4 hou2?",
+            "e": "There's no pink. How about purple?",
             "bd": [
               {
-                "c": "我想要",
-                "j": "ngo5 soeng2 jiu3",
-                "e": "I would like"
+                "c": "冇",
+                "j": "mou5",
+                "e": "there's no"
               },
               {
-                "c": "藍色",
-                "j": "laam4 sik1",
-                "e": "blue"
+                "c": "粉紅色",
+                "j": "fan2 hung4 sik1",
+                "e": "pink"
               },
               {
-                "c": "或者",
-                "j": "waak6 ze2",
-                "e": "or"
+                "c": "喎",
+                "j": "wo3",
+                "e": "(pointing it out)"
+              },
+              {
+                "c": "用",
+                "j": "jung6",
+                "e": "use"
+              },
+              {
+                "c": "紫色",
+                "j": "zi2 sik1",
+                "e": "purple"
+              },
+              {
+                "c": "好唔好",
+                "j": "hou2 m4 hou2",
+                "e": "how about it"
+              }
+            ]
+          },
+          {
+            "c": "唔得，條魚要粉紅色。",
+            "j": "m4 dak1, tiu4 jyu2 jiu3 fan2 hung4 sik1.",
+            "e": "No — the fish has to be pink.",
+            "bd": [
+              {
+                "c": "唔得",
+                "j": "m4 dak1",
+                "e": "no, it won't"
+              },
+              {
+                "c": "條",
+                "j": "tiu4",
+                "e": "(classifier: long things)"
+              },
+              {
+                "c": "魚",
+                "j": "jyu2",
+                "e": "fish"
+              },
+              {
+                "c": "要",
+                "j": "jiu3",
+                "e": "has to be"
+              },
+              {
+                "c": "粉紅色",
+                "j": "fan2 hung4 sik1",
+                "e": "pink"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "咁用紅色加白色啦。",
+            "j": "gam2 jung6 hung4 sik1 gaa1 baak6 sik1 laa1.",
+            "e": "Then use red, plus white.",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "用",
+                "j": "jung6",
+                "e": "use"
+              },
+              {
+                "c": "紅色",
+                "j": "hung4 sik1",
+                "e": "red"
+              },
+              {
+                "c": "加",
+                "j": "gaa1",
+                "e": "plus"
+              },
+              {
+                "c": "白色",
+                "j": "baak6 sik1",
+                "e": "white"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(suggestion)"
+              }
+            ]
+          },
+          {
+            "c": "嘩，真係變咗粉紅色！",
+            "j": "waa3, zan1 hai6 bin3 zo2 fan2 hung4 sik1!",
+            "e": "Wow, it really has turned pink!",
+            "bd": [
+              {
+                "c": "嘩",
+                "j": "waa3",
+                "e": "wow"
+              },
+              {
+                "c": "真係",
+                "j": "zan1 hai6",
+                "e": "really"
+              },
+              {
+                "c": "變咗",
+                "j": "bin3 zo2",
+                "e": "has turned"
+              },
+              {
+                "c": "粉紅色",
+                "j": "fan2 hung4 sik1",
+                "e": "pink"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好靚！隻眼畫黑色啦。",
+            "j": "hou2 leng3! zek3 ngaan5 waak6 hak1 sik1 laa1.",
+            "e": "Lovely! Paint the eye black.",
+            "bd": [
+              {
+                "c": "好靚",
+                "j": "hou2 leng3",
+                "e": "lovely"
+              },
+              {
+                "c": "隻",
+                "j": "zek3",
+                "e": "(classifier)"
+              },
+              {
+                "c": "眼",
+                "j": "ngaan5",
+                "e": "eye"
+              },
+              {
+                "c": "畫",
+                "j": "waak6",
+                "e": "paint"
               },
               {
                 "c": "黑色",
                 "j": "hak1 sik1",
                 "e": "black"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "呢件係藍色，你覺得點？",
-            "j": "ni1 gin6 hai6 laam4 sik1, nei5 gok3 dak1 dim2?",
-            "e": "This one is blue, what do you think?",
-            "bd": [
-              {
-                "c": "呢件",
-                "j": "ni1 gin6",
-                "e": "this one (clothing)"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "is"
-              },
-              {
-                "c": "藍色",
-                "j": "laam4 sik1",
-                "e": "blue"
-              },
-              {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
-              },
-              {
-                "c": "覺得點",
-                "j": "gok3 dak1 dim2",
-                "e": "what do you think?"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好靚！有冇白色？",
-            "j": "hou2 leng3! jau5 mou5 baak6 sik1?",
-            "e": "Very nice! Do you have white?",
-            "bd": [
-              {
-                "c": "好靚",
-                "j": "hou2 leng3",
-                "e": "very nice / beautiful"
-              },
-              {
-                "c": "有冇",
-                "j": "jau5 mou5",
-                "e": "do you have?"
-              },
-              {
-                "c": "白色",
-                "j": "baak6 sik1",
-                "e": "white"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "有，呢件白色都好好睇。",
-            "j": "jau5, ni1 gin6 baak6 sik1 dou1 hou2 hou2 tai2.",
-            "e": "Yes, this white one is also very nice.",
-            "bd": [
-              {
-                "c": "有",
-                "j": "jau5",
-                "e": "yes / have"
-              },
-              {
-                "c": "呢件",
-                "j": "ni1 gin6",
-                "e": "this one"
-              },
-              {
-                "c": "白色",
-                "j": "baak6 sik1",
-                "e": "white"
-              },
-              {
-                "c": "都",
-                "j": "dou1",
-                "e": "also"
-              },
-              {
-                "c": "好好睇",
-                "j": "hou2 hou2 tai2",
-                "e": "very nice looking"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "我買白色嗰件，多謝！",
-            "j": "ngo5 maai5 baak6 sik1 go2 gin6, do1 ze6!",
-            "e": "I'll take the white one, thanks!",
-            "bd": [
-              {
-                "c": "我買",
-                "j": "ngo5 maai5",
-                "e": "I'll buy"
-              },
-              {
-                "c": "白色",
-                "j": "baak6 sik1",
-                "e": "white"
-              },
-              {
-                "c": "嗰件",
-                "j": "go2 gin6",
-                "e": "that one (clothing)"
-              },
-              {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "啦",
+                "j": "laa1",
+                "e": "(suggestion)"
               }
             ]
           }
@@ -399,5 +596,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }
