@@ -221,175 +221,388 @@
               "e": "very expensive"
             }
           ]
+        },
+        {
+          "sid": "meatseafood-t1-s06",
+          "c": "燒鴨好好食。",
+          "j": "siu1 aap3 hou2 hou2 sik6.",
+          "e": "Roast duck is delicious.",
+          "note": "<strong>鴨</strong> (aap3) is \"duck\". 燒鴨 (siu1 aap3) \"roast duck\" is the glossy bird hanging in the window of a roast-meat shop.",
+          "bd": [
+            {
+              "c": "燒鴨",
+              "j": "siu1 aap3",
+              "e": "roast duck"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "好食",
+              "j": "hou2 sik6",
+              "e": "tasty"
+            }
+          ]
+        },
+        {
+          "sid": "meatseafood-t1-s07",
+          "c": "呢度嘅豆腐好滑。",
+          "j": "ni1 dou6 ge3 dau6 fu6 hou2 waat6.",
+          "e": "The tofu here is very smooth.",
+          "note": "<strong>豆腐</strong> (dau6 fu6), literally \"bean curd\", is \"tofu\". 滑 (waat6) \"smooth, silky\" is the praise it hopes for.",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "嘅",
+              "j": "ge3",
+              "e": "(of)"
+            },
+            {
+              "c": "豆腐",
+              "j": "dau6 fu6",
+              "e": "tofu"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "滑",
+              "j": "waat6",
+              "e": "smooth"
+            }
+          ]
+        },
+        {
+          "sid": "meatseafood-t1-s08",
+          "c": "我食咗兩隻雞蛋。",
+          "j": "ngo5 sik6 zo2 loeng5 zek3 gai1 daan2.",
+          "e": "I ate two eggs.",
+          "note": "<strong>雞蛋</strong> (gai1 daan2), \"chicken egg\", is a hen's egg. Eggs are counted with 隻 (zek3): 兩隻雞蛋 (loeng5 zek3 gai1 daan2) \"two eggs\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "食咗",
+              "j": "sik6 zo2",
+              "e": "ate"
+            },
+            {
+              "c": "兩",
+              "j": "loeng5",
+              "e": "two"
+            },
+            {
+              "c": "隻",
+              "j": "zek3",
+              "e": "(classifier)"
+            },
+            {
+              "c": "雞蛋",
+              "j": "gai1 daan2",
+              "e": "eggs"
+            }
+          ]
+        },
+        {
+          "sid": "meatseafood-t1-s09",
+          "c": "細路好鍾意食香腸。",
+          "j": "sai3 lou6 hou2 zung1 ji3 sik6 hoeng1 coeng2.",
+          "e": "Kids love eating sausages.",
+          "note": "<strong>香腸</strong> (hoeng1 coeng2), literally \"fragrant intestine\", is \"sausage\". 細路 (sai3 lou6) is the everyday word for \"kids\".",
+          "bd": [
+            {
+              "c": "細路",
+              "j": "sai3 lou6",
+              "e": "kids"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "鍾意",
+              "j": "zung1 ji3",
+              "e": "like"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eating"
+            },
+            {
+              "c": "香腸",
+              "j": "hoeng1 coeng2",
+              "e": "sausages"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "At the market",
+        "title": "Shopping for a barbecue",
         "speakers": [
-          "Vendor",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "今日啲魚好新鮮！",
-            "j": "gam1 jat6 di1 jyu2 hou2 san1 sin1!",
-            "e": "Today's fish is very fresh!",
+            "c": "聽日BBQ要買啲咩呀？",
+            "j": "ting1 jat6 bi1 bi1 kiu1 jiu3 maai5 di1 me1 aa3?",
+            "e": "What do we need to buy for the BBQ tomorrow?",
             "bd": [
               {
-                "c": "今日",
-                "j": "gam1 jat6",
-                "e": "today"
+                "c": "聽日",
+                "j": "ting1 jat6",
+                "e": "tomorrow"
               },
               {
-                "c": "啲",
-                "j": "di1",
-                "e": "the"
+                "c": "BBQ",
+                "j": "bi1 bi1 kiu1",
+                "e": "barbecue"
               },
-              {
-                "c": "魚",
-                "j": "jyu2",
-                "e": "fish"
-              },
-              {
-                "c": "好新鮮",
-                "j": "hou2 san1 sin1",
-                "e": "very fresh"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好呀，我要一條魚。",
-            "j": "hou2 aa3, ngo5 jiu3 jat1 tiu4 jyu2.",
-            "e": "Great, I'll take a fish.",
-            "bd": [
-              {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "great"
-              },
-              {
-                "c": "我要",
-                "j": "ngo5 jiu3",
-                "e": "I want"
-              },
-              {
-                "c": "一條",
-                "j": "jat1 tiu4",
-                "e": "one (long thing)"
-              },
-              {
-                "c": "魚",
-                "j": "jyu2",
-                "e": "fish"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "仲要唔要啲雞？",
-            "j": "zung6 jiu3 m4 jiu3 di1 gai1?",
-            "e": "Want some chicken too?",
-            "bd": [
-              {
-                "c": "仲",
-                "j": "zung6",
-                "e": "also"
-              },
-              {
-                "c": "要唔要",
-                "j": "jiu3 m4 jiu3",
-                "e": "want"
-              },
-              {
-                "c": "啲",
-                "j": "di1",
-                "e": "some"
-              },
-              {
-                "c": "雞",
-                "j": "gai1",
-                "e": "chicken"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "要少少，唔該。",
-            "j": "jiu3 siu2 siu2, m4 goi1.",
-            "e": "A little, please.",
-            "bd": [
               {
                 "c": "要",
                 "j": "jiu3",
-                "e": "want"
+                "e": "need to"
               },
               {
-                "c": "少少",
-                "j": "siu2 siu2",
-                "e": "a little"
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
               },
               {
-                "c": "唔該",
-                "j": "m4 goi1",
-                "e": "please"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "好，一共五十蚊。",
-            "j": "hou2, jat1 gung6 ng5 sap6 man1.",
-            "e": "Okay, fifty dollars in total.",
-            "bd": [
-              {
-                "c": "好",
-                "j": "hou2",
-                "e": "okay"
+                "c": "啲咩",
+                "j": "di1 me1",
+                "e": "what"
               },
               {
-                "c": "一共",
-                "j": "jat1 gung6",
-                "e": "in total"
-              },
-              {
-                "c": "五十蚊",
-                "j": "ng5 sap6 man1",
-                "e": "50 dollars"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "畀埋啲蝦我啦！",
-            "j": "bei2 maai4 di1 haa1 ngo5 laa1!",
-            "e": "Give me some prawns as well!",
+            "c": "香腸、雞翼同牛肉。",
+            "j": "hoeng1 coeng2, gai1 jik6 tung4 ngau4 juk6.",
+            "e": "Sausages, chicken wings and beef.",
             "bd": [
               {
-                "c": "畀",
-                "j": "bei2",
-                "e": "give"
+                "c": "香腸",
+                "j": "hoeng1 coeng2",
+                "e": "sausages"
               },
               {
-                "c": "埋",
-                "j": "maai4",
-                "e": "also / as well"
+                "c": "雞翼",
+                "j": "gai1 jik6",
+                "e": "chicken wings"
               },
               {
-                "c": "啲蝦",
-                "j": "di1 haa1",
-                "e": "some prawns"
+                "c": "同",
+                "j": "tung4",
+                "e": "and"
               },
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "me"
+                "c": "牛肉",
+                "j": "ngau4 juk6",
+                "e": "beef"
+              }
+            ]
+          },
+          {
+            "c": "阿美唔食肉㗎。",
+            "j": "aa3 mei5 m4 sik6 juk6 gaa3.",
+            "e": "Mei doesn't eat meat, you know.",
+            "bd": [
+              {
+                "c": "阿美",
+                "j": "aa3 mei5",
+                "e": "Mei"
+              },
+              {
+                "c": "唔食",
+                "j": "m4 sik6",
+                "e": "doesn't eat"
+              },
+              {
+                "c": "肉",
+                "j": "juk6",
+                "e": "meat"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "咁買啲豆腐啦。",
+            "j": "gam2 maai5 di1 dau6 fu6 laa1.",
+            "e": "Then let's buy tofu.",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
+              },
+              {
+                "c": "啲",
+                "j": "di1",
+                "e": "(some)"
+              },
+              {
+                "c": "豆腐",
+                "j": "dau6 fu6",
+                "e": "tofu"
               },
               {
                 "c": "啦",
                 "j": "laa1",
-                "e": "(particle)"
+                "e": "(let's)"
+              }
+            ]
+          },
+          {
+            "c": "佢食唔食海鮮㗎？",
+            "j": "keoi5 sik6 m4 sik6 hoi2 sin1 gaa3?",
+            "e": "Does she eat seafood?",
+            "bd": [
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "she"
+              },
+              {
+                "c": "食唔食",
+                "j": "sik6 m4 sik6",
+                "e": "eat or not"
+              },
+              {
+                "c": "海鮮",
+                "j": "hoi2 sin1",
+                "e": "seafood"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "食，佢好鍾意食蝦。",
+            "j": "sik6, keoi5 hou2 zung1 ji3 sik6 haa1.",
+            "e": "Yes — she loves prawns.",
+            "bd": [
+              {
+                "c": "食",
+                "j": "sik6",
+                "e": "she does"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "she"
+              },
+              {
+                "c": "好鍾意",
+                "j": "hou2 zung1 ji3",
+                "e": "loves"
+              },
+              {
+                "c": "食",
+                "j": "sik6",
+                "e": "eating"
+              },
+              {
+                "c": "蝦",
+                "j": "haa1",
+                "e": "prawns"
+              }
+            ]
+          },
+          {
+            "c": "好，買多啲蝦同魚。",
+            "j": "hou2, maai5 do1 di1 haa1 tung4 jyu2.",
+            "e": "OK, we'll buy extra prawns and fish.",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
+              {
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
+              },
+              {
+                "c": "多啲",
+                "j": "do1 di1",
+                "e": "more"
+              },
+              {
+                "c": "蝦",
+                "j": "haa1",
+                "e": "prawns"
+              },
+              {
+                "c": "同",
+                "j": "tung4",
+                "e": "and"
+              },
+              {
+                "c": "魚",
+                "j": "jyu2",
+                "e": "fish"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我聽朝去買。",
+            "j": "ngo5 ting1 ziu1 heoi3 maai5.",
+            "e": "I'll go and buy it tomorrow morning.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "聽朝",
+                "j": "ting1 ziu1",
+                "e": "tomorrow morning"
+              },
+              {
+                "c": "去",
+                "j": "heoi3",
+                "e": "go"
+              },
+              {
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
               }
             ]
           }
@@ -397,5 +610,5 @@
       }
     }
   },
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

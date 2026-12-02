@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-02 · sw.js at v176
+Last updated: 2026-12-02 · sw.js at v177
 
-## Now — the tier-1 retrofit, batch 6 next
+## Now — the tier-1 retrofit, batch 7 next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -19,20 +19,24 @@ packet run through a second company's AI by William, by hand** — on trial.
 Since v172 pass B also checks each learner line's English as a Recall prompt
 (tier-1 spec rule 8).
 
-**Batch 5 is released at v176** (approved 2026-12-02): Greetings, Hotels &
-Accommodation, Shopping, Transport, Weather, with William's two word changes —
-Shopping's 找換 (zaau2 wun6) became 幾錢 (gei2 cin2) "How much?", and
-唔緊要 (m4 gan2 jiu3) is glossed "It's OK / Never mind". Record:
-`docs/review/2026-11-30-batch-5-review.md`. **Audio check done (2026-12-02):
-66 of 66 clips landed** (`audio_release_check.py --base 13d3bd7`).
+**Batch 6 is released at v177** (approved 2026-12-02): Friends & Social,
+Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying, with
+William's ruling on Friends 4 — 唔好意思 (m4 hou2 ji3 si3), not 對唔住 (deoi3 m4
+zyu6), for turning an invitation down. Record:
+`docs/review/2026-12-02-batch-6-review.md`. **The audio check is still to run:**
+after William pushes, `audio_release_check.py --base d4b77c7` — 63 clips expected.
 
-**31 of 52 lessons meet the lesson rules; 21 remain — 18 tier-1, and the
+Batch 5 (v176): audio check done 2026-12-02, 66 of 66 clips.
+
+**36 of 52 lessons meet the lesson rules; 16 remain — 13 tier-1, and the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks batch 6:**
+**Waiting on William — none of it blocks batch 7:**
+- **Device QA of v177** — the five lessons, and Friends 4 and 5 and Hobbies 4
+  with their new audio.
 - **Decide the filler trial** — whether it becomes a rule in playbook §4 (below).
 - **Device QA of v176** — the five lessons, Greetings 4, Hotels 3 and Shopping 5
   with their new audio, and the words 幾錢 (gei2 cin2) and 唔緊要 (m4 gan2 jiu3).
@@ -51,14 +55,15 @@ decision, and batch 8 may run as three while grammar lessons are new):
 | Batch | Lessons | Worth knowing |
 |---|---|---|
 | 5 — released v176 | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Done |
-| **6 — next** | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Ordinary vocabulary |
-| 7 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Ordinary vocabulary and phrases |
+| 6 — released v177 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Done |
+| **7 — next** | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Ordinary vocabulary and phrases |
 | 8 | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
 | 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
 
 **The filler trial ran in batches 4 and 5 — still not a playbook rule; William
 decides now.** Batch 5 stopped three agreements, all cosmetic, and the
 bare-question exception never came up: eight stopped across both batches, seven
+cosmetic. Batch 6 stopped five more, all cosmetic: thirteen in three batches, twelve
 cosmetic. An agreement whose sole point is adding or dropping 唔該 (m4
 goi1), a pronoun, 啲 (di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6) or a final
 particle is logged, not counted. **New exception: a question with no final
@@ -77,8 +82,12 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   of the 23 led agreements across batches 4 and 5 the purpose said more than
   its line. **A purpose says what its line says, and nothing more** — write it
   from the line's English, and read `verify.py --purposes` before the packets.
-  Batch 6 is its first use; record in the review how many agreements a purpose
-  still led (batch 4: 12, batch 5: 15).
+  **Batch 6, its first use: 9 led** (batch 4: 12, batch 5: 15). Four were words
+  the list showed and the author passed as synonyms — read a listed synonym as a
+  leak whenever it has a Cantonese word of its own; five were hidden by the
+  list's ignore words (BACKLOG has the proposal to trim them).
+- **When a chat is short a lesson word, change the scene card, not a line** —
+  batch 6's karaoke chat took two rebuilds to learn it.
 - **Fix in the card any detail the chat turns on** — batch 4's directions hitch
   was left-for-right, and both models built the mirror image.
 - **A2 is one standard ChatGPT run.** A second run with "think deeper" on

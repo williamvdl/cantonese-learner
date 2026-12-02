@@ -188,155 +188,368 @@
               "e": "me"
             }
           ]
+        },
+        {
+          "sid": "money-t1-s06",
+          "c": "銀行幾點閂門？",
+          "j": "ngan4 hong4 gei2 dim2 saan1 mun4?",
+          "e": "What time does the bank close?",
+          "note": "<strong>銀行</strong> (ngan4 hong4), literally \"silver firm\", is \"bank\". 閂門 (saan1 mun4), \"bolt the door\", is the everyday \"close\" for a shop or office; 開門 (hoi1 mun4) is \"open\".",
+          "bd": [
+            {
+              "c": "銀行",
+              "j": "ngan4 hong4",
+              "e": "the bank"
+            },
+            {
+              "c": "幾點",
+              "j": "gei2 dim2",
+              "e": "what time"
+            },
+            {
+              "c": "閂門",
+              "j": "saan1 mun4",
+              "e": "close"
+            }
+          ]
+        },
+        {
+          "sid": "money-t1-s07",
+          "c": "我想開個戶口。",
+          "j": "ngo5 soeng2 hoi1 go3 wu6 hau2.",
+          "e": "I'd like to open an account.",
+          "note": "<strong>戶口</strong> (wu6 hau2) is a bank account. You 開 (hoi1) \"open\" one, and the classifier is 個 (go3): 開個戶口 (hoi1 go3 wu6 hau2).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "想",
+              "j": "soeng2",
+              "e": "would like to"
+            },
+            {
+              "c": "開",
+              "j": "hoi1",
+              "e": "open"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "an"
+            },
+            {
+              "c": "戶口",
+              "j": "wu6 hau2",
+              "e": "account"
+            }
+          ]
+        },
+        {
+          "sid": "money-t1-s08",
+          "c": "我匯錢畀我阿媽。",
+          "j": "ngo5 wui6 cin2 bei2 ngo5 aa3 maa1.",
+          "e": "I send money to my mum.",
+          "note": "<strong>匯錢</strong> (wui6 cin2) is \"send money\" by transfer, often abroad. Who it goes to comes after 畀 (bei2) \"to\": 匯錢畀我阿媽 (wui6 cin2 bei2 ngo5 aa3 maa1).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "匯錢",
+              "j": "wui6 cin2",
+              "e": "send money"
+            },
+            {
+              "c": "畀",
+              "j": "bei2",
+              "e": "to"
+            },
+            {
+              "c": "我阿媽",
+              "j": "ngo5 aa3 maa1",
+              "e": "my mum"
+            }
+          ]
+        },
+        {
+          "sid": "money-t1-s09",
+          "c": "去邊度唱錢好？",
+          "j": "heoi3 bin1 dou6 coeng3 cin2 hou2?",
+          "e": "Where's a good place to change money?",
+          "note": "<strong>唱錢</strong> (coeng3 cin2) is \"change money\" — into another currency, or a big note into small ones. It is not 找錢 (zaau2 cin2), the change a shop gives back.",
+          "bd": [
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "邊度",
+              "j": "bin1 dou6",
+              "e": "where"
+            },
+            {
+              "c": "唱錢",
+              "j": "coeng3 cin2",
+              "e": "change money"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "is good"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "At the bank",
+        "title": "Cash only",
         "speakers": [
-          "Friend",
+          "Driver",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你要去邊度？",
-            "j": "nei5 jiu3 heoi3 bin1 dou6?",
-            "e": "Where are you going?",
+            "c": "到喇，一百二十蚊。",
+            "j": "dou3 laa3, jat1 baak3 ji6 sap6 man1.",
+            "e": "Here we are — a hundred and twenty dollars.",
             "bd": [
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "到喇",
+                "j": "dou3 laa3",
+                "e": "we're here"
               },
               {
-                "c": "要",
-                "j": "jiu3",
-                "e": "need to"
+                "c": "一百二十",
+                "j": "jat1 baak3 ji6 sap6",
+                "e": "a hundred and twenty"
               },
               {
-                "c": "去",
-                "j": "heoi3",
-                "e": "go"
-              },
-              {
-                "c": "邊度",
-                "j": "bin1 dou6",
-                "e": "where"
+                "c": "蚊",
+                "j": "man1",
+                "e": "dollars"
               }
             ]
           },
           {
             "u": true,
-            "c": "去銀行唱錢。",
-            "j": "heoi3 ngan4 hong4 coeng3 cin2.",
-            "e": "To the bank to change money.",
+            "c": "可唔可以用信用卡畀錢呀？",
+            "j": "ho2 m4 ho2 ji5 jung6 seon3 jung6 kaat1 bei2 cin2 aa3?",
+            "e": "Can I pay by credit card?",
             "bd": [
               {
-                "c": "去",
-                "j": "heoi3",
-                "e": "go to"
+                "c": "可唔可以",
+                "j": "ho2 m4 ho2 ji5",
+                "e": "can I"
               },
-              {
-                "c": "銀行",
-                "j": "ngan4 hong4",
-                "e": "bank"
-              },
-              {
-                "c": "唱錢",
-                "j": "coeng3 cin2",
-                "e": "change money"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "用提款機唔好啲咩？",
-            "j": "jung6 tai4 fun2 gei1 m4 hou2 di1 me1?",
-            "e": "Wouldn't the ATM be better?",
-            "bd": [
               {
                 "c": "用",
                 "j": "jung6",
                 "e": "use"
               },
               {
-                "c": "提款機",
-                "j": "tai4 fun2 gei1",
-                "e": "ATM"
+                "c": "信用卡",
+                "j": "seon3 jung6 kaat1",
+                "e": "credit card"
               },
               {
-                "c": "唔好啲咩",
-                "j": "m4 hou2 di1 me1",
-                "e": "wouldn't be better?"
+                "c": "畀錢",
+                "j": "bei2 cin2",
+                "e": "pay"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "唔得呀，淨係收現金。",
+            "j": "m4 dak1 aa3, zing6 hai6 sau1 jin6 gam1.",
+            "e": "No — cash only.",
+            "bd": [
+              {
+                "c": "唔得",
+                "j": "m4 dak1",
+                "e": "no"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(softens it)"
+              },
+              {
+                "c": "淨係",
+                "j": "zing6 hai6",
+                "e": "only"
+              },
+              {
+                "c": "收",
+                "j": "sau1",
+                "e": "take"
+              },
+              {
+                "c": "現金",
+                "j": "jin6 gam1",
+                "e": "cash"
               }
             ]
           },
           {
             "u": true,
-            "c": "提款機冇外幣。",
-            "j": "tai4 fun2 gei1 mou5 ngoi6 bai6.",
-            "e": "ATMs don't do foreign currency.",
+            "c": "我淨係有五百蚊紙。",
+            "j": "ngo5 zing6 hai6 jau5 ng5 baak3 man1 zi2.",
+            "e": "I've only got a five-hundred note.",
             "bd": [
               {
-                "c": "提款機",
-                "j": "tai4 fun2 gei1",
-                "e": "ATM"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "淨係",
+                "j": "zing6 hai6",
+                "e": "only"
+              },
+              {
+                "c": "有",
+                "j": "jau5",
+                "e": "have"
+              },
+              {
+                "c": "五百蚊紙",
+                "j": "ng5 baak3 man1 zi2",
+                "e": "a 500-dollar note"
+              }
+            ]
+          },
+          {
+            "c": "我冇散紙找畀你呀。",
+            "j": "ngo5 mou5 saan2 zi2 zaau2 bei2 nei5 aa3.",
+            "e": "I haven't got the change to give you.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
                 "c": "冇",
                 "j": "mou5",
-                "e": "doesn't have"
+                "e": "don't have"
               },
               {
-                "c": "外幣",
-                "j": "ngoi6 bai6",
-                "e": "foreign currency"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "哦，明白。",
-            "j": "o4, ming4 baak6.",
-            "e": "Oh, I see.",
-            "bd": [
-              {
-                "c": "哦",
-                "j": "o4",
-                "e": "oh"
+                "c": "散紙",
+                "j": "saan2 zi2",
+                "e": "small notes"
               },
               {
-                "c": "明白",
-                "j": "ming4 baak6",
-                "e": "understand"
+                "c": "找畀你",
+                "j": "zaau2 bei2 nei5",
+                "e": "to give you as change"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(softens it)"
               }
             ]
           },
           {
             "u": true,
-            "c": "你都要唱嗎？",
-            "j": "nei5 dou1 jiu3 coeng3 maa3?",
-            "e": "Do you need to change money too?",
+            "c": "前面有部提款機，等我一陣。",
+            "j": "cin4 min6 jau5 bou6 tai4 fun2 gei1, dang2 ngo5 jat1 zan6.",
+            "e": "There's a cash machine ahead — wait for me.",
             "bd": [
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "前面",
+                "j": "cin4 min6",
+                "e": "ahead"
               },
               {
-                "c": "都",
-                "j": "dou1",
-                "e": "also"
+                "c": "有",
+                "j": "jau5",
+                "e": "there is"
               },
               {
-                "c": "要唱",
-                "j": "jiu3 coeng3",
-                "e": "need to change"
+                "c": "部",
+                "j": "bou6",
+                "e": "(classifier: machines)"
               },
               {
-                "c": "嗎",
-                "j": "maa3",
-                "e": "(yes/no)"
+                "c": "提款機",
+                "j": "tai4 fun2 gei1",
+                "e": "cash machine"
+              },
+              {
+                "c": "等我",
+                "j": "dang2 ngo5",
+                "e": "wait for me"
+              },
+              {
+                "c": "一陣",
+                "j": "jat1 zan6",
+                "e": "a moment"
+              }
+            ]
+          },
+          {
+            "c": "好，我等你。",
+            "j": "hou2, ngo5 dang2 nei5.",
+            "e": "OK, I'll wait for you.",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "等你",
+                "j": "dang2 nei5",
+                "e": "wait for you"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "一百五十蚊，唔使找喇。",
+            "j": "jat1 baak3 ng5 sap6 man1, m4 sai2 zaau2 laa3.",
+            "e": "A hundred and fifty dollars — keep the change.",
+            "bd": [
+              {
+                "c": "一百五十",
+                "j": "jat1 baak3 ng5 sap6",
+                "e": "a hundred and fifty"
+              },
+              {
+                "c": "蚊",
+                "j": "man1",
+                "e": "dollars"
+              },
+              {
+                "c": "唔使",
+                "j": "m4 sai2",
+                "e": "no need"
+              },
+              {
+                "c": "找",
+                "j": "zaau2",
+                "e": "give change"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(that's it)"
               }
             ]
           }
@@ -345,5 +558,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

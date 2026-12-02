@@ -198,63 +198,178 @@
               "e": "this question"
             }
           ]
+        },
+        {
+          "sid": "school-t1-s06",
+          "c": "佢係英文老師。",
+          "j": "keoi5 hai6 jing1 man2 lou5 si1.",
+          "e": "She's an English teacher.",
+          "note": "<strong>老師</strong> (lou5 si1) is \"teacher\" — and what you call one, after the surname: 黃老師 (wong4 lou5 si1) \"Ms Wong\". The subject comes first: 英文老師 (jing1 man2 lou5 si1).",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "英文",
+              "j": "jing1 man2",
+              "e": "English"
+            },
+            {
+              "c": "老師",
+              "j": "lou5 si1",
+              "e": "teacher"
+            }
+          ]
+        },
+        {
+          "sid": "school-t1-s07",
+          "c": "呢間學校有好多學生。",
+          "j": "ni1 gaan1 hok6 haau6 jau5 hou2 do1 hok6 saang1.",
+          "e": "This school has lots of students.",
+          "note": "<strong>學生</strong> (hok6 saang1) is \"student\". It shares 學 (hok6) \"learn\" with 學校 (hok6 haau6) \"school\".",
+          "bd": [
+            {
+              "c": "呢",
+              "j": "ni1",
+              "e": "this"
+            },
+            {
+              "c": "間",
+              "j": "gaan1",
+              "e": "(classifier: buildings)"
+            },
+            {
+              "c": "學校",
+              "j": "hok6 haau6",
+              "e": "school"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "has"
+            },
+            {
+              "c": "好多",
+              "j": "hou2 do1",
+              "e": "lots of"
+            },
+            {
+              "c": "學生",
+              "j": "hok6 saang1",
+              "e": "students"
+            }
+          ]
+        },
+        {
+          "sid": "school-t1-s08",
+          "c": "我喺大學讀書。",
+          "j": "ngo5 hai2 daai6 hok6 duk6 syu1.",
+          "e": "I study at university.",
+          "note": "<strong>讀書</strong> (duk6 syu1), literally \"read books\", means \"study\" or \"be a student\". Where comes before the verb: 喺大學讀書 (hai2 daai6 hok6 duk6 syu1).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "at"
+            },
+            {
+              "c": "大學",
+              "j": "daai6 hok6",
+              "e": "university"
+            },
+            {
+              "c": "讀書",
+              "j": "duk6 syu1",
+              "e": "study"
+            }
+          ]
+        },
+        {
+          "sid": "school-t1-s09",
+          "c": "我九點上堂。",
+          "j": "ngo5 gau2 dim2 soeng5 tong4.",
+          "e": "I have class at nine.",
+          "note": "<strong>上堂</strong> (soeng5 tong4) is \"go to class\"; 落堂 (lok6 tong4) is \"class is over\". The time comes before the verb: 九點上堂 (gau2 dim2 soeng5 tong4).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "九點",
+              "j": "gau2 dim2",
+              "e": "nine o'clock"
+            },
+            {
+              "c": "上堂",
+              "j": "soeng5 tong4",
+              "e": "have class"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Asking about exams",
+        "title": "A word with the teacher",
         "speakers": [
-          "Classmate",
+          "Teacher",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你準備好考試未？",
-            "j": "nei5 zeon2 bei6 hou2 haau2 si3 mei6?",
-            "e": "Have you prepared for the exam?",
+            "u": true,
+            "c": "黃老師，你好！",
+            "j": "wong4 lou5 si1, nei5 hou2!",
+            "e": "Hello, Ms Wong!",
             "bd": [
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "黃老師",
+                "j": "wong4 lou5 si1",
+                "e": "Ms Wong (teacher)"
               },
               {
-                "c": "準備好",
-                "j": "zeon2 bei6 hou2",
-                "e": "prepared"
-              },
-              {
-                "c": "考試",
-                "j": "haau2 si3",
-                "e": "exam"
-              },
-              {
-                "c": "未",
-                "j": "mei6",
-                "e": "yet"
+                "c": "你好",
+                "j": "nei5 hou2",
+                "e": "hello"
               }
             ]
           },
           {
-            "u": true,
-            "c": "未呀，仲有好多功課。",
-            "j": "mei6 aa3, zung6 jau5 hou2 do1 gung1 fo3.",
-            "e": "Not yet, still lots of homework.",
+            "c": "你好！想同你傾吓功課。",
+            "j": "nei5 hou2! soeng2 tung4 nei5 king1 haa5 gung1 fo3.",
+            "e": "Hello! I'd like a word about homework.",
             "bd": [
               {
-                "c": "未呀",
-                "j": "mei6 aa3",
-                "e": "not yet"
+                "c": "你好",
+                "j": "nei5 hou2",
+                "e": "hello"
               },
               {
-                "c": "仲",
-                "j": "zung6",
-                "e": "still"
+                "c": "想",
+                "j": "soeng2",
+                "e": "would like"
               },
               {
-                "c": "有好多",
-                "j": "jau5 hou2 do1",
-                "e": "lots of"
+                "c": "同你",
+                "j": "tung4 nei5",
+                "e": "with you"
+              },
+              {
+                "c": "傾吓",
+                "j": "king1 haa5",
+                "e": "have a chat"
               },
               {
                 "c": "功課",
@@ -264,79 +379,167 @@
             ]
           },
           {
-            "u": false,
-            "c": "一齊讀書，得唔得？",
-            "j": "jat1 cai4 duk6 syu1, dak1 m4 dak1?",
-            "e": "Study together, OK?",
+            "u": true,
+            "c": "佢有冇交功課呀？",
+            "j": "keoi5 jau5 mou5 gaau1 gung1 fo3 aa3?",
+            "e": "Has he been handing in his homework?",
             "bd": [
               {
-                "c": "一齊",
-                "j": "jat1 cai4",
-                "e": "together"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
-                "c": "讀書",
-                "j": "duk6 syu1",
-                "e": "study"
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "has or hasn't"
               },
               {
-                "c": "得唔得",
-                "j": "dak1 m4 dak1",
-                "e": "OK or not"
+                "c": "交",
+                "j": "gaau1",
+                "e": "hand in"
+              },
+              {
+                "c": "功課",
+                "j": "gung1 fo3",
+                "e": "homework"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "成個星期都冇交。",
+            "j": "seng4 go3 sing1 kei4 dou1 mou5 gaau1.",
+            "e": "Not once all week.",
+            "bd": [
+              {
+                "c": "成個星期",
+                "j": "seng4 go3 sing1 kei4",
+                "e": "the whole week"
+              },
+              {
+                "c": "都",
+                "j": "dou1",
+                "e": "at all"
+              },
+              {
+                "c": "冇交",
+                "j": "mou5 gaau1",
+                "e": "hasn't handed in"
               }
             ]
           },
           {
             "u": true,
-            "c": "好呀，幾時？",
-            "j": "hou2 aa3, gei2 si4?",
-            "e": "Sure, when?",
+            "c": "佢話佢喺學校做晒功課喎。",
+            "j": "keoi5 waa6 keoi5 hai2 hok6 haau6 zou6 saai3 gung1 fo3 wo3.",
+            "e": "He says he finishes all his homework at school!",
             "bd": [
               {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "sure"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
-                "c": "幾時",
-                "j": "gei2 si4",
-                "e": "when"
+                "c": "話",
+                "j": "waa6",
+                "e": "says"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
+              },
+              {
+                "c": "喺學校",
+                "j": "hai2 hok6 haau6",
+                "e": "at school"
+              },
+              {
+                "c": "做晒",
+                "j": "zou6 saai3",
+                "e": "finishes all"
+              },
+              {
+                "c": "功課",
+                "j": "gung1 fo3",
+                "e": "homework"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(so he says)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "今晚七點，去圖書館。",
-            "j": "gam1 maan5 cat1 dim2, heoi3 tou4 syu1 gun2.",
-            "e": "Tonight at 7, at the library.",
+            "c": "佢上堂成日傾偈。",
+            "j": "keoi5 soeng5 tong4 sing4 jat6 king1 gai2.",
+            "e": "In class, he's always chatting.",
             "bd": [
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
+              },
+              {
+                "c": "上堂",
+                "j": "soeng5 tong4",
+                "e": "in class"
+              },
+              {
+                "c": "成日",
+                "j": "sing4 jat6",
+                "e": "always"
+              },
+              {
+                "c": "傾偈",
+                "j": "king1 gai2",
+                "e": "chatting"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔好意思，我今晚同佢傾吓。",
+            "j": "m4 hou2 ji3 si3, ngo5 gam1 maan5 tung4 keoi5 king1 haa5.",
+            "e": "Sorry — I'll have a word with him tonight.",
+            "bd": [
+              {
+                "c": "唔好意思",
+                "j": "m4 hou2 ji3 si3",
+                "e": "sorry"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
               {
                 "c": "今晚",
                 "j": "gam1 maan5",
                 "e": "tonight"
               },
               {
-                "c": "七點",
-                "j": "cat1 dim2",
-                "e": "7 o'clock"
+                "c": "同佢",
+                "j": "tung4 keoi5",
+                "e": "with him"
               },
               {
-                "c": "去",
-                "j": "heoi3",
-                "e": "go"
-              },
-              {
-                "c": "圖書館",
-                "j": "tou4 syu1 gun2",
-                "e": "library"
+                "c": "傾吓",
+                "j": "king1 haa5",
+                "e": "have a word"
               }
             ]
           },
           {
-            "u": true,
-            "c": "好！見！",
-            "j": "hou2! gin3!",
-            "e": "OK! See you!",
+            "c": "好，佢係個好學生嚟㗎。",
+            "j": "hou2, keoi5 hai6 go3 hou2 hok6 saang1 lai4 gaa3.",
+            "e": "OK — he's a good student, you know.",
             "bd": [
               {
                 "c": "好",
@@ -344,9 +547,29 @@
                 "e": "OK"
               },
               {
-                "c": "見",
-                "j": "gin3",
-                "e": "see you"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
+              },
+              {
+                "c": "係",
+                "j": "hai6",
+                "e": "is"
+              },
+              {
+                "c": "個",
+                "j": "go3",
+                "e": "a"
+              },
+              {
+                "c": "好學生",
+                "j": "hou2 hok6 saang1",
+                "e": "good student"
+              },
+              {
+                "c": "嚟㗎",
+                "j": "lai4 gaa3",
+                "e": "(you know)"
               }
             ]
           }
@@ -355,5 +578,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

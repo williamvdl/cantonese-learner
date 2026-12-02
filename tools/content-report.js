@@ -366,10 +366,10 @@ const lessonRules = tiers.map(t => {
 // Listed lessons are reported under "retrofit pending" rather than hidden.
 // The list only ever gets shorter. When it is empty, delete it.
 const RETROFIT_PENDING = [
-  'comparisons:1', 'feelings:2', 'food:1', 'friends:1',
-  'greetings:2', 'hobbies:1',
-  'meatseafood:1', 'modals:1', 'money:1', 'numbers:2', 'particles:1',
-  'phrases:1', 'pronouns:1', 'questions:1', 'school:1',
+  'comparisons:1', 'feelings:2', 'food:1',
+  'greetings:2',
+  'modals:1', 'numbers:2', 'particles:1',
+  'phrases:1', 'pronouns:1', 'questions:1',
   'sports:1', 'tech:1', 'tense:1', 'time:1',
   'work:1', 'yesno:1'
 ];

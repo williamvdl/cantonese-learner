@@ -338,7 +338,7 @@ should become a list a script reads — §8.*
 | 派對 (paai3 deoi3) | party (paa1 ti4) |
 | 圍巾 (wai4 gan1) | 頸巾 (geng2 gan1) |
 | 棕色 (zung1 sik1) | 啡色 (fe1 sik1) |
-| 找換 (zaau2 wun6), for "change money" — *still in Shopping; see BACKLOG* | 唱錢 (coeng3 cin2) |
+| 找換 (zaau2 wun6), for "change money" — *Shopping's word became 幾錢 (gei2 cin2) at v176, as Money teaches 唱錢 (coeng3 cin2)* | 唱錢 (coeng3 cin2) |
 
 **Readings, as said**
 
