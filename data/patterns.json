@@ -284,9 +284,9 @@
             },
             {
               "wid": "shopping-007",
-              "c": "找換",
-              "j": "zaau2 wun6",
-              "e": "change money"
+              "c": "幾錢",
+              "j": "gei2 cin2",
+              "e": "How much?"
             }
           ],
           "topics": [
@@ -4054,7 +4054,7 @@
             "wid": "greetings-007",
             "c": "唔緊要",
             "j": "m4 gan2 jiu3",
-            "e": "You're welcome"
+            "e": "It's OK / Never mind"
           },
           "distractors": [
             {

@@ -367,11 +367,11 @@ const lessonRules = tiers.map(t => {
 // The list only ever gets shorter. When it is empty, delete it.
 const RETROFIT_PENDING = [
   'comparisons:1', 'feelings:2', 'food:1', 'friends:1',
-  'greetings:1', 'greetings:2', 'hobbies:1', 'hotels:1',
+  'greetings:2', 'hobbies:1',
   'meatseafood:1', 'modals:1', 'money:1', 'numbers:2', 'particles:1',
-  'phrases:1', 'pronouns:1', 'questions:1', 'school:1', 'shopping:1',
-  'sports:1', 'tech:1', 'tense:1', 'time:1', 'transport:1',
-  'weather:1', 'work:1', 'yesno:1'
+  'phrases:1', 'pronouns:1', 'questions:1', 'school:1',
+  'sports:1', 'tech:1', 'tense:1', 'time:1',
+  'work:1', 'yesno:1'
 ];
 lessonRules.forEach(l => {
   const pending = RETROFIT_PENDING.includes(l.id);

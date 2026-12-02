@@ -72,10 +72,10 @@
       "sentences": [
         {
           "sid": "hotels-t1-s01",
-          "c": "我訂咗一間房。",
-          "j": "ngo5 deng6 zo2 jat1 gaan1 fong2.",
-          "e": "I booked a room.",
-          "note": "訂 (deng6) means \"to book / reserve\" — 訂房 (deng6 fong2) \"book a room\", 訂枱 (deng6 toi2) \"book a table\". The 咗 (zo2) marks it done: 訂咗 (deng6 zo2) \"have booked\". 間 (gaan1) is the room's classifier.",
+          "c": "我想訂房。",
+          "j": "ngo5 soeng2 deng6 fong2.",
+          "e": "I'd like to book a room.",
+          "note": "<strong>訂</strong> (deng6) is \"to book\" — 訂房 (deng6 fong2) \"book a room\", 訂枱 (deng6 toi2) \"book a table\".",
           "bd": [
             {
               "c": "我",
@@ -83,19 +83,14 @@
               "e": "I"
             },
             {
-              "c": "訂咗",
-              "j": "deng6 zo2",
-              "e": "booked"
+              "c": "想",
+              "j": "soeng2",
+              "e": "would like to"
             },
             {
-              "c": "一間",
-              "j": "jat1 gaan1",
-              "e": "one (room)"
-            },
-            {
-              "c": "房",
-              "j": "fong2",
-              "e": "room"
+              "c": "訂房",
+              "j": "deng6 fong2",
+              "e": "book a room"
             }
           ]
         },
@@ -124,15 +119,15 @@
         },
         {
           "sid": "hotels-t1-s03",
-          "c": "鎖匙畀我，唔該。",
-          "j": "so2 si4 bei2 ngo5, m4 goi1.",
-          "e": "The key please.",
-          "note": "鎖匙 (so2 si4) is the Cantonese for \"key\" — Mandarin uses 鑰匙 (joek6 si4). 鎖匙畀我 (so2 si4 bei2 ngo5) \"give me the key\" — fronting the thing, 鎖匙 (so2 si4), is natural for emphasis.",
+          "c": "唔該，畀條鎖匙我。",
+          "j": "m4 goi1, bei2 tiu4 so2 si4 ngo5.",
+          "e": "Please give me the key.",
+          "note": "<strong>鎖匙</strong> (so2 si4) is the Cantonese for \"key\" — Mandarin uses 鑰匙 (joek6 si4). A key takes the classifier 條 (tiu4): 畀條鎖匙我 (bei2 tiu4 so2 si4 ngo5) \"give me the key\".",
           "bd": [
             {
-              "c": "鎖匙",
-              "j": "so2 si4",
-              "e": "key"
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
             },
             {
               "c": "畀",
@@ -140,14 +135,19 @@
               "e": "give"
             },
             {
+              "c": "條",
+              "j": "tiu4",
+              "e": "(classifier: keys)"
+            },
+            {
+              "c": "鎖匙",
+              "j": "so2 si4",
+              "e": "key"
+            },
+            {
               "c": "我",
               "j": "ngo5",
               "e": "me"
-            },
-            {
-              "c": "唔該",
-              "j": "m4 goi1",
-              "e": "please"
             }
           ]
         },
@@ -198,170 +198,373 @@
               "e": "check out"
             }
           ]
+        },
+        {
+          "sid": "hotels-t1-s06",
+          "c": "我住呢間酒店。",
+          "j": "ngo5 zyu6 ni1 gaan1 zau2 dim3.",
+          "e": "I'm staying at this hotel.",
+          "note": "<strong>酒店</strong> (zau2 dim3) is \"hotel\" — literally \"wine shop\", but it means a hotel. A building takes the classifier 間 (gaan1): 呢間酒店 (ni1 gaan1 zau2 dim3) \"this hotel\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "住",
+              "j": "zyu6",
+              "e": "stay at"
+            },
+            {
+              "c": "呢",
+              "j": "ni1",
+              "e": "this"
+            },
+            {
+              "c": "間",
+              "j": "gaan1",
+              "e": "(classifier: buildings)"
+            },
+            {
+              "c": "酒店",
+              "j": "zau2 dim3",
+              "e": "hotel"
+            }
+          ]
+        },
+        {
+          "sid": "hotels-t1-s07",
+          "c": "房間好乾淨。",
+          "j": "fong4 gaan1 hou2 gon1 zeng6.",
+          "e": "The room is very clean.",
+          "note": "<strong>房間</strong> (fong4 gaan1) is \"room\"; in everyday talk it is often just 房 (fong2). 乾淨 (gon1 zeng6) \"clean\" — its opposite is 污糟 (wu1 zou1) \"dirty\".",
+          "bd": [
+            {
+              "c": "房間",
+              "j": "fong4 gaan1",
+              "e": "room"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "乾淨",
+              "j": "gon1 zeng6",
+              "e": "clean"
+            }
+          ]
+        },
+        {
+          "sid": "hotels-t1-s08",
+          "c": "我啲行李好重。",
+          "j": "ngo5 di1 hang4 lei5 hou2 cung5.",
+          "e": "My luggage is very heavy.",
+          "note": "<strong>行李</strong> (hang4 lei5) is \"luggage\". For \"my\" with things you own, Cantonese uses a classifier, and 啲 (di1) covers several: 我啲行李 (ngo5 di1 hang4 lei5) \"my luggage\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "啲",
+              "j": "di1",
+              "e": "(plural classifier)"
+            },
+            {
+              "c": "行李",
+              "j": "hang4 lei5",
+              "e": "luggage"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "重",
+              "j": "cung5",
+              "e": "heavy"
+            }
+          ]
+        },
+        {
+          "sid": "hotels-t1-s09",
+          "c": "服務員好好人。",
+          "j": "fuk6 mou6 jyun4 hou2 hou2 jan4.",
+          "e": "The staff are really nice.",
+          "note": "<strong>服務員</strong> (fuk6 mou6 jyun4) is anyone who serves you — hotel staff, an attendant. 好人 (hou2 jan4), literally \"good person\", means kind; 好好人 (hou2 hou2 jan4) is \"really kind\".",
+          "bd": [
+            {
+              "c": "服務員",
+              "j": "fuk6 mou6 jyun4",
+              "e": "service staff"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "好人",
+              "j": "hou2 jan4",
+              "e": "kind, nice"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Checking in at a hotel",
+        "title": "Too early to check in",
         "speakers": [
           "Receptionist",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好，請問訂咗房未？",
-            "j": "nei5 hou2, cing2 man6 deng6 zo2 fong2 mei6?",
-            "e": "Hello, have you booked a room?",
+            "c": "早晨，請問你有冇訂房？",
+            "j": "zou2 san4, cing2 man6 nei5 jau5 mou5 deng6 fong2?",
+            "e": "Good morning — do you have a booking?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "早晨",
+                "j": "zou2 san4",
+                "e": "good morning"
               },
               {
                 "c": "請問",
                 "j": "cing2 man6",
                 "e": "may I ask"
-              },
-              {
-                "c": "訂咗",
-                "j": "deng6 zo2",
-                "e": "booked"
-              },
-              {
-                "c": "房",
-                "j": "fong2",
-                "e": "room"
-              },
-              {
-                "c": "未",
-                "j": "mei6",
-                "e": "yet (in question form)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "訂咗，姓Chan。",
-            "j": "deng6 zo2, sing3 Chan.",
-            "e": "Yes, the name is Chan.",
-            "bd": [
-              {
-                "c": "訂咗",
-                "j": "deng6 zo2",
-                "e": "booked"
-              },
-              {
-                "c": "姓",
-                "j": "sing3",
-                "e": "surname"
-              },
-              {
-                "c": "Chan",
-                "j": "Chan",
-                "e": "Chan"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "一間雙人房，三晚。",
-            "j": "jat1 gaan1 soeng1 jan4 fong2, saam1 maan5.",
-            "e": "One double room, three nights.",
-            "bd": [
-              {
-                "c": "一間",
-                "j": "jat1 gaan1",
-                "e": "one (room)"
-              },
-              {
-                "c": "雙人房",
-                "j": "soeng1 jan4 fong2",
-                "e": "double room"
-              },
-              {
-                "c": "三晚",
-                "j": "saam1 maan5",
-                "e": "three nights"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "啱，請問幾點退房？",
-            "j": "ngaam1, cing2 man6 gei2 dim2 teoi3 fong2?",
-            "e": "Right, what's the checkout time?",
-            "bd": [
-              {
-                "c": "啱",
-                "j": "ngaam1",
-                "e": "correct"
-              },
-              {
-                "c": "請問",
-                "j": "cing2 man6",
-                "e": "may I ask"
-              },
-              {
-                "c": "幾點",
-                "j": "gei2 dim2",
-                "e": "what time"
-              },
-              {
-                "c": "退房",
-                "j": "teoi3 fong2",
-                "e": "check out"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "中午十二點，房間喺八樓。",
-            "j": "zung1 ng5 sap6 ji6 dim2, fong4 gaan1 hai2 baat3 lau2.",
-            "e": "Noon, room is on the 8th floor.",
-            "bd": [
-              {
-                "c": "中午",
-                "j": "zung1 ng5",
-                "e": "noon"
-              },
-              {
-                "c": "十二點",
-                "j": "sap6 ji6 dim2",
-                "e": "12 o'clock"
-              },
-              {
-                "c": "房間",
-                "j": "fong4 gaan1",
-                "e": "room"
-              },
-              {
-                "c": "喺",
-                "j": "hai2",
-                "e": "is at"
-              },
-              {
-                "c": "八樓",
-                "j": "baat3 lau2",
-                "e": "8th floor"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "多謝你！",
-            "j": "do1 ze6 nei5!",
-            "e": "Thank you!",
-            "bd": [
-              {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
               },
               {
                 "c": "你",
                 "j": "nei5",
                 "e": "you"
+              },
+              {
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "have or not"
+              },
+              {
+                "c": "訂房",
+                "j": "deng6 fong2",
+                "e": "booked a room"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "有，我姓陳。",
+            "j": "jau5, ngo5 sing3 can4.",
+            "e": "Yes — my surname's Chan.",
+            "bd": [
+              {
+                "c": "有",
+                "j": "jau5",
+                "e": "yes, I have"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "姓",
+                "j": "sing3",
+                "e": "am surnamed"
+              },
+              {
+                "c": "陳",
+                "j": "can4",
+                "e": "Chan"
+              }
+            ]
+          },
+          {
+            "c": "對唔住，房間未搞掂。",
+            "j": "deoi3 m4 zyu6, fong4 gaan1 mei6 gaau2 dim6.",
+            "e": "Sorry, the room isn't ready yet.",
+            "bd": [
+              {
+                "c": "對唔住",
+                "j": "deoi3 m4 zyu6",
+                "e": "sorry"
+              },
+              {
+                "c": "房間",
+                "j": "fong4 gaan1",
+                "e": "the room"
+              },
+              {
+                "c": "未",
+                "j": "mei6",
+                "e": "not yet"
+              },
+              {
+                "c": "搞掂",
+                "j": "gaau2 dim6",
+                "e": "sorted, ready"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "咁我啲行李點算？",
+            "j": "gam2 ngo5 di1 hang4 lei5 dim2 syun3?",
+            "e": "So what do I do with my luggage?",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "so, then"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "my"
+              },
+              {
+                "c": "啲",
+                "j": "di1",
+                "e": "(plural classifier)"
+              },
+              {
+                "c": "行李",
+                "j": "hang4 lei5",
+                "e": "luggage"
+              },
+              {
+                "c": "點算",
+                "j": "dim2 syun3",
+                "e": "what to do"
+              }
+            ]
+          },
+          {
+            "c": "可以放喺度先。",
+            "j": "ho2 ji5 fong3 hai2 dou6 sin1.",
+            "e": "You can leave it here for now.",
+            "bd": [
+              {
+                "c": "可以",
+                "j": "ho2 ji5",
+                "e": "can"
+              },
+              {
+                "c": "放",
+                "j": "fong3",
+                "e": "put, leave"
+              },
+              {
+                "c": "喺度",
+                "j": "hai2 dou6",
+                "e": "here"
+              },
+              {
+                "c": "先",
+                "j": "sin1",
+                "e": "for now"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好，咁我去食早餐先。",
+            "j": "hou2, gam2 ngo5 heoi3 sik6 zou2 caan1 sin1.",
+            "e": "OK, then I'll go and have breakfast first.",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "去",
+                "j": "heoi3",
+                "e": "go"
+              },
+              {
+                "c": "食",
+                "j": "sik6",
+                "e": "eat"
+              },
+              {
+                "c": "早餐",
+                "j": "zou2 caan1",
+                "e": "breakfast"
+              },
+              {
+                "c": "先",
+                "j": "sin1",
+                "e": "first"
+              }
+            ]
+          },
+          {
+            "c": "好，兩點嚟攞鎖匙啦。",
+            "j": "hou2, loeng5 dim2 lai4 lo2 so2 si4 laa1.",
+            "e": "Sure — come for your key at two.",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "sure"
+              },
+              {
+                "c": "兩點",
+                "j": "loeng5 dim2",
+                "e": "two o'clock"
+              },
+              {
+                "c": "嚟",
+                "j": "lai4",
+                "e": "come"
+              },
+              {
+                "c": "攞",
+                "j": "lo2",
+                "e": "get, collect"
+              },
+              {
+                "c": "鎖匙",
+                "j": "so2 si4",
+                "e": "key"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(friendly)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好，唔該晒！",
+            "j": "hou2, m4 goi1 saai3!",
+            "e": "Great, thanks a lot!",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "great"
+              },
+              {
+                "c": "唔該晒",
+                "j": "m4 goi1 saai3",
+                "e": "thanks a lot"
               }
             ]
           }
@@ -370,5 +573,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

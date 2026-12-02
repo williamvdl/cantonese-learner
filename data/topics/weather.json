@@ -199,76 +199,101 @@
               "e": "very strong / intense"
             }
           ]
+        },
+        {
+          "sid": "weather-t1-s06",
+          "c": "今日好多雲。",
+          "j": "gam1 jat6 hou2 do1 wan4.",
+          "e": "It's very cloudy today.",
+          "note": "<strong>雲</strong> (wan4) is \"cloud\". Cantonese says how much cloud there is — 好多雲 (hou2 do1 wan4), \"lots of cloud\" — where English says \"cloudy\".",
+          "bd": [
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "好多",
+              "j": "hou2 do1",
+              "e": "a lot of"
+            },
+            {
+              "c": "雲",
+              "j": "wan4",
+              "e": "cloud"
+            }
+          ]
+        },
+        {
+          "sid": "weather-t1-s07",
+          "c": "我未見過雪。",
+          "j": "ngo5 mei6 gin3 gwo3 syut3.",
+          "e": "I've never seen snow.",
+          "note": "<strong>雪</strong> (syut3) is \"snow\" — it never falls in Hong Kong. 未…過 (mei6…gwo3) is \"have never …\": 未見過 (mei6 gin3 gwo3) \"have never seen\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "未",
+              "j": "mei6",
+              "e": "not yet, never"
+            },
+            {
+              "c": "見過",
+              "j": "gin3 gwo3",
+              "e": "have seen"
+            },
+            {
+              "c": "雪",
+              "j": "syut3",
+              "e": "snow"
+            }
+          ]
+        },
+        {
+          "sid": "weather-t1-s08",
+          "c": "香港夏天好潮濕。",
+          "j": "hoeng1 gong2 haa6 tin1 hou2 ciu4 sap1.",
+          "e": "Hong Kong summers are very humid.",
+          "note": "<strong>潮濕</strong> (ciu4 sap1) is \"humid\" — in a Hong Kong summer, the air itself feels wet. On its own, 濕 (sap1) is \"wet\".",
+          "bd": [
+            {
+              "c": "香港",
+              "j": "hoeng1 gong2",
+              "e": "Hong Kong"
+            },
+            {
+              "c": "夏天",
+              "j": "haa6 tin1",
+              "e": "summer"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "潮濕",
+              "j": "ciu4 sap1",
+              "e": "humid"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Chatting about the weather",
+        "title": "A typhoon on the way",
         "speakers": [
-          "Neighbour",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "今日天氣好熱呀！",
-            "j": "gam1 jat6 tin1 hei3 hou2 jit6 aa3!",
-            "e": "The weather is so hot today!",
-            "bd": [
-              {
-                "c": "今日",
-                "j": "gam1 jat6",
-                "e": "today"
-              },
-              {
-                "c": "天氣",
-                "j": "tin1 hei3",
-                "e": "weather"
-              },
-              {
-                "c": "好熱",
-                "j": "hou2 jit6",
-                "e": "very hot"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(exclamation particle)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "係呀！我好唔鍾意熱天。",
-            "j": "hai6 aa3! ngo5 hou2 m4 zung1 ji3 jit6 tin1.",
-            "e": "Yeah! I really don't like hot weather.",
-            "bd": [
-              {
-                "c": "係呀",
-                "j": "hai6 aa3",
-                "e": "yes / that's right"
-              },
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
-              },
-              {
-                "c": "好唔鍾意",
-                "j": "hou2 m4 zung1 ji3",
-                "e": "really don't like"
-              },
-              {
-                "c": "熱天",
-                "j": "jit6 tin1",
-                "e": "hot weather"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "聽日好似會落雨。",
-            "j": "ting1 jat6 hou2 ci5 wui5 lok6 jyu5.",
-            "e": "It looks like it will rain tomorrow.",
+            "c": "聽日去沙灘，好唔好？",
+            "j": "ting1 jat6 heoi3 saa1 taan1, hou2 m4 hou2?",
+            "e": "Shall we go to the beach tomorrow?",
             "bd": [
               {
                 "c": "聽日",
@@ -276,60 +301,54 @@
                 "e": "tomorrow"
               },
               {
-                "c": "好似",
-                "j": "hou2 ci5",
-                "e": "seems like / looks like"
+                "c": "去",
+                "j": "heoi3",
+                "e": "go to"
               },
               {
-                "c": "會",
-                "j": "wui5",
-                "e": "will"
+                "c": "沙灘",
+                "j": "saa1 taan1",
+                "e": "the beach"
               },
               {
-                "c": "落雨",
-                "j": "lok6 jyu5",
-                "e": "rain (fall rain)"
+                "c": "好唔好",
+                "j": "hou2 m4 hou2",
+                "e": "how about it"
               }
             ]
           },
           {
             "u": true,
-            "c": "真係？我要帶遮喇。",
-            "j": "zan1 hai6? ngo5 jiu3 daai3 ze1 laa3.",
-            "e": "Really? I'll need to bring an umbrella.",
+            "c": "好呀！今日好熱。",
+            "j": "hou2 aa3! gam1 jat6 hou2 jit6.",
+            "e": "Yes! It's really hot today.",
             "bd": [
               {
-                "c": "真係",
-                "j": "zan1 hai6",
-                "e": "really?"
+                "c": "好呀",
+                "j": "hou2 aa3",
+                "e": "yes, good idea"
               },
               {
-                "c": "我要",
-                "j": "ngo5 jiu3",
-                "e": "I need to"
+                "c": "今日",
+                "j": "gam1 jat6",
+                "e": "today"
               },
               {
-                "c": "帶",
-                "j": "daai3",
-                "e": "bring / carry"
+                "c": "好",
+                "j": "hou2",
+                "e": "really"
               },
               {
-                "c": "遮",
-                "j": "ze1",
-                "e": "umbrella"
-              },
-              {
-                "c": "喇",
-                "j": "laa3",
-                "e": "(particle — now/already)"
+                "c": "熱",
+                "j": "jit6",
+                "e": "hot"
               }
             ]
           },
           {
-            "u": false,
-            "c": "係呀，颱風季節都嚟喇。",
-            "j": "hai6 aa3, toi4 fung1 gwai3 zit3 dou1 lai4 laa3.",
-            "e": "Yes, and the typhoon season is coming.",
+            "c": "係呀，太陽好猛。",
+            "j": "hai6 aa3, taai3 joeng4 hou2 maang5.",
+            "e": "Yes, the sun's really strong.",
             "bd": [
               {
                 "c": "係呀",
@@ -337,57 +356,182 @@
                 "e": "yes"
               },
               {
-                "c": "颱風",
-                "j": "toi4 fung1",
-                "e": "typhoon"
+                "c": "太陽",
+                "j": "taai3 joeng4",
+                "e": "the sun"
               },
               {
-                "c": "季節",
-                "j": "gwai3 zit3",
-                "e": "season"
+                "c": "好",
+                "j": "hou2",
+                "e": "really"
               },
               {
-                "c": "都",
-                "j": "dou1",
-                "e": "also"
-              },
-              {
-                "c": "嚟喇",
-                "j": "lai4 laa3",
-                "e": "is coming"
+                "c": "猛",
+                "j": "maang5",
+                "e": "strong, fierce"
               }
             ]
           },
           {
             "u": true,
-            "c": "係囉！希望天氣快啲好番。",
-            "j": "hai6 lo1! hei1 mong6 tin1 hei3 faai3 di1 hou2 faan1.",
-            "e": "Right! I hope the weather improves soon.",
+            "c": "新聞話颱風嚟緊喎。",
+            "j": "san1 man4 waa6 toi4 fung1 lai4 gan2 wo3.",
+            "e": "The news says a typhoon's on its way, though.",
             "bd": [
               {
-                "c": "係囉",
-                "j": "hai6 lo1",
-                "e": "right / exactly"
+                "c": "新聞",
+                "j": "san1 man4",
+                "e": "the news"
               },
               {
-                "c": "希望",
-                "j": "hei1 mong6",
-                "e": "hope"
+                "c": "話",
+                "j": "waa6",
+                "e": "says"
               },
               {
-                "c": "天氣",
-                "j": "tin1 hei3",
-                "e": "weather"
+                "c": "颱風",
+                "j": "toi4 fung1",
+                "e": "a typhoon"
               },
               {
-                "c": "快啲",
-                "j": "faai3 di1",
-                "e": "sooner / faster"
+                "c": "嚟緊",
+                "j": "lai4 gan2",
+                "e": "is coming"
               },
               {
-                "c": "好番",
-                "j": "hou2 faan1",
-                "e": "get better"
+                "c": "喎",
+                "j": "wo3",
+                "e": "(passing on news)"
+              }
+            ]
+          },
+          {
+            "c": "真係？咁實落雨喇。",
+            "j": "zan1 hai6? gam2 sat6 lok6 jyu5 laa3.",
+            "e": "Really? Then it's bound to rain.",
+            "bd": [
+              {
+                "c": "真係",
+                "j": "zan1 hai6",
+                "e": "really"
+              },
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "實",
+                "j": "sat6",
+                "e": "bound to, surely"
+              },
+              {
+                "c": "落雨",
+                "j": "lok6 jyu5",
+                "e": "rain"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "仲會好大風添。",
+            "j": "zung6 wui5 hou2 daai6 fung1 tim1.",
+            "e": "And it'll be really windy too.",
+            "bd": [
+              {
+                "c": "仲",
+                "j": "zung6",
+                "e": "and also"
+              },
+              {
+                "c": "會",
+                "j": "wui5",
+                "e": "will"
+              },
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "very"
+              },
+              {
+                "c": "大風",
+                "j": "daai6 fung1",
+                "e": "windy"
+              },
+              {
+                "c": "添",
+                "j": "tim1",
+                "e": "too"
+              }
+            ]
+          },
+          {
+            "c": "咁不如去睇戲啦。",
+            "j": "gam2 bat1 jyu4 heoi3 tai2 hei3 laa1.",
+            "e": "Then how about going to the cinema?",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "不如",
+                "j": "bat1 jyu4",
+                "e": "how about"
+              },
+              {
+                "c": "去",
+                "j": "heoi3",
+                "e": "go"
+              },
+              {
+                "c": "睇戲",
+                "j": "tai2 hei3",
+                "e": "see a film"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(let's)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好呀，戲院入面有冷氣。",
+            "j": "hou2 aa3, hei3 jyun2 jap6 min6 jau5 laang5 hei3.",
+            "e": "Good idea — it's air-conditioned inside the cinema.",
+            "bd": [
+              {
+                "c": "好呀",
+                "j": "hou2 aa3",
+                "e": "good idea"
+              },
+              {
+                "c": "戲院",
+                "j": "hei3 jyun2",
+                "e": "the cinema"
+              },
+              {
+                "c": "入面",
+                "j": "jap6 min6",
+                "e": "inside"
+              },
+              {
+                "c": "有",
+                "j": "jau5",
+                "e": "has"
+              },
+              {
+                "c": "冷氣",
+                "j": "laang5 hei3",
+                "e": "air-conditioning"
               }
             ]
           }
@@ -396,5 +540,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 8
 }

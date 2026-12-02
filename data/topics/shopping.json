@@ -46,9 +46,9 @@
         },
         {
           "id": "shopping-007",
-          "c": "找換",
-          "j": "zaau2 wun6",
-          "e": "Change money"
+          "c": "幾錢",
+          "j": "gei2 cin2",
+          "e": "How much?"
         },
         {
           "id": "shopping-008",
@@ -167,10 +167,10 @@
         },
         {
           "sid": "shopping-t1-s05",
-          "c": "唔該畀收據我。",
-          "j": "m4 goi1 bei2 sau1 geoi3 ngo5.",
+          "c": "唔該畀張收據我。",
+          "j": "m4 goi1 bei2 zoeng1 sau1 geoi3 ngo5.",
           "e": "Please give me the receipt.",
-          "note": "畀 (bei2) \"give\" can also take the order give + thing + person — 畀收據我 (bei2 sau1 geoi3 ngo5) \"give the receipt to me\". (You'll also hear 畀我收據 (bei2 ngo5 sau1 geoi3) — both orders are fine in speech.)",
+          "note": "畀 (bei2) \"give\" takes the order give + thing + person — 畀張收據我 (bei2 zoeng1 sau1 geoi3 ngo5) \"give the receipt to me\". A receipt is a sheet of paper, so its classifier is <strong>張</strong> (zoeng1).",
           "bd": [
             {
               "c": "唔該",
@@ -183,6 +183,11 @@
               "e": "give"
             },
             {
+              "c": "張",
+              "j": "zoeng1",
+              "e": "(classifier: sheets)"
+            },
+            {
               "c": "收據",
               "j": "sau1 geoi3",
               "e": "receipt"
@@ -193,71 +198,252 @@
               "e": "me"
             }
           ]
+        },
+        {
+          "sid": "shopping-t1-s14",
+          "c": "我去超市買嘢。",
+          "j": "ngo5 heoi3 ciu1 si5 maai5 je5.",
+          "e": "I'm going to the supermarket to buy things.",
+          "note": "<strong>超市</strong> (ciu1 si5) \"supermarket\" is short for 超級市場 (ciu1 kap1 si5 coeng4). 買嘢 (maai5 je5), \"buy things\", is the everyday way to say \"go shopping\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "超市",
+              "j": "ciu1 si5",
+              "e": "supermarket"
+            },
+            {
+              "c": "買",
+              "j": "maai5",
+              "e": "buy"
+            },
+            {
+              "c": "嘢",
+              "j": "je5",
+              "e": "things"
+            }
+          ]
+        },
+        {
+          "sid": "shopping-t1-s15",
+          "c": "牛奶賣晒喇。",
+          "j": "ngau4 naai5 maai6 saai3 laa3.",
+          "e": "The milk is sold out.",
+          "note": "<strong>賣</strong> (maai6) is \"sell\", and 晒 (saai3) means \"all of it\", so 賣晒 (maai6 saai3) is \"sold out\". Say it with a low tone — 買 (maai5) \"buy\" rises.",
+          "bd": [
+            {
+              "c": "牛奶",
+              "j": "ngau4 naai5",
+              "e": "milk"
+            },
+            {
+              "c": "賣",
+              "j": "maai6",
+              "e": "sell"
+            },
+            {
+              "c": "晒",
+              "j": "saai3",
+              "e": "all, completely"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now)"
+            }
+          ]
+        },
+        {
+          "sid": "shopping-t1-s16",
+          "c": "呢件衫幾錢？",
+          "j": "ni1 gin6 saam1 gei2 cin2?",
+          "e": "How much is this top?",
+          "note": "<strong>幾錢</strong> (gei2 cin2), literally \"how much money\", asks a price. 幾多錢 (gei2 do1 cin2) means the same and is a little fuller.",
+          "bd": [
+            {
+              "c": "呢",
+              "j": "ni1",
+              "e": "this"
+            },
+            {
+              "c": "件",
+              "j": "gin6",
+              "e": "(classifier: tops)"
+            },
+            {
+              "c": "衫",
+              "j": "saam1",
+              "e": "top, clothes"
+            },
+            {
+              "c": "幾錢",
+              "j": "gei2 cin2",
+              "e": "how much"
+            }
+          ]
+        },
+        {
+          "sid": "shopping-t1-s17",
+          "c": "呢對鞋有冇折？",
+          "j": "ni1 deoi3 haai4 jau5 mou5 zit3?",
+          "e": "Is there a discount on these shoes?",
+          "note": "<strong>折</strong> (zit3) is a discount, counted by what you pay: 八折 (baat3 zit3) is 80% of the price, or 20% off. 有冇折 (jau5 mou5 zit3) asks if there is any.",
+          "bd": [
+            {
+              "c": "呢",
+              "j": "ni1",
+              "e": "this"
+            },
+            {
+              "c": "對",
+              "j": "deoi3",
+              "e": "(classifier: pairs)"
+            },
+            {
+              "c": "鞋",
+              "j": "haai4",
+              "e": "shoes"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "is there"
+            },
+            {
+              "c": "折",
+              "j": "zit3",
+              "e": "discount"
+            }
+          ]
+        },
+        {
+          "sid": "shopping-t1-s18",
+          "c": "唔要袋，唔該。",
+          "j": "m4 jiu3 doi2, m4 goi1.",
+          "e": "No bag, thanks.",
+          "note": "<strong>唔要</strong> (m4 jiu3) is \"don't want\" — 要 (jiu3) \"want\" with 唔 (m4) \"not\". Hong Kong shops charge for plastic bags, so you'll be asked.",
+          "bd": [
+            {
+              "c": "唔要",
+              "j": "m4 jiu3",
+              "e": "don't want"
+            },
+            {
+              "c": "袋",
+              "j": "doi2",
+              "e": "bag"
+            },
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "thanks"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Bargaining at a market stall",
+        "title": "Buying a fan",
         "speakers": [
-          "Vendor",
+          "Assistant",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好！想買咩？",
-            "j": "nei5 hou2! soeng2 maai5 me1?",
-            "e": "Hello! What would you like to buy?",
+            "u": true,
+            "c": "唔該，有冇風扇賣？",
+            "j": "m4 goi1, jau5 mou5 fung1 sin3 maai6?",
+            "e": "Excuse me, do you sell fans?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "唔該",
+                "j": "m4 goi1",
+                "e": "excuse me"
               },
               {
-                "c": "想買",
-                "j": "soeng2 maai5",
-                "e": "want to buy"
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "is there"
               },
               {
-                "c": "咩",
-                "j": "me1",
-                "e": "what"
+                "c": "風扇",
+                "j": "fung1 sin3",
+                "e": "fan"
+              },
+              {
+                "c": "賣",
+                "j": "maai6",
+                "e": "for sale"
+              }
+            ]
+          },
+          {
+            "c": "細嘅賣晒，得返大嘅。",
+            "j": "sai3 ge3 maai6 saai3, dak1 faan1 daai6 ge3.",
+            "e": "The small ones are sold out — there are only big ones left.",
+            "bd": [
+              {
+                "c": "細嘅",
+                "j": "sai3 ge3",
+                "e": "small ones"
+              },
+              {
+                "c": "賣晒",
+                "j": "maai6 saai3",
+                "e": "sold out"
+              },
+              {
+                "c": "得返",
+                "j": "dak1 faan1",
+                "e": "only … left"
+              },
+              {
+                "c": "大嘅",
+                "j": "daai6 ge3",
+                "e": "big ones"
               }
             ]
           },
           {
             "u": true,
-            "c": "呢個幾錢？",
-            "j": "ni1 go3 gei2 cin2?",
-            "e": "How much is this?",
+            "c": "大嘅幾錢呀？",
+            "j": "daai6 ge3 gei2 cin2 aa3?",
+            "e": "How much are the big ones?",
             "bd": [
               {
-                "c": "呢個",
-                "j": "ni1 go3",
-                "e": "this one"
+                "c": "大嘅",
+                "j": "daai6 ge3",
+                "e": "the big ones"
               },
               {
                 "c": "幾錢",
                 "j": "gei2 cin2",
-                "e": "how much money"
+                "e": "how much"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "呢個二百蚊。",
-            "j": "ni1 go3 ji6 baak3 man1.",
-            "e": "This one is two hundred dollars.",
+            "c": "四百蚊。",
+            "j": "sei3 baak3 man1.",
+            "e": "Four hundred dollars.",
             "bd": [
               {
-                "c": "呢個",
-                "j": "ni1 go3",
-                "e": "this one"
-              },
-              {
-                "c": "二百",
-                "j": "ji6 baak3",
-                "e": "two hundred"
+                "c": "四百",
+                "j": "sei3 baak3",
+                "e": "four hundred"
               },
               {
                 "c": "蚊",
@@ -268,90 +454,106 @@
           },
           {
             "u": true,
-            "c": "咁貴！有冇折㗎？",
-            "j": "gam3 gwai3! jau5 mou5 zit3 gaa3?",
-            "e": "So expensive! Any discount?",
+            "c": "咁貴！有冇折？",
+            "j": "gam3 gwai3! jau5 mou5 zit3?",
+            "e": "So expensive! Is there a discount?",
             "bd": [
               {
-                "c": "咁貴",
-                "j": "gam3 gwai3",
-                "e": "so expensive"
+                "c": "咁",
+                "j": "gam3",
+                "e": "so"
+              },
+              {
+                "c": "貴",
+                "j": "gwai3",
+                "e": "expensive"
               },
               {
                 "c": "有冇",
                 "j": "jau5 mou5",
-                "e": "do you have?"
+                "e": "is there"
               },
               {
                 "c": "折",
                 "j": "zit3",
                 "e": "discount"
-              },
-              {
-                "c": "㗎",
-                "j": "gaa3",
-                "e": "(emphasis particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "好，畀一百八十蚊你啦。",
-            "j": "hou2, bei2 jat1 baak3 baat3 sap6 man1 nei5 laa1.",
-            "e": "Ok, one hundred and eighty dollars for you.",
+            "c": "有，今日八折。",
+            "j": "jau5, gam1 jat6 baat3 zit3.",
+            "e": "Yes — 20% off today.",
             "bd": [
               {
-                "c": "好",
-                "j": "hou2",
-                "e": "ok"
+                "c": "有",
+                "j": "jau5",
+                "e": "there is"
               },
               {
-                "c": "畀",
-                "j": "bei2",
-                "e": "give"
+                "c": "今日",
+                "j": "gam1 jat6",
+                "e": "today"
               },
               {
-                "c": "一百八十",
-                "j": "jat1 baak3 baat3 sap6",
-                "e": "one hundred eighty"
-              },
-              {
-                "c": "蚊",
-                "j": "man1",
-                "e": "dollars"
-              },
-              {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
-              },
-              {
-                "c": "啦",
-                "j": "laa1",
-                "e": "(softening particle)"
+                "c": "八折",
+                "j": "baat3 zit3",
+                "e": "20% off"
               }
             ]
           },
           {
             "u": true,
-            "c": "好，成交！多謝！",
-            "j": "hou2, sing4 gaau1! do1 ze6!",
-            "e": "Deal! Thank you!",
+            "c": "好，我買。",
+            "j": "hou2, ngo5 maai5.",
+            "e": "OK, I'll buy it.",
             "bd": [
               {
                 "c": "好",
                 "j": "hou2",
-                "e": "ok"
+                "e": "OK"
               },
               {
-                "c": "成交",
-                "j": "sing4 gaau1",
-                "e": "deal / agreed"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
+              }
+            ]
+          },
+          {
+            "c": "多謝晒，呢張係你嘅收據。",
+            "j": "do1 ze6 saai3, ni1 zoeng1 hai6 nei5 ge3 sau1 geoi3.",
+            "e": "Thanks very much — this is your receipt.",
+            "bd": [
+              {
+                "c": "多謝晒",
+                "j": "do1 ze6 saai3",
+                "e": "thanks very much"
+              },
+              {
+                "c": "呢張",
+                "j": "ni1 zoeng1",
+                "e": "this (sheet)"
+              },
+              {
+                "c": "係",
+                "j": "hai6",
+                "e": "is"
+              },
+              {
+                "c": "你嘅",
+                "j": "nei5 ge3",
+                "e": "your"
+              },
+              {
+                "c": "收據",
+                "j": "sau1 geoi3",
+                "e": "receipt"
               }
             ]
           }
@@ -1003,5 +1205,5 @@
     }
   },
   "_idSeq": 29,
-  "_sidSeq": 13
+  "_sidSeq": 18
 }

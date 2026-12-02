@@ -48,7 +48,7 @@
           "id": "greetings-007",
           "c": "唔緊要",
           "j": "m4 gan2 jiu3",
-          "e": "You're welcome"
+          "e": "It's OK / Never mind"
         },
         {
           "id": "greetings-008",
@@ -144,8 +144,8 @@
         },
         {
           "sid": "greetings-t1-s04",
-          "c": "對唔住，我遲到。",
-          "j": "deoi3 m4 zyu6, ngo5 ci4 dou3.",
+          "c": "對唔住，我遲到咗。",
+          "j": "deoi3 m4 zyu6, ngo5 ci4 dou3 zo2.",
           "e": "Sorry, I'm late.",
           "note": "對唔住 (deoi3 m4 zyu6) is a genuine apology for doing something wrong (here, being late). For a lighter \"sorry to bother you / excuse me\" when no harm's done, use 唔好意思 (m4 hou2 ji3 si3) instead — reaching for 對唔住 (deoi3 m4 zyu6) there can sound oddly heavy.",
           "bd": [
@@ -162,17 +162,27 @@
             {
               "c": "遲到",
               "j": "ci4 dou3",
-              "e": "late / arrive late"
+              "e": "arrive late"
+            },
+            {
+              "c": "咗",
+              "j": "zo2",
+              "e": "(it has happened)"
             }
           ]
         },
         {
           "sid": "greetings-t1-s05",
-          "c": "好高興認識你！",
-          "j": "hou2 gou1 hing3 jing6 sik1 nei5!",
-          "e": "Nice to meet you!",
-          "note": "Here 好 (hou2) means \"very\", not \"good\" — it's the everyday intensifier (好高興 (hou2 gou1 hing3) = \"very happy\"). 認識 (jing6 sik1) is \"to know / be acquainted with\" a person, and the whole phrase is the set \"nice to meet you\".",
+          "c": "你好！好高興認識你！",
+          "j": "nei5 hou2! hou2 gou1 hing3 jing6 sik1 nei5!",
+          "e": "Hello! Nice to meet you!",
+          "note": "Here the second 好 (hou2) means \"very\", not \"good\" — 好高興 (hou2 gou1 hing3) \"very happy\". <strong>認識</strong> (jing6 sik1) is \"to know a person\", so 好高興認識你 (hou2 gou1 hing3 jing6 sik1 nei5) is \"very happy to know you\".",
           "bd": [
+            {
+              "c": "你好",
+              "j": "nei5 hou2",
+              "e": "hello"
+            },
             {
               "c": "好",
               "j": "hou2",
@@ -181,12 +191,12 @@
             {
               "c": "高興",
               "j": "gou1 hing3",
-              "e": "happy / pleased"
+              "e": "happy"
             },
             {
               "c": "認識",
               "j": "jing6 sik1",
-              "e": "to meet / know"
+              "e": "to get to know"
             },
             {
               "c": "你",
@@ -194,40 +204,170 @@
               "e": "you"
             }
           ]
+        },
+        {
+          "sid": "greetings-t1-s13",
+          "c": "各位，晚上好！",
+          "j": "gok3 wai2, maan5 soeng6 hou2!",
+          "e": "Good evening, everyone!",
+          "note": "<strong>晚上好</strong> (maan5 soeng6 hou2) \"good evening\" is said by a host or a speaker on stage, after 各位 (gok3 wai2) \"ladies and gentlemen\". Between friends in the evening, just say 你好 (nei5 hou2).",
+          "bd": [
+            {
+              "c": "各位",
+              "j": "gok3 wai2",
+              "e": "everybody (addressing a room)"
+            },
+            {
+              "c": "晚上好",
+              "j": "maan5 soeng6 hou2",
+              "e": "good evening"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s14",
+          "c": "唔該借借。",
+          "j": "m4 goi1 ze3 ze3.",
+          "e": "Excuse me, coming through.",
+          "note": "<strong>唔該</strong> (m4 goi1) is \"excuse me\" as well as \"thank you\" for a small service. 借借 (ze3 ze3), literally \"lend, lend\", asks for a bit of the space someone is standing in.",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "excuse me"
+            },
+            {
+              "c": "借借",
+              "j": "ze3 ze3",
+              "e": "let me past"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s15",
+          "c": "唔緊要，慢慢嚟。",
+          "j": "m4 gan2 jiu3, maan6 maan6 lai4.",
+          "e": "It's OK, take your time.",
+          "note": "<strong>唔緊要</strong> (m4 gan2 jiu3), literally \"not important\", is the reply to 對唔住 (deoi3 m4 zyu6) \"sorry\": \"it's OK, never mind\". 慢慢嚟 (maan6 maan6 lai4) is \"take your time\".",
+          "bd": [
+            {
+              "c": "唔緊要",
+              "j": "m4 gan2 jiu3",
+              "e": "it doesn't matter"
+            },
+            {
+              "c": "慢慢",
+              "j": "maan6 maan6",
+              "e": "slowly"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come, do it"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s16",
+          "c": "係，我就係。",
+          "j": "hai6, ngo5 zau6 hai6.",
+          "e": "Yes, speaking.",
+          "note": "Cantonese has no single word for \"yes\". <strong>係</strong> (hai6) \"is\" says yes to a question about who or what something is. On the phone, 我就係 (ngo5 zau6 hai6), \"I'm the very one\", is how you say \"speaking\".",
+          "bd": [
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "yes"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "就係",
+              "j": "zau6 hai6",
+              "e": "am the one"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s17",
+          "c": "唔係，我唔係老師。",
+          "j": "m4 hai6, ngo5 m4 hai6 lou5 si1.",
+          "e": "No, I'm not a teacher.",
+          "note": "<strong>唔係</strong> (m4 hai6) \"is not\" is the \"no\" for 係 (hai6) questions, and the same word makes the sentence negative: 我唔係老師 (ngo5 m4 hai6 lou5 si1) \"I'm not a teacher\".",
+          "bd": [
+            {
+              "c": "唔係",
+              "j": "m4 hai6",
+              "e": "no"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔係",
+              "j": "m4 hai6",
+              "e": "am not"
+            },
+            {
+              "c": "老師",
+              "j": "lou5 si1",
+              "e": "teacher"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Meeting someone new",
+        "title": "A new neighbour in the lift",
         "speakers": [
-          "Mei (Friend)",
+          "Neighbour",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好！我叫阿梅。你叫咩名？",
-            "j": "nei5 hou2! ngo5 giu3 aa3 Mui4. nei5 giu3 me1 meng2?",
-            "e": "Hi! I'm Mei. What's your name?",
+            "u": true,
+            "c": "對唔住！",
+            "j": "deoi3 m4 zyu6!",
+            "e": "Sorry!",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "對唔住",
+                "j": "deoi3 m4 zyu6",
+                "e": "sorry"
+              }
+            ]
+          },
+          {
+            "c": "唔緊要。早晨！",
+            "j": "m4 gan2 jiu3. zou2 san4!",
+            "e": "It's OK. Good morning!",
+            "bd": [
+              {
+                "c": "唔緊要",
+                "j": "m4 gan2 jiu3",
+                "e": "it's OK"
               },
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I / me"
-              },
+                "c": "早晨",
+                "j": "zou2 san4",
+                "e": "good morning"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "早晨！你係咪陳太呀？",
+            "j": "zou2 san4! nei5 hai6 mai6 can4 taai2 aa3?",
+            "e": "Good morning! Are you Mrs Chan?",
+            "bd": [
               {
-                "c": "叫",
-                "j": "giu3",
-                "e": "am called"
-              },
-              {
-                "c": "阿梅",
-                "j": "aa3 Mui4",
-                "e": "Mei (name)"
+                "c": "早晨",
+                "j": "zou2 san4",
+                "e": "good morning"
               },
               {
                 "c": "你",
@@ -235,32 +375,69 @@
                 "e": "you"
               },
               {
-                "c": "叫",
-                "j": "giu3",
-                "e": "are called"
+                "c": "係咪",
+                "j": "hai6 mai6",
+                "e": "are you or not"
               },
               {
-                "c": "咩名",
-                "j": "me1 meng2",
-                "e": "what name"
+                "c": "陳太",
+                "j": "can4 taai2",
+                "e": "Mrs Chan"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "唔係，我姓李。你呢？",
+            "j": "m4 hai6, ngo5 sing3 lei5. nei5 ne1?",
+            "e": "No, my surname's Lee. And you?",
+            "bd": [
+              {
+                "c": "唔係",
+                "j": "m4 hai6",
+                "e": "no"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "姓",
+                "j": "sing3",
+                "e": "am surnamed"
+              },
+              {
+                "c": "李",
+                "j": "lei5",
+                "e": "Lee"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "呢",
+                "j": "ne1",
+                "e": "and (you)?"
               }
             ]
           },
           {
             "u": true,
-            "c": "你好！我叫William。",
-            "j": "nei5 hou2! ngo5 giu3 William.",
-            "e": "Hi! I'm William.",
+            "c": "我叫William，啱啱搬嚟。",
+            "j": "ngo5 giu3 William, ngaam1 ngaam1 bun1 lai4.",
+            "e": "I'm William — I've just moved in.",
             "bd": [
-              {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
-              },
               {
                 "c": "我",
                 "j": "ngo5",
-                "e": "I / me"
+                "e": "I"
               },
               {
                 "c": "叫",
@@ -270,43 +447,52 @@
               {
                 "c": "William",
                 "j": "William",
-                "e": "William (name)"
+                "e": "William"
+              },
+              {
+                "c": "啱啱",
+                "j": "ngaam1 ngaam1",
+                "e": "just"
+              },
+              {
+                "c": "搬嚟",
+                "j": "bun1 lai4",
+                "e": "moved in"
               }
             ]
           },
           {
-            "u": false,
-            "c": "好高興認識你！你好嗎？",
-            "j": "hou2 gou1 hing3 jing6 sik1 nei5! nei5 hou2 maa3?",
-            "e": "Nice to meet you! How are you?",
+            "c": "你好！住幾樓呀？",
+            "j": "nei5 hou2! zyu6 gei2 lau2 aa3?",
+            "e": "Hello! What floor are you on?",
             "bd": [
               {
-                "c": "好高興",
-                "j": "hou2 gou1 hing3",
-                "e": "very happy / pleased"
+                "c": "你好",
+                "j": "nei5 hou2",
+                "e": "hello"
               },
               {
-                "c": "認識",
-                "j": "jing6 sik1",
-                "e": "to meet / know"
+                "c": "住",
+                "j": "zyu6",
+                "e": "live"
               },
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "幾樓",
+                "j": "gei2 lau2",
+                "e": "which floor"
               },
               {
-                "c": "你好嗎",
-                "j": "nei5 hou2 maa3",
-                "e": "how are you?"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我好好，多謝！你呢？",
-            "j": "ngo5 hou2 hou2, do1 ze6! nei5 ne1?",
-            "e": "I'm great, thanks! And you?",
+            "c": "我住十樓。",
+            "j": "ngo5 zyu6 sap6 lau2.",
+            "e": "I live on the tenth floor.",
             "bd": [
               {
                 "c": "我",
@@ -314,28 +500,27 @@
                 "e": "I"
               },
               {
-                "c": "好好",
-                "j": "hou2 hou2",
-                "e": "very good"
+                "c": "住",
+                "j": "zyu6",
+                "e": "live"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
-              },
-              {
-                "c": "你呢",
-                "j": "nei5 ne1",
-                "e": "and you?"
+                "c": "十樓",
+                "j": "sap6 lau2",
+                "e": "tenth floor"
               }
             ]
           },
           {
-            "u": false,
-            "c": "我都好好！再見！",
-            "j": "ngo5 dou1 hou2 hou2! zoi3 gin3!",
-            "e": "I'm great too! Goodbye!",
+            "c": "咁啱！我都住十樓。",
+            "j": "gam3 ngaam1! ngo5 dou1 zyu6 sap6 lau2.",
+            "e": "What a coincidence! I'm on the tenth floor too.",
             "bd": [
+              {
+                "c": "咁啱",
+                "j": "gam3 ngaam1",
+                "e": "what a coincidence"
+              },
               {
                 "c": "我",
                 "j": "ngo5",
@@ -344,35 +529,17 @@
               {
                 "c": "都",
                 "j": "dou1",
-                "e": "also / too"
+                "e": "also"
               },
               {
-                "c": "好好",
-                "j": "hou2 hou2",
-                "e": "very good"
+                "c": "住",
+                "j": "zyu6",
+                "e": "live"
               },
               {
-                "c": "再見",
-                "j": "zoi3 gin3",
-                "e": "goodbye"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "再見！多謝！",
-            "j": "zoi3 gin3! do1 ze6!",
-            "e": "Goodbye! Thank you!",
-            "bd": [
-              {
-                "c": "再見",
-                "j": "zoi3 gin3",
-                "e": "goodbye"
-              },
-              {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "十樓",
+                "j": "sap6 lau2",
+                "e": "tenth floor"
               }
             ]
           }
@@ -951,5 +1118,5 @@
     }
   },
   "_idSeq": 20,
-  "_sidSeq": 12
+  "_sidSeq": 17
 }

@@ -3,7 +3,11 @@
     python3 tools/content-batch/compare.py --items <dir>/items.json [--a <A answers.json>] [--a2 <A2 reply.txt>] [--filler-trial]
 
 --a   pass A's answers as JSON: {"H-S1": [{"c": "...", "j": "..."}, ...], ...}
---a2  the second model's reply as pasted: one "ID | characters | jyutping | ..." line each
+--a2  the second model's reply as pasted: "ID | characters | jyutping | ..." records. Line breaks
+      do not matter — ChatGPT's reply has arrived as one long line twice (batches 4 and 5), so the
+      reply is split on the line ids themselves. It stops, comparing nothing, if any id is missing,
+      repeated, out of order or not in the batch: a split that went wrong would otherwise file one
+      line's answer under another's id, silently.
 
 A line AGREES when any version matches the draft once punctuation, spelling variants
 and a sentence-final particle are set aside. Everything else is listed as a phrasing
@@ -46,13 +50,34 @@ items = json.load(open(a.items, encoding='utf-8'))
 V = {}
 if a.a:
     V['A'] = {k: [v['c'] for v in vs] for k, vs in json.load(open(a.a, encoding='utf-8')).items()}
-if a.a2:
+def read_a2(text, ids):
+    """{id: [version 1, version 2]} from the pasted reply, one line or many. A record starts
+    at an id followed by "|"; it runs to the next record. Text before the first record (a
+    greeting, a code fence) is ignored. Stops on anything that would misfile a line."""
+    text = text.replace('```', ' ')
+    marks = list(re.finditer(r'(?<![A-Za-z0-9-])([A-Z]-[SC]\d+)\s*\|', text))
+    found = [m.group(1) for m in marks]
+    problems = []
+    unknown = sorted(set(found) - set(ids))
+    if unknown: problems.append(f"ids not in this batch: {', '.join(unknown)}")
+    dup = sorted({i for i in found if found.count(i) > 1})
+    if dup: problems.append(f"ids given more than once: {', '.join(dup)}")
+    missing = [i for i in ids if i not in found]
+    if missing: problems.append(f"ids missing: {', '.join(missing)}")
+    if not problems and found != ids:
+        at = next(n for n, (f, i) in enumerate(zip(found, ids)) if f != i)
+        problems.append(f"ids out of order from {found[at]} (expected {ids[at]})")
+    if problems:
+        raise SystemExit("A2 reply not read — nothing compared:\n  " + "\n  ".join(problems))
     g = {}
-    for l in open(a.a2, encoding='utf-8'):
-        p = [x.strip() for x in l.strip().split('|')]
-        if len(p) >= 3:
-            g[p[0]] = [p[1]] + ([p[3]] if len(p) > 4 and p[3] else [])
-    V['A2'] = g
+    for n, m in enumerate(marks):
+        end = marks[n + 1].start() if n + 1 < len(marks) else len(text)
+        p = [x.strip() for x in text[m.end():end].split('|')]
+        g[m.group(1)] = [p[0]] + ([p[2]] if len(p) > 3 and p[2] else [])
+    return g
+
+if a.a2:
+    V['A2'] = read_a2(open(a.a2, encoding='utf-8').read(), [x['id'] for x in items])
 for name, ans in V.items():
     missing = [x['id'] for x in items if x['id'] not in ans]
     diff = [x for x in items if x['id'] in ans and not any(norm(v) == norm(x['c']) for v in ans[x['id']])]

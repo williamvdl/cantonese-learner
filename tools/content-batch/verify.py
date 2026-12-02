@@ -8,9 +8,12 @@ Prints one line per finding:
   DIFF         a reading differs from the corpus dictionary — check it
   AMB          the character has more than one reading in the corpus — check it is the right one
   NOT-IN-DICT  a character the app has not used before — a new surrounding word; is it plain enough?
+  PURPOSE      a purpose uses a word that led both pass A and A2 to one wording before (_common.py
+               PURPOSE_WATCH). Not a fault here, but packets.py will stop on it: reword the purpose
+               to say what the line does, or clear the line with --purpose-ok if the word is harmless
 """
 import argparse, json, os
-from _common import load_draft, han, syllables
+from _common import load_draft, han, syllables, purpose_flags, draft_purposes
 
 ap = argparse.ArgumentParser(); ap.add_argument('--draft', required=True); ap.add_argument('--repo', default='.')
 a = ap.parse_args()
@@ -31,7 +34,10 @@ for key, D in load_draft(a.draft).items():
         if ''.join(b['c'] for b in l['bd']) != ''.join(han(l['c'])): issues.append((tag, 'BD-TEXT', l['c']))
         if ' '.join(b['j'] for b in l['bd']).split() != syllables(l['j']): issues.append((tag, 'BD-J', l['c']))
         for b in l['bd']: chk(tag + ':bd', b['c'], b['j'])
+    for lid, p in draft_purposes(a.repo, key, D):
+        for w, leads, b in purpose_flags(p): issues.append((lid, 'PURPOSE', f'"{w}" led to {leads} in batch {b}', p))
 for x in issues: print(x)
 hard = [x for x in issues if x[1] in ('COUNT', 'BD-TEXT', 'BD-J')]
-print(f'{len(issues)} findings, {len(hard)} of them faults')
+np = len({x[0] for x in issues if x[1] == 'PURPOSE'})
+print(f'{len(issues)} findings, {len(hard)} of them faults; {np} purposes on the watch-list — packets.py stops on them until reworded or cleared')
 raise SystemExit(1 if hard else 0)

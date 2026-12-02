@@ -144,14 +144,15 @@
         },
         {
           "sid": "transport-t1-s04",
-          "c": "飛機聽日去。",
-          "j": "fei1 gei1 ting1 jat6 heoi3.",
-          "e": "The plane goes tomorrow.",
+          "c": "我聽日搭飛機。",
+          "j": "ngo5 ting1 jat6 daap3 fei1 gei1.",
+          "e": "I'm flying tomorrow.",
+          "note": "<strong>飛機</strong> (fei1 gei1) is \"plane\", literally \"flying machine\". You 搭 (daap3) a plane as you do a bus — 搭飛機 (daap3 fei1 gei1) \"take a plane\", \"fly\".",
           "bd": [
             {
-              "c": "飛機",
-              "j": "fei1 gei1",
-              "e": "airplane"
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
             },
             {
               "c": "聽日",
@@ -159,9 +160,14 @@
               "e": "tomorrow"
             },
             {
-              "c": "去",
-              "j": "heoi3",
-              "e": "goes"
+              "c": "搭",
+              "j": "daap3",
+              "e": "take (transport)"
+            },
+            {
+              "c": "飛機",
+              "j": "fei1 gei1",
+              "e": "plane"
             }
           ]
         },
@@ -193,43 +199,173 @@
               "e": "to work"
             }
           ]
+        },
+        {
+          "sid": "transport-t1-s06",
+          "c": "我好怕搭船。",
+          "j": "ngo5 hou2 paa3 daap3 syun4.",
+          "e": "I'm really scared of taking boats.",
+          "note": "<strong>船</strong> (syun4) is any boat, ferry included — 搭船 (daap3 syun4) \"take the ferry\". 怕 (paa3) is \"to be afraid of\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "怕",
+              "j": "paa3",
+              "e": "scared of"
+            },
+            {
+              "c": "搭",
+              "j": "daap3",
+              "e": "take"
+            },
+            {
+              "c": "船",
+              "j": "syun4",
+              "e": "boat"
+            }
+          ]
+        },
+        {
+          "sid": "transport-t1-s07",
+          "c": "我搭火車去廣州。",
+          "j": "ngo5 daap3 fo2 ce1 heoi3 gwong2 zau1.",
+          "e": "I'm taking the train to Guangzhou.",
+          "note": "<strong>火車</strong> (fo2 ce1), literally \"fire vehicle\" from the steam age, is a train between cities. The city's own trains are 地鐵 (dei6 tit3) \"the MTR\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "搭",
+              "j": "daap3",
+              "e": "take"
+            },
+            {
+              "c": "火車",
+              "j": "fo2 ce1",
+              "e": "train"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "to"
+            },
+            {
+              "c": "廣州",
+              "j": "gwong2 zau1",
+              "e": "Guangzhou"
+            }
+          ]
+        },
+        {
+          "sid": "transport-t1-s08",
+          "c": "你去邊度呀？",
+          "j": "nei5 heoi3 bin1 dou6 aa3?",
+          "e": "Where are you going?",
+          "note": "<strong>去邊度</strong> (heoi3 bin1 dou6) is \"go where?\". Cantonese keeps the question word where the answer goes: 去中環 (heoi3 zung1 waan4) \"go to Central\", 去邊度 (heoi3 bin1 dou6) \"go where\".",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "邊度",
+              "j": "bin1 dou6",
+              "e": "where"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "transport-t1-s09",
+          "c": "機場有幾遠？",
+          "j": "gei1 coeng4 jau5 gei2 jyun5?",
+          "e": "How far is the airport?",
+          "note": "<strong>幾遠</strong> (gei2 jyun5) is \"how far\" — 幾 (gei2) \"how\" with 遠 (jyun5) \"far\". It usually comes after 有 (jau5): 有幾遠 (jau5 gei2 jyun5). The same 幾 (gei2) makes 幾錢 (gei2 cin2) \"how much\" and 幾點 (gei2 dim2) \"what time\".",
+          "bd": [
+            {
+              "c": "機場",
+              "j": "gei1 coeng4",
+              "e": "airport"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "is (it)"
+            },
+            {
+              "c": "幾遠",
+              "j": "gei2 jyun5",
+              "e": "how far"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Getting a taxi",
+        "title": "Off to Cheung Chau",
         "speakers": [
-          "Driver",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好！去邊度？",
-            "j": "nei5 hou2! heoi3 bin1 dou6?",
-            "e": "Hello! Where are you going?",
+            "c": "落咗地鐵，去邊度呀？",
+            "j": "lok6 zo2 dei6 tit3, heoi3 bin1 dou6 aa3?",
+            "e": "We're off the MTR — where are we going?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "落咗",
+                "j": "lok6 zo2",
+                "e": "got off"
+              },
+              {
+                "c": "地鐵",
+                "j": "dei6 tit3",
+                "e": "the MTR"
               },
               {
                 "c": "去",
                 "j": "heoi3",
-                "e": "go to"
+                "e": "go"
               },
               {
                 "c": "邊度",
                 "j": "bin1 dou6",
                 "e": "where"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "去中環，唔該。",
-            "j": "heoi3 zung1 waan4, m4 goi1.",
-            "e": "To Central, please.",
+            "c": "去長洲踩單車。",
+            "j": "heoi3 coeng4 zau1 caai2 daan1 ce1.",
+            "e": "To Cheung Chau, to ride bikes.",
             "bd": [
               {
                 "c": "去",
@@ -237,116 +373,124 @@
                 "e": "go to"
               },
               {
-                "c": "中環",
-                "j": "zung1 waan4",
-                "e": "Central (HK district)"
+                "c": "長洲",
+                "j": "coeng4 zau1",
+                "e": "Cheung Chau"
               },
               {
-                "c": "唔該",
-                "j": "m4 goi1",
-                "e": "please / thank you"
+                "c": "踩",
+                "j": "caai2",
+                "e": "ride"
+              },
+              {
+                "c": "單車",
+                "j": "daan1 ce1",
+                "e": "bike"
               }
             ]
           },
           {
-            "u": false,
-            "c": "好，大概三十分鐘。",
-            "j": "hou2, daai6 koi3 saam1 sap6 fan1 zung1.",
-            "e": "Sure, about thirty minutes.",
+            "c": "長洲幾遠㗎？",
+            "j": "coeng4 zau1 gei2 jyun5 gaa3?",
+            "e": "How far is Cheung Chau?",
             "bd": [
               {
-                "c": "好",
-                "j": "hou2",
-                "e": "ok"
+                "c": "長洲",
+                "j": "coeng4 zau1",
+                "e": "Cheung Chau"
               },
               {
-                "c": "大概",
-                "j": "daai6 koi3",
-                "e": "approximately"
+                "c": "幾遠",
+                "j": "gei2 jyun5",
+                "e": "how far"
               },
               {
-                "c": "三十",
-                "j": "saam1 sap6",
-                "e": "thirty"
-              },
-              {
-                "c": "分鐘",
-                "j": "fan1 zung1",
-                "e": "minutes"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "大概幾錢？",
-            "j": "daai6 koi3 gei2 cin2?",
-            "e": "About how much will it cost?",
-            "bd": [
-              {
-                "c": "大概",
-                "j": "daai6 koi3",
-                "e": "approximately"
-              },
-              {
-                "c": "幾錢",
-                "j": "gei2 cin2",
-                "e": "how much money"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "大概一百蚊左右。",
-            "j": "daai6 koi3 jat1 baak3 man1 zo2 jau6.",
-            "e": "Around a hundred dollars.",
-            "bd": [
-              {
-                "c": "大概",
-                "j": "daai6 koi3",
-                "e": "approximately"
-              },
-              {
-                "c": "一百",
-                "j": "jat1 baak3",
-                "e": "one hundred"
-              },
-              {
-                "c": "蚊",
-                "j": "man1",
-                "e": "dollars"
-              },
-              {
-                "c": "左右",
-                "j": "zo2 jau6",
-                "e": "around / about"
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "好，多謝！到咗叫我。",
-            "j": "hou2, do1 ze6! dou3 zo2 giu3 ngo5.",
-            "e": "OK thanks! Let me know when we arrive.",
+            "c": "搭船大概一個鐘。",
+            "j": "daap3 syun4 daai6 koi3 jat1 go3 zung1.",
+            "e": "About an hour by ferry.",
             "bd": [
               {
-                "c": "好",
-                "j": "hou2",
-                "e": "ok"
+                "c": "搭船",
+                "j": "daap3 syun4",
+                "e": "by ferry"
               },
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thank you"
+                "c": "大概",
+                "j": "daai6 koi3",
+                "e": "about"
               },
               {
-                "c": "到咗",
-                "j": "dou3 zo2",
-                "e": "arrived / when we arrive"
+                "c": "一個鐘",
+                "j": "jat1 go3 zung1",
+                "e": "an hour"
+              }
+            ]
+          },
+          {
+            "c": "我唔識踩單車㗎！",
+            "j": "ngo5 m4 sik1 caai2 daan1 ce1 gaa3!",
+            "e": "I can't ride a bike!",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "叫我",
-                "j": "giu3 ngo5",
-                "e": "tell me / call me"
+                "c": "唔識",
+                "j": "m4 sik1",
+                "e": "don't know how to"
+              },
+              {
+                "c": "踩",
+                "j": "caai2",
+                "e": "ride"
+              },
+              {
+                "c": "單車",
+                "j": "daan1 ce1",
+                "e": "a bike"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔緊要，我教你。",
+            "j": "m4 gan2 jiu3, ngo5 gaau3 nei5.",
+            "e": "No problem — I'll teach you.",
+            "bd": [
+              {
+                "c": "唔緊要",
+                "j": "m4 gan2 jiu3",
+                "e": "no problem"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "教",
+                "j": "gaau3",
+                "e": "teach"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               }
             ]
           }
@@ -355,5 +499,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

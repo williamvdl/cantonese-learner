@@ -1,7 +1,15 @@
 """Playbook step 6 — build the review packets. Run after the draft is injected and
 sentence IDs are minted, because line order and IDs are read back from the data.
 
-    python3 tools/content-batch/packets.py --draft <draft.py> --out <dir> [--repo .] [--round 1]
+    python3 tools/content-batch/packets.py --draft <draft.py> --out <dir> [--repo .] [--round 1] [--purpose-ok ID,ID]
+
+STOPS, writing nothing, while any purpose uses a word on the watch-list (_common.py
+PURPOSE_WATCH): words that, in earlier batches, led pass A and pass A2 to the same Cantonese
+and so turned two signals into one. Reword the purpose to say what the line does without the
+word, or — when the word is harmless in context, e.g. "when" in "ask when it opens", which
+does not lead to 嗰陣 (go2 zan6) — clear that line by id: --purpose-ok T-S1,D-C4. Clearing is
+per line, never for the whole batch, and an id that is not flagged is an error, so a typo
+cannot clear nothing quietly. Cleared lines are marked purpose_ok in items.json, for the review.
 
 Writes into <dir>:
   items.json        every line of every lesson in the batch, kept ones included, with its line id
@@ -20,7 +28,7 @@ and CONTENT_PLAYBOOK.md §5. Update this file whenever either changes, and write
 tier-2 block before using it on tier-2 content.
 """
 import argparse, json, os
-from _common import load_draft, read_topic
+from _common import load_draft, read_topic, purpose_flags
 
 IA = """You are writing Cantonese lesson content as spoken in Hong Kong, for the
 level stated. For each numbered line, write how a Hong Kong speaker would
@@ -85,6 +93,7 @@ Q3  Is any lesson word there only to be there?"""
 ap = argparse.ArgumentParser()
 ap.add_argument('--draft', required=True); ap.add_argument('--out', required=True)
 ap.add_argument('--repo', default='.'); ap.add_argument('--round', default='1')
+ap.add_argument('--purpose-ok', default='', help='comma-separated line ids whose watch-list word is harmless')
 a = ap.parse_args()
 DRAFT = load_draft(a.draft)
 items, words = [], {}
@@ -100,6 +109,23 @@ for k, D in DRAFT.items():
     for i, (l, dl) in enumerate(zip(r['convo']['lines'], D['chat']), 1):
         assert l['c'] == dl['c'], f'{k} chat line {i}: the data is not this draft — inject first'
         items.append(dict(id=f"{D['pre']}-C{i}", lesson=k, kind='chat', status='new', sp='You' if l.get('u') else D['speakers'][0], c=l['c'], j=l['j'], e=l['e'], p=dl['p']))
+# The purpose watch-list (CONTENT_PLAYBOOK.md step 4): stop before writing anything.
+ok = {x.strip() for x in a.purpose_ok.split(',') if x.strip()}
+flagged = {x['id']: purpose_flags(x['p']) for x in items if purpose_flags(x['p'])}
+stray = sorted(ok - set(flagged))
+if stray:
+    raise SystemExit(f"--purpose-ok names lines that are not flagged: {', '.join(stray)} — check the ids; nothing written")
+open_ = [i for i in flagged if i not in ok]
+if open_:
+    print(f"{len(open_)} purposes use a word that has led both passes to the same wording before:")
+    for x in items:
+        if x['id'] in open_:
+            print(f"  {x['id']:7} {x['p']}\n          " + '; '.join(f'"{w}" led to {l} in batch {b}' for w, l, b in flagged[x['id']]))
+    raise SystemExit("Reword each to say what the line does without the word, or clear a harmless one with "
+                     "--purpose-ok <id,id>. Nothing written.")
+for x in items:
+    if x['id'] in ok: x['purpose_ok'] = True
+if ok: print(f"{len(ok)} watch-list purposes cleared as harmless: {', '.join(sorted(ok))}")
 def card(k):
     c = DRAFT[k]['card']
     return f"Scene for the chat — Who: {c['who']} Where: {c['where']} The learner wants: {c['goal']} Hitch: {c['hitch']} Ending: {c['end']}"

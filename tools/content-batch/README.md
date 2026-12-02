@@ -11,10 +11,10 @@ rebuilding batch 2 from its draft and getting the live data back byte for byte.
 
 | Script | Playbook step | What it does |
 |---|---|---|
-| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, and that every breakdown adds up to its line |
+| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, that every breakdown adds up to its line, and lists any purpose on the watch-list |
 | `inject.py` | 5 | Writes the draft into `data/topics/*.json` so the Node checks can read it |
-| `packets.py` | 6 | Builds the packets for passes A, A2, B and C, with the fixed instruction texts |
-| `compare.py` | 7 | Sets pass A's and pass A2's versions beside the draft, by the playbook's matching rule |
+| `packets.py` | 6 | Builds the packets for passes A, A2, B and C, with the fixed instruction texts. Stops first while any purpose on the watch-list is neither reworded nor cleared |
+| `compare.py` | 7 | Sets pass A's and pass A2's versions beside the draft, by the playbook's matching rule. Reads the A2 reply as pasted — one line or many — by its line ids, and stops if any is missing, repeated or out of order |
 | `audio_release_check.py` | after 10 | Works out which clips a release should have changed and checks the commit changed them |
 | `example-draft-batch-2.py` | — | Batch 2's draft as it shipped: the format to copy |
 
@@ -30,7 +30,7 @@ node tools/validate.js && node tools/jyutping-check.js
 node tools/content-report.js --check     # then read the Lesson rules and Tier-1 shape tables
 
 # 2. Review
-python3 tools/content-batch/packets.py --draft <draft.py> --out <dir>
+python3 tools/content-batch/packets.py --draft <draft.py> --out <dir> [--purpose-ok ID,ID]   # stops on watch-list purposes
 #    - A, B, C: one fresh reviewer session each, told to read only its own packet
 #    - A2/prompt.txt: give it to William at the same time, to paste into a non-Claude AI
 python3 tools/content-batch/compare.py --items <dir>/items.json --a <A answers> --a2 <A2 reply>
@@ -69,6 +69,18 @@ to the line exactly.
 line does; do not use an English word whose obvious translation is the thing
 being checked. In batch 2, "delivered" in a purpose led two different models to
 the same Cantonese word, and their agreement meant nothing.
+
+**The watch-list.** That rule, written down, failed batches 3 and 4 — ten and
+twelve agreements lost. `_common.py` now holds `PURPOSE_WATCH`: English words
+that, in those batches, led both pass A and pass A2 to the same Cantonese
+("some" → 啲 (di1), "suggest" → 不如 (bat1 jyu4), "already" → 已經 (ji5 ging1),
+"everyone" → 大家 (daai6 gaa1) …). `verify.py` lists a purpose that uses one;
+`packets.py` refuses to write the packets until each is reworded or cleared by
+line id with `--purpose-ok`. Clear a line only when the word cannot lead to the
+wording — "ask *when* it opens" does not lead to 嗰陣 (go2 zan6). The list
+catches function words, not a scene phrase that names the answer ("train
+station", "mind going blank"), so still read every purpose. **Grow the list
+from each batch's review**: a word goes on only after it has led both passes.
 
 ## What is copied here from the docs, and must be kept in step
 

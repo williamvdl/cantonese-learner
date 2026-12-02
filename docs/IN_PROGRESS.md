@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-11-29 · sw.js at v175
+Last updated: 2026-12-02 · sw.js at v176
 
-## Now — the tier-1 retrofit, batch 5 next
+## Now — the tier-1 retrofit, batch 6 next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -19,20 +19,26 @@ packet run through a second company's AI by William, by hand** — on trial.
 Since v172 pass B also checks each learner line's English as a Recall prompt
 (tier-1 spec rule 8).
 
-**Batch 4 is released at v175** (2026-11-29): Colors, Cooking & Kitchen,
-Asking Directions, Emergencies, Feelings & Emotions, plus William's three
-rulings — Cooking 1 and Feelings 5 by ear, and the Feelings word 無聊 (mou4
-liu4) changed to 悶 (mun6). Record: `docs/review/2026-11-28-batch-4-review.md`.
-**The audio check is still to run:** after William pushes, the author runs
-`audio_release_check.py --base 3637e28` (v174's commit) — 63 clips expected.
+**Batch 5 is released at v176** (approved 2026-12-02): Greetings, Hotels &
+Accommodation, Shopping, Transport, Weather, with William's two word changes —
+Shopping's 找換 (zaau2 wun6) became 幾錢 (gei2 cin2) "How much?", and
+唔緊要 (m4 gan2 jiu3) is glossed "It's OK / Never mind". Record:
+`docs/review/2026-11-30-batch-5-review.md`. **The audio check is still to run:**
+after William pushes, `audio_release_check.py --base 13d3bd7` (v175's commit) —
+66 clips expected.
 
-**26 of 52 lessons meet the lesson rules; 26 remain — 23 tier-1, and the
+Batch 4 (v175): audio check done 2026-11-29, 63 of 63 clips.
+
+**31 of 52 lessons meet the lesson rules; 21 remain — 18 tier-1, and the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks batch 5:**
+**Waiting on William — none of it blocks batch 6:**
+- **Decide the filler trial** — whether it becomes a rule in playbook §4 (below).
+- **Device QA of v176** — the five lessons, Greetings 4, Hotels 3 and Shopping 5
+  with their new audio, and the words 幾錢 (gei2 cin2) and 唔緊要 (m4 gan2 jiu3).
 - **Device QA of v175** — the five lessons, and Cooking 1, Feelings 5 and
   Feelings 9 with their new audio, and the word 悶 (mun6).
 - **Device QA of v173** — the five lessons, and Home sentence 4, Location
@@ -47,35 +53,38 @@ decision, and batch 8 may run as three while grammar lessons are new):
 
 | Batch | Lessons | Worth knowing |
 |---|---|---|
-| **5 — next** | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Shopping swaps 找換 (zaau2 wun6) for 唱錢 (coeng3 cin2), per the house list; Greetings has older named speakers to check against the voices; Greetings and Hotels each have a sentence with no lesson word |
-| 6 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Ordinary vocabulary |
+| 5 — released v176 | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Done |
+| **6 — next** | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Ordinary vocabulary |
 | 7 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Ordinary vocabulary and phrases |
 | 8 | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
 | 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
 
-**The filler trial runs again in batch 5 (William, 2026-11-29) — still not a
-playbook rule.** An agreement whose sole point is adding or dropping 唔該 (m4
+**The filler trial ran in batches 4 and 5 — still not a playbook rule; William
+decides now.** Batch 5 stopped three agreements, all cosmetic, and the
+bare-question exception never came up: eight stopped across both batches, seven
+cosmetic. An agreement whose sole point is adding or dropping 唔該 (m4
 goi1), a pronoun, 啲 (di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6) or a final
 particle is logged, not counted. **New exception: a question with no final
 particle at all** — adding one there counts. Batch 4 is why: the trial stopped
 five changes, four cosmetic, but the fifth was the bare 點解你嬲？ (dim2 gaai2
 nei5 nau1?), which three reviewers softened with 呀 (aa3) and William then
-ruled by ear. `compare.py --filler-trial` carries the exception. After batch 5,
-William decides whether it becomes a rule in playbook §4.
+ruled by ear. `compare.py --filler-trial` carries the exception.
 
 **The scripts are in `tools/content-batch/`** — read its README first.
 What batches 2 to 4 taught, now in the playbook or the backlog:
 - **Write each line's purpose so it does not hand over the wording** (step 4).
-  It has failed two batches running — batch 3 lost ten agreements to it, batch
-  4 twelve ("already", "everyone", "must", "mixing"). BACKLOG proposes a
-  scripted warning; until it exists, read each purpose for any English word
-  whose obvious translation is a Cantonese word, before building the packets.
+  It failed two batches running — batch 3 lost ten agreements to it, batch 4
+  twelve. **Since 2026-11-29 `packets.py` stops on it**: a watch-list of the
+  words that led both passes, cleared per line with `--purpose-ok`. Batch 5
+  raised no flag and still lost 15 — mostly to scene phrases that name the
+  answer, which no list catches. Write purposes as the situation, not the
+  content of what is said; BACKLOG has the proposal.
 - **Fix in the card any detail the chat turns on** — batch 4's directions hitch
   was left-for-right, and both models built the mirror image.
 - **A2 is one standard ChatGPT run.** A second run with "think deeper" on
   matched pass A no better and swung three outcomes (review §6).
-- **The A2 reply may arrive as one line**; split it on the IDs before
-  `compare.py` (BACKLOG has the script change).
+- **The A2 reply may arrive as one line**; `compare.py` reads it either way
+  (since v176).
 - Check each learner line's English as a Recall prompt before the review
   (rule 8), and read pass B's literal translation against it after.
 - Read every failure line of `content-report.js --check`, not only the count.

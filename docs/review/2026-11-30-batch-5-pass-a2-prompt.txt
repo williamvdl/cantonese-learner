@@ -1,0 +1,146 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Greetings
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 你好 (nei5 hou2) Hello; 早晨 (zou2 san4) Good morning; 晚上好 (maan5 soeng6 hou2) Good evening; 再見 (zoi3 gin3) Goodbye; 唔該 (m4 goi1) Thank you / Excuse me; 多謝 (do1 ze6) Thank you (for a gift); 唔緊要 (m4 gan2 jiu3) You're welcome; 對唔住 (deoi3 m4 zyu6) Sorry; 係 (hai6) Yes; 唔係 (m4 hai6) No
+Scene for the chat — Who: You and a woman you have not met, who lives in your building. Where: In the lift of your new building, on your first morning there. The learner wants: To say hello to Mrs Chan, the neighbour the agent told you about. Hitch: You bump her bag as you step in, and she turns out not to be Mrs Chan. Ending: She is Ms Lee, and she lives on your floor too.
+
+Sentences (each stands alone; what each one has to do):
+G-S1. Say hello and give your name, William.
+G-S2. Greet someone in the morning and ask how they are.
+G-S3. Thank someone for a present, then take your leave.
+G-S4. Apologise for arriving late.
+G-S5. Greet someone you are meeting for the first time, and say you are glad to meet them.
+G-S6. Open a speech at an evening dinner by greeting the whole room.
+G-S7. On a crowded MTR, ask the people in front to let you pass.
+G-S8. Someone apologises for being slow; tell them it doesn't matter and there's no hurry.
+G-S9. Answering the phone, confirm that you are the person the caller asked for.
+G-S10. Someone thinks you teach at the school; tell them they are wrong about that.
+
+Chat (in order; speaker in brackets; what each line has to do):
+G-C1. [You] Stepping into the lift, you knock her bag, and you apologise.
+G-C2. [Neighbour] She says it doesn't matter, and greets you for the morning.
+G-C3. [You] You greet her back, and ask if she is the Mrs Chan you were told about.
+G-C4. [Neighbour] She says no, gives her surname, Lee, and asks who you are.
+G-C5. [You] You give your name, William, and say you moved in very recently.
+G-C6. [Neighbour] She greets you properly, and asks which floor you live on.
+G-C7. [You] You tell her your floor, the tenth.
+G-C8. [Neighbour] Surprised, she says she lives on that floor as well.
+
+## Lesson: Hotels & Accommodation
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 酒店 (zau2 dim3) Hotel; 房間 (fong4 gaan1) Room; 鎖匙 (so2 si4) Key; 早餐 (zou2 caan1) Breakfast; 行李 (hang4 lei5) Luggage; 訂房 (deng6 fong2) Book a room; 入住 (jap6 zyu6) Check in; 退房 (teoi3 fong2) Check out; 服務員 (fuk6 mou6 jyun4) Service staff; 幾樓 (gei2 lau2) What floor
+Scene for the chat — Who: You and the receptionist at a hotel. Where: At the front desk, early in the morning after a night flight. The learner wants: To check in and get to your room. Hitch: The room isn't ready yet, and you have your luggage with you. Ending: You leave your luggage at the desk and go for breakfast; the key will be ready at two.
+
+Sentences (each stands alone; what each one has to do):
+T-S1. Phone a hotel and say you want to make a booking for a room.
+T-S2. At the front desk, say you would like to check in.
+T-S3. Politely ask the receptionist to give you the key.
+T-S4. Ask what floor breakfast is served on.
+T-S5. Say you are checking out tomorrow morning.
+T-S6. Tell a taxi driver which hotel you are staying at, pointing to it on your phone.
+T-S7. Say the room you have been given is very clean.
+T-S8. Say the bags you are carrying weigh a lot.
+T-S9. Say the hotel staff have been very kind.
+
+Chat (in order; speaker in brackets; what each line has to do):
+T-C1. [Receptionist] The receptionist greets you and asks if you have a reservation.
+T-C2. [You] You say yes, and give the surname it's under: Chan.
+T-C3. [Receptionist] She apologises: your room is not ready for you yet.
+T-C4. [You] You ask what you should do with your bags in the meantime.
+T-C5. [Receptionist] She offers to keep them at the desk until later.
+T-C6. [You] You decide to go and eat your morning meal while you wait.
+T-C7. [Receptionist] She tells you to come back at two o'clock to collect your key.
+T-C8. [You] You thank her warmly for the help.
+
+## Lesson: Shopping
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 超市 (ciu1 si5) Supermarket; 商場 (soeng1 coeng4) Shopping mall; 貴 (gwai3) Expensive; 平 (peng4) Cheap; 買 (maai5) Buy; 賣 (maai6) Sell; 幾錢 (gei2 cin2) How much?; 收據 (sau1 geoi3) Receipt; 有冇折？ (jau5 mou5 zit3) Any discount?; 唔要 (m4 jiu3) Don't want it
+Scene for the chat — Who: You and a shop assistant in an electrical shop. Where: An electrical shop in a mall, on a hot summer afternoon. The learner wants: To buy a small electric fan. Hitch: The small fans are sold out, and the big one costs more than you want to pay. Ending: It's 20% off today, so you buy the big one and take the receipt.
+
+Sentences (each stands alone; what each one has to do):
+P-S1. Say this thing costs a lot of money.
+P-S2. Ask whether they have one that costs less.
+P-S3. Holding up a top, say this is the one you want to buy.
+P-S4. Say the mall is packed with people.
+P-S5. Politely ask the cashier to give you the receipt.
+P-S6. Say where you are off to do the food shopping: the supermarket.
+P-S7. Say the shop has no milk left because it has all gone.
+P-S8. Ask the price of this top.
+P-S9. Ask whether this pair of shoes is cheaper today.
+P-S10. At the till, say you don't need a bag.
+
+Chat (in order; speaker in brackets; what each line has to do):
+P-C1. [You] You catch an assistant and ask if the shop has electric fans.
+P-C2. [Assistant] She says the small ones have all gone, and only big ones remain.
+P-C3. [You] You ask the price of a big one.
+P-C4. [Assistant] She tells you the price: four hundred dollars.
+P-C5. [You] Surprised at the price, you ask whether it's cheaper today.
+P-C6. [Assistant] She says yes: today everything is twenty per cent off.
+P-C7. [You] You decide to take the big fan.
+P-C8. [Assistant] She thanks you and hands over the proof of purchase.
+
+## Lesson: Transport
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 地鐵 (dei6 tit3) MTR / Subway; 巴士 (baa1 si2) Bus; 的士 (dik1 si2) Taxi; 飛機 (fei1 gei1) Airplane; 船 (syun4) Boat / Ferry; 火車 (fo2 ce1) Train; 單車 (daan1 ce1) Bicycle; 去邊度？ (heoi3 bin1 dou6) Where to?; 幾遠？ (gei2 jyun5) How far?; 停 (ting4) Stop
+Scene for the chat — Who: You and a friend you are taking on a surprise day out. Where: Coming out of Central MTR station on a Saturday morning. The learner wants: To get to Cheung Chau, an island, and cycle round it. Hitch: Your friend can't ride a bike. Ending: You'll teach her when you get there.
+
+Sentences (each stands alone; what each one has to do):
+R-S1. Say you're taking the MTR to get there.
+R-S2. Ask what a taxi costs.
+R-S3. Ask where the bus stops.
+R-S4. Say you are travelling by plane tomorrow.
+R-S5. Say you ride a bike to work.
+R-S6. Say you hate going by ferry.
+R-S7. Say how you are travelling to Guangzhou: by rail.
+R-S8. Ask a friend you meet in the street where they're headed.
+R-S9. Ask what the distance is to the airport.
+
+Chat (in order; speaker in brackets; what each line has to do):
+R-C1. [Friend] Out of the station, your friend asks where you are taking her.
+R-C2. [You] You tell her: to Cheung Chau, for a bike ride.
+R-C3. [Friend] She asks how long a trip it is.
+R-C4. [You] You say it's roughly an hour on the ferry.
+R-C5. [Friend] She stops and admits she never learned to cycle.
+R-C6. [You] You say it doesn't matter: you'll show her how.
+
+## Lesson: Weather
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 天氣 (tin1 hei3) Weather; 熱 (jit6) Hot; 凍 (dung3) Cold; 落雨 (lok6 jyu5) Raining; 太陽 (taai3 joeng4) Sun; 颱風 (toi4 fung1) Typhoon; 雲 (wan4) Cloud; 風 (fung1) Wind; 雪 (syut3) Snow; 潮濕 (ciu4 sap1) Humid
+Scene for the chat — Who: You and a friend. Where: Walking home together on a very hot afternoon. The learner wants: A trip to the beach tomorrow. Hitch: The news says a typhoon is on its way. Ending: You go to the cinema instead, where there's air conditioning.
+
+Sentences (each stands alone; what each one has to do):
+W-S1. Say today's weather is very hot.
+W-S2. Say it has started raining, and tell someone to take an umbrella.
+W-S3. Warn that the typhoon is arriving.
+W-S4. Say it's cold today and tell someone to put on another layer.
+W-S5. Say the sun is very strong.
+W-S6. Say the sky today is full of clouds.
+W-S7. Say snow is something you have never seen in your life.
+W-S8. Say summers in Hong Kong are very damp and sticky.
+
+Chat (in order; speaker in brackets; what each line has to do):
+W-C1. [Friend] Your friend proposes a beach trip for tomorrow.
+W-C2. [You] You agree, saying how hot today is.
+W-C3. [Friend] She agrees, and says the sun is fierce.
+W-C4. [You] You pass on what you heard on the news about a typhoon.
+W-C5. [Friend] Surprised, she realises the weather will turn wet.
+W-C6. [You] You mention the strong wind the storm will bring.
+W-C7. [Friend] She changes the plan to a film.
+W-C8. [You] You agree, pointing out the cinema will be cool inside.
+
+## How to answer
+
+Answer every numbered line (84 in all), in order, one line each, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

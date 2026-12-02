@@ -76,7 +76,12 @@ For each line, also write its **purpose** in a few plain words ("the friend
 asks who is in the photo"); pass A is given that, not the gloss. **A purpose
 must not hand over the wording**: say what the line does, and avoid any English
 word whose obvious translation is the very thing being checked ("says it has
-not come yet", not "says it has not been *delivered*"). §6 has why.
+not come yet", not "says it has not been *delivered*"). §6 has why. Written
+down, this failed two batches running, so it is now also a script:
+`packets.py` stops on any purpose using a word that has led both passes to the
+same wording before, until the purpose is reworded or that line is cleared as
+harmless (`tools/content-batch/README.md`). The list catches function words
+only — read each purpose for a scene phrase that names the answer too.
 
 **5. Run the scripted checks on the draft.** *(Author)* The draft goes into a
 working copy of the data so the scripts can read it: `validate.js`,
@@ -193,7 +198,9 @@ version). The author delivers it as a text file.
 *How it is run:* William opens a **new, empty chat** with an AI that is not
 Claude, pastes or uploads the file, and brings the reply back as text or a
 file, saying which AI and model it was. About two minutes a batch. The reply is
-saved in `docs/review/` beside the batch's review document.
+saved in `docs/review/` beside the batch's review document. Its line breaks do
+not matter — ChatGPT's copy has run the reply onto one line twice — because
+`compare.py` splits it on the line ids, and stops if any is missing or repeated.
 *Comparing:* as for pass A, with three guards learned in batch 2:
 - **Its characters are a signal; its jyutping never is.** It made about four
   reading slips in 95 lines, including one the house list already settles.
@@ -501,6 +508,7 @@ sheet, and anything it finds goes on the house list.
 |---|---|
 | Lesson rules, and the check that holds them | **Built**, in use — `content-report.js` |
 | The author's batch scripts | **Built**, in the repo since v171 — `tools/content-batch/`, with a README |
+| The purpose watch-list | **Built** 2026-11-29 — `packets.py` stops on a purpose that has given the wording away before; first used on batch 5 |
 | The check that a release's audio matches its data | **Built** — `tools/content-batch/audio_release_check.py` |
 | Tier-1 shape report | **Built**, in use |
 | Tier-1 and tier-2 specs | **Written and approved** |

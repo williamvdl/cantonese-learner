@@ -6,7 +6,7 @@ the visual rules in DESIGN_SYSTEM.md, the UX decisions in DESIGN_DECISIONS.md,
 the authoring rules in CONTENT_SPEC_TIER1.md and CONTENT_SPEC_TIER2.md, and the
 procedure in CONTENT_PLAYBOOK.md, which serves every tier.*
 
-Last updated: 2026-11-29 · sw.js at v175 · inventory derived from
+Last updated: 2026-12-02 · sw.js at v176 · inventory derived from
 `node tools/content-report.js` (§2 not re-run since v156, except *Tier-2 spec compliance* and *Lesson rules*, run 2026-11-11; §3, §4, §6, §7 updated at v165–v166; lesson rules added to §2–§6 on 2026-11-11)
 
 ---
@@ -85,7 +85,7 @@ data/
   topics/<key>.json     the corpus — words, sentences, per-tier conversation
   patterns.json         66 patterns, 150 drills — DORMANT, see §4
 audio/
-  words/ 586    sentences/ 414    convos/ 499
+  words/ 586    sentences/ 435    convos/ 507
 ```
 
 `topics_index.json` is a **hand-maintained summary** of the topic files, loaded
@@ -251,25 +251,25 @@ six pre-spec tier-2 rounds.
 
 ### Lesson rules
 
-Measured 2026-11-29 at v175, after retrofit batch 4, against the four rules in
+Measured 2026-11-30 at v176, after retrofit batch 5, against the four rules in
 §3, *Lesson rules*. (On 2026-11-11, before any retrofit: 8 of 52, 135 sentences
 short, 217 words unused.) Full per-lesson
 table in the script output; `--worklist` lists what each lesson lacks.
 
 | Measure | Count |
 |---|---|
-| Lessons meeting every rule | **26 of 52** |
-| Lessons pending retrofit | 26 — 23 tier-1 lessons, and `feelings`, `greetings` and `numbers` tier 2 |
-| Sentences short of the minimum | 73, across 26 lessons |
-| Words not yet used where the rule needs them | 88 of 586 |
-| Sentences containing none of their topic's words | 3 |
+| Lessons meeting every rule | **31 of 52** |
+| Lessons pending retrofit | 21 — 18 tier-1 lessons, and `feelings`, `greetings` and `numbers` tier 2 |
+| Sentences short of the minimum | 58, across 21 lessons |
+| Words not yet used where the rule needs them | 66 of 586 |
+| Sentences containing none of their topic's words | 1 |
 | Lessons marked *long* | 1 — `connectives`, 20 sentences, deliberate (§3) |
 
 **Meeting every rule:** `connectives`; tier 1 of `animals`, `body` and `family`
 (retrofit batch 1, v169) and of `adjectives`, `clothing`, `fruitveg`, `home`
 and `location` (batch 2, v170) and of `attractions`, `classifiers`, `drinks`,
 `numbers` and `restaurant` (batch 3, v173) and of `colors`, `cooking`,
-`directions`, `emergencies` and `feelings` (batch 4, v175); and tier 2 of `body`, `comparisons`, `food`,
+`directions`, `emergencies` and `feelings` (batch 4, v175) and of `greetings`, `hotels`, `shopping`, `transport` and `weather` (batch 5, v176); and tier 2 of `body`, `comparisons`, `food`,
 `friends`, `modals`, `restaurant` and `shopping`.
 
 **Tier 1 was authored to a different shape** — 5 sentences and a 6-line

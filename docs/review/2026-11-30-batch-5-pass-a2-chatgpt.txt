@@ -1,0 +1,84 @@
+G-S1 | 你好，我叫William。 | nei5 hou2, ngo5 giu3 William | 你好，我係William。 | nei5 hou2, ngo5 hai6 William
+G-S2 | 早晨！你今日點呀？ | zou2 san4! nei5 gam1 jat6 dim2 aa3? | 早晨！你最近點呀？ | zou2 san4! nei5 zeoi3 gan6 dim2 aa3?
+G-S3 | 多謝你送嘅禮物，我走喇。 | do1 ze6 nei5 sung3 ge3 lai5 mat6, ngo5 zau2 laa3 | 多謝你份禮物，再見！ | do1 ze6 nei5 fan6 lai5 mat6, zoi3 gin3
+G-S4 | 對唔住，我遲咗。 | deoi3 m4 zyu6, ngo5 ci4 zo2 | 唔好意思，我嚟遲咗。 | m4 hou2 ji3 si1, ngo5 lai4 ci4 zo2
+G-S5 | 你好，好高興識到你。 | nei5 hou2, hou2 gou1 hing3 sik1 dou2 nei5 | 你好，好高興認識你。 | nei5 hou2, hou2 gou1 hing3 jing6 sik1 nei5
+G-S6 | 各位晚上好！ | gok3 wai2 maan5 soeng6 hou2! | 大家晚上好！ | daai6 gaa1 maan5 soeng6 hou2!
+G-S7 | 唔該，借借。 | m4 goi1, ze3 ze3 | 唔該，畀我過一過。 | m4 goi1, bei2 ngo5 gwo3 jat1 gwo3
+G-S8 | 唔緊要，唔使急。 | m4 gan2 jiu3, m4 sai2 gap1 | 冇問題，慢慢嚟。 | mou5 man6 tai4, maan6 maan6 lai4
+G-S9 | 係，我就係William。 | hai6, ngo5 zau6 hai6 William | 係呀，我係William。 | hai6 aa3, ngo5 hai6 William
+G-S10 | 唔係呀，你認錯人喇。 | m4 hai6 aa3, nei5 jing6 co3 jan4 laa3 | 唔係，我唔係喺學校教書嘅。 | m4 hai6, ngo5 m4 hai6 hai2 hok6 haau6 gaau3 syu1 ge3
+G-C1 | 對唔住，我撞到你個袋。 | deoi3 m4 zyu6, ngo5 zong6 dou2 nei5 go3 doi2 | 唔好意思，我撞到你個袋呀。 | m4 hou2 ji3 si1, ngo5 zong6 dou2 nei5 go3 doi2 aa3
+G-C2 | 唔緊要，早晨。 | m4 gan2 jiu3, zou2 san4 | 冇事，早晨呀。 | mou5 si6, zou2 san4 aa3
+G-C3 | 早晨！請問你係陳太嗎？ | zou2 san4! cing2 man6 nei5 hai6 Can4 taai3 maa3? | 你好！你係陳太嗎？ | nei5 hou2! nei5 hai6 Can4 taai3 maa3?
+G-C4 | 唔係呀，我姓李。你呢？ | m4 hai6 aa3, ngo5 sing3 Lei5. nei5 ne1? | 我唔係陳太，我姓李。你叫咩名呀？ | ngo5 m4 hai6 Can4 taai3, ngo5 sing3 Lei5. nei5 giu3 me1 meng2 aa3?
+G-C5 | 我叫William，啱啱搬入嚟。 | ngo5 giu3 William, ngaam1 ngaam1 bun1 jap6 lai4 | 我叫William，最近先搬入嚟。 | ngo5 giu3 William, zeoi3 gan6 sin1 bun1 jap6 lai4
+G-C6 | 你好，William。你住幾樓呀？ | nei5 hou2, William. nei5 zyu6 gei2 lau2 aa3? | William，你好！你住喺幾樓呀？ | William, nei5 hou2! nei5 zyu6 hai2 gei2 lau2 aa3?
+G-C7 | 我住十樓。 | ngo5 zyu6 sap6 lau2 | 我住喺十樓。 | ngo5 zyu6 hai2 sap6 lau2
+G-C8 | 咁啱嘅，我都住十樓。 | gam3 ngaam1 ge3, ngo5 dou1 zyu6 sap6 lau2 | 咁巧，我都住喺十樓。 | gam3 haau2, ngo5 dou1 zyu6 hai2 sap6 lau2
+T-S1 | 我想訂一間房。 | ngo5 soeng2 deng6 jat1 gaan1 fong4 | 我想打電話訂房。 | ngo5 soeng2 daa2 din6 waa2 deng6 fong2
+T-S2 | 唔該，我想入住。 | m4 goi1, ngo5 soeng2 jap6 zyu6 | 你好，我想辦理入住。 | nei5 hou2, ngo5 soeng2 baan6 lei5 jap6 zyu6
+T-S3 | 唔該，畀條鎖匙我。 | m4 goi1, bei2 tiu4 so2 si4 ngo5 | 唔該，可唔可以畀條鎖匙我？ | m4 goi1, ho2 m4 ho2 ji5 bei2 tiu4 so2 si4 ngo5?
+T-S4 | 早餐喺幾樓？ | zou2 caan1 hai2 gei2 lau2? | 請問早餐喺邊層食？ | cing2 man6 zou2 caan1 hai2 bin1 cang4 sik6?
+T-S5 | 我聽朝退房。 | ngo5 ting1 ziu1 teoi3 fong2 | 我聽日朝早退房。 | ngo5 ting1 jat6 ziu1 zou2 teoi3 fong2
+T-S6 | 我住呢間酒店。 | ngo5 zyu6 ni1 gaan1 zau2 dim3 | 我住呢度呢間酒店。 | ngo5 zyu6 ni1 dou6 ni1 gaan1 zau2 dim3
+T-S7 | 我間房好乾淨。 | ngo5 gaan1 fong4 hou2 gon1 zeng6 | 呢間房好乾淨。 | ni1 gaan1 fong4 hou2 gon1 zeng6
+T-S8 | 我啲行李好重。 | ngo5 di1 hang4 lei5 hou2 cung5 | 呢啲行李好重。 | ni1 di1 hang4 lei5 hou2 cung5
+T-S9 | 酒店啲服務員好好。 | zau2 dim3 di1 fuk6 mou6 jyun4 hou2 hou2 | 酒店職員好親切。 | zau2 dim3 zik1 jyun4 hou2 can1 cit3
+T-C1 | 早晨，請問你有冇訂房？ | zou2 san4, cing2 man6 nei5 jau5 mou5 deng6 fong2? | 你好，請問有冇預訂房間？ | nei5 hou2, cing2 man6 jau5 mou5 jyu6 deng6 fong4 gaan1?
+T-C2 | 有，我姓陳。 | jau5, ngo5 sing3 Can4 | 係，我用陳先生個名訂房。 | hai6, ngo5 jung6 Can4 sin1 saang1 go3 meng2 deng6 fong2
+T-C3 | 唔好意思，你間房仲未準備好。 | m4 hou2 ji3 si1, nei5 gaan1 fong4 zung6 mei6 zeon2 bei6 hou2 | 對唔住，你間房而家仲未可以入住。 | deoi3 m4 zyu6, nei5 gaan1 fong4 ji4 gaa1 zung6 mei6 ho2 ji5 jap6 zyu6
+T-C4 | 咁我啲行李可以放喺邊度？ | gam3 ngo5 di1 hang4 lei5 ho2 ji5 fong3 hai2 bin1 dou6? | 咁我啲行李點算好呀？ | gam3 ngo5 di1 hang4 lei5 dim2 syun3 hou2 aa3?
+T-C5 | 你可以放喺櫃檯，我哋幫你保管。 | nei5 ho2 ji5 fong3 hai2 gwai6 toi2, ngo5 dei6 bong1 nei5 bou2 gun2 | 我哋可以幫你寄存行李。 | ngo5 dei6 ho2 ji5 bong1 nei5 gei3 cyun4 hang4 lei5
+T-C6 | 咁我去食早餐先。 | gam3 ngo5 heoi3 sik6 zou2 caan1 sin1 | 好呀，我等陣去食早餐。 | hou2 aa3, ngo5 dang2 zan6 heoi3 sik6 zou2 caan1
+T-C7 | 請你兩點返嚟攞鎖匙。 | cing2 nei5 loeng5 dim2 faan1 lai4 lo2 so2 si4 | 你兩點返嚟攞鎖匙就得喇。 | nei5 loeng5 dim2 faan1 lai4 lo2 so2 si4 zau6 dak1 laa3
+T-C8 | 唔該晒你，真係幫咗我好多。 | m4 goi1 saai3 nei5, zan1 hai6 bong1 zo2 ngo5 hou2 do1 | 真係好多謝你幫忙。 | zan1 hai6 hou2 do1 ze6 nei5 bong1 mong4
+P-S1 | 呢樣嘢好貴。 | ni1 joeng6 je5 hou2 gwai3 | 呢個價錢好貴。 | ni1 go3 gaa3 cin2 hou2 gwai3
+P-S2 | 有冇平啲嘅？ | jau5 mou5 peng4 di1 ge3? | 有冇平少少嘅？ | jau5 mou5 peng4 siu2 siu2 ge3?
+P-S3 | 我要買呢件。 | ngo5 jiu3 maai5 ni1 gin6 | 我想買呢件。 | ngo5 soeng2 maai5 ni1 gin6
+P-S4 | 商場好多人。 | soeng1 coeng4 hou2 do1 jan4 | 商場迫滿晒人。 | soeng1 coeng4 bik1 mun5 saai3 jan4
+P-S5 | 唔該，畀張收據我。 | m4 goi1, bei2 zoeng1 sau1 geoi3 ngo5 | 唔該，可唔可以畀張收據我？ | m4 goi1, ho2 m4 ho2 ji5 bei2 zoeng1 sau1 geoi3 ngo5?
+P-S6 | 我去超市買餸。 | ngo5 heoi3 ciu1 si5 maai5 sung3 | 我要去超市買嘢食。 | ngo5 jiu3 heoi3 ciu1 si5 maai5 je5 sik6
+P-S7 | 間舖頭啲牛奶賣晒喇。 | gaan1 pou3 tau4 di1 ngau4 naai5 maai6 saai3 laa3 | 間舖頭冇牛奶喇，全部賣晒。 | gaan1 pou3 tau4 mou5 ngau4 naai5 laa3, cyun4 bou6 maai6 saai3
+P-S8 | 呢件衫幾錢？ | ni1 gin6 saam1 gei2 cin2? | 呢件衫賣幾錢？ | ni1 gin6 saam1 maai6 gei2 cin2?
+P-S9 | 呢對鞋今日平啲嗎？ | ni1 deoi3 haai4 gam1 jat6 peng4 di1 maa3? | 呢對鞋今日有冇平啲？ | ni1 deoi3 haai4 gam1 jat6 jau5 mou5 peng4 di1?
+P-S10 | 唔該，我唔要袋。 | m4 goi1, ngo5 m4 jiu3 doi2 | 唔使袋，唔該。 | m4 sai2 doi2, m4 goi1
+P-C1 | 唔該，請問有冇電風扇賣？ | m4 goi1, cing2 man6 jau5 mou5 din6 fung1 sin3 maai6? | 唔該，你哋有冇電風扇呀？ | m4 goi1, nei5 dei6 jau5 mou5 din6 fung1 sin3 aa3?
+P-C2 | 細部嘅賣晒喇，而家淨係有大部嘅。 | sai3 bou6 ge3 maai6 saai3 laa3, ji4 gaa1 zing6 hai6 jau5 daai6 bou6 ge3 | 細風扇冇晒喇，淨係剩低大風扇。 | sai3 fung1 sin3 mou5 saai3 laa3, zing6 hai6 sing6 dai1 daai6 fung1 sin3
+P-C3 | 大部嘅幾錢？ | daai6 bou6 ge3 gei2 cin2? | 大風扇賣幾錢？ | daai6 fung1 sin3 maai6 gei2 cin2?
+P-C4 | 四百蚊。 | sei3 baak3 man1 | 大部嘅四百蚊。 | daai6 bou6 ge3 sei3 baak3 man1
+P-C5 | 咁貴？今日有冇折呀？ | gam3 gwai3? gam1 jat6 jau5 mou5 zit3 aa3? | 四百蚊？今日平啲嗎？ | sei3 baak3 man1? gam1 jat6 peng4 di1 maa3?
+P-C6 | 係呀，今日全場八折。 | hai6 aa3, gam1 jat6 cyun4 coeng4 baat3 zit3 | 係呀，今日所有嘢平兩成。 | hai6 aa3, gam1 jat6 so2 jau5 je5 peng4 loeng5 sing4
+P-C7 | 好呀，我買呢部大風扇。 | hou2 aa3, ngo5 maai5 ni1 bou6 daai6 fung1 sin3 | 咁我買呢部大嘅。 | gam3 ngo5 maai5 ni1 bou6 daai6 ge3
+P-C8 | 多謝晒，呢張係你嘅收據。 | do1 ze6 saai3, ni1 zoeng1 hai6 nei5 ge3 sau1 geoi3 | 多謝你，呢張收據畀你。 | do1 ze6 nei5, ni1 zoeng1 sau1 geoi3 bei2 nei5
+R-S1 | 我搭地鐵去。 | ngo5 daap3 dei6 tit3 heoi3 | 我坐地鐵去。 | ngo5 co5 dei6 tit3 heoi3
+R-S2 | 搭的士幾錢？ | daap3 dik1 si2 gei2 cin2? | 坐的士要幾多錢？ | co5 dik1 si2 jiu3 gei2 do1 cin2?
+R-S3 | 巴士喺邊度停？ | baa1 si2 hai2 bin1 dou6 ting4? | 巴士喺邊度停車？ | baa1 si2 hai2 bin1 dou6 ting4 ce1?
+R-S4 | 我聽日搭飛機。 | ngo5 ting1 jat6 daap3 fei1 gei1 | 我聽日坐飛機去旅行。 | ngo5 ting1 jat6 co5 fei1 gei1 heoi3 leoi5 hang4
+R-S5 | 我踩單車返工。 | ngo5 caai2 daan1 ce1 faan1 gung1 | 我每日踩單車返工。 | ngo5 mui5 jat6 caai2 daan1 ce1 faan1 gung1
+R-S6 | 我好憎搭船。 | ngo5 hou2 zang1 daap3 syun4 | 我唔鍾意坐船。 | ngo5 m4 zung1 ji3 co5 syun4
+R-S7 | 我搭火車去廣州。 | ngo5 daap3 fo2 ce1 heoi3 Gwong2 zau1 | 我坐火車去廣州。 | ngo5 co5 fo2 ce1 heoi3 Gwong2 zau1
+R-S8 | 你去邊度呀？ | nei5 heoi3 bin1 dou6 aa3? | 你而家去邊呀？ | nei5 ji4 gaa1 heoi3 bin1 aa3?
+R-S9 | 機場有幾遠？ | gei1 coeng4 jau5 gei2 jyun5? | 去機場要幾遠？ | heoi3 gei1 coeng4 jiu3 gei2 jyun5?
+R-C1 | 我哋而家去邊度呀？ | ngo5 dei6 ji4 gaa1 heoi3 bin1 dou6 aa3? | 你帶我去邊度呀？ | nei5 daai3 ngo5 heoi3 bin1 dou6 aa3?
+R-C2 | 我哋去長洲踩單車。 | ngo5 dei6 heoi3 Coeng4 zau1 caai2 daan1 ce1 | 我帶你去長洲踩單車。 | ngo5 daai3 nei5 heoi3 Coeng4 zau1 caai2 daan1 ce1
+R-C3 | 搭船要幾耐呀？ | daap3 syun4 jiu3 gei2 noi6 aa3? | 去長洲要幾耐呀？ | heoi3 Coeng4 zau1 jiu3 gei2 noi6 aa3?
+R-C4 | 搭船大約一個鐘。 | daap3 syun4 daai6 joek3 jat1 go3 zung1 | 坐船大概要一個鐘。 | co5 syun4 daai6 goi3 jiu3 jat1 go3 zung1
+R-C5 | 等陣先，我唔識踩單車。 | dang2 zan6 sin1, ngo5 m4 sik1 caai2 daan1 ce1 | 但係我唔識踩單車喎。 | daan6 hai6 ngo5 m4 sik1 caai2 daan1 ce1 wo3
+R-C6 | 唔緊要，我教你。 | m4 gan2 jiu3, ngo5 gaau3 nei5 | 冇問題，到時我教你踩。 | mou5 man6 tai4, dou3 si4 ngo5 gaau3 nei5 caai2
+W-S1 | 今日天氣好熱。 | gam1 jat6 tin1 hei3 hou2 jit6 | 今日真係好熱。 | gam1 jat6 zan1 hai6 hou2 jit6
+W-S2 | 落雨喇，帶把遮呀。 | lok6 jyu5 laa3, daai3 baa2 ze1 aa3 | 開始落雨喇，記得帶遮。 | hoi1 ci2 lok6 jyu5 laa3, gei3 dak1 daai3 ze1
+W-S3 | 颱風就快到喇。 | toi4 fung1 zau6 faai3 dou3 laa3 | 就嚟打颱風喇。 | zau6 lai4 daa2 toi4 fung1 laa3
+W-S4 | 今日好凍，着多件衫呀。 | gam1 jat6 hou2 dung3, zoek3 do1 gin6 saam1 aa3 | 今日咁凍，着多件衫啦。 | gam1 jat6 gam3 dung3, zoek3 do1 gin6 saam1 laa1
+W-S5 | 太陽好猛。 | taai3 joeng4 hou2 maang5 | 今日個太陽好猛烈。 | gam1 jat6 go3 taai3 joeng4 hou2 mang5 lit6
+W-S6 | 今日好多雲。 | gam1 jat6 hou2 do1 wan4 | 今日成個天都係雲。 | gam1 jat6 seng4 go3 tin1 dou1 hai6 wan4
+W-S7 | 我從來未見過雪。 | ngo5 cung4 loi4 mei6 gin3 gwo3 syut3 | 我一世人都未見過雪。 | ngo5 jat1 sai3 jan4 dou1 mei6 gin3 gwo3 syut3
+W-S8 | 香港夏天好潮濕，又焗。 | Hoeng1 Gong2 haa6 tin1 hou2 ciu4 sap1, jau6 guk6 | 香港夏天又濕又焗。 | Hoeng1 Gong2 haa6 tin1 jau6 sap1 jau6 guk6
+W-C1 | 聽日不如去沙灘玩啦。 | ting1 jat6 bat1 jyu4 heoi3 saa1 taan1 waan2 laa1 | 聽日去沙灘好唔好？ | ting1 jat6 heoi3 saa1 taan1 hou2 m4 hou2?
+W-C2 | 好呀，今日真係好熱。 | hou2 aa3, gam1 jat6 zan1 hai6 hou2 jit6 | 好主意，今日天氣咁熱。 | hou2 zyu2 ji3, gam1 jat6 tin1 hei3 gam3 jit6
+W-C3 | 係呀，個太陽好猛。 | hai6 aa3, go3 taai3 joeng4 hou2 maang5 | 係呀，今日太陽好曬。 | hai6 aa3, gam1 jat6 taai3 joeng4 hou2 saai3
+W-C4 | 我聽新聞講就快打颱風。 | ngo5 teng1 san1 man4 gong2 zau6 faai3 daa2 toi4 fung1 | 新聞話有颱風就嚟喇。 | san1 man4 waa6 jau5 toi4 fung1 zau6 lai4 laa3
+W-C5 | 咁就會落雨喇。 | gam3 zau6 wui5 lok6 jyu5 laa3 | 咁天氣就會變差喇。 | gam3 tin1 hei3 zau6 wui5 bin3 caa1 laa3
+W-C6 | 颱風仲會帶嚟好大嘅風。 | toi4 fung1 zung6 wui5 daai3 lai4 hou2 daai6 ge3 fung1 | 到時風會好大。 | dou3 si4 fung1 wui5 hou2 daai6
+W-C7 | 不如改去睇戲啦。 | bat1 jyu4 goi2 heoi3 tai2 hei3 laa1 | 咁我哋去戲院睇電影啦。 | gam3 ngo5 dei6 heoi3 hei3 jyun2 tai2 din6 jing2 laa1
+W-C8 | 好呀，戲院入面有冷氣。 | hou2 aa3, hei3 jyun2 jap6 min6 jau5 laang5 hei3 | 好呀，入面涼快啲。 | hou2 aa3, jap6 min6 loeng4 faai3 di1
