@@ -74,14 +74,22 @@ second, as a gloss. Reuse a frame the app already has before inventing one.
 Sentences first — each new one aimed at a word not yet used — then the chat.
 For each line, also write its **purpose** in a few plain words ("the friend
 asks who is in the photo"); pass A is given that, not the gloss. **A purpose
-must not hand over the wording**: say what the line does, and avoid any English
-word whose obvious translation is the very thing being checked ("says it has
-not come yet", not "says it has not been *delivered*"). §6 has why. Written
-down, this failed two batches running, so it is now also a script:
-`packets.py` stops on any purpose using a word that has led both passes to the
-same wording before, until the purpose is reworded or that line is cleared as
-harmless (`tools/content-batch/README.md`). The list catches function words
-only — read each purpose for a scene phrase that names the answer too.
+says what its line says, and nothing more.** Write it from the line's English:
+the same meaning in other words, with no detail the line does not carry. A
+detail the purpose adds, both review passes add too, and their agreement
+against the draft is then one signal, not two. In batches 4 and 5, **22 of the
+23 agreements a purpose led came from this** — "say you have *already* phoned"
+for 我打咗999。 (ngo5 daa2 zo2 gau2 gau2 gau2.), "ask if the shop has
+*electric* fans" for 有冇風扇賣？ (jau5 mou5 fung1 sin3 maai6?). The scene card
+is read the same way: name a thing as the chat names it — Shopping's card said
+"an electric fan", and so did both models. The rarer case, one in 23: avoid the
+English word whose obvious translation is the line's own word ("says it has
+not come yet", not "says it has not been *delivered*"). §6 has why.
+*Two aids* (`tools/content-batch/README.md`): `verify.py --purposes` lists,
+beside each line's English, the purpose's words the English lacks, and the
+card's goal, hitch and ending words no chat line has — read each and ask "does
+the line say this?"; and `packets.py` stops on a purpose using a word on the
+watch-list until it is reworded or cleared.
 
 **5. Run the scripted checks on the draft.** *(Author)* The draft goes into a
 working copy of the data so the scripts can read it: `validate.js`,
@@ -509,6 +517,7 @@ sheet, and anything it finds goes on the house list.
 | Lesson rules, and the check that holds them | **Built**, in use — `content-report.js` |
 | The author's batch scripts | **Built**, in the repo since v171 — `tools/content-batch/`, with a README |
 | The purpose watch-list | **Built** 2026-11-29 — `packets.py` stops on a purpose that has given the wording away before; first used on batch 5 |
+| The purpose reading list | **Built** 2026-12-02 — `verify.py --purposes`, each purpose's words its line's English lacks; first used on batch 6 |
 | The check that a release's audio matches its data | **Built** — `tools/content-batch/audio_release_check.py` |
 | Tier-1 shape report | **Built**, in use |
 | Tier-1 and tier-2 specs | **Written and approved** |

@@ -8,15 +8,44 @@ Prints one line per finding:
   DIFF         a reading differs from the corpus dictionary — check it
   AMB          the character has more than one reading in the corpus — check it is the right one
   NOT-IN-DICT  a character the app has not used before — a new surrounding word; is it plain enough?
+--purposes   instead of the checks, a reading list for step 4: each line's English beside its
+             purpose, with the purpose's words the English does not contain, and each chat's card
+             (goal, hitch, ending) with its words no chat line's English contains. A purpose may
+             say only what its line says; a detail it adds, both review passes add too (batches 4
+             and 5: 22 of 23 led agreements). About one listed word in twenty is such a detail;
+             read each and ask "does the line say this?" Nothing here is a fault.
+
   PURPOSE      a purpose uses a word that led both pass A and A2 to one wording before (_common.py
                PURPOSE_WATCH). Not a fault here, but packets.py will stop on it: reword the purpose
                to say what the line does, or clear the line with --purpose-ok if the word is harmless
 """
 import argparse, json, os
-from _common import load_draft, han, syllables, purpose_flags, draft_purposes
+from _common import load_draft, han, syllables, purpose_flags, draft_purposes, extra_words, read_topic
 
 ap = argparse.ArgumentParser(); ap.add_argument('--draft', required=True); ap.add_argument('--repo', default='.')
+ap.add_argument('--purposes', action='store_true', help='print the step-4 purpose reading list instead of the checks')
 a = ap.parse_args()
+
+if a.purposes:   # step 4's reading list — see the header
+    total = n = 0
+    for key, D in load_draft(a.draft).items():
+        old = {s.get('sid'): s for s in read_topic(a.repo, key)[1]['rounds']['1']['sentences']}
+        eng = {}
+        for sid in D['keepP']: eng[sid] = old[sid]['e']
+        for sid, v in D['rewrite'].items(): eng[sid] = v[0]['e']
+        lines = [l for l in D['new']] + D.get('chat', [])
+        print(f"== {D['name']}")
+        for lid, p in draft_purposes(a.repo, key, D):
+            e = next((l['e'] for l in lines if l['p'] == p), None)
+            if e is None: e = next(eng[sid] for sid in eng if (D['rewrite'][sid][0]['p'] if sid in D['rewrite'] else D['keepP'][sid]) == p)
+            x = extra_words(p, e); total += len(x); n += 1
+            print(f"{lid:7} {', '.join(x) if x else '—':32} | {e}\n{'':7} {'':32} | P: {p}")
+        if D.get('chat'):
+            ce = ' '.join(l['e'] for l in D['chat']); c = D['card']
+            x = extra_words(' '.join(c[f] for f in ('goal', 'hitch', 'end')), ce)
+            print(f"CARD    {', '.join(x) if x else '—'}  (goal, hitch and ending words no chat line's English has)")
+    print(f"== {n} purposes, {total} words listed — read each: does the line say this?")
+    raise SystemExit(0)
 d = json.load(open(os.path.join(a.repo, 'data', 'char-jyutping.json'), encoding='utf-8'))
 issues = []
 def chk(tag, c, j):

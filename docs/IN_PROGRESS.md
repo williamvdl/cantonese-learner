@@ -23,11 +23,8 @@ Since v172 pass B also checks each learner line's English as a Recall prompt
 Accommodation, Shopping, Transport, Weather, with William's two word changes —
 Shopping's 找換 (zaau2 wun6) became 幾錢 (gei2 cin2) "How much?", and
 唔緊要 (m4 gan2 jiu3) is glossed "It's OK / Never mind". Record:
-`docs/review/2026-11-30-batch-5-review.md`. **The audio check is still to run:**
-after William pushes, `audio_release_check.py --base 13d3bd7` (v175's commit) —
-66 clips expected.
-
-Batch 4 (v175): audio check done 2026-11-29, 63 of 63 clips.
+`docs/review/2026-11-30-batch-5-review.md`. **Audio check done (2026-12-02):
+66 of 66 clips landed** (`audio_release_check.py --base 13d3bd7`).
 
 **31 of 52 lessons meet the lesson rules; 21 remain — 18 tier-1, and the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
@@ -76,9 +73,12 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   It failed two batches running — batch 3 lost ten agreements to it, batch 4
   twelve. **Since 2026-11-29 `packets.py` stops on it**: a watch-list of the
   words that led both passes, cleared per line with `--purpose-ok`. Batch 5
-  raised no flag and still lost 15 — mostly to scene phrases that name the
-  answer, which no list catches. Write purposes as the situation, not the
-  content of what is said; BACKLOG has the proposal.
+  raised no flag and still lost 15. **The cause, measured 2026-12-02:** in 22
+  of the 23 led agreements across batches 4 and 5 the purpose said more than
+  its line. **A purpose says what its line says, and nothing more** — write it
+  from the line's English, and read `verify.py --purposes` before the packets.
+  Batch 6 is its first use; record in the review how many agreements a purpose
+  still led (batch 4: 12, batch 5: 15).
 - **Fix in the card any detail the chat turns on** — batch 4's directions hitch
   was left-for-right, and both models built the mirror image.
 - **A2 is one standard ChatGPT run.** A second run with "think deeper" on

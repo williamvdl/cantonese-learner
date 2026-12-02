@@ -121,3 +121,34 @@ def draft_purposes(repo, key, D, rnd='1'):
     out += [(f"{D['pre']}-S{len(old) + i}", l['p']) for i, l in enumerate(D['new'], 1)]
     out += [(f"{D['pre']}-C{i}", l['p']) for i, l in enumerate(D.get('chat', []), 1)]
     return out
+
+# Playbook step 4 — a purpose says what its line says, and no more. Measured 2026-12-02 on
+# batches 4 and 5: in 22 of the 23 agreements a purpose led, the purpose named something the
+# line does not say ("already", "everyone", "electric fans", "today", "food shopping"), and
+# both passes faithfully put it in. Only one was the English word for a word the line has.
+# extra_words() lists the words of a purpose that its line's English does not contain, for
+# the author to read: does the line say this? If not, take it out of the purpose. Measured
+# in-sample: it lists 14 of batch 5's 15 led cases and all 8 of batch 4's, at about 2.3
+# words a line — and about one listed word in twenty is a real leak; the rest is ordinary
+# paraphrase. A reading aid, therefore, never a stop. The pass bar (12 of 14, 7 of 8, at
+# most 3 a line) was set before measuring; "must" and "just" were taken off the ignore list
+# after the first run, as known leaks wrongly ignored.
+EXTRA_IGNORE = set("""a an the and or but if then so to of in on at by for with from into out up down off over about as
+is are was were be been being am do does did done have has had having it its it's this that these those there here
+what which who whom whose where when how why you your yours he him his she her hers they them their we us our i me my
+mine not no yes say says said tell tells told ask asks asked one ones some any all very too also still more most much
+many can could will would shall should may might let lets let's someone somebody something thing things person people
+line agree agrees decide decides offer offers mention mentions admit admits reply replies answer answers respond
+responds greet greets apologise apologises thank thanks explain explains add adds confirm confirms realise realises
+check checks""".split())
+
+def _stem(w):
+    w = w.lower().strip("'")
+    for suf in ('ing', 'ies', 'es', 'ed', 's', 'ly'):
+        if len(w) > 4 and w.endswith(suf): return w[:-len(suf)]
+    return w
+
+def extra_words(text, english):
+    """Words of `text` (a purpose, or a card's goal, hitch and ending) that `english` lacks."""
+    have = {_stem(w) for w in re.findall(r"[A-Za-z']+", english)}
+    return [w for w in re.findall(r"[A-Za-z']+", text) if w.lower() not in EXTRA_IGNORE and _stem(w) not in have]

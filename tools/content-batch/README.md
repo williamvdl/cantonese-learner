@@ -11,7 +11,7 @@ rebuilding batch 2 from its draft and getting the live data back byte for byte.
 
 | Script | Playbook step | What it does |
 |---|---|---|
-| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, that every breakdown adds up to its line, and lists any purpose on the watch-list |
+| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, that every breakdown adds up to its line, and lists any purpose on the watch-list. With `--purposes`, instead: each line's English beside its purpose, with the purpose's words the English lacks |
 | `inject.py` | 5 | Writes the draft into `data/topics/*.json` so the Node checks can read it |
 | `packets.py` | 6 | Builds the packets for passes A, A2, B and C, with the fixed instruction texts. Stops first while any purpose on the watch-list is neither reworded nor cleared |
 | `compare.py` | 7 | Sets pass A's and pass A2's versions beside the draft, by the playbook's matching rule. Reads the A2 reply as pasted — one line or many — by its line ids, and stops if any is missing, repeated or out of order |
@@ -30,6 +30,7 @@ node tools/validate.js && node tools/jyutping-check.js
 node tools/content-report.js --check     # then read the Lesson rules and Tier-1 shape tables
 
 # 2. Review
+python3 tools/content-batch/verify.py  --draft <draft.py> --purposes                          # step 4: read before the packets
 python3 tools/content-batch/packets.py --draft <draft.py> --out <dir> [--purpose-ok ID,ID]   # stops on watch-list purposes
 #    - A, B, C: one fresh reviewer session each, told to read only its own packet
 #    - A2/prompt.txt: give it to William at the same time, to paste into a non-Claude AI
@@ -69,6 +70,16 @@ to the line exactly.
 line does; do not use an English word whose obvious translation is the thing
 being checked. In batch 2, "delivered" in a purpose led two different models to
 the same Cantonese word, and their agreement meant nothing.
+
+**Say no more than the line.** Measured on batches 4 and 5 (2026-12-02): in
+22 of the 23 agreements a purpose led, the purpose named something its line
+does not say — "*already* phoned", "*electric* fans", "cheaper *today*" — and
+both passes put it in. Write each purpose from the line's English, and run
+`verify.py --purposes` before the packets: it prints each line's English beside
+its purpose, with the purpose's words the English lacks, and the scene card's
+goal, hitch and ending words no chat line has. About one listed word in twenty
+is a real added detail and the rest is paraphrase, so read the list; it never
+stops anything.
 
 **The watch-list.** That rule, written down, failed batches 3 and 4 — ten and
 twelve agreements lost. `_common.py` now holds `PURPOSE_WATCH`: English words
