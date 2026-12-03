@@ -1,6 +1,6 @@
 """Playbook step 7 — set pass A's and pass A2's versions beside the draft.
 
-    python3 tools/content-batch/compare.py --items <dir>/items.json [--a <A answers.json>] [--a2 <A2 reply.txt>] [--filler-trial]
+    python3 tools/content-batch/compare.py --items <dir>/items.json [--a <A answers.json>] [--a2 <A2 reply.txt>] 
 
 --a   pass A's answers as JSON: {"H-S1": [{"c": "...", "j": "..."}, ...], ...}
 --a2  the second model's reply as pasted: "ID | characters | jyutping | ..." records. Line breaks
@@ -16,21 +16,20 @@ two passes that agree with each other as two signals, read the line's purpose: i
 word in it leads straight to that wording, it is one signal (CONTENT_PLAYBOOK.md §4).
 A second model's jyutping is never a signal.
 
---filler-trial  ON TRIAL (William: set 2026-11-26 for batch 4, kept 2026-11-29 with one
-exception). Marks a difference whose sole point is adding or dropping words on a fixed
-list — 唔該 (m4 goi1), a pronoun, 啲 (di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6), a final
-particle — as FILLER: logged, not counted as a signal. EXCEPTION: a question with no final
-particle at all. Adding one there is a register point, not filler — batch 4's bare
-點解你嬲？ (dim2 gaai2 nei5 nau1?) read as confrontational. The flag only labels; it
-changes nothing about what agrees, and CONTENT_PLAYBOOK.md §4 is unchanged until
-William makes the trial a rule.
+Filler (CONTENT_PLAYBOOK.md §4 — a rule since 2026-12-02, trialled in batches 4 to 6): a
+difference whose sole point is adding or dropping words on a fixed list — 唔該 (m4 goi1), a
+pronoun, 啲 (di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6), a final particle — is marked FILLER:
+logged, not counted as a signal. EXCEPTION: a question with no final particle at all. Adding
+one there is a register point, not filler — batch 4's bare 點解你嬲？ (dim2 gaai2 nei5 nau1?)
+read as confrontational. The mark only labels; it changes nothing about what agrees.
+--filler-trial is still accepted, and does nothing more: the marking is always on.
 """
 import argparse, json
 import re
 from _common import norm, han, filler_norm, FINAL_PARTICLES
 
 ap = argparse.ArgumentParser(); ap.add_argument('--items', required=True); ap.add_argument('--a'); ap.add_argument('--a2')
-ap.add_argument('--filler-trial', action='store_true')
+ap.add_argument('--filler-trial', action='store_true', help='accepted for old commands; filler marking is always on')
 a = ap.parse_args()
 def bare_question(s):
     # A question whose last clause ends with no final particle: 點解你嬲？
@@ -40,9 +39,8 @@ def adds_final_particle(draft, v):
     t = re.sub(r'[？?！!。.\s]+$', '', v)
     return bool(t) and t[-1] in FINAL_PARTICLES
 def tag(x, vs):
-    # Under the trial: FILLER when every differing version is the draft give or take listed
+    # The rule (playbook §4): FILLER when every differing version is the draft give or take listed
     # words — unless the draft is a bare question and a version gives it a final particle.
-    if not a.filler_trial: return ''
     if bare_question(x['c']) and any(adds_final_particle(x['c'], v) for v in vs): return ''
     return '  [FILLER — logged, not a signal]' if all(filler_norm(v) == filler_norm(x['c']) for v in vs) else ''
 fill = {}
@@ -88,10 +86,9 @@ for name, ans in V.items():
         t = tag(x, ans[x['id']]); fill.setdefault(name, set())
         if t: fill[name].add(x['id'])
         print(f"{x['id']:7} {x['status'][:4]:4} DRAFT {x['c']}  ||  {name}: " + '  /  '.join(ans[x['id']]) + t)
-    if a.filler_trial: print(f"== pass {name}: {len(fill[name])} of its {len(diff)} differences are filler only")
+    print(f"== pass {name}: {len(fill[name])} of its {len(diff)} differences are filler only")
 if len(V) == 2:
     both = [x['id'] for x in items if all(x['id'] in V[n] and not any(norm(v) == norm(x['c']) for v in V[n][x['id']]) for n in V)]
     print(f"== both passes differ from the draft on {len(both)} lines — read each: same point, or two different ones?\n{' '.join(both)}")
-    if a.filler_trial:
-        f = [i for i in both if any(i in fill.get(n, ()) for n in V)]
-        print(f"== of those, {len(f)} have a filler-only difference in at least one pass — under the trial that pass is not a signal:\n{' '.join(f)}")
+    f = [i for i in both if any(i in fill.get(n, ()) for n in V)]
+    print(f"== of those, {len(f)} have a filler-only difference in at least one pass — by the filler rule that pass is not a signal:\n{' '.join(f)}")

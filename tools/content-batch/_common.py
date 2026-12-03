@@ -43,7 +43,7 @@ def norm(s):
     return s
 
 # The batch-4 trial list (IN_PROGRESS.md, William 2026-11-26), fixed before the review.
-# Longest first, so 我哋 goes before 我. Used only by compare.py --filler-trial.
+# Longest first, so 我哋 goes before 我. Used by compare.py's filler rule (playbook §4).
 FILLER = ('唔該', '真係', '我哋', '你哋', '佢哋', '我', '你', '佢', '啲', '咁', '都')
 
 def filler_norm(s):
@@ -132,12 +132,16 @@ def draft_purposes(repo, key, D, rnd='1'):
 # words a line — and about one listed word in twenty is a real leak; the rest is ordinary
 # paraphrase. A reading aid, therefore, never a stop. The pass bar (12 of 14, 7 of 8, at
 # most 3 a line) was set before measuring; "must" and "just" were taken off the ignore list
-# after the first run, as known leaks wrongly ignored.
-EXTRA_IGNORE = set("""a an the and or but if then so to of in on at by for with from into out up down off over about as
+# after the first run, as known leaks wrongly ignored. 2026-12-02, after batch 6 (9 led, after
+# 12 and 15): five of the nine came through ignored words, so "someone", "one", "out", "them"
+# and "with" came off the list. Re-measured: 8 of batch 6's 9 led lines now show a listed word
+# (the ninth's word was in its line's English too); 2.4, 2.6 and 1.3 words a line on batches 4,
+# 5 and 6 — still under the bar of 3. Removing ignore words can only add to what is listed.
+EXTRA_IGNORE = set("""a an the and or but if then so to of in on at by for from into up down off over about as
 is are was were be been being am do does did done have has had having it its it's this that these those there here
-what which who whom whose where when how why you your yours he him his she her hers they them their we us our i me my
-mine not no yes say says said tell tells told ask asks asked one ones some any all very too also still more most much
-many can could will would shall should may might let lets let's someone somebody something thing things person people
+what which who whom whose where when how why you your yours he him his she her hers they their we us our i me my
+mine not no yes say says said tell tells told ask asks asked ones some any all very too also still more most much
+many can could will would shall should may might let lets let's somebody something thing things person people
 line agree agrees decide decides offer offers mention mentions admit admits reply replies answer answers respond
 responds greet greets apologise apologises thank thanks explain explains add adds confirm confirms realise realises
 check checks""".split())
