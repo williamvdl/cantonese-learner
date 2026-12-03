@@ -23,10 +23,8 @@ Since v172 pass B also checks each learner line's English as a Recall prompt
 Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying, with
 William's ruling on Friends 4 — 唔好意思 (m4 hou2 ji3 si3), not 對唔住 (deoi3 m4
 zyu6), for turning an invitation down. Record:
-`docs/review/2026-12-02-batch-6-review.md`. **The audio check is still to run:**
-after William pushes, `audio_release_check.py --base d4b77c7` — 63 clips expected.
-
-Batch 5 (v176): audio check done 2026-12-02, 66 of 66 clips.
+`docs/review/2026-12-02-batch-6-review.md`. **Audio check done (2026-12-02):
+63 of 63 clips landed** (`audio_release_check.py --base d4b77c7`).
 
 **36 of 52 lessons meet the lesson rules; 16 remain — 13 tier-1, and the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
@@ -37,7 +35,6 @@ number and the phone numbers all pass in Say it back.
 **Waiting on William — none of it blocks batch 7:**
 - **Device QA of v177** — the five lessons, and Friends 4 and 5 and Hobbies 4
   with their new audio.
-- **Decide the filler trial** — whether it becomes a rule in playbook §4 (below).
 - **Device QA of v176** — the five lessons, Greetings 4, Hotels 3 and Shopping 5
   with their new audio, and the words 幾錢 (gei2 cin2) and 唔緊要 (m4 gan2 jiu3).
 - **Device QA of v175** — the five lessons, and Cooking 1, Feelings 5 and
@@ -60,17 +57,11 @@ decision, and batch 8 may run as three while grammar lessons are new):
 | 8 | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
 | 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
 
-**The filler trial ran in batches 4 and 5 — still not a playbook rule; William
-decides now.** Batch 5 stopped three agreements, all cosmetic, and the
-bare-question exception never came up: eight stopped across both batches, seven
-cosmetic. Batch 6 stopped five more, all cosmetic: thirteen in three batches, twelve
-cosmetic. An agreement whose sole point is adding or dropping 唔該 (m4
-goi1), a pronoun, 啲 (di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6) or a final
-particle is logged, not counted. **New exception: a question with no final
-particle at all** — adding one there counts. Batch 4 is why: the trial stopped
-five changes, four cosmetic, but the fifth was the bare 點解你嬲？ (dim2 gaai2
-nei5 nau1?), which three reviewers softened with 呀 (aa3) and William then
-ruled by ear. `compare.py --filler-trial` carries the exception.
+**The filler rule is permanent (William, 2026-12-02)** — playbook §4. An
+agreement whose only point is adding or dropping 唔該 (m4 goi1), a pronoun, 啲
+(di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6) or a final particle is not a signal;
+a question with no final particle at all is the exception. Trialled in batches 4
+to 6: thirteen stopped, twelve cosmetic. `compare.py` marks it always.
 
 **The scripts are in `tools/content-batch/`** — read its README first.
 What batches 2 to 4 taught, now in the playbook or the backlog:
@@ -85,7 +76,7 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   **Batch 6, its first use: 9 led** (batch 4: 12, batch 5: 15). Four were words
   the list showed and the author passed as synonyms — read a listed synonym as a
   leak whenever it has a Cantonese word of its own; five were hidden by the
-  list's ignore words (BACKLOG has the proposal to trim them).
+  list's ignore words, which came off it the same day (William's go-ahead).
 - **When a chat is short a lesson word, change the scene card, not a line** —
   batch 6's karaoke chat took two rebuilds to learn it.
 - **Fix in the card any detail the chat turns on** — batch 4's directions hitch

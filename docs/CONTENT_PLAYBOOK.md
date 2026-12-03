@@ -302,6 +302,23 @@ word in it leads straight to that wording, it is one signal, not two. In batch
 2 both models wrote 送到 (sung3 dou3) "delivered" because the purpose said
 "delivered".
 
+**An agreement about filler is not a signal** *(a rule since 2026-12-02;
+trialled in batches 4 to 6)*. When the only point two passes share is adding or
+dropping a small word — 唔該 (m4 goi1), a pronoun, 啲 (di1), 咁 (gam3), 都 (dou1),
+真係 (zan1 hai6) or a final particle — it is logged and does not count. Small
+points like these are where two models agree by chance: in batch 3, a second
+review accepted only 3 of the 14 changes the first had made on two signals.
+**The one exception: a question with no final particle at all.** Adding one
+there is a register point, not filler — batch 4's bare 點解你嬲？ (dim2 gaai2 nei5
+nau1?) read as confrontational, and William ruled it by ear. The record that
+made it a rule: thirteen agreements stopped across batches 4 to 6, twelve of
+them cosmetic, and the thirteenth is the case the exception covers. Passes B and
+C still read every line, so a real fault in a small word is not hidden from
+them. `compare.py` marks a pass's difference `[FILLER]` when every version it
+gave differs only in filler; when a pass gives one filler version and one
+other, the author judges the shared point by hand — batches 5 and 6 were
+settled that way.
+
 **Why two signals are enough in new content.** When two signals said a more
 everyday word existed, a native speaker was asked 18 times. Taking the
 reviewer's word would have been right or harmless 16 times; keeping the app's
