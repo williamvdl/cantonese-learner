@@ -24,8 +24,8 @@ Office & Work, Technology, Useful Phrases, Yes/No & Politeness, with William's
 two rulings — Yes/No 2 becomes the refusal 唔使喇，唔該 (m4 sai2 laa3, m4 goi1)
 and 唔係 (m4 hai6) gets a sentence of its own; Useful Phrases 4 uses the stock
 name 阿明 (aa3 ming4), not his. Record: `docs/review/2026-12-03-batch-7-review.md`.
-**The audio check is still to run:** after William pushes,
-`audio_release_check.py --base af0d356` — 67 clips expected.
+**Audio check done (2026-12-07): 67 of 67 clips landed**
+(`audio_release_check.py --base af0d356`).
 
 Batch 6 (v177): audio check done 2026-12-02, 63 of 63 clips.
 
