@@ -205,7 +205,9 @@ the answer format (one line per id: characters, jyutping, an optional second
 version). The author delivers it as a text file.
 *How it is run:* William opens a **new, empty chat** with an AI that is not
 Claude, pastes or uploads the file, and brings the reply back as text or a
-file, saying which AI and model it was. About two minutes a batch. The reply is
+file. **The record says ChatGPT, free tier, unless William says otherwise**
+(his standing instruction, 2026-12-07), so he need not name it each time. About
+two minutes a batch. The reply is
 saved in `docs/review/` beside the batch's review document. Its line breaks do
 not matter — ChatGPT's copy has run the reply onto one line twice — because
 `compare.py` splits it on the line ids, and stops if any is missing or repeated.

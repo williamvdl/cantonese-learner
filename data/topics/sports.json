@@ -6,7 +6,7 @@
   },
   "rounds": {
     "1": {
-      "note": "Sports use the all-purpose verb <strong>打</strong> (daa2, hit) for almost any ball sport: 打波 (daa2 bo1, play ball), 打足球 (daa2 zuk1 kau4, play football), 打籃球 (daa2 laam4 kau4, play basketball). For running and swimming, different verbs: 跑步 (paau2 bou6, run a step) and 游水 (jau4 seoi2, swim in water). <strong>健身</strong> (gin6 san1) literally 'strengthen body' = work out at the gym.",
+      "note": "Sports use the all-purpose verb <strong>打</strong> (daa2, hit) for almost any ball sport: 打波 (daa2 bo1, play ball), 打籃球 (daa2 laam4 kau4, play basketball). Football is kicked: 踢足球 (tek3 zuk1 kau4, play football). For running and swimming, different verbs: 跑步 (paau2 bou6, run a step) and 游水 (jau4 seoi2, swim in water). <strong>健身</strong> (gin6 san1) literally 'strengthen body' = work out at the gym.",
       "words": [
         {
           "id": "sports-001",
@@ -194,99 +194,308 @@
               "e": "over there"
             }
           ]
+        },
+        {
+          "sid": "sports-t1-s06",
+          "c": "我好少做運動。",
+          "j": "ngo5 hou2 siu2 zou6 wan6 dung6.",
+          "e": "I hardly ever exercise.",
+          "note": "<strong>運動</strong> (wan6 dung6) is both \"sport\" and \"exercise\", and it takes the verb 做 (zou6) \"do\": 做運動 (zou6 wan6 dung6). 好少 (hou2 siu2), \"very little\", means \"hardly ever\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "好少",
+              "j": "hou2 siu2",
+              "e": "hardly ever"
+            },
+            {
+              "c": "做",
+              "j": "zou6",
+              "e": "do"
+            },
+            {
+              "c": "運動",
+              "j": "wan6 dung6",
+              "e": "exercise"
+            }
+          ]
+        },
+        {
+          "sid": "sports-t1-s07",
+          "c": "我唔識游水。",
+          "j": "ngo5 m4 sik1 jau4 seoi2.",
+          "e": "I can't swim.",
+          "note": "<strong>游水</strong> (jau4 seoi2), literally \"swim water\", is \"swim\". 唔識 (m4 sik1) is \"can't\" for a skill you never learned.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔識",
+              "j": "m4 sik1",
+              "e": "can't"
+            },
+            {
+              "c": "游水",
+              "j": "jau4 seoi2",
+              "e": "swim"
+            }
+          ]
+        },
+        {
+          "sid": "sports-t1-s08",
+          "c": "我個仔鍾意踢足球。",
+          "j": "ngo5 go3 zai2 zung1 ji3 tek3 zuk1 kau4.",
+          "e": "My son likes playing football.",
+          "note": "<strong>足球</strong> (zuk1 kau4) is \"football\". It is kicked, not hit: 踢足球 (tek3 zuk1 kau4), with 踢 (tek3) \"kick\" where basketball takes 打 (daa2).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "(classifier)"
+            },
+            {
+              "c": "仔",
+              "j": "zai2",
+              "e": "son"
+            },
+            {
+              "c": "鍾意",
+              "j": "zung1 ji3",
+              "e": "likes"
+            },
+            {
+              "c": "踢",
+              "j": "tek3",
+              "e": "playing"
+            },
+            {
+              "c": "足球",
+              "j": "zuk1 kau4",
+              "e": "football"
+            }
+          ]
+        },
+        {
+          "sid": "sports-t1-s09",
+          "c": "佢哋喺球場打波。",
+          "j": "keoi5 dei6 hai2 kau4 coeng4 daa2 bo1.",
+          "e": "They're playing ball on the court.",
+          "note": "<strong>打波</strong> (daa2 bo1), \"hit ball\", is \"play ball\" — most often basketball. The place comes before the action: 喺球場打波 (hai2 kau4 coeng4 daa2 bo1).",
+          "bd": [
+            {
+              "c": "佢哋",
+              "j": "keoi5 dei6",
+              "e": "they"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "on"
+            },
+            {
+              "c": "球場",
+              "j": "kau4 coeng4",
+              "e": "the court"
+            },
+            {
+              "c": "打波",
+              "j": "daa2 bo1",
+              "e": "play ball"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Inviting someone to play",
+        "title": "One player short",
         "speakers": [
           "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你聽日得唔得閒？",
-            "j": "nei5 ting1 jat6 dak1 m4 dak1 haan4?",
-            "e": "Are you free tomorrow?",
+            "c": "聽日踢唔踢足球呀？",
+            "j": "ting1 jat6 tek3 m4 tek3 zuk1 kau4 aa3?",
+            "e": "Are you playing football tomorrow?",
             "bd": [
-              {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
-              },
               {
                 "c": "聽日",
                 "j": "ting1 jat6",
                 "e": "tomorrow"
               },
               {
-                "c": "得唔得閒",
-                "j": "dak1 m4 dak1 haan4",
-                "e": "free or not"
+                "c": "踢唔踢",
+                "j": "tek3 m4 tek3",
+                "e": "playing or not"
+              },
+              {
+                "c": "足球",
+                "j": "zuk1 kau4",
+                "e": "football"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "得呀，做咩？",
-            "j": "dak1 aa3, zou6 me1?",
-            "e": "Yes, what's up?",
+            "c": "我好耐冇做運動喇。",
+            "j": "ngo5 hou2 noi6 mou5 zou6 wan6 dung6 laa3.",
+            "e": "I haven't done any exercise in ages.",
             "bd": [
               {
-                "c": "得呀",
-                "j": "dak1 aa3",
-                "e": "yes / OK"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "做咩",
-                "j": "zou6 me1",
-                "e": "do what"
+                "c": "好耐",
+                "j": "hou2 noi6",
+                "e": "for ages"
+              },
+              {
+                "c": "冇",
+                "j": "mou5",
+                "e": "haven't"
+              },
+              {
+                "c": "做",
+                "j": "zou6",
+                "e": "done"
+              },
+              {
+                "c": "運動",
+                "j": "wan6 dung6",
+                "e": "exercise"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "我哋去打籃球啦。",
-            "j": "ngo5 dei6 heoi3 daa2 laam4 kau4 laa1.",
-            "e": "Let's go play basketball.",
+            "c": "我哋隊唔夠人呀。",
+            "j": "ngo5 dei6 deoi6 m4 gau3 jan4 aa3.",
+            "e": "Our team is short of players.",
             "bd": [
+              {
+                "c": "我哋",
+                "j": "ngo5 dei6",
+                "e": "our"
+              },
+              {
+                "c": "隊",
+                "j": "deoi6",
+                "e": "team"
+              },
+              {
+                "c": "唔夠",
+                "j": "m4 gau3",
+                "e": "not enough"
+              },
+              {
+                "c": "人",
+                "j": "jan4",
+                "e": "people"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我踢得好差㗎。",
+            "j": "ngo5 tek3 dak1 hou2 caa1 gaa3.",
+            "e": "I play really badly, you know.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "踢得",
+                "j": "tek3 dak1",
+                "e": "play"
+              },
+              {
+                "c": "好差",
+                "j": "hou2 caa1",
+                "e": "really badly"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
+              }
+            ]
+          },
+          {
+            "c": "唔緊要，我哋都未贏過。",
+            "j": "m4 gan2 jiu3, ngo5 dei6 dou1 mei6 jeng4 gwo3.",
+            "e": "Never mind — we've never won anyway.",
+            "bd": [
+              {
+                "c": "唔緊要",
+                "j": "m4 gan2 jiu3",
+                "e": "never mind"
+              },
               {
                 "c": "我哋",
                 "j": "ngo5 dei6",
                 "e": "we"
               },
               {
-                "c": "去",
-                "j": "heoi3",
-                "e": "go"
+                "c": "都",
+                "j": "dou1",
+                "e": "anyway"
               },
               {
-                "c": "打",
-                "j": "daa2",
-                "e": "play"
+                "c": "未",
+                "j": "mei6",
+                "e": "not yet"
               },
               {
-                "c": "籃球",
-                "j": "laam4 kau4",
-                "e": "basketball"
-              },
-              {
-                "c": "啦",
-                "j": "laa1",
-                "e": "(let's)"
+                "c": "贏過",
+                "j": "jeng4 gwo3",
+                "e": "won"
               }
             ]
           },
           {
             "u": true,
-            "c": "好呀！邊個球場？",
-            "j": "hou2 aa3! bin1 go3 kau4 coeng4?",
-            "e": "Sure! Which court?",
+            "c": "好啦，喺邊個球場呀？",
+            "j": "hou2 laa1, hai2 bin1 go3 kau4 coeng4 aa3?",
+            "e": "OK then — which pitch?",
             "bd": [
               {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "sure"
+                "c": "好啦",
+                "j": "hou2 laa1",
+                "e": "OK then"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "at"
               },
               {
                 "c": "邊個",
@@ -296,43 +505,62 @@
               {
                 "c": "球場",
                 "j": "kau4 coeng4",
-                "e": "court"
+                "e": "pitch"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "學校嗰個。",
-            "j": "hok6 haau6 go2 go3.",
-            "e": "The one at the school.",
+            "c": "學校隔籬嗰個，三點。",
+            "j": "hok6 haau6 gaak3 lei4 go2 go3, saam1 dim2.",
+            "e": "The one next to the school, at three.",
             "bd": [
               {
                 "c": "學校",
                 "j": "hok6 haau6",
-                "e": "school"
+                "e": "the school"
+              },
+              {
+                "c": "隔籬",
+                "j": "gaak3 lei4",
+                "e": "next to"
               },
               {
                 "c": "嗰個",
                 "j": "go2 go3",
                 "e": "that one"
+              },
+              {
+                "c": "三點",
+                "j": "saam1 dim2",
+                "e": "three o'clock"
               }
             ]
           },
           {
             "u": true,
-            "c": "OK，幾點？",
-            "j": "OK, gei2 dim2?",
-            "e": "OK, what time?",
+            "c": "好，聽日見！",
+            "j": "hou2, ting1 jat6 gin3!",
+            "e": "OK, see you tomorrow!",
             "bd": [
               {
-                "c": "OK",
-                "j": "OK",
+                "c": "好",
+                "j": "hou2",
                 "e": "OK"
               },
               {
-                "c": "幾點",
-                "j": "gei2 dim2",
-                "e": "what time"
+                "c": "聽日",
+                "j": "ting1 jat6",
+                "e": "tomorrow"
+              },
+              {
+                "c": "見",
+                "j": "gin3",
+                "e": "see (you)"
               }
             ]
           }
@@ -341,5 +569,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

@@ -72,15 +72,20 @@
       "sentences": [
         {
           "sid": "tech-t1-s01",
-          "c": "我嘅電話冇電。",
-          "j": "ngo5 ge3 din6 waa2 mou5 din6.",
+          "c": "我部電話冇電。",
+          "j": "ngo5 bou6 din6 waa2 mou5 din6.",
           "e": "My phone has no battery.",
-          "note": "冇電 (mou5 din6), literally \"no electricity\", means \"out of battery\" — 電 (din6) covers both \"electricity\" and \"battery\". 冇 (mou5) is \"have not / there isn't\", the negative of 有 (jau5).",
+          "note": "冇電 (mou5 din6), literally \"no electricity\", is \"out of battery\". \"My phone\" takes the phone's classifier, 部 (bou6): 我部電話 (ngo5 bou6 din6 waa2).",
           "bd": [
             {
-              "c": "我嘅",
-              "j": "ngo5 ge3",
+              "c": "我",
+              "j": "ngo5",
               "e": "my"
+            },
+            {
+              "c": "部",
+              "j": "bou6",
+              "e": "(classifier)"
             },
             {
               "c": "電話",
@@ -90,7 +95,7 @@
             {
               "c": "冇電",
               "j": "mou5 din6",
-              "e": "no battery"
+              "e": "has no battery"
             }
           ]
         },
@@ -173,10 +178,15 @@
         },
         {
           "sid": "tech-t1-s05",
-          "c": "屏幕太細。",
-          "j": "ping4 mok6 taai3 sai3.",
+          "c": "個屏幕太細。",
+          "j": "go3 ping4 mok6 taai3 sai3.",
           "e": "The screen is too small.",
           "bd": [
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "the"
+            },
             {
               "c": "屏幕",
               "j": "ping4 mok6",
@@ -193,132 +203,120 @@
               "e": "small"
             }
           ]
+        },
+        {
+          "sid": "tech-t1-s06",
+          "c": "我部電腦好慢。",
+          "j": "ngo5 bou6 din6 nou5 hou2 maan6.",
+          "e": "My computer is really slow.",
+          "note": "<strong>電腦</strong> (din6 nou5), \"electric brain\", is \"computer\". It takes 部 (bou6), like a phone: 我部電腦 (ngo5 bou6 din6 nou5) \"my computer\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "部",
+              "j": "bou6",
+              "e": "(classifier)"
+            },
+            {
+              "c": "電腦",
+              "j": "din6 nou5",
+              "e": "computer"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "really"
+            },
+            {
+              "c": "慢",
+              "j": "maan6",
+              "e": "slow"
+            }
+          ]
+        },
+        {
+          "sid": "tech-t1-s07",
+          "c": "我上網買嘢。",
+          "j": "ngo5 soeng5 mong5 maai5 je5.",
+          "e": "I shop online.",
+          "note": "<strong>上網</strong> (soeng5 mong5), \"go up on the net\", is \"go online\". It comes first and the action after: 上網買嘢 (soeng5 mong5 maai5 je5), \"go online, buy things\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "上網",
+              "j": "soeng5 mong5",
+              "e": "go online"
+            },
+            {
+              "c": "買嘢",
+              "j": "maai5 je5",
+              "e": "buy things"
+            }
+          ]
+        },
+        {
+          "sid": "tech-t1-s08",
+          "c": "呢度冇訊號。",
+          "j": "ni1 dou6 mou5 seon3 hou6.",
+          "e": "There's no signal here.",
+          "note": "<strong>訊號</strong> (seon3 hou6) is \"signal\", for a phone or the WiFi. 冇 (mou5) is \"there isn't\".",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "冇",
+              "j": "mou5",
+              "e": "there's no"
+            },
+            {
+              "c": "訊號",
+              "j": "seon3 hou6",
+              "e": "signal"
+            }
+          ]
+        },
+        {
+          "sid": "tech-t1-s09",
+          "c": "WiFi壞咗。",
+          "j": "WiFi waai6 zo2.",
+          "e": "The WiFi's down.",
+          "note": "<strong>壞</strong> (waai6) \"broken\" covers anything that has stopped working — a phone, a lift, a connection. 壞咗 (waai6 zo2) is \"has broken\"; WiFi is said in English.",
+          "bd": [
+            {
+              "c": "WiFi",
+              "j": "WiFi",
+              "e": "the WiFi"
+            },
+            {
+              "c": "壞咗",
+              "j": "waai6 zo2",
+              "e": "has broken"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Sorting out WiFi",
+        "title": "Mum's phone",
         "speakers": [
-          "Friend",
+          "Mum",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "嗰度有冇WiFi呀？",
-            "j": "go2 dou6 jau5 mou5 WiFi aa3?",
-            "e": "Is there WiFi there?",
-            "bd": [
-              {
-                "c": "嗰度",
-                "j": "go2 dou6",
-                "e": "there"
-              },
-              {
-                "c": "有冇",
-                "j": "jau5 mou5",
-                "e": "have or not"
-              },
-              {
-                "c": "WiFi",
-                "j": "WiFi",
-                "e": "WiFi"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(soft)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "有，但係要密碼。",
-            "j": "jau5, daan6 hai6 jiu3 mat6 maa5.",
-            "e": "Yes, but you need a password.",
-            "bd": [
-              {
-                "c": "有",
-                "j": "jau5",
-                "e": "yes / there is"
-              },
-              {
-                "c": "但係",
-                "j": "daan6 hai6",
-                "e": "but"
-              },
-              {
-                "c": "要",
-                "j": "jiu3",
-                "e": "need"
-              },
-              {
-                "c": "密碼",
-                "j": "mat6 maa5",
-                "e": "password"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "密碼係咩呀？",
-            "j": "mat6 maa5 hai6 me1 aa3?",
-            "e": "What's the password?",
-            "bd": [
-              {
-                "c": "密碼",
-                "j": "mat6 maa5",
-                "e": "password"
-              },
-              {
-                "c": "係",
-                "j": "hai6",
-                "e": "is"
-              },
-              {
-                "c": "咩",
-                "j": "me1",
-                "e": "what"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "等我問下侍應。",
-            "j": "dang2 ngo5 man6 haa5 si6 jing3.",
-            "e": "Let me ask the waiter.",
-            "bd": [
-              {
-                "c": "等",
-                "j": "dang2",
-                "e": "wait / let"
-              },
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "me"
-              },
-              {
-                "c": "問",
-                "j": "man6",
-                "e": "ask"
-              },
-              {
-                "c": "下",
-                "j": "haa5",
-                "e": "a bit"
-              },
-              {
-                "c": "侍應",
-                "j": "si6 jing3",
-                "e": "waiter"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "我電話冇電喇。",
-            "j": "ngo5 din6 waa2 mou5 din6 laa3.",
-            "e": "My phone is out of battery.",
+            "c": "我部電話壞咗呀！",
+            "j": "ngo5 bou6 din6 waa2 waai6 zo2 aa3!",
+            "e": "My phone's broken!",
             "bd": [
               {
                 "c": "我",
@@ -326,52 +324,227 @@
                 "e": "my"
               },
               {
+                "c": "部",
+                "j": "bou6",
+                "e": "(classifier)"
+              },
+              {
                 "c": "電話",
                 "j": "din6 waa2",
                 "e": "phone"
               },
               {
-                "c": "冇電",
-                "j": "mou5 din6",
-                "e": "no battery"
+                "c": "壞咗",
+                "j": "waai6 zo2",
+                "e": "has broken"
               },
               {
-                "c": "喇",
-                "j": "laa3",
-                "e": "(particle - now)"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(exclaiming)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我借個叉電器你。",
-            "j": "ngo5 ze3 go3 caa1 din6 hei3 nei5.",
-            "e": "I'll lend you a charger.",
+            "c": "點壞法呀？",
+            "j": "dim2 waai6 faat3 aa3?",
+            "e": "Broken how?",
             "bd": [
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
+                "c": "點",
+                "j": "dim2",
+                "e": "how"
               },
               {
-                "c": "借",
-                "j": "ze3",
-                "e": "lend"
+                "c": "壞法",
+                "j": "waai6 faat3",
+                "e": "broken (in what way)"
               },
               {
-                "c": "個",
-                "j": "go3",
-                "e": "(measure word)"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "冇晒訊號呀。",
+            "j": "mou5 saai3 seon3 hou6 aa3.",
+            "e": "There's no signal at all.",
+            "bd": [
+              {
+                "c": "冇晒",
+                "j": "mou5 saai3",
+                "e": "none at all"
               },
               {
-                "c": "叉電器",
-                "j": "caa1 din6 hei3",
-                "e": "charger"
+                "c": "訊號",
+                "j": "seon3 hou6",
+                "e": "signal"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "你有冇開WiFi呀？",
+            "j": "nei5 jau5 mou5 hoi1 WiFi aa3?",
+            "e": "Have you turned the WiFi on?",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "have or haven't"
+              },
+              {
+                "c": "開",
+                "j": "hoi1",
+                "e": "turned on"
+              },
+              {
+                "c": "WiFi",
+                "j": "WiFi",
+                "e": "the WiFi"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "開咗，佢叫我入密碼。",
+            "j": "hoi1 zo2, keoi5 giu3 ngo5 jap6 mat6 maa5.",
+            "e": "It's on — it wants me to enter a password.",
+            "bd": [
+              {
+                "c": "開咗",
+                "j": "hoi1 zo2",
+                "e": "it's on"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "it"
+              },
+              {
+                "c": "叫我",
+                "j": "giu3 ngo5",
+                "e": "is telling me"
+              },
+              {
+                "c": "入",
+                "j": "jap6",
+                "e": "to enter"
+              },
+              {
+                "c": "密碼",
+                "j": "mat6 maa5",
+                "e": "a password"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "你記唔記得密碼呀？",
+            "j": "nei5 gei3 m4 gei3 dak1 mat6 maa5 aa3?",
+            "e": "Do you remember the password?",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "記唔記得",
+                "j": "gei3 m4 gei3 dak1",
+                "e": "remember or not"
+              },
+              {
+                "c": "密碼",
+                "j": "mat6 maa5",
+                "e": "the password"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "唔記得，寫咗喺雪櫃度。",
+            "j": "m4 gei3 dak1, se2 zo2 hai2 syut3 gwai6 dou6.",
+            "e": "No — but it's written on the fridge.",
+            "bd": [
+              {
+                "c": "唔記得",
+                "j": "m4 gei3 dak1",
+                "e": "can't remember"
+              },
+              {
+                "c": "寫咗",
+                "j": "se2 zo2",
+                "e": "written"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "on"
+              },
+              {
+                "c": "雪櫃度",
+                "j": "syut3 gwai6 dou6",
+                "e": "the fridge"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "搵到喇，你可以上網喇！",
+            "j": "wan2 dou2 laa3, nei5 ho2 ji5 soeng5 mong5 laa3!",
+            "e": "Found it — you can go online now!",
+            "bd": [
+              {
+                "c": "搵到",
+                "j": "wan2 dou2",
+                "e": "found it"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               },
               {
                 "c": "你",
                 "j": "nei5",
                 "e": "you"
+              },
+              {
+                "c": "可以",
+                "j": "ho2 ji5",
+                "e": "can"
+              },
+              {
+                "c": "上網",
+                "j": "soeng5 mong5",
+                "e": "go online"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           }
@@ -380,5 +553,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }

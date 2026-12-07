@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-02 · sw.js at v177
+Last updated: 2026-12-07 · sw.js at v178
 
-## Now — the tier-1 retrofit, batch 7 next
+## Now — the tier-1 retrofit, batch 8 next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -19,20 +19,25 @@ packet run through a second company's AI by William, by hand** — on trial.
 Since v172 pass B also checks each learner line's English as a Recall prompt
 (tier-1 spec rule 8).
 
-**Batch 6 is released at v177** (approved 2026-12-02): Friends & Social,
-Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying, with
-William's ruling on Friends 4 — 唔好意思 (m4 hou2 ji3 si3), not 對唔住 (deoi3 m4
-zyu6), for turning an invitation down. Record:
-`docs/review/2026-12-02-batch-6-review.md`. **Audio check done (2026-12-02):
-63 of 63 clips landed** (`audio_release_check.py --base d4b77c7`).
+**Batch 7 is released at v178** (approved 2026-12-07): Sports & Exercise,
+Office & Work, Technology, Useful Phrases, Yes/No & Politeness, with William's
+two rulings — Yes/No 2 becomes the refusal 唔使喇，唔該 (m4 sai2 laa3, m4 goi1)
+and 唔係 (m4 hai6) gets a sentence of its own; Useful Phrases 4 uses the stock
+name 阿明 (aa3 ming4), not his. Record: `docs/review/2026-12-03-batch-7-review.md`.
+**The audio check is still to run:** after William pushes,
+`audio_release_check.py --base af0d356` — 67 clips expected.
 
-**36 of 52 lessons meet the lesson rules; 16 remain — 13 tier-1, and the
+Batch 6 (v177): audio check done 2026-12-02, 63 of 63 clips.
+
+**41 of 52 lessons meet the lesson rules; 11 remain — 8 tier-1, and the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks batch 7:**
+**Waiting on William — none of it blocks batch 8:**
+- **Device QA of v178** — the five lessons, and Office 1 and 5, Technology 1
+  and 5, Useful Phrases 4 and 5 and Yes/No 2 with their new audio.
 - **Device QA of v177** — the five lessons, and Friends 4 and 5 and Hobbies 4
   with their new audio.
 - **Device QA of v176** — the five lessons, Greetings 4, Hotels 3 and Shopping 5
@@ -53,8 +58,8 @@ decision, and batch 8 may run as three while grammar lessons are new):
 |---|---|---|
 | 5 — released v176 | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Done |
 | 6 — released v177 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Done |
-| **7 — next** | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Ordinary vocabulary and phrases |
-| 8 | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
+| 7 — released v178 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Done |
+| **8 — next** | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
 | 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
 
 **The filler rule is permanent (William, 2026-12-02)** — playbook §4. An
@@ -77,11 +82,19 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   the list showed and the author passed as synonyms — read a listed synonym as a
   leak whenever it has a Cantonese word of its own; five were hidden by the
   list's ignore words, which came off it the same day (William's go-ahead).
+  **Batch 7: 11 led.** One was a synonym the list showed; one came from a scene
+  card ("in the morning" gave 早晨 (zou2 san4)); **nine were words the line's own
+  English has but its Cantonese leaves implied** — "now", "but", "can", "at
+  all" — which the list cannot show. Write the purpose from the Cantonese, not
+  its English (STATUS § Notes; BACKLOG has a proposal for `verify.py`).
 - **When a chat is short a lesson word, change the scene card, not a line** —
   batch 6's karaoke chat took two rebuilds to learn it.
 - **Fix in the card any detail the chat turns on** — batch 4's directions hitch
   was left-for-right, and both models built the mirror image.
-- **A2 is one standard ChatGPT run.** A second run with "think deeper" on
+- **A chat question gets a final particle** unless it is meant to sound curt —
+  batch 7's six bare questions all drew 呀 (aa3) from both models.
+- **A2 is one standard ChatGPT run, recorded as free tier** unless William says
+  otherwise (2026-12-07). A second run with "think deeper" on
   matched pass A no better and swung three outcomes (review §6).
 - **The A2 reply may arrive as one line**; `compare.py` reads it either way
   (since v176).

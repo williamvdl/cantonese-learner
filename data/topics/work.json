@@ -72,8 +72,8 @@
       "sentences": [
         {
           "sid": "work-t1-s01",
-          "c": "我返工。",
-          "j": "ngo5 faan1 gung1.",
+          "c": "我去返工。",
+          "j": "ngo5 heoi3 faan1 gung1.",
           "e": "I'm going to work.",
           "bd": [
             {
@@ -82,9 +82,14 @@
               "e": "I"
             },
             {
+              "c": "去",
+              "j": "heoi3",
+              "e": "am going"
+            },
+            {
               "c": "返工",
               "j": "faan1 gung1",
-              "e": "go to work"
+              "e": "to work"
             }
           ]
         },
@@ -166,97 +171,236 @@
         },
         {
           "sid": "work-t1-s05",
-          "c": "開會喺三點。",
-          "j": "hoi1 wui2 hai2 saam1 dim2.",
-          "e": "The meeting is at 3.",
-          "note": "開會 (hoi1 wui2) is \"to hold / have a meeting\" — 開 (hoi1) \"open\" again doing duty for starting things. 喺三點 (hai2 saam1 dim2) \"at 3 o'clock\", with 喺 (hai2) marking the time.",
+          "c": "我三點要開會。",
+          "j": "ngo5 saam1 dim2 jiu3 hoi1 wui2.",
+          "e": "I've got a meeting at three.",
+          "note": "<strong>開會</strong> (hoi1 wui2) is \"have a meeting\" — 開 (hoi1) \"open\" doing duty for starting things. The time comes before the verb, and 要 (jiu3) \"have to\" makes it a commitment: 三點要開會 (saam1 dim2 jiu3 hoi1 wui2).",
           "bd": [
             {
-              "c": "開會",
-              "j": "hoi1 wui2",
-              "e": "meeting"
-            },
-            {
-              "c": "喺",
-              "j": "hai2",
-              "e": "at"
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
             },
             {
               "c": "三點",
               "j": "saam1 dim2",
-              "e": "3 o'clock"
+              "e": "at three"
+            },
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "have to"
+            },
+            {
+              "c": "開會",
+              "j": "hoi1 wui2",
+              "e": "have a meeting"
+            }
+          ]
+        },
+        {
+          "sid": "work-t1-s06",
+          "c": "我同事人好好。",
+          "j": "ngo5 tung4 si6 jan4 hou2 hou2.",
+          "e": "My colleague is really nice.",
+          "note": "<strong>同事</strong> (tung4 si6) is \"colleague\". 人好好 (jan4 hou2 hou2), \"as a person, very good\", is how you say someone is nice.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "同事",
+              "j": "tung4 si6",
+              "e": "colleague"
+            },
+            {
+              "c": "人",
+              "j": "jan4",
+              "e": "as a person"
+            },
+            {
+              "c": "好好",
+              "j": "hou2 hou2",
+              "e": "is really nice"
+            }
+          ]
+        },
+        {
+          "sid": "work-t1-s07",
+          "c": "你做咩工作㗎？",
+          "j": "nei5 zou6 me1 gung1 zok3 gaa3?",
+          "e": "What do you do for work?",
+          "note": "<strong>工作</strong> (gung1 zok3) is \"work / a job\". 做咩工作 (zou6 me1 gung1 zok3), \"do what work\", is how you ask about someone's job.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "做",
+              "j": "zou6",
+              "e": "do"
+            },
+            {
+              "c": "咩",
+              "j": "me1",
+              "e": "what"
+            },
+            {
+              "c": "工作",
+              "j": "gung1 zok3",
+              "e": "work"
+            },
+            {
+              "c": "㗎",
+              "j": "gaa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "work-t1-s08",
+          "c": "我哋月尾出糧。",
+          "j": "ngo5 dei6 jyut6 mei5 ceot1 loeng4.",
+          "e": "We get paid at the end of the month.",
+          "note": "<strong>出糧</strong> (ceot1 loeng4) is \"get paid\" — literally \"give out rations\". 月尾 (jyut6 mei5) is \"the end of the month\".",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "月尾",
+              "j": "jyut6 mei5",
+              "e": "at the end of the month"
+            },
+            {
+              "c": "出糧",
+              "j": "ceot1 loeng4",
+              "e": "get paid"
+            }
+          ]
+        },
+        {
+          "sid": "work-t1-s09",
+          "c": "截止日期係聽日。",
+          "j": "zit6 zi2 jat6 kei4 hai6 ting1 jat6.",
+          "e": "The deadline is tomorrow.",
+          "note": "<strong>截止日期</strong> (zit6 zi2 jat6 kei4) is \"deadline\", literally \"cut-off date\". At work many people also just say the English word, deadline.",
+          "bd": [
+            {
+              "c": "截止日期",
+              "j": "zit6 zi2 jat6 kei4",
+              "e": "the deadline"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "聽日",
+              "j": "ting1 jat6",
+              "e": "tomorrow"
             }
           ]
         }
       ],
       "convo": {
-        "title": "Catching up with a colleague",
+        "title": "Leaving on time",
         "speakers": [
-          "Colleague",
+          "Boss",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "今日點呀，忙唔忙？",
-            "j": "gam1 jat6 dim2 aa3, mong4 m4 mong4?",
-            "e": "How's today, are you busy?",
+            "c": "你今晚可唔可以加班呀？",
+            "j": "nei5 gam1 maan5 ho2 m4 ho2 ji5 gaa1 baan1 aa3?",
+            "e": "Can you work overtime tonight?",
             "bd": [
               {
-                "c": "今日",
-                "j": "gam1 jat6",
-                "e": "today"
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
-                "c": "點呀",
-                "j": "dim2 aa3",
-                "e": "how"
+                "c": "今晚",
+                "j": "gam1 maan5",
+                "e": "tonight"
               },
               {
-                "c": "忙唔忙",
-                "j": "mong4 m4 mong4",
-                "e": "busy or not"
+                "c": "可唔可以",
+                "j": "ho2 m4 ho2 ji5",
+                "e": "can or can't"
+              },
+              {
+                "c": "加班",
+                "j": "gaa1 baan1",
+                "e": "work overtime"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "好忙，老闆叫我加班。",
-            "j": "hou2 mong4, lou5 baan2 giu3 ngo5 gaa1 baan1.",
-            "e": "Very busy, the boss told me to do overtime.",
+            "c": "今晚唔得呀，我個女生日。",
+            "j": "gam1 maan5 m4 dak1 aa3, ngo5 go3 neoi2 saang1 jat6.",
+            "e": "Not tonight — it's my daughter's birthday.",
             "bd": [
               {
-                "c": "好忙",
-                "j": "hou2 mong4",
-                "e": "very busy"
+                "c": "今晚",
+                "j": "gam1 maan5",
+                "e": "tonight"
               },
               {
-                "c": "老闆",
-                "j": "lou5 baan2",
-                "e": "boss"
+                "c": "唔得",
+                "j": "m4 dak1",
+                "e": "no good"
               },
               {
-                "c": "叫我",
-                "j": "giu3 ngo5",
-                "e": "told me"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(softens it)"
               },
               {
-                "c": "加班",
-                "j": "gaa1 baan1",
-                "e": "overtime"
+                "c": "我",
+                "j": "ngo5",
+                "e": "my"
+              },
+              {
+                "c": "個",
+                "j": "go3",
+                "e": "(classifier)"
+              },
+              {
+                "c": "女",
+                "j": "neoi2",
+                "e": "daughter"
+              },
+              {
+                "c": "生日",
+                "j": "saang1 jat6",
+                "e": "birthday"
               }
             ]
           },
           {
-            "u": false,
-            "c": "截止日期係幾時？",
-            "j": "zit6 zi2 jat6 kei4 hai6 gei2 si4?",
-            "e": "When's the deadline?",
+            "c": "截止日期係星期一喎。",
+            "j": "zit6 zi2 jat6 kei4 hai6 sing1 kei4 jat1 wo3.",
+            "e": "But the deadline is Monday.",
             "bd": [
               {
                 "c": "截止日期",
                 "j": "zit6 zi2 jat6 kei4",
-                "e": "deadline"
+                "e": "the deadline"
               },
               {
                 "c": "係",
@@ -264,63 +408,162 @@
                 "e": "is"
               },
               {
-                "c": "幾時",
-                "j": "gei2 si4",
-                "e": "when"
+                "c": "星期一",
+                "j": "sing1 kei4 jat1",
+                "e": "Monday"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(you know)"
               }
             ]
           },
           {
             "u": true,
-            "c": "聽日朝早。",
-            "j": "ting1 jat6 ziu1 zou2.",
-            "e": "Tomorrow morning.",
+            "c": "我星期一七點返工啦。",
+            "j": "ngo5 sing1 kei4 jat1 cat1 dim2 faan1 gung1 laa1.",
+            "e": "I'll come in at seven on Monday, then.",
             "bd": [
               {
-                "c": "聽日",
-                "j": "ting1 jat6",
-                "e": "tomorrow"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "朝早",
-                "j": "ziu1 zou2",
-                "e": "morning"
+                "c": "星期一",
+                "j": "sing1 kei4 jat1",
+                "e": "on Monday"
+              },
+              {
+                "c": "七點",
+                "j": "cat1 dim2",
+                "e": "at seven"
+              },
+              {
+                "c": "返工",
+                "j": "faan1 gung1",
+                "e": "come in to work"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(then)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "加油呀！",
-            "j": "gaa1 jau4 aa3!",
-            "e": "Hang in there!",
+            "c": "七點？咁早呀？",
+            "j": "cat1 dim2? gam3 zou2 aa3?",
+            "e": "Seven? That early?",
             "bd": [
               {
-                "c": "加油",
-                "j": "gaa1 jau4",
-                "e": "hang in there / go for it"
+                "c": "七點",
+                "j": "cat1 dim2",
+                "e": "seven o'clock"
+              },
+              {
+                "c": "咁",
+                "j": "gam3",
+                "e": "that"
+              },
+              {
+                "c": "早",
+                "j": "zou2",
+                "e": "early"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(soft)"
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "多謝你！",
-            "j": "do1 ze6 nei5!",
-            "e": "Thanks!",
+            "c": "冇問題，開會之前搞掂。",
+            "j": "mou5 man6 tai4, hoi1 wui2 zi1 cin4 gaau2 dim6.",
+            "e": "No problem — I'll have it done before the meeting.",
             "bd": [
               {
-                "c": "多謝",
-                "j": "do1 ze6",
-                "e": "thanks"
+                "c": "冇問題",
+                "j": "mou5 man6 tai4",
+                "e": "no problem"
+              },
+              {
+                "c": "開會",
+                "j": "hoi1 wui2",
+                "e": "the meeting"
+              },
+              {
+                "c": "之前",
+                "j": "zi1 cin4",
+                "e": "before"
+              },
+              {
+                "c": "搞掂",
+                "j": "gaau2 dim6",
+                "e": "have it done"
+              }
+            ]
+          },
+          {
+            "c": "好啦，你今日準時放工啦。",
+            "j": "hou2 laa1, nei5 gam1 jat6 zeon2 si4 fong3 gung1 laa1.",
+            "e": "All right — finish on time today, then.",
+            "bd": [
+              {
+                "c": "好啦",
+                "j": "hou2 laa1",
+                "e": "all right"
               },
               {
                 "c": "你",
                 "j": "nei5",
                 "e": "you"
+              },
+              {
+                "c": "今日",
+                "j": "gam1 jat6",
+                "e": "today"
+              },
+              {
+                "c": "準時",
+                "j": "zeon2 si4",
+                "e": "on time"
+              },
+              {
+                "c": "放工",
+                "j": "fong3 gung1",
+                "e": "finish work"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(then)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "多謝晒！星期一見。",
+            "j": "do1 ze6 saai3! sing1 kei4 jat1 gin3.",
+            "e": "Thanks so much! See you Monday.",
+            "bd": [
+              {
+                "c": "多謝晒",
+                "j": "do1 ze6 saai3",
+                "e": "thanks so much"
+              },
+              {
+                "c": "星期一",
+                "j": "sing1 kei4 jat1",
+                "e": "Monday"
+              },
+              {
+                "c": "見",
+                "j": "gin3",
+                "e": "see (you)"
               }
             ]
           }
@@ -329,5 +572,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 9
 }
