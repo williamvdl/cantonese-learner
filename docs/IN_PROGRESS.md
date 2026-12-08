@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-07 · sw.js at v178
+Last updated: 2026-12-08 · sw.js at v179
 
-## Now — the tier-1 retrofit, batch 8 next
+## Now — the tier-1 retrofit, batch 8b next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -19,23 +19,26 @@ packet run through a second company's AI by William, by hand** — on trial.
 Since v172 pass B also checks each learner line's English as a Recall prompt
 (tier-1 spec rule 8).
 
-**Batch 7 is released at v178** (approved 2026-12-07): Sports & Exercise,
-Office & Work, Technology, Useful Phrases, Yes/No & Politeness, with William's
-two rulings — Yes/No 2 becomes the refusal 唔使喇，唔該 (m4 sai2 laa3, m4 goi1)
-and 唔係 (m4 hai6) gets a sentence of its own; Useful Phrases 4 uses the stock
-name 阿明 (aa3 ming4), not his. Record: `docs/review/2026-12-03-batch-7-review.md`.
-**Audio check done (2026-12-07): 67 of 67 clips landed**
-(`audio_release_check.py --base af0d356`).
+**Batch 8 is released at v179** (approved 2026-12-08): Asking Questions,
+Sentence Particles and Verb Tense — the first grammar lessons, run as three.
+William's three rulings: Particles 5 becomes 係咩？ (hai6 me1?); Tense chat 6
+and 8 take 出緊嚟 (ceot1 gan2 lai4); and the Tense word 剛剛 (gong1 gong1)
+becomes 啱啱 (ngaam1 ngaam1). Record: `docs/review/2026-12-07-batch-8-review.md`.
+**Audio check still to run after the push:**
+`python3 tools/content-batch/audio_release_check.py --base d41e614` — 42 clips.
 
-Batch 6 (v177): audio check done 2026-12-02, 63 of 63 clips.
+Batch 7 (v178): audio check done 2026-12-07, 67 of 67 clips.
 
-**41 of 52 lessons meet the lesson rules; 11 remain — 8 tier-1, and the
+**44 of 52 lessons meet the lesson rules; 8 remain — 5 tier-1, and the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks batch 8:**
+**Waiting on William — none of it blocks batch 8b:**
+- **Device QA of v179** — the three lessons; Questions 5 and Particles 5 with
+  their new audio; and the word 啱啱 (ngaam1 ngaam1) with its new clip, in the
+  Tense word list and its quiz.
 - **Device QA of v178** — the five lessons, and Office 1 and 5, Technology 1
   and 5, Useful Phrases 4 and 5 and Yes/No 2 with their new audio.
 - **Device QA of v177** — the five lessons, and Friends 4 and 5 and Hobbies 4
@@ -52,14 +55,15 @@ number and the phone numbers all pass in Say it back.
   sentence 5 and chat line 3.
 
 **The remaining tier-1 batches** (proposed 2026-11-27; the order is not a
-decision, and batch 8 may run as three while grammar lessons are new):
+decision):
 
 | Batch | Lessons | Worth knowing |
 |---|---|---|
 | 5 — released v176 | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Done |
 | 6 — released v177 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Done |
 | 7 — released v178 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Done |
-| **8 — next** | Sentence Particles, Asking Questions, Verb Tense, Modal Verbs, Comparisons | The grammar lessons. Modals needs 10 sentences and an 8-line chat and has a 15-character chat line; Questions has a sentence with no lesson word |
+| 8 — released v179 | Asking Questions, Sentence Particles, Verb Tense | Done — the first grammar lessons, run as three |
+| **8b — next** | Modal Verbs, Comparisons | Modals needs 10 sentences and an 8-line chat, has a 15-character chat line, and shares 要 (jiu3) and 會 (wui5) with Tense — keep its lines distinct from Tense's. **Modals 3 and Sports 7 are the same sentence**, 我唔識游水。 (ngo5 m4 sik1 jau4 seoi2.) — settle it there. Comparisons teaches 啲 (di1), which the filler rule treats as noise: compare it by hand, as batch 8 did its particles |
 | 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
 
 **The filler rule is permanent (William, 2026-12-02)** — playbook §4. An
@@ -87,6 +91,13 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   English has but its Cantonese leaves implied** — "now", "but", "can", "at
   all" — which the list cannot show. Write the purpose from the Cantonese, not
   its English (STATUS § Notes; BACKLOG has a proposal for `verify.py`).
+  **Batch 8, the first written from the Cantonese: 7 led** — the same share of
+  lines as batch 7, but none of them a trial word: on four lines the implied
+  word stayed out and neither model added it. One was a synonym the list showed
+  ("true" for "really"); five were content words with a Cantonese word of their
+  own — "worry", "take", "your son", "coming out", and a card's "out". The same
+  rule covers them: describe what the line does when its word is not the English
+  word's ordinary translation (BACKLOG).
 - **When a chat is short a lesson word, change the scene card, not a line** —
   batch 6's karaoke chat took two rebuilds to learn it.
 - **Fix in the card any detail the chat turns on** — batch 4's directions hitch
@@ -97,14 +108,19 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   otherwise (2026-12-07). A second run with "think deeper" on
   matched pass A no better and swung three outcomes (review §6).
 - **The A2 reply may arrive as one line**; `compare.py` reads it either way
-  (since v176).
+  (since v176). **Batch 8's came as tables and lost each lesson's first row and
+  every second version** — check the line count before comparing (BACKLOG).
+- **In a grammar lesson, compare its own small words by hand.** `compare.py`
+  and the filler rule set final particles and 啲 (di1) aside; in Sentence
+  Particles they are the lesson (batch 8 review §2).
 - Check each learner line's English as a Recall prompt before the review
   (rule 8), and read pass B's literal translation against it after.
 - Read every failure line of `content-report.js --check`, not only the count.
 - The release's audio is one `--force=a,b,c` command (since v173); a changed
   word's clip is forced by its ID, e.g. `feelings-009`.
 - House list additions set by William: the classifier for "my" and "your"
-  (2026-11-26), and 悶 (mun6) for "bored" (2026-11-29).
+  (2026-11-26), 悶 (mun6) for "bored" (2026-11-29), and 啱啱 (ngaam1 ngaam1) for
+  "just now" (2026-12-08).
 
 **Open questions:**
 - A rewritten sentence keeps its ID, so a learner's saved progress follows it

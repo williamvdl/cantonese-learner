@@ -368,9 +368,10 @@ particle · 鴨 (aap3) · 凍檸茶 (dung3 ning4 caa4)
 **Fine as they are — do not flag**
 
 A question ending in 嗎 (maa3) · 想要 (soeng2 jiu3) · 提款機 (tai4 fun2 gei1)
-· 晚上好 (maan5 soeng6 hou2), said sometimes · and the eleven word pairs marked
+· 晚上好 (maan5 soeng6 hou2), said sometimes · and the word pairs marked
 "both fine" in `docs/review/2026-11-13-word-list-audit.md` §8, where either
-word may be used.
+word may be used — ten of the eleven; for "just now" William chose 啱啱 (ngaam1
+ngaam1), below.
 
 **Set by William — conventions, not a native speaker's ruling**
 
@@ -392,6 +393,11 @@ by ear.
   everyday word, and about a thing it means "boring". *2026-11-29, batch 4:
   pass B's note and A2's second version; the Feelings word, Feelings 9 and drill
   21 changed at v175.*
+- **啱啱 (ngaam1 ngaam1), not 剛剛 (gong1 gong1), for "just now".** The audit's
+  speaker marked the pair both fine; 啱啱 (ngaam1 ngaam1) is the spoken form, 40
+  to 0 in the spoken corpus, and William chose it by ear, calling it a coin flip.
+  *2026-12-08, batch 8: pass A, A2 and pass B; the Tense word `tense-009`, Tense
+  9, Tense chat 2 and three drill entries changed at v179.*
 
 ---
 

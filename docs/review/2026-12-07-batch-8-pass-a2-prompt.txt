@@ -1,0 +1,98 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Asking Questions
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 邊個 (bin1 go3) Who; 乜嘢 (mat1 je5) What; 邊度 (bin1 dou6) Where; 幾時 (gei2 si4) When; 點解 (dim2 gaai2) Why; 點樣 (dim2 joeng2) How; 幾多 (gei2 do1) How many / much; 邊 (bin1) Which; 嗎 (maa3) (yes/no question); 呢 (ne1) (and you? / what about?)
+Scene for the chat — Who: You and your wife. Where: At home, at ten o'clock at night. The learner wants: To find out where your son is. Hitch: He said he'd be back at nine, and he isn't answering his phone. Ending: He's back.
+
+Sentences (each stands alone; what each one has to do):
+Q-S1. Ask who they are.
+Q-S2. Ask when we leave.
+Q-S3. Ask why they aren't coming.
+Q-S4. Ask where they live.
+Q-S5. Ask what this is.
+Q-S6. Ask how to get to the airport.
+Q-S7. Ask what it costs.
+Q-S8. Ask if they're a Hong Kong person.
+Q-S9. Ask where your phone is.
+Q-S10. Ask which bus they take.
+
+Chat (in order; speaker in brackets; what each line has to do):
+Q-C1. [You] Ask your wife where your son is.
+Q-C2. [Wife] She says he still isn't back.
+Q-C3. [You] Ask when he said he'd be back.
+Q-C4. [Wife] She says he said nine o'clock.
+Q-C5. [You] Say it's ten o'clock now, and ask where he is.
+Q-C6. [Wife] She says he's seeing a film; she doesn't know which cinema.
+Q-C7. [You] Ask why he isn't answering his phone.
+Q-C8. [Wife] She tells you not to worry: he's back.
+
+## Lesson: Sentence Particles
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 喇 (laa3) (now / completion); 啦 (laa1) (softening / suggestion); 呀 (aa3) (soft confirmation); 嗎 (maa3) (yes/no question); 喎 (wo3) (emphasis / surprise); 囉 (lo1) (obviously / exasperation); 㗎 (gaa3) (matter-of-fact); 咋 (zaa3) (only / limitation); 咩 (me1) (surprised question); 吖 (aa1) (gentle prompt)
+Scene for the chat — Who: You and a friend. Where: At the flat you've just moved into, on her first visit. The learner wants: To show her your new flat. Hitch: It's big and the rent is cheap, but it's very far out. Ending: She doesn't mind it being far, and now she wants to move too.
+
+Sentences (each stands alone; what each one has to do):
+P-S1. Announce that it's time to eat.
+P-S2. Encourage someone to go together.
+P-S3. Agree warmly that it's right.
+P-S4. Remark, surprised, on how expensive it is.
+P-S5. Question, surprised and doubtful, whether they are.
+P-S6. Ask if they know how to speak English.
+P-S7. Agree, as though the answer is obvious.
+P-S8. Assure them it's very tasty.
+P-S9. Say it costs a mere ten dollars.
+P-S10. Gently encourage them to give it a try.
+
+Chat (in order; speaker in brackets; what each line has to do):
+P-C1. [You] Invite her in to sit down.
+P-C2. [Friend] She remarks, surprised, that it's big.
+P-C3. [You] Say the rent is a mere eight thousand dollars.
+P-C4. [Friend] She's surprised: is it true, and is it that cheap?
+P-C5. [You] Say yes, but point out that it's very far.
+P-C6. [Friend] She says being slightly far doesn't matter.
+P-C7. [You] Agree that's so, and say you like it here very much.
+P-C8. [Friend] She says she wants to move too.
+
+## Lesson: Verb Tense
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 咗 (zo2) (completed action); 緊 (gan2) (currently happening); 過 (gwo3) (experienced before); 住 (zyu6) (ongoing state); 會 (wui5) will / would; 要 (jiu3) need to / will; 未 (mei6) not yet; 已經 (ji5 ging1) already; 剛剛 (gong1 gong1) just now; 快啲 (faai3 di1) soon / quickly
+Scene for the chat — Who: You and a friend who is coming to visit. Where: On the phone: you're at the airport exit, she has just landed. The learner wants: To meet her as she comes out. Hitch: She still has to wait for her luggage. Ending: She finds it and is on her way out.
+
+Sentences (each stands alone; what each one has to do):
+T-S1. Say you've eaten.
+T-S2. Say he's in the middle of eating.
+T-S3. Say you've been to Hong Kong.
+T-S4. Say you haven't eaten yet.
+T-S5. Say you will go.
+T-S6. Say she has glasses on.
+T-S7. Say you've got to go.
+T-S8. Say he has left already.
+T-S9. Say you arrived a moment ago.
+T-S10. Tell someone to come quickly.
+
+Chat (in order; speaker in brackets; what each line has to do):
+T-C1. [You] Ask if she has arrived yet.
+T-C2. [Friend] She says she has arrived: she got off the plane a moment ago.
+T-C3. [You] Say you're waiting for her at the exit.
+T-C4. [Friend] She says she still needs to wait for her luggage.
+T-C5. [You] Ask if it will take long.
+T-C6. [Friend] She says it won't: the luggage is coming out already.
+T-C7. [You] Say OK, and tell her to come out quickly.
+T-C8. [Friend] She says she's found it, and she's on her way.
+
+## How to answer
+
+Answer every numbered line (54 in all), in order, one line each, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

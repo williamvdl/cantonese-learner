@@ -163,20 +163,15 @@
         },
         {
           "sid": "particles-t1-s05",
-          "c": "你係咩？",
-          "j": "nei5 hai6 me1?",
-          "e": "Are you really?",
-          "note": "Tagging 咩 (me1) onto a statement turns it into a question, usually a surprised or doubtful one — 你係咩？(nei5 hai6 me1?) is less a neutral \"are you?\" and more \"oh, really? you are?\". (Same 咩 (me1) as the casual \"what\", here doing question-particle duty.)",
+          "c": "係咩？",
+          "j": "hai6 me1?",
+          "e": "Really?",
+          "note": "<strong>咩</strong> (me1) on the end makes a surprised or doubtful question: 係咩？ (hai6 me1?) is \"really? is that so?\", said back to news you didn't expect. It is the same 咩 (me1) as the casual \"what\", doing question-particle duty here.",
           "bd": [
-            {
-              "c": "你",
-              "j": "nei5",
-              "e": "you"
-            },
             {
               "c": "係",
               "j": "hai6",
-              "e": "are"
+              "e": "is it so"
             },
             {
               "c": "咩",
@@ -184,59 +179,308 @@
               "e": "(surprised question)"
             }
           ]
+        },
+        {
+          "sid": "particles-t1-s06",
+          "c": "你識講英文嗎？",
+          "j": "nei5 sik1 gong2 jing1 man2 maa3?",
+          "e": "Do you speak English?",
+          "note": "<strong>嗎</strong> (maa3) on the end makes a plain yes/no question. 識 (sik1) is \"know how to\", for something learned, like a language.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "識",
+              "j": "sik1",
+              "e": "know how to"
+            },
+            {
+              "c": "講",
+              "j": "gong2",
+              "e": "speak"
+            },
+            {
+              "c": "英文",
+              "j": "jing1 man2",
+              "e": "English"
+            },
+            {
+              "c": "嗎",
+              "j": "maa3",
+              "e": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s07",
+          "c": "梗係囉！",
+          "j": "gang2 hai6 lo1!",
+          "e": "Of course!",
+          "note": "<strong>囉</strong> (lo1) says \"it's obvious\": 梗係囉！ (gang2 hai6 lo1!) \"of course!\". It is the same 囉 (lo1) as in 係囉 (hai6 lo1) \"exactly\".",
+          "bd": [
+            {
+              "c": "梗係",
+              "j": "gang2 hai6",
+              "e": "of course"
+            },
+            {
+              "c": "囉",
+              "j": "lo1",
+              "e": "(obviously)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s08",
+          "c": "好好食㗎！",
+          "j": "hou2 hou2 sik6 gaa3!",
+          "e": "It's really good, you know!",
+          "note": "<strong>㗎</strong> (gaa3) states a fact firmly, like \"you know\" or \"I'm telling you\": 好好食㗎！ (hou2 hou2 sik6 gaa3!).",
+          "bd": [
+            {
+              "c": "好好食",
+              "j": "hou2 hou2 sik6",
+              "e": "really good to eat"
+            },
+            {
+              "c": "㗎",
+              "j": "gaa3",
+              "e": "(you know)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s09",
+          "c": "十蚊咋。",
+          "j": "sap6 man1 zaa3.",
+          "e": "It's only ten dollars.",
+          "note": "<strong>咋</strong> (zaa3) means \"only, that's all\". It goes at the end, where English puts \"only\" earlier: 十蚊咋 (sap6 man1 zaa3) \"only ten dollars\".",
+          "bd": [
+            {
+              "c": "十蚊",
+              "j": "sap6 man1",
+              "e": "ten dollars"
+            },
+            {
+              "c": "咋",
+              "j": "zaa3",
+              "e": "(only)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s10",
+          "c": "試吓吖！",
+          "j": "si3 haa5 aa1!",
+          "e": "Go on, try it!",
+          "note": "<strong>吖</strong> (aa1) makes a suggestion gentle and friendly: 試吓吖！ (si3 haa5 aa1!). 試吓 (si3 haa5) is \"have a try\".",
+          "bd": [
+            {
+              "c": "試吓",
+              "j": "si3 haa5",
+              "e": "have a try"
+            },
+            {
+              "c": "吖",
+              "j": "aa1",
+              "e": "(go on)"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "A casual chat with a flatmate",
+        "title": "The new flat",
         "speakers": [
-          "Flatmate",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "今日好攰呀！",
-            "j": "gam1 jat6 hou2 gui6 aa3!",
-            "e": "Today was so tiring!",
+            "u": true,
+            "c": "入嚟坐吖。",
+            "j": "jap6 lai4 co5 aa1.",
+            "e": "Come in and sit down.",
             "bd": [
               {
-                "c": "今日",
-                "j": "gam1 jat6",
-                "e": "today"
+                "c": "入嚟",
+                "j": "jap6 lai4",
+                "e": "come in"
               },
               {
-                "c": "好",
-                "j": "hou2",
-                "e": "very"
+                "c": "坐",
+                "j": "co5",
+                "e": "sit"
               },
               {
-                "c": "攰",
-                "j": "gui6",
-                "e": "tired"
+                "c": "吖",
+                "j": "aa1",
+                "e": "(go on)"
+              }
+            ]
+          },
+          {
+            "c": "嘩，好大喎！",
+            "j": "waa1, hou2 daai6 wo3!",
+            "e": "Wow, it's big!",
+            "bd": [
+              {
+                "c": "嘩",
+                "j": "waa1",
+                "e": "wow"
               },
               {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(soft confirmation)"
+                "c": "好大",
+                "j": "hou2 daai6",
+                "e": "very big"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(I notice)"
               }
             ]
           },
           {
             "u": true,
-            "c": "係囉，我都係。",
-            "j": "hai6 lo1, ngo5 dou1 hai6.",
-            "e": "Yeah, me too.",
+            "c": "租金八千蚊咋。",
+            "j": "zou1 gam1 baat3 cin1 man1 zaa3.",
+            "e": "The rent's only eight thousand dollars.",
             "bd": [
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "yes / right"
+                "c": "租金",
+                "j": "zou1 gam1",
+                "e": "the rent"
               },
               {
-                "c": "囉",
-                "j": "lo1",
-                "e": "(obviously)"
+                "c": "八千蚊",
+                "j": "baat3 cin1 man1",
+                "e": "eight thousand dollars"
               },
+              {
+                "c": "咋",
+                "j": "zaa3",
+                "e": "(only)"
+              }
+            ]
+          },
+          {
+            "c": "係咩？咁平呀？",
+            "j": "hai6 me1? gam3 peng4 aa3?",
+            "e": "Really? That cheap?",
+            "bd": [
+              {
+                "c": "係咩",
+                "j": "hai6 me1",
+                "e": "really?"
+              },
+              {
+                "c": "咁",
+                "j": "gam3",
+                "e": "that"
+              },
+              {
+                "c": "平",
+                "j": "peng4",
+                "e": "cheap"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "係呀，不過好遠㗎。",
+            "j": "hai6 aa3, bat1 gwo3 hou2 jyun5 gaa3.",
+            "e": "Yes — but it's very far, you know.",
+            "bd": [
+              {
+                "c": "係呀",
+                "j": "hai6 aa3",
+                "e": "yes"
+              },
+              {
+                "c": "不過",
+                "j": "bat1 gwo3",
+                "e": "but"
+              },
+              {
+                "c": "好遠",
+                "j": "hou2 jyun5",
+                "e": "very far"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
+              }
+            ]
+          },
+          {
+            "c": "遠少少唔緊要啦。",
+            "j": "jyun5 siu2 siu2 m4 gan2 jiu3 laa1.",
+            "e": "A bit far doesn't matter.",
+            "bd": [
+              {
+                "c": "遠",
+                "j": "jyun5",
+                "e": "far"
+              },
+              {
+                "c": "少少",
+                "j": "siu2 siu2",
+                "e": "a bit"
+              },
+              {
+                "c": "唔緊要",
+                "j": "m4 gan2 jiu3",
+                "e": "doesn't matter"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(surely)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "係囉！我好鍾意呢度。",
+            "j": "hai6 lo1! ngo5 hou2 zung1 ji3 ni1 dou6.",
+            "e": "Exactly! I love it here.",
+            "bd": [
+              {
+                "c": "係囉",
+                "j": "hai6 lo1",
+                "e": "exactly"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "好鍾意",
+                "j": "hou2 zung1 ji3",
+                "e": "really like"
+              },
+              {
+                "c": "呢度",
+                "j": "ni1 dou6",
+                "e": "here"
+              }
+            ]
+          },
+          {
+            "c": "我都想搬喇！",
+            "j": "ngo5 dou1 soeng2 bun1 laa3!",
+            "e": "Now I want to move too!",
+            "bd": [
               {
                 "c": "我",
                 "j": "ngo5",
@@ -245,134 +489,22 @@
               {
                 "c": "都",
                 "j": "dou1",
-                "e": "also"
+                "e": "too"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "am"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "睇套戲先啦？",
-            "j": "tai2 tou3 hei3 sin1 laa1?",
-            "e": "Want to watch a movie first?",
-            "bd": [
-              {
-                "c": "睇",
-                "j": "tai2",
-                "e": "watch"
+                "c": "想",
+                "j": "soeng2",
+                "e": "want to"
               },
               {
-                "c": "套戲",
-                "j": "tou3 hei3",
-                "e": "a movie"
+                "c": "搬",
+                "j": "bun1",
+                "e": "move"
               },
               {
-                "c": "先",
-                "j": "sin1",
-                "e": "first"
-              },
-              {
-                "c": "啦",
-                "j": "laa1",
-                "e": "(suggestion)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好呀！睇咩戲？",
-            "j": "hou2 aa3! tai2 me1 hei3?",
-            "e": "Sure! What movie?",
-            "bd": [
-              {
-                "c": "好",
-                "j": "hou2",
-                "e": "OK"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(soft particle)"
-              },
-              {
-                "c": "睇",
-                "j": "tai2",
-                "e": "watch"
-              },
-              {
-                "c": "咩",
-                "j": "me1",
-                "e": "what"
-              },
-              {
-                "c": "戲",
-                "j": "hei3",
-                "e": "movie"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "鍾意咩都得啦。",
-            "j": "zung1 ji3 me1 dou1 dak1 laa1.",
-            "e": "Whatever you like is fine.",
-            "bd": [
-              {
-                "c": "鍾意",
-                "j": "zung1 ji3",
-                "e": "like"
-              },
-              {
-                "c": "咩",
-                "j": "me1",
-                "e": "whatever"
-              },
-              {
-                "c": "都",
-                "j": "dou1",
-                "e": "also"
-              },
-              {
-                "c": "得",
-                "j": "dak1",
-                "e": "OK"
-              },
-              {
-                "c": "啦",
-                "j": "laa1",
-                "e": "(softening)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "咁睇喜劇喎！",
-            "j": "gam2 tai2 hei2 kek6 wo3!",
-            "e": "Then let's watch a comedy!",
-            "bd": [
-              {
-                "c": "咁",
-                "j": "gam2",
-                "e": "then"
-              },
-              {
-                "c": "睇",
-                "j": "tai2",
-                "e": "watch"
-              },
-              {
-                "c": "喜劇",
-                "j": "hei2 kek6",
-                "e": "comedy"
-              },
-              {
-                "c": "喎",
-                "j": "wo3",
-                "e": "(emphasis)"
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           }
@@ -381,5 +513,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

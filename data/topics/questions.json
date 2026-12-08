@@ -168,10 +168,77 @@
         },
         {
           "sid": "questions-t1-s05",
-          "c": "你叫咩名？",
-          "j": "nei5 giu3 me1 meng2?",
-          "e": "What's your name?",
-          "note": "咩 (me1) is the casual \"what\", a contraction of 乜嘢 (mat1 je5). It stays in place: 你叫咩名？(nei5 giu3 me1 meng2?) is literally \"you called what name?\", with the answer slotting straight into the 咩 (me1) spot.",
+          "c": "呢個係乜嘢？",
+          "j": "ni1 go3 hai6 mat1 je5?",
+          "e": "What's this?",
+          "note": "<strong>乜嘢</strong> (mat1 je5) is \"what\". Day to day it is often cut to 咩 (me1): 呢個係咩？ (ni1 go3 hai6 me1?). Like every question word, it sits where the answer would go.",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "乜嘢",
+              "j": "mat1 je5",
+              "e": "what"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s06",
+          "c": "點樣去機場？",
+          "j": "dim2 joeng2 heoi3 gei1 coeng4?",
+          "e": "How do I get to the airport?",
+          "note": "<strong>點樣</strong> (dim2 joeng2) is \"how\". It comes before the verb: 點樣去 (dim2 joeng2 heoi3) \"how to get to\".",
+          "bd": [
+            {
+              "c": "點樣",
+              "j": "dim2 joeng2",
+              "e": "how"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go to"
+            },
+            {
+              "c": "機場",
+              "j": "gei1 coeng4",
+              "e": "the airport"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s07",
+          "c": "幾多錢？",
+          "j": "gei2 do1 cin2?",
+          "e": "How much is it?",
+          "note": "<strong>幾多</strong> (gei2 do1) is \"how much\" or \"how many\". 幾多錢？ (gei2 do1 cin2?) asks a price; you'll also hear the shorter 幾錢？ (gei2 cin2?).",
+          "bd": [
+            {
+              "c": "幾多",
+              "j": "gei2 do1",
+              "e": "how much"
+            },
+            {
+              "c": "錢",
+              "j": "cin2",
+              "e": "money"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s08",
+          "c": "你係香港人嗎？",
+          "j": "nei5 hai6 hoeng1 gong2 jan4 maa3?",
+          "e": "Are you from Hong Kong?",
+          "note": "<strong>嗎</strong> (maa3) at the end turns a statement into a yes/no question. Day to day you'll also hear the either-or form: 你係唔係香港人？ (nei5 hai6 m4 hai6 hoeng1 gong2 jan4?).",
           "bd": [
             {
               "c": "你",
@@ -179,220 +246,330 @@
               "e": "you"
             },
             {
-              "c": "叫",
-              "j": "giu3",
-              "e": "are called"
+              "c": "係",
+              "j": "hai6",
+              "e": "are"
             },
             {
-              "c": "咩",
-              "j": "me1",
-              "e": "what"
+              "c": "香港人",
+              "j": "hoeng1 gong2 jan4",
+              "e": "a Hong Kong person"
             },
             {
-              "c": "名",
-              "j": "meng2",
-              "e": "name"
+              "c": "嗎",
+              "j": "maa3",
+              "e": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s09",
+          "c": "我部電話呢？",
+          "j": "ngo5 bou6 din6 waa2 ne1?",
+          "e": "Where's my phone?",
+          "note": "<strong>呢</strong> (ne1) after a thing you can't find asks where it is: 我部電話呢？ (ngo5 bou6 din6 waa2 ne1?), \"and my phone?\". It is the same 呢 (ne1) as in 你呢？ (nei5 ne1?) \"and you?\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
+            },
+            {
+              "c": "部",
+              "j": "bou6",
+              "e": "(classifier)"
+            },
+            {
+              "c": "電話",
+              "j": "din6 waa2",
+              "e": "phone"
+            },
+            {
+              "c": "呢",
+              "j": "ne1",
+              "e": "(and where is it?)"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s10",
+          "c": "你坐邊架巴士？",
+          "j": "nei5 co5 bin1 gaa3 baa1 si2?",
+          "e": "Which bus do you take?",
+          "note": "<strong>邊</strong> (bin1) is \"which\", and it takes the noun's classifier: 邊架巴士 (bin1 gaa3 baa1 si2) \"which bus\". You 坐 (co5) \"sit\" on a bus to take it.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "坐",
+              "j": "co5",
+              "e": "take"
+            },
+            {
+              "c": "邊",
+              "j": "bin1",
+              "e": "which"
+            },
+            {
+              "c": "架",
+              "j": "gaa3",
+              "e": "(classifier)"
+            },
+            {
+              "c": "巴士",
+              "j": "baa1 si2",
+              "e": "bus"
             }
           ]
         }
       ],
       "convo": {
-        "title": "Meeting someone new",
+        "title": "Not home yet",
         "speakers": [
-          "Stranger",
+          "Wife",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好！你叫咩名？",
-            "j": "nei5 hou2! nei5 giu3 me1 meng2?",
-            "e": "Hello! What's your name?",
+            "u": true,
+            "c": "阿仔呢？",
+            "j": "aa3 zai2 ne1?",
+            "e": "Where's our son?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "阿仔",
+                "j": "aa3 zai2",
+                "e": "our son"
               },
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "呢",
+                "j": "ne1",
+                "e": "(and where is he?)"
+              }
+            ]
+          },
+          {
+            "c": "仲未返嚟呀。",
+            "j": "zung6 mei6 faan1 lai4 aa3.",
+            "e": "He's still not back.",
+            "bd": [
+              {
+                "c": "仲",
+                "j": "zung6",
+                "e": "still"
               },
               {
-                "c": "叫",
-                "j": "giu3",
-                "e": "are called"
+                "c": "未",
+                "j": "mei6",
+                "e": "not yet"
               },
               {
-                "c": "咩",
-                "j": "me1",
-                "e": "what"
+                "c": "返嚟",
+                "j": "faan1 lai4",
+                "e": "come back"
               },
               {
-                "c": "名",
-                "j": "meng2",
-                "e": "name"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我叫David。你呢？",
-            "j": "ngo5 giu3 David. nei5 ne1?",
-            "e": "I'm David. And you?",
+            "c": "佢話幾時返嚟呀？",
+            "j": "keoi5 waa6 gei2 si4 faan1 lai4 aa3?",
+            "e": "When did he say he'd be back?",
             "bd": [
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
-                "c": "叫",
-                "j": "giu3",
-                "e": "am called"
+                "c": "話",
+                "j": "waa6",
+                "e": "said"
               },
               {
-                "c": "David",
-                "j": "David",
-                "e": "David"
+                "c": "幾時",
+                "j": "gei2 si4",
+                "e": "when"
               },
               {
-                "c": "你呢",
-                "j": "nei5 ne1",
-                "e": "and you?"
+                "c": "返嚟",
+                "j": "faan1 lai4",
+                "e": "come back"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "我叫Sarah。你住喺邊度？",
-            "j": "ngo5 giu3 Sarah. nei5 zyu6 hai2 bin1 dou6?",
-            "e": "I'm Sarah. Where do you live?",
+            "c": "佢話九點。",
+            "j": "keoi5 waa6 gau2 dim2.",
+            "e": "He said nine.",
             "bd": [
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
-                "c": "叫",
-                "j": "giu3",
-                "e": "am called"
+                "c": "話",
+                "j": "waa6",
+                "e": "said"
               },
               {
-                "c": "Sarah",
-                "j": "Sarah",
-                "e": "Sarah"
+                "c": "九點",
+                "j": "gau2 dim2",
+                "e": "nine o'clock"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "而家十點喇！佢喺邊度呀？",
+            "j": "ji4 gaa1 sap6 dim2 laa3! keoi5 hai2 bin1 dou6 aa3?",
+            "e": "It's ten now! Where is he?",
+            "bd": [
+              {
+                "c": "而家",
+                "j": "ji4 gaa1",
+                "e": "now"
               },
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "十點",
+                "j": "sap6 dim2",
+                "e": "ten o'clock"
               },
               {
-                "c": "住",
-                "j": "zyu6",
-                "e": "live"
+                "c": "喇",
+                "j": "laa3",
+                "e": "(already)"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
                 "c": "喺",
                 "j": "hai2",
-                "e": "at"
+                "e": "is at"
               },
               {
                 "c": "邊度",
                 "j": "bin1 dou6",
                 "e": "where"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "去咗睇戲，唔知邊間戲院。",
+            "j": "heoi3 zo2 tai2 hei3, m4 zi1 bin1 gaan1 hei3 jyun2.",
+            "e": "He's gone to a film — I don't know which cinema.",
+            "bd": [
+              {
+                "c": "去咗",
+                "j": "heoi3 zo2",
+                "e": "has gone"
+              },
+              {
+                "c": "睇戲",
+                "j": "tai2 hei3",
+                "e": "to see a film"
+              },
+              {
+                "c": "唔知",
+                "j": "m4 zi1",
+                "e": "don't know"
+              },
+              {
+                "c": "邊",
+                "j": "bin1",
+                "e": "which"
+              },
+              {
+                "c": "間",
+                "j": "gaan1",
+                "e": "(classifier)"
+              },
+              {
+                "c": "戲院",
+                "j": "hei3 jyun2",
+                "e": "cinema"
               }
             ]
           },
           {
             "u": true,
-            "c": "我住喺香港。你呢？",
-            "j": "ngo5 zyu6 hai2 hoeng1 gong2. nei5 ne1?",
-            "e": "I live in Hong Kong. And you?",
+            "c": "點解佢唔聽電話呀？",
+            "j": "dim2 gaai2 keoi5 m4 teng1 din6 waa2 aa3?",
+            "e": "Why isn't he answering his phone?",
             "bd": [
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
-              },
-              {
-                "c": "住",
-                "j": "zyu6",
-                "e": "live"
-              },
-              {
-                "c": "喺",
-                "j": "hai2",
-                "e": "at"
-              },
-              {
-                "c": "香港",
-                "j": "hoeng1 gong2",
-                "e": "Hong Kong"
-              },
-              {
-                "c": "你呢",
-                "j": "nei5 ne1",
-                "e": "and you?"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "我都係。點解嚟香港？",
-            "j": "ngo5 dou1 hai6. dim2 gaai2 lai4 hoeng1 gong2?",
-            "e": "Me too. Why did you come to Hong Kong?",
-            "bd": [
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
-              },
-              {
-                "c": "都係",
-                "j": "dou1 hai6",
-                "e": "also am"
-              },
               {
                 "c": "點解",
                 "j": "dim2 gaai2",
                 "e": "why"
               },
               {
-                "c": "嚟",
-                "j": "lai4",
-                "e": "come"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
-                "c": "香港",
-                "j": "hoeng1 gong2",
-                "e": "Hong Kong"
+                "c": "唔聽",
+                "j": "m4 teng1",
+                "e": "isn't answering"
+              },
+              {
+                "c": "電話",
+                "j": "din6 waa2",
+                "e": "the phone"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": true,
-            "c": "我嚟做嘢。",
-            "j": "ngo5 lai4 zou6 je5.",
-            "e": "I came for work.",
+            "c": "唔使驚，佢返嚟喇！",
+            "j": "m4 sai2 geng1, keoi5 faan1 lai4 laa3!",
+            "e": "Don't worry — he's back!",
             "bd": [
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
+                "c": "唔使驚",
+                "j": "m4 sai2 geng1",
+                "e": "don't worry"
               },
               {
-                "c": "嚟",
-                "j": "lai4",
-                "e": "come"
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
               },
               {
-                "c": "做嘢",
-                "j": "zou6 je5",
-                "e": "to work"
+                "c": "返嚟",
+                "j": "faan1 lai4",
+                "e": "has come back"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           }
@@ -401,5 +578,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

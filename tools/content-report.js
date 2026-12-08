@@ -368,9 +368,9 @@ const lessonRules = tiers.map(t => {
 const RETROFIT_PENDING = [
   'comparisons:1', 'feelings:2', 'food:1',
   'greetings:2',
-  'modals:1', 'numbers:2', 'particles:1',
-  'pronouns:1', 'questions:1',
-  'tense:1', 'time:1'
+  'modals:1', 'numbers:2',
+  'pronouns:1',
+  'time:1'
 ];
 lessonRules.forEach(l => {
   const pending = RETROFIT_PENDING.includes(l.id);

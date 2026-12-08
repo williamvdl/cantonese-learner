@@ -58,8 +58,8 @@
         },
         {
           "id": "tense-009",
-          "c": "剛剛",
-          "j": "gong1 gong1",
+          "c": "啱啱",
+          "j": "ngaam1 ngaam1",
           "e": "just now"
         },
         {
@@ -204,20 +204,140 @@
               "e": "go"
             }
           ]
+        },
+        {
+          "sid": "tense-t1-s06",
+          "c": "佢戴住眼鏡。",
+          "j": "keoi5 daai3 zyu6 ngaan5 geng2.",
+          "e": "She's wearing glasses.",
+          "note": "<strong>住</strong> (zyu6) after a verb marks a state that carries on: 戴住 (daai3 zyu6) \"wearing\" — the glasses stay on. Compare 緊 (gan2), for an action in progress.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "戴住",
+              "j": "daai3 zyu6",
+              "e": "is wearing"
+            },
+            {
+              "c": "眼鏡",
+              "j": "ngaan5 geng2",
+              "e": "glasses"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s07",
+          "c": "我要走喇。",
+          "j": "ngo5 jiu3 zau2 laa3.",
+          "e": "I've got to go.",
+          "note": "<strong>要</strong> (jiu3) before a verb says something has to happen, or is about to: 我要走 (ngo5 jiu3 zau2) \"I have to go\". 喇 (laa3) adds \"now\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "have to"
+            },
+            {
+              "c": "走",
+              "j": "zau2",
+              "e": "go"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now)"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s08",
+          "c": "佢已經走咗。",
+          "j": "keoi5 ji5 ging1 zau2 zo2.",
+          "e": "He's already left.",
+          "note": "<strong>已經</strong> (ji5 ging1) \"already\" goes before the verb, and the verb still takes 咗 (zo2): 已經走咗 (ji5 ging1 zau2 zo2) \"has already left\".",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "he"
+            },
+            {
+              "c": "已經",
+              "j": "ji5 ging1",
+              "e": "already"
+            },
+            {
+              "c": "走咗",
+              "j": "zau2 zo2",
+              "e": "has left"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s09",
+          "c": "我啱啱到。",
+          "j": "ngo5 ngaam1 ngaam1 dou3.",
+          "e": "I've just arrived.",
+          "note": "<strong>啱啱</strong> (ngaam1 ngaam1) is \"just now, a moment ago\". In writing you may also meet 剛剛 (gong1 gong1), which means the same.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "啱啱",
+              "j": "ngaam1 ngaam1",
+              "e": "just now"
+            },
+            {
+              "c": "到",
+              "j": "dou3",
+              "e": "arrived"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s10",
+          "c": "快啲嚟！",
+          "j": "faai3 di1 lai4!",
+          "e": "Come quickly!",
+          "note": "<strong>快啲</strong> (faai3 di1), \"a bit faster\", before a verb means \"hurry up and…\": 快啲嚟 (faai3 di1 lai4) \"come quickly\".",
+          "bd": [
+            {
+              "c": "快啲",
+              "j": "faai3 di1",
+              "e": "quickly"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Catching up with a friend",
+        "title": "At arrivals",
         "speakers": [
           "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你食咗飯未？",
-            "j": "nei5 sik6 zo2 faan6 mei6?",
-            "e": "Have you eaten yet?",
+            "u": true,
+            "c": "你到咗未呀？",
+            "j": "nei5 dou3 zo2 mei6 aa3?",
+            "e": "Have you arrived yet?",
             "bd": [
               {
                 "c": "你",
@@ -225,60 +345,59 @@
                 "e": "you"
               },
               {
-                "c": "食",
-                "j": "sik6",
-                "e": "eat"
-              },
-              {
-                "c": "咗",
-                "j": "zo2",
-                "e": "(completed)"
-              },
-              {
-                "c": "飯",
-                "j": "faan6",
-                "e": "meal"
+                "c": "到咗",
+                "j": "dou3 zo2",
+                "e": "arrived"
               },
               {
                 "c": "未",
                 "j": "mei6",
                 "e": "yet?"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "到咗喇，我啱啱落機。",
+            "j": "dou3 zo2 laa3, ngo5 ngaam1 ngaam1 lok6 gei1.",
+            "e": "Yes — I've just got off the plane.",
+            "bd": [
+              {
+                "c": "到咗",
+                "j": "dou3 zo2",
+                "e": "arrived"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "啱啱",
+                "j": "ngaam1 ngaam1",
+                "e": "just now"
+              },
+              {
+                "c": "落機",
+                "j": "lok6 gei1",
+                "e": "got off the plane"
               }
             ]
           },
           {
             "u": true,
-            "c": "未呀，仲未食。",
-            "j": "mei6 aa3, zung6 mei6 sik6.",
-            "e": "Not yet, haven't eaten.",
-            "bd": [
-              {
-                "c": "未",
-                "j": "mei6",
-                "e": "not yet"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(particle)"
-              },
-              {
-                "c": "仲",
-                "j": "zung6",
-                "e": "still"
-              },
-              {
-                "c": "未食",
-                "j": "mei6 sik6",
-                "e": "haven't eaten"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "我都未食。一齊去食啦！",
-            "j": "ngo5 dou1 mei6 sik6. jat1 cai4 heoi3 sik6 laa1!",
-            "e": "I haven't either. Let's go eat together!",
+            "c": "我喺出口等緊你。",
+            "j": "ngo5 hai2 ceot1 hau2 dang2 gan2 nei5.",
+            "e": "I'm waiting for you at the exit.",
             "bd": [
               {
                 "c": "我",
@@ -286,128 +405,166 @@
                 "e": "I"
               },
               {
-                "c": "都",
-                "j": "dou1",
-                "e": "also"
+                "c": "喺",
+                "j": "hai2",
+                "e": "at"
               },
               {
-                "c": "未食",
-                "j": "mei6 sik6",
-                "e": "haven't eaten"
+                "c": "出口",
+                "j": "ceot1 hau2",
+                "e": "the exit"
               },
               {
-                "c": "一齊",
-                "j": "jat1 cai4",
-                "e": "together"
-              },
-              {
-                "c": "去食",
-                "j": "heoi3 sik6",
-                "e": "go eat"
-              },
-              {
-                "c": "啦",
-                "j": "laa1",
-                "e": "(suggestion)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好呀！你食過呢間嗎？",
-            "j": "hou2 aa3! nei5 sik6 gwo3 ni1 gaan1 maa3?",
-            "e": "Sure! Have you tried this place?",
-            "bd": [
-              {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "sure / great"
+                "c": "等緊",
+                "j": "dang2 gan2",
+                "e": "am waiting for"
               },
               {
                 "c": "你",
                 "j": "nei5",
                 "e": "you"
-              },
-              {
-                "c": "食過",
-                "j": "sik6 gwo3",
-                "e": "have eaten / tried"
-              },
-              {
-                "c": "呢間",
-                "j": "ni1 gaan1",
-                "e": "this place"
-              },
-              {
-                "c": "嗎",
-                "j": "maa3",
-                "e": "(question)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "未食過，但係聽講好正。",
-            "j": "mei6 sik6 gwo3, daan6 hai6 teng1 gong2 hou2 zeng3.",
-            "e": "Haven't tried it, but heard it's great.",
+            "c": "我仲要等行李呀。",
+            "j": "ngo5 zung6 jiu3 dang2 hang4 lei5 aa3.",
+            "e": "I still have to wait for my luggage.",
             "bd": [
               {
-                "c": "未食過",
-                "j": "mei6 sik6 gwo3",
-                "e": "never tried"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "但係",
-                "j": "daan6 hai6",
-                "e": "but"
+                "c": "仲",
+                "j": "zung6",
+                "e": "still"
               },
               {
-                "c": "聽講",
-                "j": "teng1 gong2",
-                "e": "heard"
+                "c": "要",
+                "j": "jiu3",
+                "e": "have to"
               },
               {
-                "c": "好正",
-                "j": "hou2 zeng3",
-                "e": "really good"
+                "c": "等",
+                "j": "dang2",
+                "e": "wait for"
+              },
+              {
+                "c": "行李",
+                "j": "hang4 lei5",
+                "e": "luggage"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
               }
             ]
           },
           {
             "u": true,
-            "c": "咁我哋而家就去啦。",
-            "j": "gam2 ngo5 dei6 ji4 gaa1 zau6 heoi3 laa1.",
-            "e": "Then let's go now.",
+            "c": "會唔會好耐呀？",
+            "j": "wui5 m4 wui5 hou2 noi6 aa3?",
+            "e": "Will it take long?",
             "bd": [
               {
-                "c": "咁",
-                "j": "gam2",
-                "e": "then / so"
+                "c": "會唔會",
+                "j": "wui5 m4 wui5",
+                "e": "will it or won't it"
               },
               {
-                "c": "我哋",
-                "j": "ngo5 dei6",
-                "e": "we / us"
+                "c": "好耐",
+                "j": "hou2 noi6",
+                "e": "a long time"
               },
               {
-                "c": "而家",
-                "j": "ji4 gaa1",
-                "e": "now"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "唔會，啲行李已經出緊嚟。",
+            "j": "m4 wui5, di1 hang4 lei5 ji5 ging1 ceot1 gan2 lai4.",
+            "e": "No — the luggage is already coming out.",
+            "bd": [
+              {
+                "c": "唔會",
+                "j": "m4 wui5",
+                "e": "it won't"
               },
               {
-                "c": "就",
-                "j": "zau6",
-                "e": "then / will"
+                "c": "啲行李",
+                "j": "di1 hang4 lei5",
+                "e": "the luggage"
               },
               {
-                "c": "去",
-                "j": "heoi3",
-                "e": "go"
+                "c": "已經",
+                "j": "ji5 ging1",
+                "e": "already"
               },
               {
-                "c": "啦",
-                "j": "laa1",
-                "e": "(suggestion)"
+                "c": "出緊嚟",
+                "j": "ceot1 gan2 lai4",
+                "e": "is coming out"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好，快啲出嚟呀！",
+            "j": "hou2, faai3 di1 ceot1 lai4 aa3!",
+            "e": "OK — come out quick!",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
+              {
+                "c": "快啲",
+                "j": "faai3 di1",
+                "e": "quickly"
+              },
+              {
+                "c": "出嚟",
+                "j": "ceot1 lai4",
+                "e": "come out"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(friendly)"
+              }
+            ]
+          },
+          {
+            "c": "搵到喇！我出緊嚟。",
+            "j": "wan2 dou2 laa3! ngo5 ceot1 gan2 lai4.",
+            "e": "Found it! I'm coming out.",
+            "bd": [
+              {
+                "c": "搵到",
+                "j": "wan2 dou2",
+                "e": "found it"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "出緊嚟",
+                "j": "ceot1 gan2 lai4",
+                "e": "am coming out"
               }
             ]
           }
@@ -416,5 +573,5 @@
     }
   },
   "_idSeq": 10,
-  "_sidSeq": 5
+  "_sidSeq": 10
 }

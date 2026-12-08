@@ -85,7 +85,7 @@ data/
   topics/<key>.json     the corpus — words, sentences, per-tier conversation
   patterns.json         66 patterns, 150 drills — DORMANT, see §4
 audio/
-  words/ 586    sentences/ 475    convos/ 527
+  words/ 586    sentences/ 490    convos/ 533
 ```
 
 `topics_index.json` is a **hand-maintained summary** of the topic files, loaded
@@ -251,25 +251,25 @@ six pre-spec tier-2 rounds.
 
 ### Lesson rules
 
-Measured 2026-12-07 at v178, after retrofit batch 7, against the four rules in
+Measured 2026-12-08 at v179, after retrofit batch 8, against the four rules in
 §3, *Lesson rules*. (On 2026-11-11, before any retrofit: 8 of 52, 135 sentences
 short, 217 words unused.) Full per-lesson
 table in the script output; `--worklist` lists what each lesson lacks.
 
 | Measure | Count |
 |---|---|
-| Lessons meeting every rule | **41 of 52** |
-| Lessons pending retrofit | 11 — 8 tier-1 lessons, and `feelings`, `greetings` and `numbers` tier 2 |
-| Sentences short of the minimum | 28, across 11 lessons |
-| Words not yet used where the rule needs them | 28 of 586 |
-| Sentences containing none of their topic's words | 1 |
+| Lessons meeting every rule | **44 of 52** |
+| Lessons pending retrofit | 8 — 5 tier-1 lessons, and `feelings`, `greetings` and `numbers` tier 2 |
+| Sentences short of the minimum | 19, across 8 lessons |
+| Words not yet used where the rule needs them | 13 of 586 |
+| Sentences containing none of their topic's words | 0 — Asking Questions 5, rewritten in batch 8 |
 | Lessons marked *long* | 1 — `connectives`, 20 sentences, deliberate (§3) |
 
 **Meeting every rule:** `connectives`; tier 1 of `animals`, `body` and `family`
 (retrofit batch 1, v169) and of `adjectives`, `clothing`, `fruitveg`, `home`
 and `location` (batch 2, v170) and of `attractions`, `classifiers`, `drinks`,
 `numbers` and `restaurant` (batch 3, v173) and of `colors`, `cooking`,
-`directions`, `emergencies` and `feelings` (batch 4, v175) and of `greetings`, `hotels`, `shopping`, `transport` and `weather` (batch 5, v176) and of `friends`, `hobbies`, `meatseafood`, `money` and `school` (batch 6, v177) and of `sports`, `work`, `tech`, `phrases` and `yesno` (batch 7, v178); and tier 2 of `body`, `comparisons`, `food`,
+`directions`, `emergencies` and `feelings` (batch 4, v175) and of `greetings`, `hotels`, `shopping`, `transport` and `weather` (batch 5, v176) and of `friends`, `hobbies`, `meatseafood`, `money` and `school` (batch 6, v177) and of `sports`, `work`, `tech`, `phrases` and `yesno` (batch 7, v178) and of `questions`, `particles` and `tense` (batch 8, v179); and tier 2 of `body`, `comparisons`, `food`,
 `friends`, `modals`, `restaurant` and `shopping`.
 
 **Tier 1 was authored to a different shape** — 5 sentences and a 6-line
