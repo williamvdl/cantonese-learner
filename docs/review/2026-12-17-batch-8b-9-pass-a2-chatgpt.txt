@@ -1,0 +1,91 @@
+# Batch 8b+9, pass A2 — ChatGPT, free tier (William, 2026-12-17). Two halves, each in a new chat; joined here in order.
+# Half 1 (M, K, Y):
+M-S1 | 我想去香港。 | ngo5 soeng2 heoi3 hoeng1 gong2 | 我好想去香港。 | ngo5 hou2 soeng2 heoi3 hoeng1 gong2
+M-S2 | 你可唔可以幫我？ | nei5 ho2 m4 ho2 ji5 bong1 ngo5 | 你可以幫吓我嗎？ | nei5 ho2 ji5 bong1 haa5 ngo5 maa3
+M-S3 | 我唔識揸車。 | ngo5 m4 sik1 zaa1 ce1 | |
+M-S4 | 你聽日要返工。 | nei5 ting1 jat6 jiu3 faan1 gung1 | |
+M-S5 | 我鍾意飲咖啡。 | ngo5 zung1 ji3 jam2 gaa3 fe1 | |
+M-S6 | 我識講少少廣東話。 | ngo5 sik1 gong2 siu2 siu2 gwong2 dung1 waa2 | |
+M-S7 | 你應該早啲瞓。 | nei5 jing1 goi1 zou2 di1 fan3 | 你應該早啲瞓覺。 | nei5 jing1 goi1 zou2 di1 fan3 gaau3
+M-S8 | 我唔想返工。 | ngo5 m4 soeng2 faan1 gung1 | |
+M-S9 | 你需唔需要幫手呀？ | nei5 seoi1 m4 seoi1 jiu3 bong1 sau2 aa3 | 使唔使我幫你呀？ | sai2 m4 sai2 ngo5 bong1 nei5 aa3
+M-S10 | 呢度唔可以食煙。 | ni1 dou6 m4 ho2 ji5 sik6 jin1 | 呢度唔准食煙。 | ni1 dou6 m4 zeon2 sik6 jin1
+M-C1 | 好重呀！ | hou2 cung5 aa3 | 真係好重呀！ | zan1 hai6 hou2 cung5 aa3
+M-C2 | 我幫你拎上去啦。 | ngo5 bong1 nei5 ling1 soeng5 heoi3 laa1 | 等我幫你拎上去啦。 | dang2 ngo5 bong1 nei5 ling1 soeng5 heoi3 laa1
+M-C3 | 唔使啦，我自己拎得㗎。 | m4 sai2 laa1 ngo5 zi6 gei2 ling1 dak1 gaa3 | 唔使啦，我自己得㗎。 | m4 sai2 laa1 ngo5 zi6 gei2 dak1 gaa3
+M-C4 | 唔緊要，我可以幫你拎上去。 | m4 gan2 jiu3 ngo5 ho2 ji5 bong1 nei5 ling1 soeng5 heoi3 | 冇問題，我可以幫你拎上去。 | mou5 man6 tai4 ngo5 ho2 ji5 bong1 nei5 ling1 soeng5 heoi3
+M-C5 | 我住六樓，你會好攰㗎。 | ngo5 zyu6 luk6 lau4 nei5 wui5 hou2 gui6 gaa3 | 我住六樓，你一定會好攰。 | ngo5 zyu6 luk6 lau4 nei5 jat1 ding6 wui5 hou2 gui6
+M-C6 | 我應該多啲做運動。 | ngo5 jing1 goi1 do1 di1 zou6 wan6 dung6 | 我應該多啲運動。 | ngo5 jing1 goi1 do1 di1 wan6 dung6
+M-C7 | 多謝你幫我呀！你想飲杯茶嗎？ | do1 ze6 nei5 bong1 ngo5 aa3 nei5 soeng2 jam2 bui1 caa4 maa3 | 唔該晒你呀！你想唔想飲杯茶？ | m4 goi1 saai3 nei5 aa3 nei5 soeng2 m4 soeng2 jam2 bui1 caa4
+M-C8 | 好呀，唔該晒！ | hou2 aa3 m4 goi1 saai3 | 好呀，多謝你！ | hou2 aa3 do1 ze6 nei5
+K-S1 | 我高過你。 | ngo5 gou1 gwo3 nei5 | 我比你高。 | ngo5 bei2 nei5 gou1
+K-S2 | 今日凍過琴日。 | gam1 jat6 dung3 gwo3 kam4 jat6 | 今日比琴日凍。 | gam1 jat6 bei2 kam4 jat6 dung3
+K-S3 | 呢個貴啲。 | ni1 go3 gwai3 di1 | 呢個比嗰個貴啲。 | ni1 go3 bei2 go2 go3 gwai3 di1
+K-S4 | 佢最叻。 | keoi5 zeoi3 lek1 | 佢係最叻嗰個。 | keoi5 hai6 zeoi3 lek1 go2 go3
+K-S5 | 你同我一樣高。 | nei5 tung4 ngo5 jat1 joeng6 gou1 | 你有我咁高。 | nei5 jau5 ngo5 gam3 gou1
+K-S6 | 我哋差唔多一樣高。 | ngo5 dei6 caa1 m4 do1 jat1 joeng6 gou1 | 我哋差唔多咁高。 | ngo5 dei6 caa1 m4 do1 gam3 gou1
+K-S7 | 呢個同嗰個唔同。 | ni1 go3 tung4 go2 go3 m4 tung4 | 呢個同嗰個唔一樣。 | ni1 go3 tung4 go2 go3 m4 jat1 joeng6
+K-S8 | 呢間舖頭最平。 | ni1 gaan1 pou3 tau4 zeoi3 peng4 | 呢間舖頭係最平嘅。 | ni1 gaan1 pou3 tau4 hai6 zeoi3 peng4 ge3
+K-S9 | 你今日好靚。 | nei5 gam1 jat6 hou2 leng3 | 你今日靚咗好多。 | nei5 gam1 jat6 leng3 zo2 hou2 do1
+K-C1 | 你覺得邊個袋靚啲呀？ | nei5 gok3 dak1 bin1 go3 doi6 leng3 di1 aa3 | 你鍾意邊個袋多啲呀？ | nei5 zung1 ji3 bin1 go3 doi6 do1 di1 aa3
+K-C2 | 紅色嗰個靚過黑色嗰個。 | hung4 sik1 go2 go3 leng3 gwo3 hak1 sik1 go2 go3 | 紅色嗰個比黑色嗰個靚啲。 | hung4 sik1 go2 go3 bei2 hak1 sik1 go2 go3 leng3 di1
+K-C3 | 不過紅色嗰個貴好多。 | bat1 gwo3 hung4 sik1 go2 go3 gwai3 hou2 do1 | 但係紅色嗰個貴好多喎。 | daan6 hai6 hung4 sik1 go2 go3 gwai3 hou2 do1 wo3
+K-C4 | 貴幾多呀？ | gwai3 gei2 do1 aa3 | 貴多幾多呀？ | gwai3 do1 gei2 do1 aa3
+K-C5 | 紅色嗰個比黑色嗰個貴五百蚊。 | hung4 sik1 go2 go3 bei2 hak1 sik1 go2 go3 gwai3 ng5 baak3 man1 | 紅色嗰個貴過黑色嗰個五百蚊。 | hung4 sik1 go2 go3 gwai3 gwo3 hak1 sik1 go2 go3 ng5 baak3 man1
+K-C6 | 兩個差唔多，買平嗰個啦。 | loeng5 go3 caa1 m4 do1 maai5 peng4 go2 go3 laa1 | 兩個都差唔多，買平啲嗰個啦。 | loeng5 go3 dou1 caa1 m4 do1 maai5 peng4 di1 go2 go3 laa1
+K-C7 | 係喎，呢個同你嗰個一樣。 | hai6 wo3 ni1 go3 tung4 nei5 go2 go3 jat1 joeng6 | 係喎，原來同你嗰個一樣㗎。 | hai6 wo3 jyun4 loi4 tung4 nei5 go2 go3 jat1 joeng6 gaa3
+K-C8 | 你真係好識揀！ | nei5 zan1 hai6 hou2 sik1 gaan2 | 你眼光真係好！ | nei5 ngaan5 gwong1 zan1 hai6 hou2
+Y-S1 | 我係阿明。 | ngo5 hai6 aa3 ming4 | |
+Y-S2 | 你係我嘅朋友。 | nei5 hai6 ngo5 ge3 pang4 jau5 | 你係我朋友。 | nei5 hai6 ngo5 pang4 jau5
+Y-S3 | 佢係我嘅朋友。 | keoi5 hai6 ngo5 ge3 pang4 jau5 | 佢係我朋友。 | keoi5 hai6 ngo5 pang4 jau5
+Y-S4 | 我哋係朋友。 | ngo5 dei6 hai6 pang4 jau5 | 我哋係好朋友。 | ngo5 dei6 hai6 hou2 pang4 jau5
+Y-S5 | 佢哋係你嘅朋友。 | keoi5 dei6 hai6 nei5 ge3 pang4 jau5 | 佢哋係你啲朋友。 | keoi5 dei6 hai6 nei5 di1 pang4 jau5
+Y-S6 | 呢個係我嘅。 | ni1 go3 hai6 ngo5 ge3 | 呢個係我嘅嘢。 | ni1 go3 hai6 ngo5 ge3 je5
+Y-S7 | 呢個係你哋嘅。 | ni1 go3 hai6 nei5 dei6 ge3 | 呢個係你哋嘅嘢。 | ni1 go3 hai6 nei5 dei6 ge3 je5
+Y-S8 | 佢哋係佢嘅朋友。 | keoi5 dei6 hai6 keoi5 ge3 pang4 jau5 | 嗰啲係佢嘅朋友。 | go2 di1 hai6 keoi5 ge3 pang4 jau5
+Y-S9 | 呢個係佢嘅。 | ni1 go3 hai6 keoi5 ge3 | 呢個係佢嘅嘢。 | ni1 go3 hai6 keoi5 ge3 je5
+Y-S10 | 你哋好呀！ | nei5 dei6 hou2 aa3 | 大家好！ | daai6 gaa1 hou2
+Y-C1 | 呢個袋係你嘅？ | ni1 go3 doi6 hai6 nei5 ge3 | 呢個袋係你㗎？ | ni1 go3 doi6 hai6 nei5 gaa3
+Y-C2 | 唔係，係你嘅咩？ | m4 hai6 hai6 nei5 ge3 me1 | 唔係，你㗎？ | m4 hai6 nei5 gaa3
+Y-C3 | 都唔係我嘅。 | dou1 m4 hai6 ngo5 ge3 | 呢個袋都唔係我嘅。 | ni1 go3 doi6 dou1 m4 hai6 ngo5 ge3
+Y-C4 | 咁係佢哋嘅？ | gam2 hai6 keoi5 dei6 ge3 | 呢個袋係佢哋嘅？ | ni1 go3 doi6 hai6 keoi5 dei6 ge3
+Y-C5 | 係喎，係佢哋嘅。 | hai6 wo3 hai6 keoi5 dei6 ge3 | 啱喎，原來係佢哋嘅。 | ngaam1 wo3 jyun4 loi4 hai6 keoi5 dei6 ge3
+Y-C6 | 佢哋走咗喇。 | keoi5 dei6 zau2 zo2 laa3 | 佢哋已經走咗喇。 | keoi5 dei6 ji5 ging1 zau2 zo2 laa3
+Y-C7 | 快啲追返佢哋啦！ | faai3 di1 zeoi1 faan1 keoi5 dei6 laa1 | 我哋快啲追上去啦！ | ngo5 dei6 faai3 di1 zeoi1 soeng5 heoi3 laa1
+Y-C8 | 係呀，佢哋喺出面。 | hai6 aa3 keoi5 dei6 hai2 ceot1 min6 | 係呀，佢哋喺門口。 | hai6 aa3 keoi5 dei6 hai2 mun4 hau2
+# Half 2 (F, D):
+F-S1 | 佢食粥，我食麵。 | keoi5 sik6 zuk1, ngo5 sik6 min6. | 佢食緊粥，我食緊麵。 | keoi5 sik6 gan2 zuk1, ngo5 sik6 gan2 min6.
+F-S2 | 呢啲飯好味。 | ni1 di1 faan6 hou2 mei6. | 呢碗飯好味。 | ni1 wun2 faan6 hou2 mei6.
+F-S3 | 我好肚餓，想食點心同餃子。 | ngo5 hou2 tou5 ngo6, soeng2 sik6 dim2 sam1 tung4 gaau2 zi2. | 我好餓，想食點心同餃子。 | ngo5 hou2 ngo6, soeng2 sik6 dim2 sam1 tung4 gaau2 zi2.
+F-S4 | 唔該畀碗湯同一份甜品我。 | m4 goi1 bei2 wun2 tong1 tung4 jat1 fan6 tim4 ban2 ngo5. | 唔該要碗湯同一份甜品。 | m4 goi1 jiu3 wun2 tong1 tung4 jat1 fan6 tim4 ban2.
+F-S5 | 我最鍾意食麵包。 | ngo5 zeoi3 zung1 ji3 sik6 min6 baau1. | 我最鍾意食嘅係麵包。 | ngo5 zeoi3 zung1 ji3 sik6 ge3 hai6 min6 baau1.
+F-S6 | 你肚唔肚餓呀？ | nei5 tou5 m4 tou5 ngo6 aa3? | 你餓唔餓呀？ | nei5 ngo6 m4 ngo6 aa3?
+F-S7 | 呢度有好多小食。 | ni1 dou6 jau5 hou2 do1 siu2 sik6. | 呢度有好多嘢食。 | ni1 dou6 jau5 hou2 do1 je5 sik6.
+F-S8 | 呢碗湯好好味。 | ni1 wun2 tong1 hou2 hou2 mei6. | 呢碗湯真係好味。 | ni1 wun2 tong1 zan1 hai6 hou2 mei6.
+# Food chat (F-C1 to F-C8), asked for in the same chat as half 2 after it skipped them:
+F-C1 | 你食咗飯未呀？ | nei5 sik6 zo2 faan6 mei6 aa3? | 你食咗嘢未呀？ | nei5 sik6 zo2 je5 mei6 aa3?
+F-C2 | 未呀，我好肚餓。 | mei6 aa3, ngo5 hou2 tou5 ngo6. | 仲未食呀，我好餓。 | zung6 mei6 sik6 aa3, ngo5 hou2 ngo6.
+F-C3 | 而家淨係得粥咋，你食唔食呀？ | ji4 gaa1 zing6 hai6 dak1 zuk1 zaa3, nei5 sik6 m4 sik6 aa3? | 冇其他嘢喇，淨係有粥，你要唔要？ | mou5 kei4 taa1 je5 laa3, zing6 hai6 jau5 zuk1, nei5 jiu3 m4 jiu3?
+F-C4 | 我唔係好想食粥，有冇麵呀？ | ngo5 m4 hai6 hou2 soeng2 sik6 zuk1, jau5 mou5 min6 aa3? | 我唔想食粥，有冇麵食呀？ | ngo5 m4 soeng2 sik6 zuk1, jau5 mou5 min6 sik6 aa3?
+F-C5 | 有呀，我煮麵畀你食。 | jau5 aa3, ngo5 zyu2 min6 bei2 nei5 sik6. | 有呀，我而家煮畀你食。 | jau5 aa3, ngo5 ji4 gaa1 zyu2 bei2 nei5 sik6.
+F-C6 | 好呀，唔該畀大碗啲我。 | hou2 aa3, m4 goi1 bei2 daai6 wun2 di1 ngo5. | 好呀，我要大碗嘅。 | hou2 aa3, ngo5 jiu3 daai6 wun2 ge3.
+F-C7 | 麵煮好喇，仲有湯呀。 | min6 zyu2 hou2 laa3, zung6 jau5 tong1 aa3. | 食得喇，仲有湯飲。 | sik6 dak1 laa3, zung6 jau5 tong1 jam2.
+F-C8 | 嘩，好好味呀！ | waa3, hou2 hou2 mei6 aa3! | 真係好好食呀！ | zan1 hai6 hou2 hou2 sik6 aa3!
+D-S1 | 今日係星期一。 | gam1 jat6 hai6 sing1 kei4 jat1. | 今日星期一。 | gam1 jat6 sing1 kei4 jat1.
+D-S2 | 琴日係星期六。 | kam4 jat6 hai6 sing1 kei4 luk6. | 琴日星期六。 | kam4 jat6 sing1 kei4 luk6.
+D-S3 | 聽日朝早見。 | ting1 jat6 ziu1 zou2 gin3. | 我哋聽日朝早見。 | ngo5 dei6 ting1 jat6 ziu1 zou2 gin3.
+D-S4 | 夜晚十點瞓覺。 | je6 maan5 sap6 dim2 fan3 gaau3. | 我夜晚十點瞓覺。 | ngo5 je6 maan5 sap6 dim2 fan3 gaau3.
+D-S5 | 星期日用嚟休息。 | sing1 kei4 jat6 jung6 lai4 jau1 sik1. | 星期日係休息日。 | sing1 kei4 jat6 hai6 jau1 sik1 jat6.
+D-S6 | 我生日係三月十號。 | ngo5 saang1 jat6 hai6 saam1 jyut6 sap6 hou6. | 我嘅生日係三月十號。 | ngo5 ge3 saang1 jat6 hai6 saam1 jyut6 sap6 hou6.
+D-S7 | 我喺香港住咗三年。 | ngo5 hai2 hoeng1 gong2 zyu6 zo2 saam1 nin4. | 我住喺香港三年喇。 | ngo5 zyu6 hai2 hoeng1 gong2 saam1 nin4 laa3.
+D-S8 | 上個月好忙。 | soeng6 go3 jyut6 hou2 mong4. | 上個月真係好忙。 | soeng6 go3 jyut6 zan1 hai6 hou2 mong4.
+D-S9 | 我星期二同星期三返工。 | ngo5 sing1 kei4 ji6 tung4 sing1 kei4 saam1 faan1 gung1. | 我逢星期二、三都要返工。 | ngo5 fung4 sing1 kei4 ji6, saam1 dou1 jiu3 faan1 gung1.
+D-S10 | 星期四見。 | sing1 kei4 sei3 gin3. | 我哋星期四見。 | ngo5 dei6 sing1 kei4 sei3 gin3.
+D-C1 | 嫲嫲幾月幾號生日呀？ | maa4 maa4 gei2 jyut6 gei2 hou6 saang1 jat6 aa3? | 嫲嫲生日係幾月幾號呀？ | maa4 maa4 saang1 jat6 hai6 gei2 jyut6 gei2 hou6 aa3?
+D-C2 | 佢下個月十二號生日，星期五。 | keoi5 haa6 go3 jyut6 sap6 ji6 hou6 saang1 jat6, sing1 kei4 ng5. | 佢生日係下個月十二號，星期五。 | keoi5 saang1 jat6 hai6 haa6 go3 jyut6 sap6 ji6 hou6, sing1 kei4 ng5.
+D-C3 | 星期五晚你得唔得閒呀？ | sing1 kei4 ng5 maan5 nei5 dak1 m4 dak1 haan4 aa3? | 星期五晚你得閒嗎？ | sing1 kei4 ng5 maan5 nei5 dak1 haan4 maa3?
+D-C4 | 星期五我要加班，唔得閒。 | sing1 kei4 ng5 ngo5 jiu3 gaa1 baan1, m4 dak1 haan4. | 星期五晚我要返工加班。 | sing1 kei4 ng5 maan5 ngo5 jiu3 faan1 gung1 gaa1 baan1.
+D-C5 | 咁星期六晚呢？ | gam2 sing1 kei4 luk6 maan5 ne1? | 改星期六晚得唔得？ | goi2 sing1 kei4 luk6 maan5 dak1 m4 dak1?
+D-C6 | 星期六冇問題。 | sing1 kei4 luk6 mou5 man6 tai4. | 星期六晚我得閒。 | sing1 kei4 luk6 maan5 ngo5 dak1 haan4.
+D-C7 | 好呀，咁我聽日訂位。 | hou2 aa3, gam2 ngo5 ting1 jat6 deng6 wai2. | 好，聽日我去訂枱。 | hou2, ting1 jat6 ngo5 heoi3 deng6 toi2.
+D-C8 | 好呀，唔該晒你。 | hou2 aa3, m4 goi1 saai3 nei5. | 好，多謝你幫手訂位。 | hou2, do1 ze6 nei5 bong1 sau2 deng6 wai2.

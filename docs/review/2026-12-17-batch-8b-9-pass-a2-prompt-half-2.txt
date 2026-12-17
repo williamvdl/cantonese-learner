@@ -1,0 +1,71 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Food & Dishes
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 飯 (faan6) Rice / Meal; 麵 (min6) Noodles; 好味 (hou2 mei6) Delicious; 餓 (ngo6) Hungry; 粥 (zuk1) Congee; 麵包 (min6 baau1) Bread; 餃子 (gaau2 zi2) Dumpling; 點心 (dim2 sam1) Dim sum; 湯 (tong1) Soup; 小食 (siu2 sik6) Snack; 甜品 (tim4 ban2) Dessert
+Scene for the chat — Who: You and your mum. Where: At her flat, where you've dropped in late after work. The learner wants: To get something to eat. Hitch: Dinner's over, and congee is all that's left. Ending: She cooks you noodles, and you love them.
+
+Sentences (each stands alone; what each one has to do):
+F-S1. Say she's having congee and you're having noodles.
+F-S2. Say this rice is delicious.
+F-S3. Say you're very hungry and would like dim sum and dumplings.
+F-S4. Politely ask to be given a soup and a dessert.
+F-S5. Say bread is what you like eating most.
+F-S6. Ask if they're hungry.
+F-S7. Say there are lots of snacks here.
+F-S8. Say this bowl of soup tastes really good.
+
+Chat (in order; speaker in brackets; what each line has to do):
+F-C1. [Mum] She asks if you've had a meal yet.
+F-C2. [You] Say you haven't, and you're very hungry.
+F-C3. [Mum] She says congee is all there is, and asks if you want it.
+F-C4. [You] Say you don't feel like congee, and ask if there are noodles.
+F-C5. [Mum] She says there are, and she'll cook you noodles.
+F-C6. [You] Agree, and ask for a big bowl.
+F-C7. [Mum] She serves it, and says there's soup as well.
+F-C8. [You] Exclaim that it tastes really good.
+
+## Lesson: Days & Time
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 今日 (gam1 jat6) Today; 聽日 (ting1 jat6) Tomorrow; 琴日 (kam4 jat6) Yesterday; 星期一 (sing1 kei4 jat1) Monday; 星期二 (sing1 kei4 ji6) Tuesday; 星期三 (sing1 kei4 saam1) Wednesday; 星期四 (sing1 kei4 sei3) Thursday; 星期五 (sing1 kei4 ng5) Friday; 星期六 (sing1 kei4 luk6) Saturday; 星期日 (sing1 kei4 jat6) Sunday; 朝早 (ziu1 zou2) Morning; 夜晚 (je6 maan5) Night; 月 (jyut6) Month; 號 (hou6) Date (day of month); 年 (nin4) Year; 上個月 (soeng6 go3 jyut6) Last month; 下個月 (haa6 go3 jyut6) Next month; 生日 (saang1 jat6) Birthday
+Scene for the chat — Who: You and your sister. Where: On the phone, one evening. The learner wants: To fix a night for Grandma's birthday dinner. Hitch: Her birthday falls on a Friday, and your sister works overtime that night. Ending: You settle on Saturday night, and you'll book the table.
+
+Sentences (each stands alone; what each one has to do):
+D-S1. Say today is Monday.
+D-S2. Say yesterday was Saturday.
+D-S3. Say you'll see them tomorrow morning.
+D-S4. Say bedtime is ten at night.
+D-S5. Say Sunday is for resting.
+D-S6. Say your birthday is the tenth of March.
+D-S7. Say you've lived in Hong Kong for three years.
+D-S8. Say last month was very busy.
+D-S9. Say you work on Tuesdays and Wednesdays.
+D-S10. Say you'll see them on Thursday.
+
+Chat (in order; speaker in brackets; what each line has to do):
+D-C1. [You] Ask which month and day Grandma's birthday is.
+D-C2. [Sister] She says it's the twelfth of next month, a Friday.
+D-C3. [You] Ask whether Friday night works for her.
+D-C4. [Sister] She says on Friday she's stuck with overtime.
+D-C5. [You] Ask about Saturday night instead.
+D-C6. [Sister] She says Saturday is no problem.
+D-C7. [You] Agree, and say you'll book a table tomorrow.
+D-C8. [Sister] She agrees, and thanks you for doing it.
+
+## How to answer
+
+This is half 2 of 2 (the other half is sent separately). Answer every numbered line in this half (34 in all, F-S1 to D-C8), in order.
+
+Reply with plain text lines inside one code block — NOT a table, no markdown table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

@@ -219,74 +219,230 @@
         },
         {
           "sid": "food-t1-s05",
-          "c": "小食同麵包係我嘅最愛。",
-          "j": "siu2 sik6 tung4 min6 baau1 hai6 ngo5 ge3 zeoi3 oi3.",
-          "e": "Snacks and bread are my favourites.",
-          "note": "<b>小食</b> (siu2 sik6) \"snack / light bite\" — quick things eaten between meals: fish balls, egg waffles, siu mai from a stall. 甜品 (tim4 ban2) \"dessert\" is the sweet ending. 麵包 (min6 baau1) \"bread\" is common at cha chaan teng (HK-style cafes).",
+          "c": "我最鍾意食麵包。",
+          "j": "ngo5 zeoi3 zung1 ji3 sik6 min6 baau1.",
+          "e": "Bread is my favourite.",
+          "note": "<strong>麵包</strong> (min6 baau1) is \"bread\" — you'll find it at every bakery and cha chaan teng. 最鍾意 (zeoi3 zung1 ji3) \"like most\" is how to say \"favourite\".",
           "bd": [
             {
-              "c": "小食",
-              "j": "siu2 sik6",
-              "e": "snacks"
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
             },
             {
-              "c": "同",
-              "j": "tung4",
-              "e": "and"
+              "c": "最",
+              "j": "zeoi3",
+              "e": "most"
+            },
+            {
+              "c": "鍾意",
+              "j": "zung1 ji3",
+              "e": "like"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eating"
             },
             {
               "c": "麵包",
               "j": "min6 baau1",
               "e": "bread"
+            }
+          ]
+        },
+        {
+          "sid": "food-t1-s14",
+          "c": "你餓唔餓呀？",
+          "j": "nei5 ngo6 m4 ngo6 aa3?",
+          "e": "Are you hungry?",
+          "note": "<strong>餓</strong> (ngo6) is \"hungry\". Said twice round 唔 (m4) — 餓唔餓 (ngo6 m4 ngo6) — it asks the question.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
             },
             {
-              "c": "係",
-              "j": "hai6",
-              "e": "are"
+              "c": "餓唔餓",
+              "j": "ngo6 m4 ngo6",
+              "e": "hungry or not"
             },
             {
-              "c": "我嘅最愛",
-              "j": "ngo5 ge3 zeoi3 oi3",
-              "e": "my favourites"
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "food-t1-s15",
+          "c": "呢度有好多小食。",
+          "j": "ni1 dou6 jau5 hou2 do1 siu2 sik6.",
+          "e": "There are lots of snacks here.",
+          "note": "<strong>小食</strong> (siu2 sik6) is a snack — fish balls, egg waffles, siu mai from a street stall.",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "there are"
+            },
+            {
+              "c": "好多",
+              "j": "hou2 do1",
+              "e": "lots of"
+            },
+            {
+              "c": "小食",
+              "j": "siu2 sik6",
+              "e": "snacks"
+            }
+          ]
+        },
+        {
+          "sid": "food-t1-s16",
+          "c": "呢碗湯好好味！",
+          "j": "ni1 wun2 tong1 hou2 hou2 mei6!",
+          "e": "This soup is delicious!",
+          "note": "<strong>湯</strong> (tong1) \"soup\" takes 碗 (wun2) \"bowl\": 呢碗湯 (ni1 wun2 tong1) \"this soup\". 好好味 (hou2 hou2 mei6) is \"really delicious\".",
+          "bd": [
+            {
+              "c": "呢碗",
+              "j": "ni1 wun2",
+              "e": "this bowl of"
+            },
+            {
+              "c": "湯",
+              "j": "tong1",
+              "e": "soup"
+            },
+            {
+              "c": "好好味",
+              "j": "hou2 hou2 mei6",
+              "e": "really delicious"
             }
           ]
         }
       ],
       "convo": {
-        "title": "At a food stall",
+        "title": "Dinner's over",
         "speakers": [
-          "Stall owner",
+          "Mum",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你好，想食咩？",
-            "j": "nei5 hou2, soeng2 sik6 me1?",
-            "e": "Hello, what would you like?",
+            "c": "你食咗飯未呀？",
+            "j": "nei5 sik6 zo2 faan6 mei6 aa3?",
+            "e": "Have you eaten?",
             "bd": [
               {
-                "c": "你好",
-                "j": "nei5 hou2",
-                "e": "hello"
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
-                "c": "想食咩",
-                "j": "soeng2 sik6 me1",
-                "e": "want to eat what"
+                "c": "食咗飯",
+                "j": "sik6 zo2 faan6",
+                "e": "eaten a meal"
+              },
+              {
+                "c": "未",
+                "j": "mei6",
+                "e": "yet?"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我想食粥，有冇？",
-            "j": "ngo5 soeng2 sik6 zuk1, jau5 mou5?",
-            "e": "I'd like congee — do you have it?",
+            "c": "未呀，我好餓呀！",
+            "j": "mei6 aa3, ngo5 hou2 ngo6 aa3!",
+            "e": "Not yet — I'm starving!",
             "bd": [
               {
-                "c": "我想食",
-                "j": "ngo5 soeng2 sik6",
-                "e": "I'd like"
+                "c": "未呀",
+                "j": "mei6 aa3",
+                "e": "not yet"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "好餓",
+                "j": "hou2 ngo6",
+                "e": "very hungry"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
+              }
+            ]
+          },
+          {
+            "c": "淨係得粥咋，要唔要呀？",
+            "j": "zing6 hai6 dak1 zuk1 zaa3, jiu3 m4 jiu3 aa3?",
+            "e": "There's only congee — do you want it?",
+            "bd": [
+              {
+                "c": "淨係得",
+                "j": "zing6 hai6 dak1",
+                "e": "there's only"
+              },
+              {
+                "c": "粥",
+                "j": "zuk1",
+                "e": "congee"
+              },
+              {
+                "c": "咋",
+                "j": "zaa3",
+                "e": "(that's all)"
+              },
+              {
+                "c": "要唔要",
+                "j": "jiu3 m4 jiu3",
+                "e": "do you want it"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我唔想食粥，有冇麵呀？",
+            "j": "ngo5 m4 soeng2 sik6 zuk1, jau5 mou5 min6 aa3?",
+            "e": "I don't want congee — are there any noodles?",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "唔想",
+                "j": "m4 soeng2",
+                "e": "don't want to"
+              },
+              {
+                "c": "食",
+                "j": "sik6",
+                "e": "eat"
               },
               {
                 "c": "粥",
@@ -296,86 +452,89 @@
               {
                 "c": "有冇",
                 "j": "jau5 mou5",
-                "e": "do you have"
+                "e": "is there"
+              },
+              {
+                "c": "麵",
+                "j": "min6",
+                "e": "noodles"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "有㗎！仲有餃子，好味㗎。",
-            "j": "jau5 gaa3! zung6 jau5 gaau2 zi2, hou2 mei6 gaa3.",
-            "e": "Yes! And dumplings too — delicious.",
+            "c": "有，我煮麵畀你食。",
+            "j": "jau5, ngo5 zyu2 min6 bei2 nei5 sik6.",
+            "e": "Yes — I'll cook you some noodles.",
             "bd": [
               {
-                "c": "有㗎",
-                "j": "jau5 gaa3",
-                "e": "yes we do"
+                "c": "有",
+                "j": "jau5",
+                "e": "there are"
               },
               {
-                "c": "仲有",
-                "j": "zung6 jau5",
-                "e": "also have"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
-                "c": "餃子",
-                "j": "gaau2 zi2",
-                "e": "dumplings"
+                "c": "煮麵",
+                "j": "zyu2 min6",
+                "e": "cook noodles"
               },
               {
-                "c": "好味㗎",
-                "j": "hou2 mei6 gaa3",
-                "e": "very tasty"
+                "c": "畀你食",
+                "j": "bei2 nei5 sik6",
+                "e": "for you to eat"
               }
             ]
           },
           {
             "u": true,
-            "c": "好，要粥同餃子。我好餓㗎！",
-            "j": "hou2, jiu3 zuk1 tung4 gaau2 zi2. ngo5 hou2 ngo6 gaa3!",
-            "e": "OK, congee and dumplings. I'm starving!",
+            "c": "好呀，我要大碗！",
+            "j": "hou2 aa3, ngo5 jiu3 daai6 wun2!",
+            "e": "Great — a big bowl for me!",
             "bd": [
               {
-                "c": "好",
-                "j": "hou2",
-                "e": "OK"
+                "c": "好呀",
+                "j": "hou2 aa3",
+                "e": "great"
               },
               {
-                "c": "要",
-                "j": "jiu3",
-                "e": "want"
+                "c": "我要",
+                "j": "ngo5 jiu3",
+                "e": "I want"
               },
               {
-                "c": "粥",
-                "j": "zuk1",
-                "e": "congee"
-              },
-              {
-                "c": "同",
-                "j": "tung4",
-                "e": "and"
-              },
-              {
-                "c": "餃子",
-                "j": "gaau2 zi2",
-                "e": "dumplings"
-              },
-              {
-                "c": "我好餓",
-                "j": "ngo5 hou2 ngo6",
-                "e": "I'm hungry"
+                "c": "大碗",
+                "j": "daai6 wun2",
+                "e": "a big bowl"
               }
             ]
           },
           {
-            "u": false,
-            "c": "要唔要湯？仲有小食同甜品。",
-            "j": "jiu3 m4 jiu3 tong1? zung6 jau5 siu2 sik6 tung4 tim4 ban2.",
-            "e": "Would you like soup? We also have snacks and dessert.",
+            "c": "嚟，食啦，仲有湯呀。",
+            "j": "lai4, sik6 laa1, zung6 jau5 tong1 aa3.",
+            "e": "Here — eat up, and there's soup too.",
             "bd": [
               {
-                "c": "要唔要",
-                "j": "jiu3 m4 jiu3",
-                "e": "would you like"
+                "c": "嚟",
+                "j": "lai4",
+                "e": "here you are"
+              },
+              {
+                "c": "食啦",
+                "j": "sik6 laa1",
+                "e": "eat up"
+              },
+              {
+                "c": "仲有",
+                "j": "zung6 jau5",
+                "e": "there's also"
               },
               {
                 "c": "湯",
@@ -383,62 +542,32 @@
                 "e": "soup"
               },
               {
-                "c": "仲有",
-                "j": "zung6 jau5",
-                "e": "also have"
-              },
-              {
-                "c": "小食",
-                "j": "siu2 sik6",
-                "e": "snacks"
-              },
-              {
-                "c": "同",
-                "j": "tung4",
-                "e": "and"
-              },
-              {
-                "c": "甜品",
-                "j": "tim4 ban2",
-                "e": "dessert"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
               }
             ]
           },
           {
             "u": true,
-            "c": "唔該畀個湯我，甜品唔使喇。",
-            "j": "m4 goi1 bei2 go3 tong1 ngo5, tim4 ban2 m4 sai2 laa3.",
-            "e": "A soup please — no dessert thanks.",
+            "c": "嘩，好好味呀！",
+            "j": "waa1, hou2 hou2 mei6 aa3!",
+            "e": "Wow, it's delicious!",
             "bd": [
               {
-                "c": "唔該",
-                "j": "m4 goi1",
-                "e": "please"
+                "c": "嘩",
+                "j": "waa1",
+                "e": "wow"
               },
               {
-                "c": "畀",
-                "j": "bei2",
-                "e": "give"
+                "c": "好好味",
+                "j": "hou2 hou2 mei6",
+                "e": "really delicious"
               },
               {
-                "c": "個湯",
-                "j": "go3 tong1",
-                "e": "a soup"
-              },
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "me"
-              },
-              {
-                "c": "甜品",
-                "j": "tim4 ban2",
-                "e": "dessert"
-              },
-              {
-                "c": "唔使",
-                "j": "m4 sai2",
-                "e": "no need"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
               }
             ]
           }
@@ -1156,5 +1285,5 @@
     }
   },
   "_idSeq": 40,
-  "_sidSeq": 13
+  "_sidSeq": 16
 }

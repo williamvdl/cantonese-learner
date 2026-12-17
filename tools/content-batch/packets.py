@@ -46,7 +46,7 @@ questions."""
 A2_FORMAT = """
 ## How to answer
 
-Answer every numbered line ({n} in all), in order, one line each, in this exact form and nothing else:
+Answer every numbered line ({n} in all), in order. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
 
 ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
 

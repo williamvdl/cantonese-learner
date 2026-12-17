@@ -217,20 +217,121 @@
               "e": "equally tall"
             }
           ]
+        },
+        {
+          "sid": "comparisons-t1-s14",
+          "c": "我哋差唔多高。",
+          "j": "ngo5 dei6 caa1 m4 do1 gou1.",
+          "e": "We're about the same height.",
+          "note": "<strong>差唔多</strong> (caa1 m4 do1) is \"about the same, nearly\" — literally \"differ not much\". Before an adjective: 差唔多高 (caa1 m4 do1 gou1) \"about as tall\".",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "差唔多",
+              "j": "caa1 m4 do1",
+              "e": "about the same"
+            },
+            {
+              "c": "高",
+              "j": "gou1",
+              "e": "tall"
+            }
+          ]
+        },
+        {
+          "sid": "comparisons-t1-s15",
+          "c": "呢個同嗰個唔同。",
+          "j": "ni1 go3 tung4 go2 go3 m4 tung4.",
+          "e": "This one's different from that one.",
+          "note": "<strong>唔同</strong> (m4 tung4) is \"different\". A 同 (tung4) B 唔同 (m4 tung4) is \"A is different from B\" — the opposite of A 同 (tung4) B 一樣 (jat1 joeng6), \"A is the same as B\".",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "同",
+              "j": "tung4",
+              "e": "and"
+            },
+            {
+              "c": "嗰個",
+              "j": "go2 go3",
+              "e": "that one"
+            },
+            {
+              "c": "唔同",
+              "j": "m4 tung4",
+              "e": "different"
+            }
+          ]
+        },
+        {
+          "sid": "comparisons-t1-s16",
+          "c": "呢間舖頭最平。",
+          "j": "ni1 gaan1 pou3 tau2 zeoi3 peng4.",
+          "e": "This shop is the cheapest.",
+          "note": "<strong>平</strong> (peng4) is \"cheap\", and 最平 (zeoi3 peng4) \"the cheapest\". Its opposite is 貴 (gwai3) \"expensive\".",
+          "bd": [
+            {
+              "c": "呢間",
+              "j": "ni1 gaan1",
+              "e": "this"
+            },
+            {
+              "c": "舖頭",
+              "j": "pou3 tau2",
+              "e": "shop"
+            },
+            {
+              "c": "最平",
+              "j": "zeoi3 peng4",
+              "e": "cheapest"
+            }
+          ]
+        },
+        {
+          "sid": "comparisons-t1-s17",
+          "c": "你今日好靚。",
+          "j": "nei5 gam1 jat6 hou2 leng3.",
+          "e": "You look lovely today.",
+          "note": "<strong>靚</strong> (leng3) is \"pretty, good-looking\", and about a thing \"nice\". 你今日好靚 (nei5 gam1 jat6 hou2 leng3) is an everyday compliment.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "好靚",
+              "j": "hou2 leng3",
+              "e": "very pretty"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Comparing two phones",
+        "title": "Two bags",
         "speakers": [
           "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你覺得邊部電話好啲？",
-            "j": "nei5 gok3 dak1 bin1 bou6 din6 waa2 hou2 di1?",
-            "e": "Which phone do you think is better?",
+            "u": true,
+            "c": "你覺得邊個袋靚啲呀？",
+            "j": "nei5 gok3 dak1 bin1 go3 doi2 leng3 di1 aa3?",
+            "e": "Which bag do you think is nicer?",
             "bd": [
               {
                 "c": "你覺得",
@@ -238,32 +339,156 @@
                 "e": "do you think"
               },
               {
-                "c": "邊部",
-                "j": "bin1 bou6",
-                "e": "which [machine]"
+                "c": "邊個袋",
+                "j": "bin1 go3 doi2",
+                "e": "which bag"
               },
               {
-                "c": "電話",
-                "j": "din6 waa2",
-                "e": "phone"
+                "c": "靚啲",
+                "j": "leng3 di1",
+                "e": "nicer"
               },
               {
-                "c": "好啲",
-                "j": "hou2 di1",
-                "e": "better"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "紅色嗰個靚過黑色嗰個。",
+            "j": "hung4 sik1 go2 go3 leng3 gwo3 hak1 sik1 go2 go3.",
+            "e": "The red one's nicer than the black one.",
+            "bd": [
+              {
+                "c": "紅色",
+                "j": "hung4 sik1",
+                "e": "red"
+              },
+              {
+                "c": "嗰個",
+                "j": "go2 go3",
+                "e": "that one"
+              },
+              {
+                "c": "靚過",
+                "j": "leng3 gwo3",
+                "e": "nicer than"
+              },
+              {
+                "c": "黑色",
+                "j": "hak1 sik1",
+                "e": "black"
+              },
+              {
+                "c": "嗰個",
+                "j": "go2 go3",
+                "e": "that one"
               }
             ]
           },
           {
             "u": true,
-            "c": "呢部平啲，不過嗰部快啲。",
-            "j": "ni1 bou6 peng4 di1, bat1 gwo3 go2 bou6 faai3 di1.",
-            "e": "This one's cheaper, but that one's faster.",
+            "c": "但係紅色嗰個貴好多。",
+            "j": "daan6 hai6 hung4 sik1 go2 go3 gwai3 hou2 do1.",
+            "e": "But the red one costs a lot more.",
             "bd": [
               {
-                "c": "呢部",
-                "j": "ni1 bou6",
-                "e": "this one"
+                "c": "但係",
+                "j": "daan6 hai6",
+                "e": "but"
+              },
+              {
+                "c": "紅色",
+                "j": "hung4 sik1",
+                "e": "red"
+              },
+              {
+                "c": "嗰個",
+                "j": "go2 go3",
+                "e": "that one"
+              },
+              {
+                "c": "貴好多",
+                "j": "gwai3 hou2 do1",
+                "e": "a lot more expensive"
+              }
+            ]
+          },
+          {
+            "c": "貴幾多呀？",
+            "j": "gwai3 gei2 do1 aa3?",
+            "e": "How much more?",
+            "bd": [
+              {
+                "c": "貴",
+                "j": "gwai3",
+                "e": "more expensive"
+              },
+              {
+                "c": "幾多",
+                "j": "gei2 do1",
+                "e": "by how much"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "比黑色嗰個貴五百蚊。",
+            "j": "bei2 hak1 sik1 go2 go3 gwai3 ng5 baak3 man1.",
+            "e": "Five hundred dollars more than the black one.",
+            "bd": [
+              {
+                "c": "比",
+                "j": "bei2",
+                "e": "than"
+              },
+              {
+                "c": "黑色",
+                "j": "hak1 sik1",
+                "e": "black"
+              },
+              {
+                "c": "嗰個",
+                "j": "go2 go3",
+                "e": "that one"
+              },
+              {
+                "c": "貴",
+                "j": "gwai3",
+                "e": "more expensive"
+              },
+              {
+                "c": "五百蚊",
+                "j": "ng5 baak3 man1",
+                "e": "five hundred dollars"
+              }
+            ]
+          },
+          {
+            "c": "兩個差唔多，買平啲嗰個啦。",
+            "j": "loeng5 go3 caa1 m4 do1, maai5 peng4 di1 go2 go3 laa1.",
+            "e": "They're about the same — get the cheaper one.",
+            "bd": [
+              {
+                "c": "兩個",
+                "j": "loeng5 go3",
+                "e": "the two"
+              },
+              {
+                "c": "差唔多",
+                "j": "caa1 m4 do1",
+                "e": "about the same"
+              },
+              {
+                "c": "買",
+                "j": "maai5",
+                "e": "buy"
               },
               {
                 "c": "平啲",
@@ -271,116 +496,64 @@
                 "e": "cheaper"
               },
               {
-                "c": "不過",
-                "j": "bat1 gwo3",
-                "e": "but"
+                "c": "嗰個",
+                "j": "go2 go3",
+                "e": "the one"
               },
               {
-                "c": "嗰部",
-                "j": "go2 bou6",
-                "e": "that one"
-              },
-              {
-                "c": "快啲",
-                "j": "faai3 di1",
-                "e": "faster"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "邊部最靚呀？",
-            "j": "bin1 bou6 zeoi3 leng3 aa3?",
-            "e": "Which is the nicest-looking?",
-            "bd": [
-              {
-                "c": "邊部",
-                "j": "bin1 bou6",
-                "e": "which one"
-              },
-              {
-                "c": "最靚",
-                "j": "zeoi3 leng3",
-                "e": "nicest"
-              },
-              {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(particle)"
+                "c": "啦",
+                "j": "laa1",
+                "e": "(go on)"
               }
             ]
           },
           {
             "u": true,
-            "c": "兩部差唔多。",
-            "j": "loeng5 bou6 caa1 m4 do1.",
-            "e": "The two are about the same.",
+            "c": "好！同你個袋一樣喎！",
+            "j": "hou2! tung4 nei5 go3 doi2 jat1 joeng6 wo3!",
+            "e": "OK! It's the same as your bag!",
             "bd": [
               {
-                "c": "兩部",
-                "j": "loeng5 bou6",
-                "e": "the two"
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
               },
               {
-                "c": "差唔多",
-                "j": "caa1 m4 do1",
-                "e": "about the same"
+                "c": "同",
+                "j": "tung4",
+                "e": "as"
+              },
+              {
+                "c": "你個袋",
+                "j": "nei5 go3 doi2",
+                "e": "your bag"
+              },
+              {
+                "c": "一樣",
+                "j": "jat1 joeng6",
+                "e": "the same"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(I notice)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "咁價錢呢？",
-            "j": "gam2 gaa3 cin4 ne1?",
-            "e": "What about the price?",
+            "c": "係喎！好眼光！",
+            "j": "hai6 wo3! hou2 ngaan5 gwong1!",
+            "e": "So it is! Good taste!",
             "bd": [
               {
-                "c": "咁",
-                "j": "gam2",
-                "e": "so"
+                "c": "係喎",
+                "j": "hai6 wo3",
+                "e": "so it is"
               },
               {
-                "c": "價錢",
-                "j": "gaa3 cin4",
-                "e": "price"
-              },
-              {
-                "c": "呢",
-                "j": "ne1",
-                "e": "(what about)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "呢部比嗰部平五百蚊。",
-            "j": "ni1 bou6 bei2 go2 bou6 peng4 ng5 baak3 man1.",
-            "e": "This one is $500 cheaper than that one.",
-            "bd": [
-              {
-                "c": "呢部",
-                "j": "ni1 bou6",
-                "e": "this one"
-              },
-              {
-                "c": "比",
-                "j": "bei2",
-                "e": "than"
-              },
-              {
-                "c": "嗰部",
-                "j": "go2 bou6",
-                "e": "that one"
-              },
-              {
-                "c": "平",
-                "j": "peng4",
-                "e": "cheaper by"
-              },
-              {
-                "c": "五百蚊",
-                "j": "ng5 baak3 man1",
-                "e": "500 dollars"
+                "c": "好眼光",
+                "j": "hou2 ngaan5 gwong1",
+                "e": "good taste"
               }
             ]
           }
@@ -1137,5 +1310,5 @@
       }
     }
   },
-  "_sidSeq": 13
+  "_sidSeq": 17
 }

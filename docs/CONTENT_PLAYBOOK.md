@@ -14,7 +14,7 @@ the author uses along the way are in `tools/content-batch/`.*
 The four lesson rules, the same at every tier, are in `CONTENT.md` §3. The
 reasoning behind this design is in `PROPOSAL-content-playbook.md`.
 
-Last updated: 2026-11-26 · sw.js at v172
+Last updated: 2026-12-17 · sw.js at v180
 
 > **Status: CONFIRMED by William, 2026-11-14.** This is the process for all
 > content from here on; he expects it to change in small ways as it is used,
@@ -202,7 +202,12 @@ else is a **phrasing flag**, carrying the reviewer's nearest version.
 **Pass A2 — Say it yourself, on a second model.** *On trial since batch 2.*
 *Packet:* pass A's packet, unchanged, with a short section at the end fixing
 the answer format (one line per id: characters, jyutping, an optional second
-version). The author delivers it as a text file.
+version), **as plain lines inside one code block, not a table** — batch 8's reply
+came as tables and lost a row per lesson and every second version in copying;
+batches 8b and 9's code block arrived intact. The author delivers it as a text
+file. A large batch may go in two halves, each a whole number of lessons, and
+**the line count is checked before comparing**: batch 9's half 2 skipped a
+whole chat, recovered with a one-line follow-up in the same chat.
 *How it is run:* William opens a **new, empty chat** with an AI that is not
 Claude, pastes or uploads the file, and brings the reply back as text or a
 file. **The record says ChatGPT, free tier, unless William says otherwise**

@@ -302,170 +302,270 @@
               "e": "friends"
             }
           ]
+        },
+        {
+          "sid": "pronouns-t1-s09",
+          "c": "呢個係佢嘅。",
+          "j": "ni1 go3 hai6 keoi5 ge3.",
+          "e": "This one is his.",
+          "note": "<strong>佢嘅</strong> (keoi5 ge3) is \"his\", \"hers\" or \"its\" — 佢 (keoi5) with 嘅 (ge3), just like 我嘅 (ngo5 ge3) and 你嘅 (nei5 ge3).",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "佢嘅",
+              "j": "keoi5 ge3",
+              "e": "his"
+            }
+          ]
+        },
+        {
+          "sid": "pronouns-t1-s10",
+          "c": "你哋好！",
+          "j": "nei5 dei6 hou2!",
+          "e": "Hi, all of you!",
+          "note": "<strong>你哋</strong> (nei5 dei6) is \"you\" for more than one person. 你哋好 (nei5 dei6 hou2) says hello to two or more people at once, as 你好 (nei5 hou2) does to one.",
+          "bd": [
+            {
+              "c": "你哋",
+              "j": "nei5 dei6",
+              "e": "you (more than one)"
+            },
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "good"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Meeting someone",
+        "title": "Whose bag?",
         "speakers": [
-          "Someone",
+          "Friend",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "我係阿明。",
-            "j": "ngo5 hai6 aa3 ming4.",
-            "e": "I'm Ah Ming.",
+            "c": "呢個袋係唔係你嘅呀？",
+            "j": "ni1 go3 doi2 hai6 m4 hai6 nei5 ge3 aa3?",
+            "e": "Is this bag yours?",
             "bd": [
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
+                "c": "呢個袋",
+                "j": "ni1 go3 doi2",
+                "e": "this bag"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "am"
+                "c": "係唔係",
+                "j": "hai6 m4 hai6",
+                "e": "is it or not"
               },
               {
-                "c": "阿明",
-                "j": "aa3 ming4",
-                "e": "Ah Ming"
+                "c": "你嘅",
+                "j": "nei5 ge3",
+                "e": "yours"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我係阿玲。",
-            "j": "ngo5 hai6 aa3 ling4.",
-            "e": "I'm Ah Ling.",
+            "c": "唔係。係唔係你嘅呀？",
+            "j": "m4 hai6. hai6 m4 hai6 nei5 ge3 aa3?",
+            "e": "No. Is it yours?",
             "bd": [
               {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
+                "c": "唔係",
+                "j": "m4 hai6",
+                "e": "no"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "am"
+                "c": "係唔係",
+                "j": "hai6 m4 hai6",
+                "e": "is it"
               },
               {
-                "c": "阿玲",
-                "j": "aa3 ling4",
-                "e": "Ah Ling"
+                "c": "你嘅",
+                "j": "nei5 ge3",
+                "e": "yours"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "佢係我嘅朋友阿華。",
-            "j": "keoi5 hai6 ngo5 ge3 pang4 jau5 aa3 waa4.",
-            "e": "She's my friend Ah Wah.",
+            "c": "都唔係我嘅。",
+            "j": "dou1 m4 hai6 ngo5 ge3.",
+            "e": "It's not mine either.",
             "bd": [
               {
-                "c": "佢",
-                "j": "keoi5",
-                "e": "she"
+                "c": "都",
+                "j": "dou1",
+                "e": "either"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "is"
+                "c": "唔係",
+                "j": "m4 hai6",
+                "e": "isn't"
               },
               {
                 "c": "我嘅",
                 "j": "ngo5 ge3",
-                "e": "my"
-              },
-              {
-                "c": "朋友",
-                "j": "pang4 jau5",
-                "e": "friend"
-              },
-              {
-                "c": "阿華",
-                "j": "aa3 waa4",
-                "e": "Ah Wah"
+                "e": "mine"
               }
             ]
           },
           {
             "u": true,
-            "c": "你哋係朋友？",
-            "j": "nei5 dei6 hai6 pang4 jau5?",
-            "e": "You two are friends?",
+            "c": "係唔係佢哋嘅呀？",
+            "j": "hai6 m4 hai6 keoi5 dei6 ge3 aa3?",
+            "e": "Is it theirs?",
             "bd": [
               {
-                "c": "你哋",
-                "j": "nei5 dei6",
-                "e": "you two"
+                "c": "係唔係",
+                "j": "hai6 m4 hai6",
+                "e": "is it"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "are"
+                "c": "佢哋",
+                "j": "keoi5 dei6",
+                "e": "them"
               },
               {
-                "c": "朋友",
-                "j": "pang4 jau5",
-                "e": "friends"
+                "c": "嘅",
+                "j": "ge3",
+                "e": "'s"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "係！我哋係朋友。",
-            "j": "hai6! ngo5 dei6 hai6 pang4 jau5.",
-            "e": "Yes! We're friends.",
+            "c": "係喎！係佢哋嘅。",
+            "j": "hai6 wo3! hai6 keoi5 dei6 ge3.",
+            "e": "Oh, yes! It's theirs.",
             "bd": [
+              {
+                "c": "係喎",
+                "j": "hai6 wo3",
+                "e": "oh, yes"
+              },
               {
                 "c": "係",
                 "j": "hai6",
-                "e": "yes"
+                "e": "it is"
               },
+              {
+                "c": "佢哋",
+                "j": "keoi5 dei6",
+                "e": "them"
+              },
+              {
+                "c": "嘅",
+                "j": "ge3",
+                "e": "'s"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "佢哋走咗喇！",
+            "j": "keoi5 dei6 zau2 zo2 laa3!",
+            "e": "They've gone!",
+            "bd": [
+              {
+                "c": "佢哋",
+                "j": "keoi5 dei6",
+                "e": "they"
+              },
+              {
+                "c": "走咗",
+                "j": "zau2 zo2",
+                "e": "have left"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              }
+            ]
+          },
+          {
+            "c": "我哋快啲追佢哋吖！",
+            "j": "ngo5 dei6 faai3 di1 zeoi1 keoi5 dei6 aa1!",
+            "e": "Quick — let's go after them!",
+            "bd": [
               {
                 "c": "我哋",
                 "j": "ngo5 dei6",
                 "e": "we"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "are"
+                "c": "快啲",
+                "j": "faai3 di1",
+                "e": "quickly"
               },
               {
-                "c": "朋友",
-                "j": "pang4 jau5",
-                "e": "friends"
+                "c": "追",
+                "j": "zeoi1",
+                "e": "chase"
+              },
+              {
+                "c": "佢哋",
+                "j": "keoi5 dei6",
+                "e": "them"
+              },
+              {
+                "c": "吖",
+                "j": "aa1",
+                "e": "(go on)"
               }
             ]
           },
           {
             "u": true,
-            "c": "你哋係我嘅朋友！",
-            "j": "nei5 dei6 hai6 ngo5 ge3 pang4 jau5!",
-            "e": "You're my friends!",
+            "c": "好！佢哋喺嗰度。",
+            "j": "hou2! keoi5 dei6 hai2 go2 dou6.",
+            "e": "OK! There they are.",
             "bd": [
               {
-                "c": "你哋",
-                "j": "nei5 dei6",
-                "e": "you"
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
               },
               {
-                "c": "係",
-                "j": "hai6",
-                "e": "are"
+                "c": "佢哋",
+                "j": "keoi5 dei6",
+                "e": "they"
               },
               {
-                "c": "我嘅",
-                "j": "ngo5 ge3",
-                "e": "my"
+                "c": "喺",
+                "j": "hai2",
+                "e": "are at"
               },
               {
-                "c": "朋友",
-                "j": "pang4 jau5",
-                "e": "friends"
+                "c": "嗰度",
+                "j": "go2 dou6",
+                "e": "there"
               }
             ]
           }
@@ -474,5 +574,5 @@
     }
   },
   "_idSeq": 14,
-  "_sidSeq": 8
+  "_sidSeq": 10
 }

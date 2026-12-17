@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-08 · sw.js at v179
+Last updated: 2026-12-17 · sw.js at v180
 
-## Now — the tier-1 retrofit, batch 8b next
+## Now — the tier-1 retrofit is complete (v180); the tier-2 rounds are next
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -19,23 +19,27 @@ packet run through a second company's AI by William, by hand** — on trial.
 Since v172 pass B also checks each learner line's English as a Recall prompt
 (tier-1 spec rule 8).
 
-**Batch 8 is released at v179** (approved 2026-12-08): Asking Questions,
-Sentence Particles and Verb Tense — the first grammar lessons, run as three.
-William's three rulings: Particles 5 becomes 係咩？ (hai6 me1?); Tense chat 6
-and 8 take 出緊嚟 (ceot1 gan2 lai4); and the Tense word 剛剛 (gong1 gong1)
-becomes 啱啱 (ngaam1 ngaam1). Record: `docs/review/2026-12-07-batch-8-review.md`.
+**Batches 8b and 9 are released at v180** (approved 2026-12-17, as settled,
+no rulings): Modal Verbs, Comparisons, Me You & Them, Food & Dishes and Days &
+Time — the last five tier-1 lessons, run as one batch. 15 new sentences, 5
+changed at scoping (Modals 3, Food 5, Days & Time 7, 8 and 9), five chats
+rebuilt; on review, seven new chat lines and one English gloss changed.
+Record: `docs/review/2026-12-17-batch-8b-9-review.md`.
 **Audio check still to run after the push:**
-`python3 tools/content-batch/audio_release_check.py --base d41e614` — 42 clips.
+`python3 tools/content-batch/audio_release_check.py --base 58b8099` — 60 clips.
 
+Batch 8 (v179): audio check done 2026-12-08, 42 of 42 clips.
 Batch 7 (v178): audio check done 2026-12-07, 67 of 67 clips.
 
-**44 of 52 lessons meet the lesson rules; 8 remain — 5 tier-1, and the
+**49 of 52 lessons meet the lesson rules — every tier-1 lesson. 3 remain: the
 tier-2 rounds of `feelings`, `greetings` and `numbers`.**
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks batch 8b:**
+**Waiting on William — none of it blocks the tier-2 rounds:**
+- **Device QA of v180** — the five lessons, and Modals 3, Food 5 and Days & Time
+  7, 8 and 9 with their new audio.
 - **Device QA of v179** — the three lessons; Questions 5 and Particles 5 with
   their new audio; and the word 啱啱 (ngaam1 ngaam1) with its new clip, in the
   Tense word list and its quiz.
@@ -63,8 +67,8 @@ decision):
 | 6 — released v177 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Done |
 | 7 — released v178 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Done |
 | 8 — released v179 | Asking Questions, Sentence Particles, Verb Tense | Done — the first grammar lessons, run as three |
-| **8b — next** | Modal Verbs, Comparisons | Modals needs 10 sentences and an 8-line chat, has a 15-character chat line, and shares 要 (jiu3) and 會 (wui5) with Tense — keep its lines distinct from Tense's. **Modals 3 and Sports 7 are the same sentence**, 我唔識游水。 (ngo5 m4 sik1 jau4 seoi2.) — settle it there. Comparisons teaches 啲 (di1), which the filler rule treats as noise: compare it by hand, as batch 8 did its particles |
-| 9 | Me, You & Them, Food & Dishes, Days & Time | The larger ones — 14, 11 and 18 words; Days & Time has the corpus's only over-length sentence |
+| 8b — released v180 | Modal Verbs, Comparisons | Modals needs 10 sentences and an 8-line chat, has a 15-character chat line, and shares 要 (jiu3) and 會 (wui5) with Tense — keep its lines distinct from Tense's. **Modals 3 and Sports 7 are the same sentence**, 我唔識游水。 (ngo5 m4 sik1 jau4 seoi2.) — settle it there. Comparisons teaches 啲 (di1), which the filler rule treats as noise: compare it by hand, as batch 8 did its particles |
+| 9 — released v180 | Me, You & Them, Food & Dishes, Days & Time | Done — run with 8b as one batch of five |
 
 **The filler rule is permanent (William, 2026-12-02)** — playbook §4. An
 agreement whose only point is adding or dropping 唔該 (m4 goi1), a pronoun, 啲
@@ -112,7 +116,17 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
   every second version** — check the line count before comparing (BACKLOG).
 - **In a grammar lesson, compare its own small words by hand.** `compare.py`
   and the filler rule set final particles and 啲 (di1) aside; in Sentence
-  Particles they are the lesson (batch 8 review §2).
+  Particles they are the lesson (batch 8 review §2). Its particle list also
+  holds 嘅 (ge3), and the filler list 唔該 (m4 goi1) — in batches 8b and 9 the
+  hand reading changed three outcomes (review §2).
+- **Batches 8b and 9: 4 purpose-led agreements in 87 lines**, from 13% in
+  batches 7 and 8. Describing the act, where the line's word is not the English
+  word's ordinary translation, held on both thanks lines it was used on. Two
+  limits (review §6, BACKLOG): the description must not use a content word of
+  its own ("helping" gave 幫手 (bong1 sau2)), and in a pronoun lesson the
+  purpose names the owner plainly — "your" and "his" were read both ways.
+- **A2 as plain lines in one code block worked** (playbook §3, `packets.py`
+  since v180). Batch 9's half 2 still skipped a whole chat: count the lines.
 - Check each learner line's English as a Recall prompt before the review
   (rule 8), and read pass B's literal translation against it after.
 - Read every failure line of `content-report.js --check`, not only the count.
@@ -128,7 +142,7 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
 - Whether pass A2 is right more often than Claude, as opposed to merely
   different (BACKLOG, Content).
 
-**Next candidate work (everything else):** saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
+**Next candidate work (everything else):** the tier-2 rounds of `feelings`, `greetings` and `numbers` (5 sentences, 4 words — CONTENT_SPEC_TIER2.md), and Greetings tier 1's two William lines with them; saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
 for the standing checks, the 142 Check B structural candidates from
 `dup-css.js` (needs William's judgement), the 4 remaining Check A rule-splits,
 the open particle-rule question, and the `char-jyutping.json` coverage

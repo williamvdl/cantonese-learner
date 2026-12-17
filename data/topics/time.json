@@ -269,44 +269,44 @@
         },
         {
           "sid": "time-t1-s07",
-          "c": "今年係我第一年學廣東話。",
-          "j": "gam1 nin4 hai6 ngo5 dai6 jat1 nin4 hok6 gwong2 dung1 waa2.",
-          "e": "This year is my first year learning Cantonese.",
-          "note": "年 (nin4) \"year\" follows the same logic: 今年 (gam1 nin4) \"this year\", 去年 (heoi3 nin4) \"last year\" (not in the word list but useful), 明年 (ming4 nin4) \"next year\". Numbers + 年 (nin4) give the calendar year.",
+          "c": "我喺香港住咗三年。",
+          "j": "ngo5 hai2 hoeng1 gong2 zyu6 zo2 saam1 nin4.",
+          "e": "I've lived in Hong Kong for three years.",
+          "note": "<strong>年</strong> (nin4) is \"year\". A number before it counts years: 三年 (saam1 nin4) \"three years\". It also makes 今年 (gam1 nin4) \"this year\".",
           "bd": [
-            {
-              "c": "今年",
-              "j": "gam1 nin4",
-              "e": "this year"
-            },
-            {
-              "c": "係",
-              "j": "hai6",
-              "e": "is"
-            },
             {
               "c": "我",
               "j": "ngo5",
-              "e": "my"
+              "e": "I"
             },
             {
-              "c": "第一年",
-              "j": "dai6 jat1 nin4",
-              "e": "first year"
+              "c": "喺",
+              "j": "hai2",
+              "e": "in"
             },
             {
-              "c": "學廣東話",
-              "j": "hok6 gwong2 dung1 waa2",
-              "e": "learning Cantonese"
+              "c": "香港",
+              "j": "hoeng1 gong2",
+              "e": "Hong Kong"
+            },
+            {
+              "c": "住咗",
+              "j": "zyu6 zo2",
+              "e": "have lived"
+            },
+            {
+              "c": "三年",
+              "j": "saam1 nin4",
+              "e": "three years"
             }
           ]
         },
         {
           "sid": "time-t1-s08",
-          "c": "上個月好忙，下個月應該好啲。",
-          "j": "soeng6 go3 jyut6 hou2 mong4, haa6 go3 jyut6 jing1 goi1 hou2 di1.",
-          "e": "Last month was hectic — next month should be better.",
-          "note": "上個月 (soeng6 go3 jyut6) \"last month\" and <b>下個月</b> (haa6 go3 jyut6) \"next month\" follow the same 上/下 (soeng6/haa6) \"above/below\" logic as 上個星期/下個星期 (soeng6 go3 sing1 kei4/haa6 go3 sing1 kei4) \"last/next week\". A consistent Cantonese pattern.",
+          "c": "上個月好忙。",
+          "j": "soeng6 go3 jyut6 hou2 mong4.",
+          "e": "Last month was very busy.",
+          "note": "<strong>上個月</strong> (soeng6 go3 jyut6) is \"last month\" and 下個月 (haa6 go3 jyut6) \"next month\": 上 (soeng6) \"up\" for before, 下 (haa6) \"down\" for after. 上個星期 (soeng6 go3 sing1 kei4) \"last week\" works the same way.",
           "bd": [
             {
               "c": "上個月",
@@ -317,30 +317,21 @@
               "c": "好忙",
               "j": "hou2 mong4",
               "e": "very busy"
-            },
-            {
-              "c": "下個月",
-              "j": "haa6 go3 jyut6",
-              "e": "next month"
-            },
-            {
-              "c": "應該",
-              "j": "jing1 goi1",
-              "e": "should"
-            },
-            {
-              "c": "好啲",
-              "j": "hou2 di1",
-              "e": "better"
             }
           ]
         },
         {
           "sid": "time-t1-s09",
-          "c": "我星期二同星期三上班，星期四同星期五放假。",
-          "j": "ngo5 sing1 kei4 ji6 tung4 sing1 kei4 saam1 soeng5 baan1, sing1 kei4 sei3 tung4 sing1 kei4 ng5 fong3 gaa3.",
-          "e": "I work Tuesday and Wednesday, and have Thursday and Friday off.",
+          "c": "我星期二同星期三返工。",
+          "j": "ngo5 sing1 kei4 ji6 tung4 sing1 kei4 saam1 faan1 gung1.",
+          "e": "I work on Tuesdays and Wednesdays.",
+          "note": "<strong>星期二</strong> (sing1 kei4 ji6) is Tuesday and 星期三 (sing1 kei4 saam1) Wednesday — week-two, week-three. 返工 (faan1 gung1) is the everyday \"go to work\".",
           "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
             {
               "c": "星期二",
               "j": "sing1 kei4 ji6",
@@ -357,68 +348,191 @@
               "e": "Wednesday"
             },
             {
-              "c": "上班",
-              "j": "soeng5 baan1",
-              "e": "work"
-            },
+              "c": "返工",
+              "j": "faan1 gung1",
+              "e": "go to work"
+            }
+          ]
+        },
+        {
+          "sid": "time-t1-s10",
+          "c": "星期四見！",
+          "j": "sing1 kei4 sei3 gin3!",
+          "e": "See you on Thursday!",
+          "note": "<strong>星期四</strong> (sing1 kei4 sei3) is Thursday. A day and 見 (gin3) is \"see you then\": 星期四見 (sing1 kei4 sei3 gin3), like 聽日見 (ting1 jat6 gin3) \"see you tomorrow\".",
+          "bd": [
             {
               "c": "星期四",
               "j": "sing1 kei4 sei3",
               "e": "Thursday"
             },
             {
-              "c": "星期五",
-              "j": "sing1 kei4 ng5",
-              "e": "Friday"
-            },
-            {
-              "c": "放假",
-              "j": "fong3 gaa3",
-              "e": "day off"
+              "c": "見",
+              "j": "gin3",
+              "e": "see you"
             }
           ]
         }
       ],
       "convo": {
-        "title": "Making weekend plans",
+        "title": "Grandma's birthday",
         "speakers": [
-          "Friend",
+          "Sister",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "今個週末你有冇空？",
-            "j": "gam1 go3 zau1 mut6 nei5 jau5 mou5 hung1?",
-            "e": "Are you free this weekend?",
+            "u": true,
+            "c": "嫲嫲生日係幾月幾號呀？",
+            "j": "maa4 maa4 saang1 jat6 hai6 gei2 jyut6 gei2 hou6 aa3?",
+            "e": "What's the date of Grandma's birthday?",
             "bd": [
               {
-                "c": "今個",
-                "j": "gam1 go3",
-                "e": "this (one)"
+                "c": "嫲嫲",
+                "j": "maa4 maa4",
+                "e": "Grandma"
               },
               {
-                "c": "週末",
-                "j": "zau1 mut6",
-                "e": "weekend"
+                "c": "生日",
+                "j": "saang1 jat6",
+                "e": "birthday"
               },
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
+                "c": "係",
+                "j": "hai6",
+                "e": "is"
               },
               {
-                "c": "有冇空",
-                "j": "jau5 mou5 hung1",
-                "e": "free or not? (have time?)"
+                "c": "幾月幾號",
+                "j": "gei2 jyut6 gei2 hou6",
+                "e": "which month, which day"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "下個月十二號，係星期五。",
+            "j": "haa6 go3 jyut6 sap6 ji6 hou6, hai6 sing1 kei4 ng5.",
+            "e": "The twelfth of next month — it's a Friday.",
+            "bd": [
+              {
+                "c": "下個月",
+                "j": "haa6 go3 jyut6",
+                "e": "next month"
+              },
+              {
+                "c": "十二號",
+                "j": "sap6 ji6 hou6",
+                "e": "the twelfth"
+              },
+              {
+                "c": "係",
+                "j": "hai6",
+                "e": "it's"
+              },
+              {
+                "c": "星期五",
+                "j": "sing1 kei4 ng5",
+                "e": "Friday"
               }
             ]
           },
           {
             "u": true,
-            "c": "星期六得，星期日唔得。",
-            "j": "sing1 kei4 luk6 dak1, sing1 kei4 jat6 m4 dak1.",
-            "e": "Saturday is fine, Sunday I can't.",
+            "c": "星期五夜晚，好唔好呀？",
+            "j": "sing1 kei4 ng5 je6 maan5, hou2 m4 hou2 aa3?",
+            "e": "Friday night — how's that?",
+            "bd": [
+              {
+                "c": "星期五",
+                "j": "sing1 kei4 ng5",
+                "e": "Friday"
+              },
+              {
+                "c": "夜晚",
+                "j": "je6 maan5",
+                "e": "night"
+              },
+              {
+                "c": "好唔好",
+                "j": "hou2 m4 hou2",
+                "e": "is that OK"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "c": "星期五我要加班呀。",
+            "j": "sing1 kei4 ng5 ngo5 jiu3 gaa1 baan1 aa3.",
+            "e": "I'm working overtime on Friday.",
+            "bd": [
+              {
+                "c": "星期五",
+                "j": "sing1 kei4 ng5",
+                "e": "on Friday"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "要",
+                "j": "jiu3",
+                "e": "have to"
+              },
+              {
+                "c": "加班",
+                "j": "gaa1 baan1",
+                "e": "work overtime"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "咁星期六夜晚呢？",
+            "j": "gam2 sing1 kei4 luk6 je6 maan5 ne1?",
+            "e": "What about Saturday night, then?",
+            "bd": [
+              {
+                "c": "咁",
+                "j": "gam2",
+                "e": "then"
+              },
+              {
+                "c": "星期六",
+                "j": "sing1 kei4 luk6",
+                "e": "Saturday"
+              },
+              {
+                "c": "夜晚",
+                "j": "je6 maan5",
+                "e": "night"
+              },
+              {
+                "c": "呢",
+                "j": "ne1",
+                "e": "(what about?)"
+              }
+            ]
+          },
+          {
+            "c": "星期六冇問題！",
+            "j": "sing1 kei4 luk6 mou5 man6 tai4!",
+            "e": "Saturday's no problem!",
             "bd": [
               {
                 "c": "星期六",
@@ -426,88 +540,27 @@
                 "e": "Saturday"
               },
               {
-                "c": "得",
-                "j": "dak1",
-                "e": "ok / can do"
-              },
-              {
-                "c": "星期日",
-                "j": "sing1 kei4 jat6",
-                "e": "Sunday"
-              },
-              {
-                "c": "唔得",
-                "j": "m4 dak1",
-                "e": "not ok / can't"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "星期六朝早幾點見？",
-            "j": "sing1 kei4 luk6 ziu1 zou2 gei2 dim2 gin3?",
-            "e": "What time shall we meet Saturday morning?",
-            "bd": [
-              {
-                "c": "星期六",
-                "j": "sing1 kei4 luk6",
-                "e": "Saturday"
-              },
-              {
-                "c": "朝早",
-                "j": "ziu1 zou2",
-                "e": "morning"
-              },
-              {
-                "c": "幾點",
-                "j": "gei2 dim2",
-                "e": "what time"
-              },
-              {
-                "c": "見",
-                "j": "gin3",
-                "e": "meet / see"
+                "c": "冇問題",
+                "j": "mou5 man6 tai4",
+                "e": "no problem"
               }
             ]
           },
           {
             "u": true,
-            "c": "得唔得朝早十點見？",
-            "j": "dak1 m4 dak1 ziu1 zou2 sap6 dim2 gin3?",
-            "e": "Is it OK to meet at 10am?",
+            "c": "好，我聽日訂位。",
+            "j": "hou2, ngo5 ting1 jat6 deng6 wai2.",
+            "e": "OK — I'll book a table tomorrow.",
             "bd": [
               {
-                "c": "得唔得",
-                "j": "dak1 m4 dak1",
-                "e": "is it OK?"
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
               },
               {
-                "c": "朝早",
-                "j": "ziu1 zou2",
-                "e": "morning"
-              },
-              {
-                "c": "十點",
-                "j": "sap6 dim2",
-                "e": "10 o'clock"
-              },
-              {
-                "c": "見",
-                "j": "gin3",
-                "e": "meet"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "好呀！聽日見！",
-            "j": "hou2 aa3! ting1 jat6 gin3!",
-            "e": "Great! See you tomorrow!",
-            "bd": [
-              {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "great / sounds good"
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
               },
               {
                 "c": "聽日",
@@ -515,37 +568,26 @@
                 "e": "tomorrow"
               },
               {
-                "c": "見",
-                "j": "gin3",
-                "e": "see / meet"
+                "c": "訂位",
+                "j": "deng6 wai2",
+                "e": "book a table"
               }
             ]
           },
           {
-            "u": true,
-            "c": "好呀！聽日朝早見！",
-            "j": "hou2 aa3! ting1 jat6 ziu1 zou2 gin3!",
-            "e": "Sure! See you tomorrow morning!",
+            "c": "好呀，唔該晒！",
+            "j": "hou2 aa3, m4 goi1 saai3!",
+            "e": "Great — thanks so much!",
             "bd": [
               {
                 "c": "好呀",
                 "j": "hou2 aa3",
-                "e": "sure"
+                "e": "great"
               },
               {
-                "c": "聽日",
-                "j": "ting1 jat6",
-                "e": "tomorrow"
-              },
-              {
-                "c": "朝早",
-                "j": "ziu1 zou2",
-                "e": "morning"
-              },
-              {
-                "c": "見",
-                "j": "gin3",
-                "e": "see / meet"
+                "c": "唔該晒",
+                "j": "m4 goi1 saai3",
+                "e": "thanks so much"
               }
             ]
           }
@@ -554,5 +596,5 @@
     }
   },
   "_idSeq": 18,
-  "_sidSeq": 9
+  "_sidSeq": 10
 }

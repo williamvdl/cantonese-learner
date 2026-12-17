@@ -144,10 +144,10 @@
         },
         {
           "sid": "modals-t1-s03",
-          "c": "我唔識游水。",
-          "j": "ngo5 m4 sik1 jau4 seoi2.",
-          "e": "I don't know how to swim.",
-          "note": "識 (sik1) here is \"know how to (do a skill)\" — 唔識游水 (m4 sik1 jau4 seoi2) \"can't swim / don't know how to\". 游水 (jau4 seoi2) is the Cantonese \"to swim\" (literally \"swim-water\").",
+          "c": "我唔識揸車。",
+          "j": "ngo5 m4 sik1 zaa1 ce1.",
+          "e": "I can't drive.",
+          "note": "<strong>唔識</strong> (m4 sik1) is \"don't know how to\", for a skill you never learned: 唔識揸車 (m4 sik1 zaa1 ce1) \"can't drive\". 揸車 (zaa1 ce1) is \"drive\", literally \"hold the car\".",
           "bd": [
             {
               "c": "我",
@@ -160,9 +160,9 @@
               "e": "don't know how to"
             },
             {
-              "c": "游水",
-              "j": "jau4 seoi2",
-              "e": "swim"
+              "c": "揸車",
+              "j": "zaa1 ce1",
+              "e": "drive"
             }
           ]
         },
@@ -222,97 +222,238 @@
               "e": "coffee"
             }
           ]
+        },
+        {
+          "sid": "modals-t1-s14",
+          "c": "我識講少少廣東話。",
+          "j": "ngo5 sik1 gong2 siu2 siu2 gwong2 dung1 waa2.",
+          "e": "I can speak a little Cantonese.",
+          "note": "<strong>識</strong> (sik1) is \"know how to\", for something learned, like a language. Put 唔 (m4) in front for the opposite: 唔識 (m4 sik1).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "識",
+              "j": "sik1",
+              "e": "know how to"
+            },
+            {
+              "c": "講",
+              "j": "gong2",
+              "e": "speak"
+            },
+            {
+              "c": "少少",
+              "j": "siu2 siu2",
+              "e": "a little"
+            },
+            {
+              "c": "廣東話",
+              "j": "gwong2 dung1 waa2",
+              "e": "Cantonese"
+            }
+          ]
+        },
+        {
+          "sid": "modals-t1-s15",
+          "c": "你應該早啲瞓。",
+          "j": "nei5 jing1 goi1 zou2 di1 fan3.",
+          "e": "You should go to bed earlier.",
+          "note": "<strong>應該</strong> (jing1 goi1) \"should\" goes before the verb, like the other modals: 應該早啲瞓 (jing1 goi1 zou2 di1 fan3) \"should sleep earlier\".",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "應該",
+              "j": "jing1 goi1",
+              "e": "should"
+            },
+            {
+              "c": "早啲",
+              "j": "zou2 di1",
+              "e": "earlier"
+            },
+            {
+              "c": "瞓",
+              "j": "fan3",
+              "e": "go to bed"
+            }
+          ]
+        },
+        {
+          "sid": "modals-t1-s16",
+          "c": "我唔想返工。",
+          "j": "ngo5 m4 soeng2 faan1 gung1.",
+          "e": "I don't want to go to work.",
+          "note": "<strong>唔想</strong> (m4 soeng2) is \"don't want to\" — 想 (soeng2) \"want to\" with 唔 (m4) in front.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔想",
+              "j": "m4 soeng2",
+              "e": "don't want to"
+            },
+            {
+              "c": "返工",
+              "j": "faan1 gung1",
+              "e": "go to work"
+            }
+          ]
+        },
+        {
+          "sid": "modals-t1-s17",
+          "c": "需唔需要幫手呀？",
+          "j": "seoi1 m4 seoi1 jiu3 bong1 sau2 aa3?",
+          "e": "Do you need a hand?",
+          "note": "<strong>需要</strong> (seoi1 jiu3) is \"need\". Split it round 唔 (m4) to ask: 需唔需要 (seoi1 m4 seoi1 jiu3) \"do you need…?\". You'll hear it from shop staff offering help.",
+          "bd": [
+            {
+              "c": "需唔需要",
+              "j": "seoi1 m4 seoi1 jiu3",
+              "e": "do you need"
+            },
+            {
+              "c": "幫手",
+              "j": "bong1 sau2",
+              "e": "help"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question particle)"
+            }
+          ]
+        },
+        {
+          "sid": "modals-t1-s18",
+          "c": "呢度唔可以食煙。",
+          "j": "ni1 dou6 m4 ho2 ji5 sik6 jin1.",
+          "e": "You can't smoke here.",
+          "note": "<strong>唔可以</strong> (m4 ho2 ji5) is \"may not, not allowed to\". 食煙 (sik6 jin1) is \"smoke\" — literally \"eat smoke\".",
+          "bd": [
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "唔可以",
+              "j": "m4 ho2 ji5",
+              "e": "not allowed to"
+            },
+            {
+              "c": "食煙",
+              "j": "sik6 jin1",
+              "e": "smoke"
+            }
+          ]
         }
       ],
       "convo": {
-        "title": "Learning to swim",
+        "title": "Six floors up",
         "speakers": [
-          "Friend",
+          "Neighbour",
           "You"
         ],
         "lines": [
           {
-            "u": false,
-            "c": "你聽日想做咩呀？",
-            "j": "nei5 ting1 jat6 soeng2 zou6 me1 aa3?",
-            "e": "What do you want to do tomorrow?",
+            "c": "好重呀！",
+            "j": "hou2 cung5 aa3!",
+            "e": "It's so heavy!",
             "bd": [
               {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
-              },
-              {
-                "c": "聽日",
-                "j": "ting1 jat6",
-                "e": "tomorrow"
-              },
-              {
-                "c": "想",
-                "j": "soeng2",
-                "e": "want to"
-              },
-              {
-                "c": "做咩",
-                "j": "zou6 me1",
-                "e": "do what"
+                "c": "好重",
+                "j": "hou2 cung5",
+                "e": "very heavy"
               },
               {
                 "c": "呀",
                 "j": "aa3",
-                "e": "(particle)"
+                "e": "(you see)"
               }
             ]
           },
           {
             "u": true,
-            "c": "我想學游水，我仲未識游。",
-            "j": "ngo5 soeng2 hok6 jau4 seoi2, ngo5 zung6 mei6 sik1 jau4.",
-            "e": "I want to learn to swim — I still can't.",
+            "c": "我幫你拎吖。",
+            "j": "ngo5 bong1 nei5 ling1 aa1.",
+            "e": "Let me carry it for you.",
             "bd": [
-              {
-                "c": "我想",
-                "j": "ngo5 soeng2",
-                "e": "I want to"
-              },
-              {
-                "c": "學",
-                "j": "hok6",
-                "e": "learn"
-              },
-              {
-                "c": "游水",
-                "j": "jau4 seoi2",
-                "e": "swim"
-              },
               {
                 "c": "我",
                 "j": "ngo5",
                 "e": "I"
               },
               {
-                "c": "仲未",
-                "j": "zung6 mei6",
-                "e": "still not yet"
+                "c": "幫你",
+                "j": "bong1 nei5",
+                "e": "for you"
               },
               {
-                "c": "識",
-                "j": "sik1",
-                "e": "know how to (a skill)"
+                "c": "拎",
+                "j": "ling1",
+                "e": "carry"
               },
               {
-                "c": "游",
-                "j": "jau4",
-                "e": "swim"
+                "c": "吖",
+                "j": "aa1",
+                "e": "(go on)"
               }
             ]
           },
           {
-            "u": false,
-            "c": "我可以教你！",
-            "j": "ngo5 ho2 ji5 gaau3 nei5!",
-            "e": "I can teach you!",
+            "c": "唔使喇，我自己得㗎。",
+            "j": "m4 sai2 laa3, ngo5 zi6 gei2 dak1 gaa3.",
+            "e": "No need — I can manage myself.",
             "bd": [
+              {
+                "c": "唔使",
+                "j": "m4 sai2",
+                "e": "no need"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              },
+              {
+                "c": "我自己",
+                "j": "ngo5 zi6 gei2",
+                "e": "by myself"
+              },
+              {
+                "c": "得",
+                "j": "dak1",
+                "e": "can manage"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔緊要，我可以幫你拎上去。",
+            "j": "m4 gan2 jiu3, ngo5 ho2 ji5 bong1 nei5 ling1 soeng5 heoi3.",
+            "e": "It's fine — I can carry it up for you.",
+            "bd": [
+              {
+                "c": "唔緊要",
+                "j": "m4 gan2 jiu3",
+                "e": "it's fine"
+              },
               {
                 "c": "我",
                 "j": "ngo5",
@@ -324,123 +465,41 @@
                 "e": "can"
               },
               {
-                "c": "教你",
-                "j": "gaau3 nei5",
-                "e": "teach you"
+                "c": "幫你",
+                "j": "bong1 nei5",
+                "e": "for you"
+              },
+              {
+                "c": "拎上去",
+                "j": "ling1 soeng5 heoi3",
+                "e": "carry it up"
               }
             ]
           },
           {
-            "u": true,
-            "c": "真係？你聽日可唔可以教我？",
-            "j": "zan1 hai6? nei5 ting1 jat6 ho2 m4 ho2 ji5 gaau3 ngo5?",
-            "e": "Really? Could you teach me tomorrow?",
+            "c": "我住六樓，你會好攰㗎。",
+            "j": "ngo5 zyu6 luk6 lau2, nei5 wui5 hou2 gui6 gaa3.",
+            "e": "I live on the sixth floor — you'll be worn out.",
             "bd": [
-              {
-                "c": "真係",
-                "j": "zan1 hai6",
-                "e": "really"
-              },
-              {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
-              },
-              {
-                "c": "聽日",
-                "j": "ting1 jat6",
-                "e": "tomorrow"
-              },
-              {
-                "c": "可唔可以",
-                "j": "ho2 m4 ho2 ji5",
-                "e": "can or can't (could you)"
-              },
-              {
-                "c": "教",
-                "j": "gaau3",
-                "e": "teach"
-              },
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "me"
-              }
-            ]
-          },
-          {
-            "u": false,
-            "c": "可以呀，不過要好早去，你應該早啲瞓。",
-            "j": "ho2 ji5 aa3, bat1 gwo3 jiu3 hou2 zou2 heoi3, nei5 jing1 goi1 zou2 di1 fan3.",
-            "e": "Sure, but we have to go really early — you should get to bed early.",
-            "bd": [
-              {
-                "c": "可以呀",
-                "j": "ho2 ji5 aa3",
-                "e": "sure (I can)"
-              },
-              {
-                "c": "不過",
-                "j": "bat1 gwo3",
-                "e": "but"
-              },
-              {
-                "c": "要",
-                "j": "jiu3",
-                "e": "have to"
-              },
-              {
-                "c": "好早",
-                "j": "hou2 zou2",
-                "e": "very early"
-              },
-              {
-                "c": "去",
-                "j": "heoi3",
-                "e": "go"
-              },
-              {
-                "c": "你",
-                "j": "nei5",
-                "e": "you"
-              },
-              {
-                "c": "應該",
-                "j": "jing1 goi1",
-                "e": "should"
-              },
-              {
-                "c": "早啲",
-                "j": "zou2 di1",
-                "e": "earlier"
-              },
-              {
-                "c": "瞓",
-                "j": "fan3",
-                "e": "sleep / go to bed"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "冇問題，我今晚會早啲瞓。",
-            "j": "mou5 man6 tai4, ngo5 gam1 maan5 wui5 zou2 di1 fan3.",
-            "e": "No problem, I'll go to bed early tonight.",
-            "bd": [
-              {
-                "c": "冇問題",
-                "j": "mou5 man6 tai4",
-                "e": "no problem"
-              },
               {
                 "c": "我",
                 "j": "ngo5",
                 "e": "I"
               },
               {
-                "c": "今晚",
-                "j": "gam1 maan5",
-                "e": "tonight"
+                "c": "住",
+                "j": "zyu6",
+                "e": "live"
+              },
+              {
+                "c": "六樓",
+                "j": "luk6 lau2",
+                "e": "sixth floor"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
               },
               {
                 "c": "會",
@@ -448,14 +507,102 @@
                 "e": "will"
               },
               {
-                "c": "早啲",
-                "j": "zou2 di1",
-                "e": "earlier"
+                "c": "好攰",
+                "j": "hou2 gui6",
+                "e": "very tired"
               },
               {
-                "c": "瞓",
-                "j": "fan3",
-                "e": "sleep / go to bed"
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(you know)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我應該做多啲運動。",
+            "j": "ngo5 jing1 goi1 zou6 do1 di1 wan6 dung6.",
+            "e": "I should do more exercise.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "應該",
+                "j": "jing1 goi1",
+                "e": "should"
+              },
+              {
+                "c": "做",
+                "j": "zou6",
+                "e": "do"
+              },
+              {
+                "c": "多啲",
+                "j": "do1 di1",
+                "e": "more"
+              },
+              {
+                "c": "運動",
+                "j": "wan6 dung6",
+                "e": "exercise"
+              }
+            ]
+          },
+          {
+            "c": "唔該晒你！想唔想飲杯茶呀？",
+            "j": "m4 goi1 saai3 nei5! soeng2 m4 soeng2 jam2 bui1 caa4 aa3?",
+            "e": "Thank you so much! Would you like a cup of tea?",
+            "bd": [
+              {
+                "c": "唔該晒",
+                "j": "m4 goi1 saai3",
+                "e": "thanks so much"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "想唔想",
+                "j": "soeng2 m4 soeng2",
+                "e": "would you like to"
+              },
+              {
+                "c": "飲",
+                "j": "jam2",
+                "e": "drink"
+              },
+              {
+                "c": "杯茶",
+                "j": "bui1 caa4",
+                "e": "a cup of tea"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question particle)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好呀，唔該晒！",
+            "j": "hou2 aa3, m4 goi1 saai3!",
+            "e": "Yes please — thanks so much!",
+            "bd": [
+              {
+                "c": "好呀",
+                "j": "hou2 aa3",
+                "e": "yes, OK"
+              },
+              {
+                "c": "唔該晒",
+                "j": "m4 goi1 saai3",
+                "e": "thanks so much"
               }
             ]
           }
@@ -1223,5 +1370,5 @@
       }
     }
   },
-  "_sidSeq": 13
+  "_sidSeq": 18
 }
