@@ -8,6 +8,7 @@ different between the two commits — and sets that beside the audio files the
 commits actually changed. generate-audio.js cannot notice a missed --force run:
 a clip that exists is, to it, a clip that is done. v170 missed one of nine this way.
 Chat clips are named by line position, so a changed line anywhere is that position's clip.
+Checkpoint chats (data/path_convos.json) are covered too, since v181.
 """
 import argparse, json, subprocess
 
@@ -22,6 +23,10 @@ def clips(ref):
             for w in r.get('words', []): out[f"audio/words/{w['id']}.mp3"] = w['c']
             for s in r.get('sentences', []): out[f"audio/sentences/{s['sid']}.mp3"] = s['c']
             for i, l in enumerate(r.get('convo', {}).get('lines', []), 1): out[f"audio/convos/topic-{key}-r{rk}-line{i:02d}.mp3"] = l['c']
+    try: convos = json.loads(git('show', f'{ref}:data/path_convos.json')).get('convos', {})
+    except subprocess.CalledProcessError: convos = {}
+    for ck, cv in convos.items():
+        for i, l in enumerate(cv.get('lines', []), 1): out[f"audio/convos/{ck}-line{i:02d}.mp3"] = l['c']
     return out
 old, new = clips(a.base), clips(a.head)
 expected = {p for p, c in new.items() if old.get(p) != c}

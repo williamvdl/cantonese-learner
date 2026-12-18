@@ -2,6 +2,9 @@
 
     python3 tools/content-batch/verify.py --draft <draft.py> [--repo .]
 
+Reads the draft's lessons (DRAFT) and its checkpoint chats (CHECKPOINTS, if it has any),
+and gives both the same checks.
+
 Prints one line per finding:
   COUNT        characters and jyutping syllables do not line up — always a fault
   BD-TEXT/BD-J the breakdown does not add up to the line — always a fault
@@ -20,7 +23,8 @@ Prints one line per finding:
                to say what the line does, or clear the line with --purpose-ok if the word is harmless
 """
 import argparse, json, os
-from _common import load_draft, han, syllables, purpose_flags, draft_purposes, extra_words, read_topic
+from _common import (load_draft, load_checkpoints, han, syllables, purpose_flags, draft_purposes,
+                     checkpoint_purposes, extra_words, read_topic)
 
 ap = argparse.ArgumentParser(); ap.add_argument('--draft', required=True); ap.add_argument('--repo', default='.')
 ap.add_argument('--purposes', action='store_true', help='print the step-4 purpose reading list instead of the checks')
@@ -44,6 +48,13 @@ if a.purposes:   # step 4's reading list — see the header
             ce = ' '.join(l['e'] for l in D['chat']); c = D['card']
             x = extra_words(' '.join(c[f] for f in ('goal', 'hitch', 'end')), ce)
             print(f"CARD    {', '.join(x) if x else '—'}  (goal, hitch and ending words no chat line's English has)")
+    for cpid, C in load_checkpoints(a.draft).items():
+        print(f"== {C['name']} ({cpid})")
+        for (lid, p), l in zip(checkpoint_purposes(C), C['chat']):
+            x = extra_words(p, l['e']); total += len(x); n += 1
+            print(f"{lid:7} {', '.join(x) if x else '—':32} | {l['e']}\n{'':7} {'':32} | P: {p}")
+        c = C['card']; x = extra_words(' '.join(c[f] for f in ('goal', 'hitch', 'end')), ' '.join(l['e'] for l in C['chat']))
+        print(f"CARD    {', '.join(x) if x else '—'}  (goal, hitch and ending words no chat line's English has)")
     print(f"== {n} purposes, {total} words listed — read each: does the line say this?")
     raise SystemExit(0)
 d = json.load(open(os.path.join(a.repo, 'data', 'char-jyutping.json'), encoding='utf-8'))
@@ -55,16 +66,20 @@ def chk(tag, c, j):
         e = d.get(ch)
         if not e: issues.append((tag, 'NOT-IN-DICT', ch, r))
         elif e['j'] != r: issues.append((tag, 'AMB' if e.get('amb') else 'DIFF', ch, r, e['j']))
-for key, D in load_draft(a.draft).items():
-    lines = D['new'] + [v[0] for v in D['rewrite'].values()] + D.get('chat', [])
+def chk_lines(name, lines, purposes):
+    # Lessons and checkpoint chats get the same checks.
     for i, l in enumerate(lines):
-        tag = f'{key}:{i}'
+        tag = f'{name}:{i}'
         chk(tag, l['c'], l['j'])
         if ''.join(b['c'] for b in l['bd']) != ''.join(han(l['c'])): issues.append((tag, 'BD-TEXT', l['c']))
         if ' '.join(b['j'] for b in l['bd']).split() != syllables(l['j']): issues.append((tag, 'BD-J', l['c']))
         for b in l['bd']: chk(tag + ':bd', b['c'], b['j'])
-    for lid, p in draft_purposes(a.repo, key, D):
+    for lid, p in purposes:
         for w, leads, b in purpose_flags(p): issues.append((lid, 'PURPOSE', f'"{w}" led to {leads} in batch {b}', p))
+for key, D in load_draft(a.draft).items():
+    chk_lines(key, D['new'] + [v[0] for v in D['rewrite'].values()] + D.get('chat', []), draft_purposes(a.repo, key, D))
+for cpid, C in load_checkpoints(a.draft).items():
+    chk_lines(cpid, C['chat'], checkpoint_purposes(C))
 for x in issues: print(x)
 hard = [x for x in issues if x[1] in ('COUNT', 'BD-TEXT', 'BD-J')]
 np = len({x[0] for x in issues if x[1] == 'PURPOSE'})

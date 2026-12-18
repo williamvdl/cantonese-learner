@@ -5,14 +5,18 @@
       "label": "Beginner",
       "icon": "🌱",
       "level": "Beginner",
-      "desc": "Everything you need to function in Cantonese — greetings to emergencies — across 11 themed chapters.",
+      "desc": "Everything you need to function in Cantonese — greetings to emergencies — across 12 themed chapters.",
       "lessons": [
+        {
+          "topic": "greetings",
+          "round": 1
+        },
         {
           "topic": "pronouns",
           "round": 1
         },
         {
-          "topic": "greetings",
+          "topic": "verbs",
           "round": 1
         },
         {
@@ -36,15 +40,19 @@
           "round": 1
         },
         {
+          "topic": "littlewords",
+          "round": 1
+        },
+        {
           "topic": "tense",
           "round": 1
         },
         {
-          "topic": "time",
+          "topic": "classifiers",
           "round": 1
         },
         {
-          "topic": "classifiers",
+          "topic": "time",
           "round": 1
         },
         {
@@ -177,8 +185,9 @@
           "id": "beginner-s1",
           "name": "First Words",
           "topics": [
-            "pronouns",
             "greetings",
+            "pronouns",
+            "verbs",
             "yesno",
             "numbers",
             "phrases"
@@ -195,14 +204,25 @@
           "topics": [
             "questions",
             "particles",
+            "littlewords",
             "tense",
-            "time",
             "classifiers"
           ],
           "checkpoint": {
             "id": "beginner-s2-cp",
             "wordCap": 25,
             "convo": "beginner-s2"
+          }
+        },
+        {
+          "id": "beginner-s12",
+          "name": "Talking About Time",
+          "topics": [
+            "time"
+          ],
+          "checkpoint": {
+            "id": "beginner-s12-cp",
+            "wordCap": 25
           }
         },
         {

@@ -4,48 +4,58 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-18 · sw.js at v180
+Last updated: 2026-12-18 · sw.js at v181
 
-## Now — the opening ramp for stages 1 and 2
+## Now — the opening ramp: P1 shipped at v181, P2 next
 
-**Why (William, 2026-12-18):** reviewing Me You & Them on a device — the
+**Why (William, 2026-12-18):** reviewing Me You & Them on a device — then the
 path's first lesson — its chat felt like a jump: tense and words a first-day
-learner has never met. He asked whether the path should get harder as it goes.
-
-**What the measure found.** `content-report.js --untaught` (new, step 1)
-counts the words in each lesson not yet taught at that point in the path. The
-early lessons are the *least* taught: median 51% of sentence words and 54% of
-chat words untaught in lessons 1–5, 43% and 51% in 6–10, against 28% and 37%
-in 11–41. The main cause is a gap: everyday verbs no lesson teaches as words —
-嚟 (lai4), 去 (heoi3), 坐 (co5), 有 (jau5), 食 (sik6), 叫 (giu3) — plus glue that
-arrives late (喺 (hai2) at lesson 30). Me You & Them's sentences are fine at 9%;
-its chat, my work at v180, is 54%.
-
-**Agreed so far:** a subtle ramp over stages 1–2, written into the tier-1 spec
-as §4.10 and §5.11, ceilings not yet set. Greetings as lesson 1 — but the
-measure shows that, as written, Greetings gets *harder* moved first (67% and
-81% untaught), because it leans on 我 (ngo5) and 你 (nei5); the swap only works
-with Greetings rewritten as set phrases.
-
-**The plan is `docs/PROPOSAL-beginner-path.md` — every decision settled
-(William, 2026-12-18). Read it first.** In short:
-- **Stage 1 · First Words:** Greetings (rewritten for lesson 1), Me You & Them,
-  **Everyday Verbs** (new), Yes/No & Politeness, Numbers, Useful Phrases.
+learner has never met. `content-report.js --untaught` confirmed it: the early
+lessons were the *least* taught, because everyday verbs and glue words were in
+no word list. **The plan is `docs/PROPOSAL-beginner-path.md` — every decision
+settled (William, 2026-12-18). Read it first.** The path it builds:
+- **Stage 1 · First Words:** Greetings, Me You & Them, **Everyday Verbs**,
+  Yes/No & Politeness, Numbers, Useful Phrases.
 - **Stage 2 · Building Sentences:** Asking Questions, Sentence Particles,
-  **Little Words** (new), Verb Tense, Classifiers & Demonstratives.
-- **Stage 3 · Talking About Time** (new stage): **When & How Long** (new — when,
-  the clock, minutes and hours, how long; "hour" is 鐘頭 (zung1 tau4)), and
-  **Days & Dates** — Days & Time reshaped to the calendar.
+  **Little Words**, Verb Tense, Classifiers & Demonstratives.
+- **Stage 3 · Talking About Time:** **When & How Long** (new — when, the clock,
+  minutes and hours, how long; "hour" is 鐘頭 (zung1 tau4)), and **Days &
+  Dates** — Days & Time reshaped to the calendar.
 - **Stage 4 · Saying More:** **More Everyday Verbs** (new), then as today.
 - **The ramp's ceilings** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
   sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines.
-- **Each lesson's missing key word** folds into its retrofit (proposal §2C).
 
-Planned in this chat; **built in a new chat**, by proposal §8: verify the code
-first, then P1 — Everyday Verbs, Little Words, the Greetings rewrite and the
-path change; P2 — When & How Long and Days & Dates, with the new stage's
-checkpoint chat; P3 — More Everyday Verbs; P4 — the ramp retrofit, Me You &
-Them's chat first.
+**P1 shipped at v181 (2026-12-18) — waiting for its audio, then device QA.**
+Greetings rewritten for lesson 1; Everyday Verbs (lesson 3) and Little Words
+(lesson 9) new; the Talking About Time stage made, holding Days & Time until
+P2; the Building Sentences checkpoint chat rebuilt; `content-report.js
+--check` enforces the ceilings, with seven lessons on `RAMP_PENDING` for P4.
+Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
+
+**Device QA for v181**, once the audio is pushed —
+*screens that changed:*
+- The Beginner path: the new order, 43 lessons, "12 themed chapters", and a
+  new stage, Talking About Time, after Building Sentences.
+- Greetings, Everyday Verbs and Little Words: words, sentences and chat, with
+  audio on every line.
+- The Building Sentences checkpoint chat (the bookshop), in Read and Speak.
+- The Talking About Time checkpoint: Words and Sentences, and no chat — check
+  the checkpoint screen looks right without one.
+- Topics: Everyday Verbs and Little Words at the end of Everyday Essentials.
+- Home's "Next up" for a learner already past stage 1: Everyday Verbs.
+
+*screens sharing the changed code — confirm only:*
+- Any other checkpoint's Words and Sentences; another lesson's Chat in Read,
+  Speak and Recall; sentence review.
+
+**Next: P2** (proposal §8) — When & How Long and Days & Dates, with the
+Talking About Time checkpoint chat. Carried from P1: Days & Time's label is the
+only thing a rename touches besides its own file — `topics_index.json` and the
+fixture `tools/asr-testset.json` — since progress and audio hang on the key
+`time` (scope §1). The batch scripts read checkpoint chats now, so the new
+stage's chat goes in the draft's `CHECKPOINTS`. Then P3, More Everyday Verbs;
+then P4, the ramp retrofit of the seven pending lessons, Me You & Them's chat
+first.
 
 ## The tier-1 retrofit is complete (v180); the tier-2 rounds come after the ramp
 

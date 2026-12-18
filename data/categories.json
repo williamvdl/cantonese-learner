@@ -85,6 +85,8 @@
     "modals": "everyday",
     "location": "daily",
     "connectives": "everyday",
-    "pronouns": "everyday"
+    "pronouns": "everyday",
+    "verbs": "everyday",
+    "littlewords": "everyday"
   }
 }

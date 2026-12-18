@@ -5,9 +5,13 @@
 Then: node tools/mint-sentence-ids.js   (and revert any topic file it touched that
 is not in the batch — it rewrites unrelated files), node tools/build-char-jyutping.js,
 and the checks. Re-running needs a clean copy first: git checkout -- data/topics/<key>.json
+
+A draft's checkpoint chats (CHECKPOINTS) go into data/path_convos.json, each replacing the
+chat of that id whole — so re-running needs no clean copy for them. Checkpoint lines keep
+that file's form: "u" is written on every line, false for the other speaker.
 """
 import argparse
-from _common import load_draft, read_topic, write_topic
+from _common import load_draft, load_checkpoints, read_topic, write_topic, read_convos, write_convos
 
 def sent(l, sid=None):
     o = {}
@@ -38,3 +42,12 @@ for key, D in load_draft(a.draft).items():
         r['convo'] = dict(title=D['title'], speakers=D['speakers'], lines=[line(l) for l in D['chat']])
     write_topic(a.repo, key, raw, d)
     print('injected', key)
+CP = load_checkpoints(a.draft)
+if CP:
+    raw, d = read_convos(a.repo)
+    for cpid, C in CP.items():
+        cv = d['convos'].setdefault(cpid, {})   # keeps any other field the chat has
+        cv.update(title=C['title'], speakers=C['speakers'],
+                  lines=[dict(u=bool(l.get('u')), c=l['c'], j=l['j'], e=l['e'], bd=l['bd']) for l in C['chat']])
+        print('injected checkpoint', cpid)
+    write_convos(a.repo, raw, d)

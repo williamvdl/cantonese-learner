@@ -52,31 +52,41 @@ Last updated: 2026-12-18 · sw.js at v180
 ## Content
 
 - **The opening ramp, stages 1–2** (2026-12-18) — in progress; the plan and its
-  decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`;
-  the rule is the tier-1 spec's §4.10 and §5.11.
-- **Four new beginner lessons, a new stage and a new opening** —
-  `docs/PROPOSAL-beginner-path.md`, all decided 2026-12-18; next in IN_PROGRESS.
-  Everyday Verbs, Little Words, When & How Long and More Everyday Verbs; Days &
-  Time becomes Days & Dates; stage 2 splits off Talking About Time; Greetings
-  as lesson 1, rewritten for it. Measured: the lessons after the new stages drop
-  from 28% / 36% untaught to 15% / 20%.
+  decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`,
+  and enforced by `--check` since v181; the rule is the tier-1 spec's §4.10 and
+  §5.11.
+- **The rest of the new beginner path** — `docs/PROPOSAL-beginner-path.md`, all
+  decided 2026-12-18; next in IN_PROGRESS. P1 shipped at v181 (Greetings as
+  lesson 1, Everyday Verbs, Little Words, the Talking About Time stage). Still
+  to come: P2, When & How Long, and Days & Time becoming Days & Dates, with the
+  new stage's checkpoint chat; P3, More Everyday Verbs; P4, the ramp retrofit
+  of the seven lessons on `RAMP_PENDING`.
+- **Intro notes for Everyday Verbs and Little Words** (found at the v181
+  release) — optional: 18 lessons have none, Greetings among them, but the other
+  grammar lessons all do, and Little Words especially is a lesson about where
+  words go. Unreviewed text, so it goes through the playbook like any line.
+- **`build-char-jyutping.js` reads no chat lines** (found at v181). A character
+  used only in a chat has no reading in the lookup, so a mis-heard one prints
+  without jyutping on the "You said" line — honestly, as the builder intends,
+  but avoidably. Since v181 that includes 原來 (jyun4 loi4), in the Little
+  Words chat. Reading topic chats and checkpoint chats too would close it; the
+  default reading of a character could shift by majority, so diff the rebuild.
 - **Lessons missing their own key word** (proposal §2C) — fold into each
   lesson's next retrofit: Clothing has no 著 (zoek3) "wear", used 7 times in its
   own lines; Classifiers no 間 (gaan1), used in 13 lines across the path; Money
   tier 1 no 蚊 (man1) "dollar"; Directions and Transport no 到 (dou3) "arrive".
-  唔該 (m4 goi1) sits in Modal Verbs but belongs to Yes/No & Politeness. 冇問題
+  唔該 (m4 goi1) is already taught in Greetings and Yes/No & Politeness (the
+  proposal said lesson 11, corrected at P1 scoping); its third copy, in Modal
+  Verbs, can go at that lesson's retrofit. 冇問題
   (mou5 man6 tai4) and 唔好意思 (m4 hou2 ji3 si1) belong in Greetings or Useful
   Phrases. And Transport's 搭船大概一個鐘。 (daap3 syun4 daai6 koi3 jat1 go3
   zung1.) takes 鐘頭 (zung1 tau4), the word When & How Long teaches for "hour".
-- **Give `--untaught` its ceilings and a place in `--check`** once §4.10's
-  numbers are set.
 
 - **One audit question was not answered:** 爽約 (song2 joek3) against 放飛機 (fong3 fei1 gei1), "cancel on someone", in Friends.
 - **Before launch, revisit the decision to ship without a native-speaker review.** Decided 2026-11-14: no native review step, because nobody can staff one. Right while William is the only user. CONTENT_PLAYBOOK.md §7 lists the triggers for reopening it — lines that sound off turning up in use, or selling to people who will not report them — and the cheapest form of it: a fluent speaker listening to ten new lines in the app, which needs no reading.
 
 
 
-- **Greetings still says William** (found 2026-12-07): sentence 你好！我叫William。 (nei5 hou2! ngo5 giu3 William.) and chat line 我叫William，啱啱搬嚟。 (ngo5 giu3 William, ngaam1 ngaam1 bun1 lai4.). William ruled at batch 7 that a lesson uses a stock name, not his; Greetings was retrofitted before that. Two clips — or at its tier-2 retrofit.
 - **Purposes: write step 4's rule as "say what the Cantonese says", for content words too** (batch 7 review §6, batch 8 review §6). Batch 7: nine of eleven led agreements were small words the line's English has and its Cantonese leaves implied — "now", "but", "can", "at all". Batch 8 trialled writing purposes from the Cantonese: on four lines the implied word stayed out and neither model added it, and none of its seven led agreements was such a word. But five were content words with a Cantonese word of their own that is not the line's: "worry" (擔心 (daam1 sam1) for 驚 (geng1)), "take" (搭 (daap3) for 坐 (co5)), "your son" (個仔 (go3 zai2) for 阿仔 (aa3 zai2)), "coming out" and a scene card's "out". Proposal: (1) step 4 says it in one rule — where a line's word is not the English word's ordinary translation, describe what the line does ("she reassures you", "ask after the boy"); (2) `verify.py --purposes` also lists now, but, can, at all, also, already and really wherever a purpose uses them, the trial's list. **Trialled in batches 8b and 9 (review §6): 4 led agreements in 87 lines, from 13%.** Where used, it held — both thanks lines drew 唔該晒 (m4 goi1 saai3) first from both models. Two additions for the rule: the description itself must not use a content word with a Cantonese word of its own ("thanks you for *helping*" gave 幫手 (bong1 sau2)); and in a pronoun lesson a purpose names the owner plainly, since "your" and "his" were read with speaker and listener swapped.
 - **`compare.py`: keep a lesson's own words out of the set-aside** (batch 8 review §6). It drops a final particle before matching, and the filler rule marks particles and 啲 (di1) as filler — but in Sentence Particles all ten words are particles, Asking Questions teaches 嗎 (maa3) and 呢 (ne1), and Comparisons teaches 啲 (di1). Batch 8 compared them by hand. Proposal: for each lesson, take its word list out of `FINAL_PARTICLES` and the filler list before comparing its lines. **Batches 8b and 9 add two cases:** `FINAL_PARTICLES` holds 嘅 (ge3), the lesson in Me You & Them, so 呢個係我嘅 (ni1 go3 hai6 ngo5 ge3) and 呢個係我 (ni1 go3 hai6 ngo5) compared equal; and the filler list holds 唔該 (m4 goi1), a Modals word. Read by hand, three outcomes changed.
 - **The A2 prompt: ask for every id, chat lines included** (batch 8b/9 review §6). Since v180 the prompt asks for plain lines in a code block, which fixed batch 8's table losses; but batch 9's half 2 skipped a whole chat, eight lines, recovered by a follow-up. One sentence in `packets.py`'s format section. Until then, the line count before comparing catches it.

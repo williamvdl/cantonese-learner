@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "label": "Little Words",
+    "icon": "🧩",
+    "color": "#A67C00"
+  },
+  "rounds": {
+    "1": {
+      "note": null,
+      "words": [
+        {
+          "id": "littlewords-001",
+          "c": "唔",
+          "j": "m4",
+          "e": "Not"
+        },
+        {
+          "id": "littlewords-002",
+          "c": "都",
+          "j": "dou1",
+          "e": "Also / Too"
+        },
+        {
+          "id": "littlewords-003",
+          "c": "太",
+          "j": "taai3",
+          "e": "Too (too much)"
+        },
+        {
+          "id": "littlewords-004",
+          "c": "晒",
+          "j": "saai3",
+          "e": "All / Completely"
+        },
+        {
+          "id": "littlewords-005",
+          "c": "先",
+          "j": "sin1",
+          "e": "First"
+        },
+        {
+          "id": "littlewords-006",
+          "c": "再",
+          "j": "zoi3",
+          "e": "Again"
+        },
+        {
+          "id": "littlewords-007",
+          "c": "真係",
+          "j": "zan1 hai6",
+          "e": "Really"
+        },
+        {
+          "id": "littlewords-008",
+          "c": "成日",
+          "j": "seng4 jat6",
+          "e": "Always"
+        },
+        {
+          "id": "littlewords-009",
+          "c": "少少",
+          "j": "siu2 siu2",
+          "e": "A little"
+        },
+        {
+          "id": "littlewords-010",
+          "c": "喺",
+          "j": "hai2",
+          "e": "At / In (be at)"
+        },
+        {
+          "id": "littlewords-011",
+          "c": "呢度",
+          "j": "ni1 dou6",
+          "e": "Here"
+        },
+        {
+          "id": "littlewords-012",
+          "c": "嗰度",
+          "j": "go2 dou6",
+          "e": "There"
+        }
+      ],
+      "sentences": [
+        {
+          "sid": "littlewords-t1-s01",
+          "c": "我唔去喇。",
+          "j": "ngo5 m4 heoi3 laa3.",
+          "e": "I'm not going after all.",
+          "note": "<strong>唔</strong> (m4) \"not\" goes in front of a verb or an adjective: 唔去 (m4 heoi3) \"not go\", 唔好 (m4 hou2) \"not good\". The one verb it never goes with is 有 (jau5) — \"not have\" is 冇 (mou5).",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔",
+              "j": "m4",
+              "e": "not"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now, after all)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s02",
+          "c": "我都去。",
+          "j": "ngo5 dou1 heoi3.",
+          "e": "I'm going too.",
+          "note": "<strong>都</strong> (dou1) \"also, too\" comes before the verb, never at the end of the sentence as in English: 我都去 (ngo5 dou1 heoi3) is \"I'm going too\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "都",
+              "j": "dou1",
+              "e": "also"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s03",
+          "c": "太貴喇！",
+          "j": "taai3 gwai3 laa3!",
+          "e": "Too expensive!",
+          "note": "<strong>太</strong> (taai3) \"too\" goes in front of an adjective, and the sentence usually ends in 喇 (laa3): 太貴喇 (taai3 gwai3 laa3) \"too expensive\".",
+          "bd": [
+            {
+              "c": "太",
+              "j": "taai3",
+              "e": "too"
+            },
+            {
+              "c": "貴",
+              "j": "gwai3",
+              "e": "expensive"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(that's how it is)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s04",
+          "c": "食晒喇。",
+          "j": "sik6 saai3 laa3.",
+          "e": "It's all gone.",
+          "note": "<strong>晒</strong> (saai3) goes after a verb to say it was done completely: 食晒 (sik6 saai3) \"eaten up\", 飲晒 (jam2 saai3) \"drunk up\". After 唔該 (m4 goi1) or 多謝 (do1 ze6) it makes \"thanks so much\".",
+          "bd": [
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "晒",
+              "j": "saai3",
+              "e": "completely"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s05",
+          "c": "你食先啦。",
+          "j": "nei5 sik6 sin1 laa1.",
+          "e": "You eat first.",
+          "note": "<strong>先</strong> (sin1) \"first\" often comes <em>after</em> the verb in Cantonese — 你食先 (nei5 sik6 sin1), \"you eat first\". You will also hear it before, 你先食 (nei5 sin1 sik6); the order after the verb is the one that sounds like Cantonese rather than Mandarin.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "先",
+              "j": "sin1",
+              "e": "first"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s06",
+          "c": "再嚟啦！",
+          "j": "zoi3 lai4 laa1!",
+          "e": "Come again!",
+          "note": "<strong>再</strong> (zoi3) \"again\" goes in front of the verb. 再嚟啦 (zoi3 lai4 laa1) is what a shopkeeper says as you leave — and 再見 (zoi3 gin3), \"see again\", is \"goodbye\".",
+          "bd": [
+            {
+              "c": "再",
+              "j": "zoi3",
+              "e": "again"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s07",
+          "c": "真係好食！",
+          "j": "zan1 hai6 hou2 sik6!",
+          "e": "It's really good!",
+          "note": "<strong>真係</strong> (zan1 hai6) \"really, truly\" goes in front of what it stresses. 好食 (hou2 sik6), \"good to eat\", is \"tasty\" — and 好飲 (hou2 jam2) is \"good to drink\".",
+          "bd": [
+            {
+              "c": "真係",
+              "j": "zan1 hai6",
+              "e": "really"
+            },
+            {
+              "c": "好食",
+              "j": "hou2 sik6",
+              "e": "tasty"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s08",
+          "c": "佢成日遲到。",
+          "j": "keoi5 seng4 jat6 ci4 dou3.",
+          "e": "She's always late.",
+          "note": "<strong>成日</strong> (seng4 jat6), literally \"the whole day\", means \"always, all the time\" — often with a sigh.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "成日",
+              "j": "seng4 jat6",
+              "e": "always"
+            },
+            {
+              "c": "遲到",
+              "j": "ci4 dou3",
+              "e": "be late"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s09",
+          "c": "飲少少啦。",
+          "j": "jam2 siu2 siu2 laa1.",
+          "e": "Have a little.",
+          "note": "<strong>少少</strong> (siu2 siu2) \"a little\" goes after the verb: 飲少少 (jam2 siu2 siu2) \"drink a little\", 食少少 (sik6 siu2 siu2) \"eat a little\".",
+          "bd": [
+            {
+              "c": "飲",
+              "j": "jam2",
+              "e": "drink"
+            },
+            {
+              "c": "少少",
+              "j": "siu2 siu2",
+              "e": "a little"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s10",
+          "c": "我喺呢度呀！",
+          "j": "ngo5 hai2 ni1 dou6 aa3!",
+          "e": "I'm here!",
+          "note": "<strong>喺</strong> (hai2) is \"to be at\" — Cantonese says where something is with a verb, not with \"is\". <strong>呢度</strong> (ni1 dou6) is \"here\", from 呢 (ni1) \"this\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "am at"
+            },
+            {
+              "c": "呢度",
+              "j": "ni1 dou6",
+              "e": "here"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(calling out)"
+            }
+          ]
+        },
+        {
+          "sid": "littlewords-t1-s11",
+          "c": "佢喺嗰度。",
+          "j": "keoi5 hai2 go2 dou6.",
+          "e": "She's over there.",
+          "note": "<strong>嗰度</strong> (go2 dou6) is \"there\" — 嗰 (go2) \"that\" against 呢 (ni1) \"this\", as in 嗰個 (go2 go3) \"that one\" and 呢個 (ni1 go3) \"this one\".",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "喺",
+              "j": "hai2",
+              "e": "is at"
+            },
+            {
+              "c": "嗰度",
+              "j": "go2 dou6",
+              "e": "there"
+            }
+          ]
+        }
+      ],
+      "convo": {
+        "title": "Where are the keys?",
+        "speakers": [
+          "Partner",
+          "You"
+        ],
+        "lines": [
+          {
+            "u": true,
+            "c": "鎖匙喺邊度呀？",
+            "j": "so2 si4 hai2 bin1 dou6 aa3?",
+            "e": "Where are the keys?",
+            "bd": [
+              {
+                "c": "鎖匙",
+                "j": "so2 si4",
+                "e": "the keys"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "are at"
+              },
+              {
+                "c": "邊度",
+                "j": "bin1 dou6",
+                "e": "where"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "c": "唔喺枱度咩？",
+            "j": "m4 hai2 toi2 dou6 me1?",
+            "e": "Aren't they on the table?",
+            "bd": [
+              {
+                "c": "唔",
+                "j": "m4",
+                "e": "not"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "at"
+              },
+              {
+                "c": "枱度",
+                "j": "toi2 dou6",
+                "e": "the table"
+              },
+              {
+                "c": "咩",
+                "j": "me1",
+                "e": "(surprised question)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "唔喺嗰度。",
+            "j": "m4 hai2 go2 dou6.",
+            "e": "They're not there.",
+            "bd": [
+              {
+                "c": "唔",
+                "j": "m4",
+                "e": "not"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "at"
+              },
+              {
+                "c": "嗰度",
+                "j": "go2 dou6",
+                "e": "there"
+              }
+            ]
+          },
+          {
+            "c": "你個袋呢？",
+            "j": "nei5 go3 doi2 ne1?",
+            "e": "What about your bag?",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "your"
+              },
+              {
+                "c": "個",
+                "j": "go3",
+                "e": "(classifier)"
+              },
+              {
+                "c": "袋",
+                "j": "doi2",
+                "e": "bag"
+              },
+              {
+                "c": "呢",
+                "j": "ne1",
+                "e": "what about"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "都冇呀。",
+            "j": "dou1 mou5 aa3.",
+            "e": "Not there either.",
+            "bd": [
+              {
+                "c": "都",
+                "j": "dou1",
+                "e": "also"
+              },
+              {
+                "c": "冇",
+                "j": "mou5",
+                "e": "not have"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(softener)"
+              }
+            ]
+          },
+          {
+            "c": "你成日唔見嘢！",
+            "j": "nei5 seng4 jat6 m4 gin3 je5!",
+            "e": "You're always losing things!",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "成日",
+                "j": "seng4 jat6",
+                "e": "always"
+              },
+              {
+                "c": "唔見",
+                "j": "m4 gin3",
+                "e": "lose"
+              },
+              {
+                "c": "嘢",
+                "j": "je5",
+                "e": "things"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "原來喺我褲袋！",
+            "j": "jyun4 loi4 hai2 ngo5 fu3 doi2!",
+            "e": "So they were in my pocket!",
+            "bd": [
+              {
+                "c": "原來",
+                "j": "jyun4 loi4",
+                "e": "so it turns out"
+              },
+              {
+                "c": "喺",
+                "j": "hai2",
+                "e": "at"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "my"
+              },
+              {
+                "c": "褲袋",
+                "j": "fu3 doi2",
+                "e": "trouser pocket"
+              }
+            ]
+          },
+          {
+            "c": "你真係㗎！快啲走啦！",
+            "j": "nei5 zan1 hai6 gaa3! faai3 di1 zau2 laa1!",
+            "e": "Honestly, you! Hurry up, let's go!",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "真係",
+                "j": "zan1 hai6",
+                "e": "really"
+              },
+              {
+                "c": "㗎",
+                "j": "gaa3",
+                "e": "(that's how it is)"
+              },
+              {
+                "c": "快啲",
+                "j": "faai3 di1",
+                "e": "quickly"
+              },
+              {
+                "c": "走",
+                "j": "zau2",
+                "e": "leave"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(let's)"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "_idSeq": 12,
+  "_sidSeq": 11
+}

@@ -11,11 +11,11 @@ rebuilding batch 2 from its draft and getting the live data back byte for byte.
 
 | Script | Playbook step | What it does |
 |---|---|---|
-| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, that every breakdown adds up to its line, and lists any purpose on the watch-list. With `--purposes`, instead: each line's English beside its purpose, with the purpose's words the English lacks |
-| `inject.py` | 5 | Writes the draft into `data/topics/*.json` so the Node checks can read it |
-| `packets.py` | 6 | Builds the packets for passes A, A2, B and C, with the fixed instruction texts. Stops first while any purpose on the watch-list is neither reworded nor cleared |
+| `verify.py` | 4–5 | Checks a draft's readings against `data/char-jyutping.json`, that every breakdown adds up to its line, and lists any purpose on the watch-list — for its lessons and its checkpoint chats alike. With `--purposes`, instead: each line's English beside its purpose, with the purpose's words the English lacks |
+| `inject.py` | 5 | Writes the draft into `data/topics/*.json`, and its checkpoint chats into `data/path_convos.json`, so the Node checks can read it |
+| `packets.py` | 6 | Builds the packets for passes A, A2, B and C, with the fixed instruction texts — checkpoint chats after the lessons. Stops first while any purpose on the watch-list is neither reworded nor cleared |
 | `compare.py` | 7 | Sets pass A's and pass A2's versions beside the draft, by the playbook's matching rule. Reads the A2 reply as pasted — one line or many — by its line ids, and stops if any is missing, repeated or out of order |
-| `audio_release_check.py` | after 10 | Works out which clips a release should have changed and checks the commit changed them |
+| `audio_release_check.py` | after 10 | Works out which clips a release should have changed — topic and checkpoint chats alike — and checks the commit changed them |
 | `example-draft-batch-2.py` | — | Batch 2's draft as it shipped: the format to copy |
 
 ## The order, for one batch
@@ -44,7 +44,8 @@ python3 tools/content-batch/audio_release_check.py --base <commit before the rel
 ```
 
 To re-inject after changing the draft, restore the batch's topic files first
-(`git checkout -- data/topics/<key>.json`) — `inject.py` appends.
+(`git checkout -- data/topics/<key>.json`) — `inject.py` appends. A checkpoint
+chat needs no restoring: it replaces the chat of its id whole.
 
 ## The draft format
 
@@ -61,6 +62,13 @@ One Python file defining `DRAFT`, a dict keyed by topic file name. Copy
 | `rewrite` | Existing sentences to replace, keyed by `sid`: `(line, reason)`. The line keeps its ID, so its audio must be forced |
 | `new` | New sentences, appended in order |
 | `chat` | The whole chat, in order. A learner's line is built with `U(...)`, which takes the same arguments as `L(...)` without `note` |
+
+**A checkpoint chat** goes in a second dict, `CHECKPOINTS`, keyed by the chat's
+id in `data/path_convos.json` (`beginner-s2`). It takes `name`, `pre`, `card`,
+`title`, `speakers` and `chat`, as a lesson does — no sentences, no `keepP`,
+`rewrite` or `new`. Its packets list the words of the lessons its stage reviews,
+read from `learning_paths.json`. Added for batch P1, 2026-12-18; until then a
+checkpoint chat had to be checked and packeted by hand.
 
 Each line is `L(chinese, jyutping, english, breakdown, purpose, note=...)`. The
 breakdown is a list of `"characters|jyutping|gloss"` strings that must add up

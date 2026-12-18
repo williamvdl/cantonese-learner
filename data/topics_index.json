@@ -13,6 +13,18 @@
       }
     },
     {
+      "key": "verbs",
+      "label": "Everyday Verbs",
+      "icon": "🏃",
+      "color": "#2E5E8C",
+      "rounds": [
+        1
+      ],
+      "wordCounts": {
+        "1": 12
+      }
+    },
+    {
       "key": "greetings",
       "label": "Greetings",
       "icon": "👋",
@@ -214,6 +226,18 @@
       ],
       "wordCounts": {
         "1": 10
+      }
+    },
+    {
+      "key": "littlewords",
+      "label": "Little Words",
+      "icon": "🧩",
+      "color": "#A67C00",
+      "rounds": [
+        1
+      ],
+      "wordCounts": {
+        "1": 12
       }
     },
     {

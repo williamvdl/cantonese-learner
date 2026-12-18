@@ -6,7 +6,7 @@
 // up a new service worker when this string changes. If you forget to bump it,
 // users will keep serving the old index.html from cache.
 
-const CACHE_VERSION = 'cantonese-teahouse-v180';
+const CACHE_VERSION = 'cantonese-teahouse-v181';
 
 // Pre-generated audio lives in its OWN cache, which activate deliberately keeps
 // (v161). Until then audio shared CACHE_VERSION, so every deploy wiped it — and
@@ -18,7 +18,7 @@ const CACHE_VERSION = 'cantonese-teahouse-v180';
 // file names (tools/generate-audio.js re-run over old content) — that is the
 // one way a learner would otherwise keep hearing the old recording. Adding new
 // clips needs no bump: they are fetched the first time they're played.
-const AUDIO_CACHE = 'cantonese-audio-v13';
+const AUDIO_CACHE = 'cantonese-audio-v14';
 
 // App shell — fetched at install time.
 // NOTE: when adding a new .js or .css file to the app, add it here too,
@@ -41,16 +41,16 @@ const SHELL_ASSETS = [
 
 // Topic JSONs — pre-cached so every topic works offline from first install
 const TOPIC_KEYS = [
-  // 42 keys — must match the file count in /data/topics exactly. `connectives`
-  // and `pronouns` were missing until v122, so neither was available offline;
-  // `pronouns` is Beginner lesson one. Cross-check this list against the
-  // directory after adding any topic — nothing else enforces it.
+  // 44 keys — must match the file count in /data/topics exactly. `connectives`
+  // and `pronouns` were missing until v122, so neither was available offline.
+  // `verbs` and `littlewords` joined at v181. `content-report.js --check` fails
+  // on a topic file missing from this list (its invariant 8).
   'adjectives', 'animals', 'attractions', 'body', 'classifiers', 'clothing', 'colors',
   'comparisons', 'connectives', 'cooking', 'directions', 'drinks', 'emergencies',
   'family', 'feelings', 'food', 'friends', 'fruitveg', 'greetings', 'hobbies',
-  'home', 'hotels', 'location', 'meatseafood', 'modals', 'money', 'numbers',
+  'home', 'hotels', 'littlewords', 'location', 'meatseafood', 'modals', 'money', 'numbers',
   'particles', 'phrases', 'pronouns', 'questions', 'restaurant', 'school',
-  'shopping', 'sports', 'tech', 'tense', 'time', 'transport', 'weather',
+  'shopping', 'sports', 'tech', 'tense', 'time', 'transport', 'verbs', 'weather',
   'work', 'yesno',
 ];
 const TOPIC_ASSETS = TOPIC_KEYS.map(k => `./data/topics/${k}.json`);

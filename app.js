@@ -1320,8 +1320,8 @@ function checkpointProgress(pathKey, stageId) {
   // a fix; it was just the topic cache having warmed in between.
   //
   // A stage's Words activity is offerable exactly when the stage has topics, and
-  // that is knowable from learning_paths.json. Verified against the data: all 15
-  // checkpoint stages have topics and every one yields words (16–60 each), so
+  // that is knowable from learning_paths.json. Verified against the data (v181): all
+  // 16 checkpoint stages have topics and every one yields words (16–68 each), so
   // this is equivalent to the old test whenever the cache is warm — and correct
   // when it is not. The word POOL is still built by getCheckpointWords(); the
   // render() guard above renderCheckpointHub loads the stage's topics before the
@@ -1333,9 +1333,10 @@ function checkpointProgress(pathKey, stageId) {
     // from learning_paths.json ALONE. It must NOT call
     // getCheckpointSentenceGroups(), which reads the lazy-loaded topic cache and
     // returns 0 on a cold start — that is exactly the bug that made a checkpoint
-    // report itself complete. Verified against the data: all 15 checkpoint
-    // stages have topics and every one yields a sentence pool of 13–30 after the
-    // 4-character filter, so this is equivalent to a pool test whenever the
+    // report itself complete. Verified against the data (v181): all 16 checkpoint
+    // stages have topics and every one yields a sentence pool of 10–52 after the
+    // 4-character filter (sentence-pool-harness.js §1), so this is equivalent to
+    // a pool test whenever the
     // cache is warm, and correct when it is not.
     if (a === 'sentences') return (stage.topics || []).length > 0;
     return false;
@@ -1515,7 +1516,7 @@ function sentReviewCycleOrder(groups, cpId, cycle) {
 // Position p maps to cycle floor(p / poolSize) and index p % poolSize. A run
 // that runs short of a cycle's end continues into the next, freshly reshuffled
 // cycle — the remainder is absorbed rather than special-cased, which matters
-// because 13 of 15 stages do not divide evenly by the run length.
+// because most stages' pools do not divide evenly by the run length.
 //
 // WITHIN-RUN DEDUPE, and why it is not optional. Cycle N+1 is an independent
 // permutation of the WHOLE pool, so its opening positions can contain the very

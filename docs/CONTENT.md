@@ -148,17 +148,20 @@ it, and the drift was nearly missed (STATUS, notes).
 
 | Path | Stages | Lessons | Checkpoints | Checkpoint convos |
 |---|---|---|---|---|
-| Beginner | 11 | 41 | 11 | 11 |
+| Beginner | 12 | 43 | 12 | 11 |
 | Intermediate | 4 | 11 | 4 | 4 |
 | Advanced (shell only) | 0 | 0 | 0 | 0 |
 
-**Beginner is complete.** 41 lessons across 11 stages, every stage with a
-checkpoint and conversation, every topic at tier 1.
+**Beginner is complete.** 43 lessons across 12 stages, every stage with a
+checkpoint, every topic at tier 1. Every checkpoint but Talking About Time's has
+a conversation: that stage was made at v181 to hold Days & Time, and gets its
+lessons and its chat at the path's P2 (`docs/PROPOSAL-beginner-path.md`).
 
 | Stage | Name | Topics |
 |---|---|---|
-| beginner-s1 | First Words | pronouns, greetings, yesno, numbers, phrases |
-| beginner-s2 | Building Sentences | questions, particles, tense, time, classifiers |
+| beginner-s1 | First Words | greetings, pronouns, verbs, yesno, numbers, phrases |
+| beginner-s2 | Building Sentences | questions, particles, littlewords, tense, classifiers |
+| beginner-s12 | Talking About Time | time |
 | beginner-s5 | Saying More | modals, adjectives, comparisons |
 | beginner-s3 | Food & Drink | food, meatseafood, fruitveg, drinks |
 | beginner-s4 | Eating Out & Shopping | restaurant, cooking, shopping |
@@ -174,6 +177,8 @@ checkpoint and conversation, every topic at tier 1.
 Shopping. The ids were kept rather than renumbered: checkpoint completion is
 stored against the checkpoint id and lesson completion against `topic-tN`, so
 renumbering would have orphaned learners' progress, while a reorder loses none.
+v181 did the same for the new opening: lessons moved and joined stages 1 and 2,
+and the new stage took the next free id, `beginner-s12`.
 **Read a stage's position from `learning_paths.json`, never from its id.**
 
 *Why it moved.* Saying More teaches the sentence frames the two food stages are
@@ -472,6 +477,35 @@ are named in `RETROFIT_PENDING` in the script. Any lesson *not* on that list
 must pass — so every new lesson is held from the day it lands — and a listed
 lesson that starts passing fails the check until its entry is deleted. The list
 only gets shorter.
+
+**Two additions for the early beginner path, enforced since v181** (decided by
+William on 2026-12-18; the reasoning is CONTENT_SPEC_TIER1.md §4.10 and
+`docs/PROPOSAL-beginner-path.md`):
+
+- **The opening ramp.** In the beginner path's first three stages, a tier-1
+  lesson's sentences and chat may hold only so many words the learner has not
+  been taught yet at that point in the path:
+
+  | Stage | Sentences | Chat |
+  |---|---|---|
+  | 1 · First Words | ≤ 25% untaught | ≤ 35% untaught |
+  | 2 · Building Sentences, 3 · Talking About Time | ≤ 35% | ≤ 45% |
+
+  "Untaught" is measured as `content-report.js --untaught` does: the line split
+  into words by its breakdown and the corpus word lists, a word counting as
+  taught once a lesson at or before this one has it, or each of its characters,
+  as a word. A lesson's own words count as taught, so they help a line pass.
+  Latin letters are not counted, and a word in no word list is counted one
+  character at a time.
+- **Stage-1 chats may run 4–6 lines,** with the hitch optional — so a stage-1
+  lesson of 13 or more words needs 4 lines, not 8. The other rules do not
+  change: in a lesson of 13 or more words a word may still be carried by a
+  sentence instead of the chat.
+
+The ramp has a ratchet of its own, `RAMP_PENDING`: the seven lessons over their
+ceiling at v181 (Me You & Them, Yes/No & Politeness, Numbers, Useful Phrases,
+Asking Questions, Sentence Particles, Classifiers & Demonstratives), brought
+under in the path's P4. It works as `RETROFIT_PENDING` does.
 
 ### Writing Chinese in English text
 

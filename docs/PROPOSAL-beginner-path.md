@@ -2,8 +2,10 @@
 
 *Drafted 2026-12-18 against v180, from the measure in `content-report.js
 --untaught`. **Every decision is settled (William, 2026-12-18) — §7.** To be
-built in a new chat, in batches, by `CONTENT_PLAYBOOK.md` (§8). Nothing here is
-built yet. The rule it serves is the tier-1 spec's opening ramp, §4.10 and
+built in a new chat, in batches, by `CONTENT_PLAYBOOK.md` (§8). **P1 shipped at
+v181** (record: `docs/review/2026-12-18-batch-p1-review.md`); P2–P4 are to come.
+One correction made at P1's scoping, marked where it falls: 唔該 (m4 goi1) was
+already taught at lesson 2. The rule it serves is the tier-1 spec's opening ramp, §4.10 and
 §5.11.*
 
 ---
@@ -49,7 +51,7 @@ taught by no lesson.** Ranked by how many lessons lean on each:
 | 呢度 (ni1 dou6) "here" | 30, Location | 7 lessons, from lesson 4 |
 | 啲 (di1) | 13, Comparisons | 6 lessons, from lesson 1 |
 | 電話 (din6 waa2) "phone" | 37, Technology | 5 lessons, from lesson 4 |
-| 唔該 (m4 goi1) "please, thanks" | 11, Modal Verbs — a misfit there; it belongs with Yes/No & Politeness | 5 lessons, from lesson 2 |
+| ~~唔該 (m4 goi1) "please, thanks"~~ | *Corrected at P1 scoping: already a word in Greetings and Yes/No & Politeness, so taught at lesson 2; Modal Verbs holds a third copy* | — |
 | 屋企 (uk1 kei2) "home" | 28, Home | 4 lessons, from lesson 4 |
 
 **C. Lessons missing their own key word.** Clothing has no 著 (zoek3) "wear",
@@ -213,7 +215,8 @@ Tense (27% / 35%) and Days & Time (22% / 20%) already pass.
 6. **The time words regroup** into When & How Long and Days & Dates.
 7. **The section C and D fixes fold into each lesson's retrofit** as it comes
    up: Clothing 著 (zoek3), Classifiers 間 (gaan1), Money 蚊 (man1), Directions
-   and Transport 到 (dou3), 唔該 (m4 goi1) to Yes/No, the set phrases. Add one:
+   and Transport 到 (dou3), the set phrases (唔該 (m4 goi1) needs no move — it
+   is already in Yes/No; corrected at P1 scoping). Add one:
    Transport's 搭船大概一個鐘。 (daap3 syun4 daai6 koi3 jat1 go3 zung1.) takes 鐘頭
    (zung1 tau4), for one word, one spelling.
 
@@ -242,7 +245,9 @@ Each batch by `CONTENT_PLAYBOOK.md`, approved and released on its own.
 3. **P3 — More Everyday Verbs.** One release.
 4. **P4 — the ramp retrofit:** the lessons of stages 1–3 still over the
    ceilings, re-measured after P1–P3, starting with Me You & Them's chat.
-   Yes/No's 唔該 (m4 goi1) move and Classifiers' 間 (gaan1) go here.
+   Classifiers' 間 (gaan1) goes here. 唔該 (m4 goi1) needs no move — its third
+   copy can leave Modal Verbs' word list at that lesson's next retrofit
+   (corrected at P1 scoping).
 5. **Later, lesson by lesson:** the other section C fixes.
 
 **Before P1, verify against the code** — what a new lesson needs and what a path

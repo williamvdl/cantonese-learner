@@ -10,11 +10,33 @@ def han(s):
 def syllables(j):
     return re.sub(r'[,.!?]', ' ', j).split()
 
-def load_draft(path):
+def _draft_module(path):
     spec = importlib.util.spec_from_file_location('draft', path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.DRAFT
+    return mod
+
+def load_draft(path):
+    return _draft_module(path).DRAFT
+
+def load_checkpoints(path):
+    """The draft's checkpoint chats — CHECKPOINTS, keyed by the checkpoint chat's id in
+    data/path_convos.json (e.g. 'beginner-s2'). Optional: a draft without one has none.
+    Each entry: name, pre, card, title, speakers, chat — the chat keys of a lesson, no sentences."""
+    return getattr(_draft_module(path), 'CHECKPOINTS', {})
+
+def convos_path(repo):
+    return os.path.join(repo, 'data', 'path_convos.json')
+
+def read_convos(repo):
+    raw = open(convos_path(repo), encoding='utf-8').read()
+    return raw, json.loads(raw)
+
+def write_convos(repo, raw, data):
+    # As write_topic: the file's own indent and trailing newline, so the diff is only the content.
+    m = re.search(r'\n( +)"', raw)
+    out = json.dumps(data, ensure_ascii=False, indent=len(m.group(1)) if m else None)
+    open(convos_path(repo), 'w', encoding='utf-8').write(out + ('\n' if raw.endswith('\n') else ''))
 
 def topic_path(repo, key):
     return os.path.join(repo, 'data', 'topics', key + '.json')
@@ -121,6 +143,10 @@ def draft_purposes(repo, key, D, rnd='1'):
     out += [(f"{D['pre']}-S{len(old) + i}", l['p']) for i, l in enumerate(D['new'], 1)]
     out += [(f"{D['pre']}-C{i}", l['p']) for i, l in enumerate(D.get('chat', []), 1)]
     return out
+
+def checkpoint_purposes(C):
+    """(line id, purpose) for a checkpoint chat — the ids packets.py gives it."""
+    return [(f"{C['pre']}-C{i}", l['p']) for i, l in enumerate(C['chat'], 1)]
 
 # Playbook step 4 — a purpose says what its line says, and no more. Measured 2026-12-02 on
 # batches 4 and 5: in 22 of the 23 agreements a purpose led, the purpose named something the

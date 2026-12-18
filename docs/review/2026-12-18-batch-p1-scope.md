@@ -2,8 +2,8 @@
 
 *Scoped 2026-12-18 against v180, by `CONTENT_PLAYBOOK.md` steps 1–3, for
 `docs/PROPOSAL-beginner-path.md` §8 item 1. Nothing here is drafted or built.
-**Status: §6's decisions settled by William, 2026-12-18; scene cards written
-(§9); next, step 4 — the drafts.***
+**Status: done — drafted, reviewed, approved and released at v181. The record
+is `2026-12-18-batch-p1-review.md`.***
 
 P1 is four pieces of content and one path change, released together:
 
@@ -47,14 +47,14 @@ there, too, first, again, not).
 (haang4), 瞓覺 (fan3 gaau3). Within the 10–12 default. No clash with any word
 list. 去 (heoi3) and 返 (faan1) are a classic beginner pair, but the difference
 is concrete — 返 (faan1) is going back somewhere you belong, 返工 (faan1 gung1)
-not 去工 — so a sentence note carries it (spec §3.6 is about pairs a beginner
+not 去工 (heoi3 gung1) — so a sentence note carries it (spec §3.6 is about pairs a beginner
 cannot tell apart). **Not added:** 到 (dou3) goes to Directions and Transport
 (proposal §2C); 畀 (bei2) is for More Everyday Verbs' scoping in P3.
 
 **Little Words — 14 proposed; two problems, one fix (§6, decision 1).**
 - **14 is over the spec.** §3.2 allows 13–18 only for a naturally closed set;
   this is not one. 12 is the ceiling.
-- **咁 (gam3) "so" is the wrong 咁.** The corpus uses 咁 (gam2) "then, well"
+- **咁 (gam3) "so" is the wrong one of its two readings.** The corpus uses 咁 (gam2) "then, well"
   29 times and 咁 (gam3) 11. Teaching gam3 leaves the real gap open — and the
   measure, which counts by character, would then credit every gam2 as taught.
   Teaching gam2 instead does not work: it is a connective, sentences may not
@@ -85,7 +85,7 @@ audit's method: two fresh reviewer sessions plus HKCanCor.
 |---|---|
 | Say the word — meanings only | The app's word first for 25 of 26. "So" → 好 (hou2). Second choices: 瞓 (fan3), 又 (jau6), 有啲 (jau5 di1) |
 | Check the word — the app's words | 26 of 26 ok, no reading flagged |
-| HKCanCor | Every word present, in the corpus's own spellings: 嚟 (lai4) as 來, 呢度 (ni1 dou6) as 哩度 |
+| HKCanCor | Every word present, in the corpus's own spellings: 嚟 (lai4) as 來 (lai4), 呢度 (ni1 dou6) as 哩度 (li1 dou6) |
 
 **No candidates** under the two-signal rule. 咁 (gam3) had one signal, recorded
 and not asked — and leaves the list anyway under §2.
@@ -142,7 +142,8 @@ card covering the new five lessons, and goes through review with the batch
   **Seven existing lessons will be over the ceilings at P1 and are not fixed
   until P4:** Me You & Them (chat 41%), Yes/No (36% / 56%), Numbers (45% /
   38%), Useful Phrases (49% / 54%), Asking Questions (39% / 60%), Sentence
-  Particles (sentences 39%) and Classifiers (chat 49%). So `--check` carries
+  Particles (sentences 39%) and Classifiers (chat 51% — 49% when
+  measured with 14 Little Words; dropping 咁 (gam3) put it back in its count). So `--check` carries
   them in a `RAMP_PENDING` list — the same shape as `RETROFIT_PENDING`,
   reported, failing when a listed lesson starts to pass — while the three P1
   lessons must pass outright. Verb Tense (27% / 35%) and Days & Time (24% /
@@ -153,7 +154,7 @@ card covering the new five lessons, and goes through review with the batch
 
 1. **Little Words is 12 words: 咁 (gam3) and 一陣 (jat1 zan6) are dropped** —
    §2. The rejected alternative was keeping 14 as a recorded exception to
-   §3.2, which would have left the wrong 咁 in.
+   §3.2, which would have left the wrong 咁 (gam3) in.
 2. **The Building Sentences checkpoint chat is rebuilt in P1** — §4, on a new
    scene card (§9). The rejected alternative was leaving it until P2, with the
    checkpoint testing five lines of words the learner has not met.
@@ -163,7 +164,7 @@ card covering the new five lessons, and goes through review with the batch
 **唔該 (m4 goi1) is already taught at the start of the path.** It is a word in
 Greetings (`greetings-005`) and Yes/No (`yesno-007`) as well as Modal Verbs,
 and `--untaught` counts it taught from Greetings. The proposal's §2B row, its
-decision 7 and P4 ("Yes/No's 唔該 move"), and the BACKLOG line say it is first
+decision 7 and P4 ("Yes/No's 唔該 (m4 goi1) move"), and the BACKLOG line say it is first
 taught at lesson 11 and needs moving to Yes/No. It does not; at most, P4 drops
 the duplicate from Modal Verbs' word list.
 
@@ -193,10 +194,14 @@ someone is what sorry and it's-OK are for. The mistaken name and the "I've
 just moved in" line go — they are where the untaught words were.
 
 **Everyday Verbs** — new, lesson 3.
-*Scene:* You and your young son. At home, one evening. Wants: To get him to
-bed. Hitch: He says he wants to eat something first. Ends: He has a drink and
-goes to sleep.
+*Scene:* You and your young daughter. At home, one evening. Wants: To get her
+to bed. Hitch: She says she wants to eat something first. Ends: She has a drink
+and goes to sleep.
 *Setting:* Home and family.
+*Changed at review:* the hitch is now "She asks for something to drink first"
+(review document, *Review*). *Changed at drafting from "your young son":* the other speaker in a chat is
+always voiced female (CONTENT.md §3, the voice casting), so a son would be read
+by a woman's voice. Colors' chat already has a daughter, in another scene.
 *Why this scene:* bedtime asks for 瞓覺 (fan3 gaau3), 食 (sik6), 飲 (jam2),
 睇 (tai2) and 做 (zou6) without bending, in short commands a parent really
 gives.
@@ -212,10 +217,13 @@ brings 成日 (seng4 jat6) and 真係 (zan1 hai6). Not the stage-8 checkpoint's
 
 **Building Sentences checkpoint chat** — rebuilt, after lesson 11.
 *Scene:* You and a friend. In a bookshop, one afternoon. Wants: To buy a book.
-Hitch: She's already read the one you pick up. Ends: She'll lend you hers, so
-you don't buy it. *Setting:* Everyday life.
-*Why this scene:* it reviews all five lessons of the stage with no time words
-— asking which one and why (Asking Questions), 過 (gwo3) and 未 (mei6) for
-having read it (Verb Tense), 呢本 (ni1 bun2) and 嗰本 (go2 bun2) (Classifiers),
-reactions with particles (Sentence Particles), and 都 (dou1), 先 (sin1) and
-再 (zoi3) (Little Words). 10 lines, the learner taking half, as today.
+Hitch: She has read the one you pick up. Ends: She'll lend you hers, so you
+don't buy it. *Setting:* Everyday life.
+*Why this scene:* it reviews the stage's five lessons with no time words —
+asking why (Asking Questions), 過 (gwo3) for having read it (Verb Tense), 本
+(bun2) in 呢本 (ni1 bun2) "this one" (Classifiers), 呀 (aa3) and 喇 (laa3)
+(Sentence Particles), and 唔 (m4) and 晒 (saai3) (Little Words). 10 lines, the
+learner taking half, as today.
+*Changed at drafting:* the hitch said she had "already" read it — a watch-list
+word that led reviewers to 已經 (ji5 ging1) in batch 4, and the card goes to
+them too.

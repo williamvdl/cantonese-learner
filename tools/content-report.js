@@ -317,6 +317,70 @@ const bestUse = (id, word, lines) => lines.reduce((best, l) => {
   }
 });
 
+// ── Untaught words — one measure for --untaught and the ramp's ceilings ───────
+// (2026-12-18; shared since v181, when --check began to enforce the ceilings.)
+// A sentence or chat line is split into words — its breakdown chunks first, then
+// within each chunk the longest word from any lesson's word list, else one
+// character — and a word counts as taught once a lesson at or before this one
+// in the path has it, or every character of it, as a word. A later path starts
+// with every word of the paths before it. Latin text is left out of the count.
+const stripLatin = s => (s || '').replace(/[A-Za-z]+/g, '');
+const hanOnly = s => [...stripLatin(s)].filter(isHan).join('');
+// Every lesson word in the corpus, split at … for split words, for segmenting.
+const wordParts = w => trimPunct(w.c || '').split('…').map(hanOnly).filter(Boolean);
+const UDICT = new Set();
+Object.values(topics).forEach(t => Object.values(t.rounds).forEach(r =>
+  (r.words || []).forEach(w => wordParts(w).forEach(p => UDICT.add(p)))));
+const UMAXW = Math.max(...[...UDICT].map(w => w.length));
+const segment = s => {
+  const out = [];
+  for (let i = 0; i < s.length;) {
+    let n = Math.min(UMAXW, s.length - i);
+    while (n > 1 && !UDICT.has(s.slice(i, i + n))) n--;
+    out.push(s.slice(i, i + n)); i += n;
+  }
+  return out;
+};
+const utokens = item => (item.bd && item.bd.length ? item.bd.map(b => b.c) : [item.c])
+  .flatMap(c => segment(hanOnly(c)));
+// order: a proposed tier-1 order for the beginner path (comma-separated keys), or none.
+// Returns every path that is not coming soon, each with one row per lesson:
+// { n, key, round, label, s, c }, where s and c are { all, un, pct, words }.
+function measureUntaught(order) {
+  const taughtBefore = new Map(); // word → "path lesson" where first taught
+  const taught = new Set();
+  const isTaught = w => taught.has(w) || [...w].every(ch => taught.has(ch));
+  const measure = items => {
+    let all = 0, un = 0; const words = [];
+    items.forEach(it => utokens(it).forEach(tok => {
+      all++;
+      if (!isTaught(tok)) { un++; words.push(tok); }
+    }));
+    return { all, un, pct: all ? Math.round(100 * un / all) : 0, words };
+  };
+  const measured = paths.filter(p => !p.comingSoon && (p.lessons || []).length).map(p => {
+    let lessons = p.lessons;
+    if (order && p.key === 'beginner') lessons = order.split(',').map(k => ({ topic: k.trim(), round: 1 }));
+    const rows = lessons.map((l, i) => {
+      const t = topics[l.topic];
+      const r = t && t.rounds[String(l.round)];
+      if (!r) return { n: i + 1, key: l.topic, round: l.round, label: `${l.topic} r${l.round} — missing` };
+      (r.words || []).forEach(w => wordParts(w).forEach(part => {
+        if (!taught.has(part)) { taught.add(part); taughtBefore.set(part, `${p.key} ${i + 1}`); }
+      }));
+      return { n: i + 1, key: l.topic, round: l.round, label: t.meta.label + (l.round > 1 ? ` — tier ${l.round}` : ''),
+        s: measure(r.sentences || []), c: measure((r.convo && r.convo.lines) || []) };
+    });
+    return { p, rows };
+  });
+  return { taughtBefore, measured };
+}
+
+// The beginner path's first stage, First Words: its chats may run 4–6 lines,
+// an exception to the 8 lines for a lesson of 13 or more words
+// (CONTENT_SPEC_TIER1.md §4.10, decided 2026-12-18; enforced from v181).
+const STAGE1 = new Set((((paths.find(p => p.key === 'beginner') || {}).stages || [])[0] || {}).topics || []);
+
 const lessonRules = tiers.map(t => {
   const r = topics[t.key].rounds[String(t.tier)];
   const words = r.words || [];
@@ -338,20 +402,21 @@ const lessonRules = tiers.map(t => {
   const offTopic = (r.sentences || []).filter(s => !topicWords.some(w => useIn(id, w.c, s.c) === 'used'));
   const convoUsed = inConvo.filter(u => u === 'used').length;
   const convoNeed = Math.ceil(words.length * (big ? 0.4 : 0.5));
+  const minLines = t.tier === 1 && STAGE1.has(t.key) ? 4 : 8;   // stage 1: 4–6 lines allowed
 
   const fails = [];
   if (sents.length < minSents) fails.push('sentences');
   if (unused.length || split.length) fails.push('word use');
   if (offTopic.length) fails.push('on topic');
   if (convoUsed < convoNeed) fails.push('convo share');
-  if (big && lines.length < 8) fails.push('convo length');
+  if (big && lines.length < minLines) fails.push('convo length');
 
   return {
     id, key: t.key, label: t.label, tier: t.tier, big,
     words: words.length, sentences: sents.length, minSents,
     short: Math.max(0, minSents - sents.length),
     long: sents.length > (big ? 14 : 12),
-    unused, split, offTopic, convoUsed, convoNeed, convoLines: lines.length, fails
+    unused, split, offTopic, convoUsed, convoNeed, convoLines: lines.length, minLines, fails
   };
 });
 
@@ -380,6 +445,50 @@ SPLIT_ACCEPTED.forEach(k => {
   if (!splitSeen.has(k)) problems.push(`lesson rules: SPLIT_ACCEPTED entry matches no line any more — remove or re-read it: ${k}`);
 });
 const pendingRules = lessonRules.filter(l => l.fails.length && RETROFIT_PENDING.includes(l.id));
+
+// ── The opening ramp (CONTENT_SPEC_TIER1.md §4.10) ──────────────────────────
+// The share of each early lesson's words the learner has not been taught yet,
+// measured as --untaught does, against its stage's ceiling. Decided 2026-12-18
+// (William), enforced from v181 — the release that made the stages they name.
+// Exact shares are compared, not the rounded figures --untaught prints.
+const RAMP = {
+  path: 'beginner',
+  stages: {
+    'beginner-s1':  { sent: 25, chat: 35 },   // First Words
+    'beginner-s2':  { sent: 35, chat: 45 },   // Building Sentences
+    'beginner-s12': { sent: 35, chat: 45 }    // Talking About Time
+  }
+};
+// Lessons over their ceiling at v181, to be brought under in the path's P4
+// (docs/PROPOSAL-beginner-path.md). A ratchet like RETROFIT_PENDING: --check
+// fails for a lesson not listed that is over, and for a listed one now under —
+// delete its entry in the same commit as the fix. The list only gets shorter.
+const RAMP_PENDING = [
+  'pronouns:1', 'yesno:1', 'numbers:1', 'phrases:1',   // stage 1
+  'questions:1', 'particles:1', 'classifiers:1'        // stage 2
+];
+const rampStage = {};
+((paths.find(p => p.key === RAMP.path) || {}).stages || []).forEach(st => {
+  if (RAMP.stages[st.id]) (st.topics || []).forEach(k => { rampStage[k] = st.id; });
+});
+const rampRows = (measureUntaught().measured.find(x => x.p.key === RAMP.path) || { rows: [] }).rows
+  .filter(r => r.s && r.round === 1 && rampStage[r.key]);
+const ramp = rampRows.map(r => {
+  const lim = RAMP.stages[rampStage[r.key]];
+  const over = [];
+  if (r.s.all && 100 * r.s.un / r.s.all > lim.sent) over.push(`sentences ${r.s.pct}% untaught, ceiling ${lim.sent}%`);
+  if (r.c.all && 100 * r.c.un / r.c.all > lim.chat) over.push(`chat ${r.c.pct}% untaught, ceiling ${lim.chat}%`);
+  return { id: `${r.key}:1`, over };
+});
+ramp.forEach(r => {
+  const pending = RAMP_PENDING.includes(r.id);
+  if (r.over.length && !pending) problems.push(`opening ramp: ${r.id} — ${r.over.join('; ')}`);
+  if (!r.over.length && pending) problems.push(`opening ramp: ${r.id} is now under its ceilings — remove it from RAMP_PENDING`);
+});
+RAMP_PENDING.forEach(id => {
+  if (!ramp.some(r => r.id === id)) problems.push(`opening ramp: RAMP_PENDING names a lesson not in a ramp stage: ${id}`);
+});
+const pendingRamp = ramp.filter(r => r.over.length && RAMP_PENDING.includes(r.id));
 
 // ── Tier-1 shape ─────────────────────────────────────────────────────────────
 // How simple tier 1 is, measured against the guide in docs/CONTENT_SPEC_TIER1.md
@@ -458,7 +567,7 @@ if (process.argv.includes('--worklist')) {
     if (l.split.length) out.push(`Possibly used split — read and decide (${l.split.length}): ${l.split.map(cj).join(', ')}`);
     if (l.offTopic.length) out.push(`Sentences with none of the lesson's words (${l.offTopic.length}): ${l.offTopic.map(s => `${s.c} (${s.j})`).join(' ')}`);
     out.push(`Conversation: ${l.convoUsed} of the ${l.convoNeed} words needed` + (l.convoUsed < l.convoNeed ? ` — **${l.convoNeed - l.convoUsed} short**` : '') +
-      `, ${l.convoLines} lines` + (l.big && l.convoLines < 8 ? ' — **needs 8**' : ''));
+      `, ${l.convoLines} lines` + (l.big && l.convoLines < l.minLines ? ` — **needs ${l.minLines}**` : ''));
     out.forEach(s => console.log((MD ? '- ' : '   ') + (MD ? s : s.replace(/\*\*/g, ''))));
   });
   process.exit(0);
@@ -477,64 +586,18 @@ if (process.argv.includes('--worklist')) {
 //   --untaught --path=beginner    one path
 //   --untaught --order=a,b,c      a proposed tier-1 order for the beginner path
 //   --untaught --upto=10          the frequency list covers lessons 1–10 only
-// Measures only, for now: the ramp's ceilings (CONTENT_SPEC_TIER1.md §4.10)
-// are not yet set, so nothing here fails --check.
+// The measure is measureUntaught(), above. --check holds the early stages to
+// the ramp's ceilings with it (RAMP, RAMP_PENDING); this report only shows it.
 if (process.argv.includes('--untaught')) {
   const argv = name => (process.argv.find(a => a.startsWith(`--${name}=`)) || '').split('=')[1] || '';
-  const stripLatin = s => (s || '').replace(/[A-Za-z]+/g, '');
-  const hanOnly = s => [...stripLatin(s)].filter(isHan).join('');
-  // Every lesson word in the corpus, split at … for split words, for segmenting.
-  const wordParts = w => trimPunct(w.c || '').split('…').map(hanOnly).filter(Boolean);
-  const DICT = new Set();
-  Object.values(topics).forEach(t => Object.values(t.rounds).forEach(r =>
-    (r.words || []).forEach(w => wordParts(w).forEach(p => DICT.add(p)))));
-  const MAXW = Math.max(...[...DICT].map(w => w.length));
-  const segment = s => {
-    const out = [];
-    for (let i = 0; i < s.length;) {
-      let n = Math.min(MAXW, s.length - i);
-      while (n > 1 && !DICT.has(s.slice(i, i + n))) n--;
-      out.push(s.slice(i, i + n)); i += n;
-    }
-    return out;
-  };
-  const tokens = item => (item.bd && item.bd.length ? item.bd.map(b => b.c) : [item.c])
-    .flatMap(c => segment(hanOnly(c)));
-
-  const allPaths = paths.filter(p => !p.comingSoon && (p.lessons || []).length);
   const only = argv('path');
   const order = argv('order');
   const upto = +argv('upto') || 0;
-  const taughtBefore = new Map(); // word → "path lesson" where first taught
-  const taught = new Set();
-  const isTaught = w => taught.has(w) || [...w].every(ch => taught.has(ch));
-
-  allPaths.forEach(p => {
-    let lessons = p.lessons;
-    if (order && p.key === 'beginner') lessons = order.split(',').map(k => ({ topic: k.trim(), round: 1 }));
-    const rows = [];
-    const freq = new Map();
-    lessons.forEach((l, i) => {
-      const t = topics[l.topic];
-      const r = t && t.rounds[String(l.round)];
-      if (!r) { rows.push({ n: i + 1, label: `${l.topic} r${l.round} — missing` }); return; }
-      (r.words || []).forEach(w => wordParts(w).forEach(part => {
-        if (!taught.has(part)) { taught.add(part); taughtBefore.set(part, `${p.key} ${i + 1}`); }
-      }));
-      const measure = items => {
-        let all = 0, un = 0; const words = [];
-        items.forEach(it => tokens(it).forEach(tok => {
-          all++;
-          if (!isTaught(tok)) { un++; words.push(tok); }
-        }));
-        return { all, un, pct: all ? Math.round(100 * un / all) : 0, words };
-      };
-      const s = measure(r.sentences || []);
-      const c = measure((r.convo && r.convo.lines) || []);
-      if (!upto || i < upto) [...s.words, ...c.words].forEach(w => freq.set(w, (freq.get(w) || 0) + 1));
-      rows.push({ n: i + 1, label: t.meta.label + (l.round > 1 ? ` — tier ${l.round}` : ''), s, c });
-    });
+  const { taughtBefore, measured } = measureUntaught(order);
+  measured.forEach(({ p, rows }) => {
     if (only && only !== p.key) return;
+    const freq = new Map();
+    rows.forEach((x, i) => { if (x.s && (!upto || i < upto)) [...x.s.words, ...x.c.words].forEach(w => freq.set(w, (freq.get(w) || 0) + 1)); });
 
     const later = w => { const at = taughtBefore.get(w); return at ? `taught ${at}` : 'in no word list'; };
     const top = ws => {
@@ -563,6 +626,7 @@ if (process.argv.includes('--untaught')) {
 if (CHECK) {
   expected.forEach(p => console.log('  · expected: ' + p));
   if (pendingRules.length) console.log(`  · retrofit pending: ${pendingRules.length} of ${lessonRules.length} lessons do not meet the lesson rules yet (--worklist lists them)`);
+  if (pendingRamp.length) console.log(`  · ramp pending: ${pendingRamp.length} of ${ramp.length} early lessons are over the opening ramp's ceilings yet (--untaught measures them)`);
   if (real.length) {
     console.log(`content-report --check: ${real.length} issue(s)`);
     real.forEach(p => console.log('  ✗ ' + p));

@@ -285,147 +285,74 @@
       ]
     },
     "beginner-s2": {
-      "title": "Making weekend plans",
+      "title": "A book to borrow",
       "speakers": [
         "Friend",
         "You"
       ],
       "lines": [
         {
-          "u": false,
-          "c": "喂！你食咗飯未呀？",
-          "j": "wai3! nei5 sik6 zo2 faan6 mei6 aa3?",
-          "e": "Hey! Have you eaten yet?",
+          "u": true,
+          "c": "呢本書好唔好睇？",
+          "j": "ni1 bun2 syu1 hou2 m4 hou2 tai2?",
+          "e": "Is this book any good?",
           "bd": [
             {
-              "c": "喂",
-              "j": "wai3",
-              "e": "hey"
+              "c": "呢",
+              "j": "ni1",
+              "e": "this"
             },
             {
-              "c": "食咗",
-              "j": "sik6 zo2",
-              "e": "have eaten"
+              "c": "本",
+              "j": "bun2",
+              "e": "(classifier: books)"
             },
             {
-              "c": "飯",
-              "j": "faan6",
-              "e": "rice / a meal"
+              "c": "書",
+              "j": "syu1",
+              "e": "book"
             },
             {
-              "c": "未",
-              "j": "mei6",
-              "e": "yet"
+              "c": "好唔好睇",
+              "j": "hou2 m4 hou2 tai2",
+              "e": "good to read or not"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "好睇呀，我睇過。",
+          "j": "hou2 tai2 aa3, ngo5 tai2 gwo3.",
+          "e": "It's good — I've read it.",
+          "bd": [
+            {
+              "c": "好睇",
+              "j": "hou2 tai2",
+              "e": "good to read"
             },
             {
               "c": "呀",
               "j": "aa3",
-              "e": "(question particle)"
+              "e": "(softener)"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "睇過",
+              "j": "tai2 gwo3",
+              "e": "have read"
             }
           ]
         },
         {
           "u": true,
-          "c": "未呀，仲未食。點解問呢？",
-          "j": "mei6 aa3, zung6 mei6 sik6. dim2 gaai2 man6 ne1?",
-          "e": "Not yet, still haven't eaten. Why do you ask?",
+          "c": "我要呢本。",
+          "j": "ngo5 jiu3 ni1 bun2.",
+          "e": "I'll take this one.",
           "bd": [
-            {
-              "c": "未",
-              "j": "mei6",
-              "e": "not yet"
-            },
-            {
-              "c": "仲未",
-              "j": "zung6 mei6",
-              "e": "still haven't"
-            },
-            {
-              "c": "食",
-              "j": "sik6",
-              "e": "eat"
-            },
-            {
-              "c": "點解",
-              "j": "dim2 gaai2",
-              "e": "why"
-            },
-            {
-              "c": "問",
-              "j": "man6",
-              "e": "ask"
-            },
-            {
-              "c": "呢",
-              "j": "ne1",
-              "e": "(and...?)"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "不如而家一齊去飲茶啦！你得唔得閒呀？",
-          "j": "bat1 jyu4 ji4 gaa1 jat1 cai4 heoi3 jam2 caa4 laa1! nei5 dak1 m4 dak1 haan4 aa3?",
-          "e": "Then let's go for yum cha now! Are you free?",
-          "bd": [
-            {
-              "c": "不如",
-              "j": "bat1 jyu4",
-              "e": "how about"
-            },
-            {
-              "c": "而家",
-              "j": "ji4 gaa1",
-              "e": "now"
-            },
-            {
-              "c": "一齊",
-              "j": "jat1 cai4",
-              "e": "together"
-            },
-            {
-              "c": "去",
-              "j": "heoi3",
-              "e": "go"
-            },
-            {
-              "c": "飲茶",
-              "j": "jam2 caa4",
-              "e": "yum cha"
-            },
-            {
-              "c": "啦",
-              "j": "laa1",
-              "e": "(suggestion particle)"
-            },
-            {
-              "c": "得唔得閒",
-              "j": "dak1 m4 dak1 haan4",
-              "e": "free or not"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "而家唔得喎，我要返工。星期六呢？",
-          "j": "ji4 gaa1 m4 dak1 wo3, ngo5 jiu3 faan1 gung1. sing1 kei4 luk6 ne1?",
-          "e": "Now's no good — I have to work. What about Saturday?",
-          "bd": [
-            {
-              "c": "而家",
-              "j": "ji4 gaa1",
-              "e": "now"
-            },
-            {
-              "c": "唔得",
-              "j": "m4 dak1",
-              "e": "no good"
-            },
-            {
-              "c": "喎",
-              "j": "wo3",
-              "e": "(noting particle)"
-            },
             {
               "c": "我",
               "j": "ngo5",
@@ -434,245 +361,168 @@
             {
               "c": "要",
               "j": "jiu3",
-              "e": "have to"
+              "e": "want"
             },
             {
-              "c": "返工",
-              "j": "faan1 gung1",
-              "e": "go to work"
-            },
-            {
-              "c": "星期六",
-              "j": "sing1 kei4 luk6",
-              "e": "Saturday"
-            },
-            {
-              "c": "呢",
-              "j": "ne1",
-              "e": "(what about...?)"
+              "c": "呢本",
+              "j": "ni1 bun2",
+              "e": "this one (book)"
             }
           ]
         },
         {
           "u": false,
-          "c": "星期六得呀！你去過嗰間茶樓未呀？",
-          "j": "sing1 kei4 luk6 dak1 aa3! nei5 heoi3 gwo3 go2 gaan1 caa4 lau4 mei6 aa3?",
-          "e": "Saturday works! Have you been to that teahouse before?",
+          "c": "唔使買喇。",
+          "j": "m4 sai2 maai5 laa3.",
+          "e": "No need to buy it.",
           "bd": [
             {
-              "c": "星期六",
-              "j": "sing1 kei4 luk6",
-              "e": "Saturday"
+              "c": "唔使",
+              "j": "m4 sai2",
+              "e": "no need"
             },
             {
-              "c": "得呀",
-              "j": "dak1 aa3",
-              "e": "works"
+              "c": "買",
+              "j": "maai5",
+              "e": "buy"
             },
             {
-              "c": "去過",
-              "j": "heoi3 gwo3",
-              "e": "been before"
-            },
-            {
-              "c": "嗰間",
-              "j": "go2 gaan1",
-              "e": "that"
-            },
-            {
-              "c": "茶樓",
-              "j": "caa4 lau4",
-              "e": "teahouse"
-            },
-            {
-              "c": "未",
-              "j": "mei6",
-              "e": "yet"
-            },
-            {
-              "c": "呀",
-              "j": "aa3",
-              "e": "(question particle)"
+              "c": "喇",
+              "j": "laa3",
+              "e": "(that's settled)"
             }
           ]
         },
         {
           "u": true,
-          "c": "未去過喎。我哋幾時見面？",
-          "j": "mei6 heoi3 gwo3 wo3. ngo5 dei6 gei2 si4 gin3 min6?",
-          "e": "I haven't. When shall we meet?",
+          "c": "點解呀？",
+          "j": "dim2 gaai2 aa3?",
+          "e": "Why?",
           "bd": [
             {
-              "c": "未",
-              "j": "mei6",
-              "e": "not yet"
+              "c": "點解",
+              "j": "dim2 gaai2",
+              "e": "why"
             },
             {
-              "c": "去過",
-              "j": "heoi3 gwo3",
-              "e": "been"
-            },
-            {
-              "c": "喎",
-              "j": "wo3",
-              "e": "(noting particle)"
-            },
-            {
-              "c": "我哋",
-              "j": "ngo5 dei6",
-              "e": "we"
-            },
-            {
-              "c": "幾時",
-              "j": "gei2 si4",
-              "e": "when"
-            },
-            {
-              "c": "見面",
-              "j": "gin3 min6",
-              "e": "meet"
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
             }
           ]
         },
         {
           "u": false,
-          "c": "朝早十點得唔得呀？",
-          "j": "ziu1 zou2 sap6 dim2 dak1 m4 dak1 aa3?",
-          "e": "Is 10 in the morning okay?",
+          "c": "我屋企有呢本。",
+          "j": "ngo5 uk1 kei2 jau5 ni1 bun2.",
+          "e": "I've got it at home.",
           "bd": [
             {
-              "c": "朝早",
-              "j": "ziu1 zou2",
-              "e": "morning"
+              "c": "我",
+              "j": "ngo5",
+              "e": "my"
             },
             {
-              "c": "十點",
-              "j": "sap6 dim2",
-              "e": "ten o'clock"
+              "c": "屋企",
+              "j": "uk1 kei2",
+              "e": "home"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "have"
+            },
+            {
+              "c": "呢本",
+              "j": "ni1 bun2",
+              "e": "this one (book)"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "借畀我得唔得？",
+          "j": "ze3 bei2 ngo5 dak1 m4 dak1?",
+          "e": "Could you lend it to me?",
+          "bd": [
+            {
+              "c": "借畀",
+              "j": "ze3 bei2",
+              "e": "lend to"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "me"
             },
             {
               "c": "得唔得",
               "j": "dak1 m4 dak1",
-              "e": "ok or not"
-            },
-            {
-              "c": "呀",
-              "j": "aa3",
-              "e": "(question particle)"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "好呀！邊個一齊去呀？",
-          "j": "hou2 aa3! bin1 go3 jat1 cai4 heoi3 aa3?",
-          "e": "Great! Who else is coming?",
-          "bd": [
-            {
-              "c": "好呀",
-              "j": "hou2 aa3",
-              "e": "great"
-            },
-            {
-              "c": "邊個",
-              "j": "bin1 go3",
-              "e": "who"
-            },
-            {
-              "c": "一齊",
-              "j": "jat1 cai4",
-              "e": "together"
-            },
-            {
-              "c": "去",
-              "j": "heoi3",
-              "e": "go"
-            },
-            {
-              "c": "呀",
-              "j": "aa3",
-              "e": "(question particle)"
+              "e": "is that OK"
             }
           ]
         },
         {
           "u": false,
-          "c": "得我哋兩個咋。我訂咗張枱喇。",
-          "j": "dak1 ngo5 dei6 loeng5 go3 zaa3. ngo5 deng6 zo2 zoeng1 toi2 laa3.",
-          "e": "Just the two of us. I've booked a table.",
+          "c": "得，我借畀你。",
+          "j": "dak1, ngo5 ze3 bei2 nei5.",
+          "e": "Sure, I'll lend it to you.",
           "bd": [
             {
               "c": "得",
               "j": "dak1",
-              "e": "only"
+              "e": "sure"
             },
             {
-              "c": "我哋",
-              "j": "ngo5 dei6",
-              "e": "we"
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
             },
             {
-              "c": "兩個",
-              "j": "loeng5 go3",
-              "e": "two [people]"
+              "c": "借畀",
+              "j": "ze3 bei2",
+              "e": "lend to"
             },
             {
-              "c": "咋",
-              "j": "zaa3",
-              "e": "(only — particle)"
-            },
-            {
-              "c": "訂咗",
-              "j": "deng6 zo2",
-              "e": "booked"
-            },
-            {
-              "c": "張枱",
-              "j": "zoeng1 toi2",
-              "e": "a [flat-cl] table"
-            },
-            {
-              "c": "喇",
-              "j": "laa3",
-              "e": "(particle)"
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
             }
           ]
         },
         {
           "u": true,
-          "c": "明白喇！星期六朝早見啦！",
-          "j": "ming4 baak6 laa3! sing1 kei4 luk6 ziu1 zou2 gin3 laa1!",
-          "e": "Got it! See you Saturday morning!",
+          "c": "多謝晒！",
+          "j": "do1 ze6 saai3!",
+          "e": "Thanks so much!",
           "bd": [
             {
-              "c": "明白",
-              "j": "ming4 baak6",
-              "e": "understand"
+              "c": "多謝",
+              "j": "do1 ze6",
+              "e": "thank you"
             },
             {
-              "c": "喇",
-              "j": "laa3",
-              "e": "(completion particle)"
+              "c": "晒",
+              "j": "saai3",
+              "e": "(so much)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "唔使多謝！",
+          "j": "m4 sai2 do1 ze6!",
+          "e": "No need to thank me!",
+          "bd": [
+            {
+              "c": "唔使",
+              "j": "m4 sai2",
+              "e": "no need"
             },
             {
-              "c": "星期六",
-              "j": "sing1 kei4 luk6",
-              "e": "Saturday"
-            },
-            {
-              "c": "朝早",
-              "j": "ziu1 zou2",
-              "e": "morning"
-            },
-            {
-              "c": "見",
-              "j": "gin3",
-              "e": "see"
-            },
-            {
-              "c": "啦",
-              "j": "laa1",
-              "e": "(particle)"
+              "c": "多謝",
+              "j": "do1 ze6",
+              "e": "thank"
             }
           ]
         }

@@ -1,0 +1,533 @@
+{
+  "meta": {
+    "label": "Everyday Verbs",
+    "icon": "🏃",
+    "color": "#2E5E8C"
+  },
+  "rounds": {
+    "1": {
+      "note": null,
+      "words": [
+        {
+          "id": "verbs-001",
+          "c": "有",
+          "j": "jau5",
+          "e": "Have / There is"
+        },
+        {
+          "id": "verbs-002",
+          "c": "冇",
+          "j": "mou5",
+          "e": "Not have / There isn't"
+        },
+        {
+          "id": "verbs-003",
+          "c": "去",
+          "j": "heoi3",
+          "e": "Go"
+        },
+        {
+          "id": "verbs-004",
+          "c": "嚟",
+          "j": "lai4",
+          "e": "Come"
+        },
+        {
+          "id": "verbs-005",
+          "c": "食",
+          "j": "sik6",
+          "e": "Eat"
+        },
+        {
+          "id": "verbs-006",
+          "c": "飲",
+          "j": "jam2",
+          "e": "Drink"
+        },
+        {
+          "id": "verbs-007",
+          "c": "睇",
+          "j": "tai2",
+          "e": "Look at / Watch / Read"
+        },
+        {
+          "id": "verbs-008",
+          "c": "做",
+          "j": "zou6",
+          "e": "Do / Make"
+        },
+        {
+          "id": "verbs-009",
+          "c": "返",
+          "j": "faan1",
+          "e": "Go back (home, to work)"
+        },
+        {
+          "id": "verbs-010",
+          "c": "坐",
+          "j": "co5",
+          "e": "Sit"
+        },
+        {
+          "id": "verbs-011",
+          "c": "行",
+          "j": "haang4",
+          "e": "Walk"
+        },
+        {
+          "id": "verbs-012",
+          "c": "瞓覺",
+          "j": "fan3 gaau3",
+          "e": "Sleep / Go to bed"
+        }
+      ],
+      "sentences": [
+        {
+          "sid": "verbs-t1-s01",
+          "c": "我有個朋友嚟。",
+          "j": "ngo5 jau5 go3 pang4 jau5 lai4.",
+          "e": "A friend of mine is coming.",
+          "note": "<strong>有</strong> (jau5) is \"to have\", and also \"there is\". 我有個朋友嚟 (ngo5 jau5 go3 pang4 jau5 lai4) is literally \"I have a friend come\" — the everyday way to say someone is on their way to see you. 個 (go3) is the word that counts one of something; classifiers have their own lesson later.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "have"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "a (classifier)"
+            },
+            {
+              "c": "朋友",
+              "j": "pang4 jau5",
+              "e": "friend"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "coming"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s02",
+          "c": "佢有冇嚟？",
+          "j": "keoi5 jau5 mou5 lai4?",
+          "e": "Did she come?",
+          "note": "<strong>有冇</strong> (jau5 mou5), \"have, not have\", in front of a verb asks whether something happened: 有冇嚟 (jau5 mou5 lai4) \"did … come?\". Answer with 有 (jau5) for yes or 冇 (mou5) for no.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "did … or not"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s03",
+          "c": "我冇時間。",
+          "j": "ngo5 mou5 si4 gaan3.",
+          "e": "I don't have time.",
+          "note": "<strong>冇</strong> (mou5) is the opposite of 有 (jau5): \"not have\", \"there isn't\". In front of a verb it means \"didn't\": 佢冇嚟 (keoi5 mou5 lai4) \"she didn't come\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "冇",
+              "j": "mou5",
+              "e": "don't have"
+            },
+            {
+              "c": "時間",
+              "j": "si4 gaan3",
+              "e": "time"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s04",
+          "c": "我哋去飲茶。",
+          "j": "ngo5 dei6 heoi3 jam2 caa4.",
+          "e": "We're going for yum cha.",
+          "note": "<strong>飲</strong> (jam2) is \"to drink\". 飲茶 (jam2 caa4), literally \"drink tea\", is going out for yum cha — tea with dim sum.",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "飲茶",
+              "j": "jam2 caa4",
+              "e": "have yum cha"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s05",
+          "c": "你食呢個啦。",
+          "j": "nei5 sik6 ni1 go3 laa1.",
+          "e": "Have this one.",
+          "note": "<strong>食</strong> (sik6) is \"to eat\", for any food. 啦 (laa1) at the end makes it a friendly nudge — \"go on, have this one\".",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s06",
+          "c": "我去睇佢。",
+          "j": "ngo5 heoi3 tai2 keoi5.",
+          "e": "I'm going to see her.",
+          "note": "<strong>睇</strong> (tai2) is \"to look at\" — and so \"to watch\", \"to read\", and, as here, \"to visit\" someone.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "睇",
+              "j": "tai2",
+              "e": "see"
+            },
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "her"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s07",
+          "c": "我嚟做。",
+          "j": "ngo5 lai4 zou6.",
+          "e": "Let me do it.",
+          "note": "<strong>做</strong> (zou6) is \"to do\" or \"to make\". 嚟 (lai4) \"come\" in front of another verb offers to take a job on: 我嚟做 (ngo5 lai4 zou6) \"let me do it\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "(let me)"
+            },
+            {
+              "c": "做",
+              "j": "zou6",
+              "e": "do"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s08",
+          "c": "我哋返屋企。",
+          "j": "ngo5 dei6 faan1 uk1 kei2.",
+          "e": "We're going home.",
+          "note": "<strong>返</strong> (faan1) is going back somewhere you belong — home, work, school — where 去 (heoi3) is going anywhere else. So 返屋企 (faan1 uk1 kei2) \"go home\" and 返工 (faan1 gung1) \"go to work\", never 去屋企 (heoi3 uk1 kei2).",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "返",
+              "j": "faan1",
+              "e": "go back to"
+            },
+            {
+              "c": "屋企",
+              "j": "uk1 kei2",
+              "e": "home"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s09",
+          "c": "過嚟坐啦。",
+          "j": "gwo3 lai4 co5 laa1.",
+          "e": "Come over and sit down.",
+          "note": "<strong>嚟</strong> (lai4) is \"to come\", towards the speaker; its opposite is 去 (heoi3) \"to go\". With 過 (gwo3) \"across\" in front, 過嚟 (gwo3 lai4) is \"come over\" and 過去 (gwo3 heoi3) \"go over\". <strong>坐</strong> (co5) is \"to sit\".",
+          "bd": [
+            {
+              "c": "過嚟",
+              "j": "gwo3 lai4",
+              "e": "come over"
+            },
+            {
+              "c": "坐",
+              "j": "co5",
+              "e": "sit"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s10",
+          "c": "我哋行過去。",
+          "j": "ngo5 dei6 haang4 gwo3 heoi3.",
+          "e": "We'll walk over there.",
+          "note": "<strong>行</strong> (haang4) is \"to walk\". 過去 (gwo3 heoi3) after it says which way: 行過去 (haang4 gwo3 heoi3) \"walk over there\". On its own, \"go for a walk\" is 行路 (haang4 lou6), \"walk the road\".",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "行",
+              "j": "haang4",
+              "e": "walk"
+            },
+            {
+              "c": "過去",
+              "j": "gwo3 heoi3",
+              "e": "over there"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s11",
+          "c": "我去瞓覺喇。",
+          "j": "ngo5 heoi3 fan3 gaau3 laa3.",
+          "e": "I'm off to bed.",
+          "note": "<strong>瞓覺</strong> (fan3 gaau3) is \"to sleep\" — and \"to go to bed\". 喇 (laa3) at the end marks it as happening now.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "瞓覺",
+              "j": "fan3 gaau3",
+              "e": "sleep"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now)"
+            }
+          ]
+        }
+      ],
+      "convo": {
+        "title": "Bedtime",
+        "speakers": [
+          "Daughter",
+          "You"
+        ],
+        "lines": [
+          {
+            "u": true,
+            "c": "去瞓覺喇！",
+            "j": "heoi3 fan3 gaau3 laa3!",
+            "e": "Off to bed now!",
+            "bd": [
+              {
+                "c": "去",
+                "j": "heoi3",
+                "e": "go"
+              },
+              {
+                "c": "瞓覺",
+                "j": "fan3 gaau3",
+                "e": "sleep"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              }
+            ]
+          },
+          {
+            "c": "有冇嘢飲呀？",
+            "j": "jau5 mou5 je5 jam2 aa3?",
+            "e": "Is there anything to drink?",
+            "bd": [
+              {
+                "c": "有冇",
+                "j": "jau5 mou5",
+                "e": "is there"
+              },
+              {
+                "c": "嘢",
+                "j": "je5",
+                "e": "something"
+              },
+              {
+                "c": "飲",
+                "j": "jam2",
+                "e": "to drink"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "你飲呢個啦。",
+            "j": "nei5 jam2 ni1 go3 laa1.",
+            "e": "Drink this.",
+            "bd": [
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              },
+              {
+                "c": "飲",
+                "j": "jam2",
+                "e": "drink"
+              },
+              {
+                "c": "呢個",
+                "j": "ni1 go3",
+                "e": "this"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(go on)"
+              }
+            ]
+          },
+          {
+            "c": "好，我飲。",
+            "j": "hou2, ngo5 jam2.",
+            "e": "OK, I'll drink it.",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "飲",
+                "j": "jam2",
+                "e": "drink"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "嚟，去瞓覺。",
+            "j": "lai4, heoi3 fan3 gaau3.",
+            "e": "Come on, off to bed.",
+            "bd": [
+              {
+                "c": "嚟",
+                "j": "lai4",
+                "e": "come on"
+              },
+              {
+                "c": "去",
+                "j": "heoi3",
+                "e": "go"
+              },
+              {
+                "c": "瞓覺",
+                "j": "fan3 gaau3",
+                "e": "sleep"
+              }
+            ]
+          },
+          {
+            "c": "我瞓覺喇。",
+            "j": "ngo5 fan3 gaau3 laa3.",
+            "e": "I'm going to sleep.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "瞓覺",
+                "j": "fan3 gaau3",
+                "e": "sleep"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "_idSeq": 12,
+  "_sidSeq": 11
+}

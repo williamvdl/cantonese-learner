@@ -176,11 +176,12 @@ drift. Everything else in this file is the part that is particular to tier 1.
     exception to the lesson rules' 8 lines for a lesson of 13 or more words
     (§5.1). The coverage rules do not change: a lesson's own words count as
     taught, so they help a line pass; in a lesson of 13 or more words a word may
-    be carried by a sentence instead of the chat. **Enforced from the path
-    release** (proposal §8, P1), when the new stages exist — `--check` learns
-    the ceilings, and the exception goes into `content-report.js` and
-    CONTENT.md §3. Until then the ramp is measured, not enforced; the stages
-    named here are the new path's, which spans lessons 1–13.
+    be carried by a sentence instead of the chat. **Enforced since v181**,
+    the path release that made the new stages: `content-report.js --check`
+    holds each lesson in them to its ceiling, with the lessons still over it
+    on a ratchet, `RAMP_PENDING`, until the path's P4; the rule is stated in
+    CONTENT.md §3. The stages named here are the new path's, which spans
+    lessons 1–12 at v181 and 1–13 once P2 adds When & How Long.
 
 ---
 
