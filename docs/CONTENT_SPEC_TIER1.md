@@ -5,7 +5,7 @@ Read this before authoring a new topic or retrofitting an existing tier-1
 lesson. `CONTENT.md` records what exists and what is planned; this file records
 how to build one. Its sibling is `CONTENT_SPEC_TIER2.md`.*
 
-Last updated: 2026-11-26 · sw.js at v172
+Last updated: 2026-12-18 · sw.js at v180
 
 > **Status: APPROVED by William, 2026-11-12.** Tier 1 had never had a written
 > spec — CONTENT.md §3 only described what was built. This is the first one,
@@ -136,6 +136,42 @@ drift. Everything else in this file is the part that is particular to tier 1.
    beginner absorbs it. *Decided 2026-11-12.*
 9. **A `bd` breakdown on every sentence**, covering every token. *As built:*
    every sentence has one.
+10. **The opening ramp: stages 1 and 2 build mostly from taught words.** In the
+    path's first two stages (lessons 1–10), sentences and chats lean on words
+    the learner has already been taught — this lesson's or an earlier one's —
+    and the share of words not yet taught rises gently: lowest in stage 1, near
+    the rest of the path by the end of stage 2. It sharpens rule 7 for those
+    stages; rule 7 still holds everywhere. *Approved in principle 2026-12-18
+    (William: "some subtle ramp in difficulty is worthwhile for the first couple
+    of stages").*
+
+    **Measured, not judged by eye:** `node tools/content-report.js --untaught`
+    splits every line into words and counts those not yet taught at that point
+    in the path. **Baseline at v180** — the share of words untaught, median per
+    lesson:
+
+    | Lessons | Sentences | Chats |
+    |---|---|---|
+    | 1–5 (stage 1) | 51% | 54% |
+    | 6–10 (stage 2) | 43% | 51% |
+    | 11–41 | 28% | 37% |
+
+    So the path is hardest where the learner knows least. **The cause is
+    mostly a gap, not careless lines:** the commonest untaught words in lessons
+    1–10 include everyday verbs that no lesson teaches as words — 嚟 (lai4)
+    "come", 去 (heoi3) "go", 坐 (co5) "sit", 有 (jau5) "have", 食 (sik6) "eat",
+    叫 (giu3) "be called" — and glue that arrives late, like 喺 (hai2) "at",
+    taught at lesson 30. Final particles such as 呀 (aa3) count too until
+    Sentence Particles, lesson 7.
+
+    **The ceilings are not set yet.** They wait on whether a core-verbs lesson
+    joins stage 1 (BACKLOG), because teaching those verbs moves every figure.
+    The intent is stage 1 below the later lessons' median and stage 2 near it.
+    Proposed with them, for stage 1 chats: 4–6 lines of up to 7 characters, and
+    the hitch (§5.6) optional. **Open:** a lesson of 13 or more words must have
+    an 8-line chat under the lesson rules (§5.1) — Me You & Them has 14 — so a
+    shorter stage-1 chat needs an exception there, or the words carried in
+    sentences instead.
 
 ---
 
@@ -180,6 +216,10 @@ drift. Everything else in this file is the part that is particular to tier 1.
     travel, or work — and no two lessons share a scene. *Decided 2026-11-12.
     Needs a field in the data and is not built yet; until it is, the setting is
     stated on the scene card.*
+11. **In stages 1 and 2, the opening ramp applies to the chat too** — §4.10.
+    It is where the gap is widest: Me You & Them's chat is 54% untaught words
+    against 9% in its sentences, because a hitch needs verbs and tense a
+    first-lesson learner has not met.
 
 ---
 
@@ -213,6 +253,12 @@ the written-form scan that would hold it is proposed, not built
 
 **Lesson rules — enforced.** Sentence count, word use, on-topic sentences and
 the chat's share of the words. `--check` fails a new lesson that breaks one.
+
+**Untaught words — reported, not yet enforced.** `--untaught` gives each
+lesson's share of words not yet taught, in path order, and the commonest of
+them with where each is taught, if anywhere. `--order=a,b,c` measures a
+proposed beginner order before anyone commits to it. It fails nothing until the
+opening ramp's ceilings are set (§4.10).
 
 **Tier-1 shape — reported, never enforced.** Because the length rules are a
 guide with exceptions, nothing in this table can fail a check. It counts, and
@@ -270,6 +316,19 @@ each scene.
 **2026-11-12, from the native-ear review sheet.** An agreeing reply is 好呀
 (hou2 aa3), not 好的 (hou2 dik1) — marked off both times it appeared.
 `docs/review/2026-11-11-native-ear-sheet-RESULTS.md`.
+
+**2026-12-18. The opening ramp (§4.10, §5.11), approved in principle.**
+William, reviewing Me You & Them on a device, found its chat a jump for the
+first lesson, and asked whether the path should get harder as it goes. The
+measure he asked for showed the reverse: lessons 1–10 are the least taught
+relative to what the learner knows. Decided: a subtle ramp over stages 1 and 2,
+measured by `content-report.js --untaught`, its ceilings set once the
+core-verbs question is settled. **Greetings first** was agreed in the same
+conversation as the better opening lesson; the measure then showed that, as
+written, Greetings gets harder as lesson 1 — 67% untaught in its sentences and
+81% in its chat, against 51% and 64% as lesson 2 — because its lines lean on 我
+(ngo5) and 你 (nei5), which Me You & Them teaches. So the swap goes with a
+Greetings rewrite to set phrases a first lesson can carry, not on its own.
 
 ---
 

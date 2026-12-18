@@ -4,7 +4,7 @@
 IN_PROGRESS.md when it's picked up; delete it from here once it's shipped and
 folded into STATUS.md.*
 
-Last updated: 2026-12-17 · sw.js at v180
+Last updated: 2026-12-18 · sw.js at v180
 
 ## Product
 - **Runtime Azure TTS for the Translate screen — gated on the A2 proxy.** Agreed
@@ -50,6 +50,20 @@ Last updated: 2026-12-17 · sw.js at v180
   app's. Copy the current rules from `styles.css`. Invisible in the app.
 
 ## Content
+
+- **The opening ramp, stages 1–2** (2026-12-18) — in progress; the plan and its
+  decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`;
+  the rule is the tier-1 spec's §4.10 and §5.11.
+- **A core-verbs lesson for stage 1?** (2026-12-18, proposed, William to decide.)
+  The app never teaches 去 (heoi3), 嚟 (lai4), 食 (sik6), 飲 (jam2), 有 (jau5),
+  冇 (mou5), 坐 (co5), 返 (faan1), 睇 (tai2), 講 (gong2) or 做 (zou6) as words;
+  買 (maai5) only in Shopping and 走 (zau2) only in Emergencies. Every early
+  lesson borrows them. The biggest single lever on the ramp.
+- **Greetings as lesson 1, rewritten for it** (2026-12-18, agreed in principle).
+  As written it gets harder moved first, because it leans on Me You & Them's 我
+  (ngo5) and 你 (nei5). Goes with the Greetings rewrite, and the William lines.
+- **Give `--untaught` its ceilings and a place in `--check`** once §4.10's
+  numbers are set.
 
 - **One audit question was not answered:** 爽約 (song2 joek3) against 放飛機 (fong3 fei1 gei1), "cancel on someone", in Friends.
 - **Before launch, revisit the decision to ship without a native-speaker review.** Decided 2026-11-14: no native review step, because nobody can staff one. Right while William is the only user. CONTENT_PLAYBOOK.md §7 lists the triggers for reopening it — lines that sound off turning up in use, or selling to people who will not report them — and the cheapest form of it: a fluent speaker listening to ten new lines in the app, which needs no reading.

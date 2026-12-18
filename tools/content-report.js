@@ -464,6 +464,102 @@ if (process.argv.includes('--worklist')) {
   process.exit(0);
 }
 
+// --untaught: how much of each lesson the learner has not been taught yet, in
+// path order (2026-12-18). A sentence or chat line is split into words — its
+// breakdown chunks first, then within each chunk the longest word from any
+// lesson's word list, else one character — and a word counts as taught once a
+// lesson at or before this one in the path has it, or every character of it,
+// as a word. So 我哋 (ngo5 dei6) is taught at Me You & Them, and 去 (heoi3),
+// in no word list, is never taught. A later path starts with every word of the
+// paths before it. Latin text (a name like William) is left out of the count;
+// a Cantonese stock name such as 阿明 (aa3 ming4) counts as untaught.
+//   --untaught                    every path that is not coming soon
+//   --untaught --path=beginner    one path
+//   --untaught --order=a,b,c      a proposed tier-1 order for the beginner path
+//   --untaught --upto=10          the frequency list covers lessons 1–10 only
+// Measures only, for now: the ramp's ceilings (CONTENT_SPEC_TIER1.md §4.10)
+// are not yet set, so nothing here fails --check.
+if (process.argv.includes('--untaught')) {
+  const argv = name => (process.argv.find(a => a.startsWith(`--${name}=`)) || '').split('=')[1] || '';
+  const stripLatin = s => (s || '').replace(/[A-Za-z]+/g, '');
+  const hanOnly = s => [...stripLatin(s)].filter(isHan).join('');
+  // Every lesson word in the corpus, split at … for split words, for segmenting.
+  const wordParts = w => trimPunct(w.c || '').split('…').map(hanOnly).filter(Boolean);
+  const DICT = new Set();
+  Object.values(topics).forEach(t => Object.values(t.rounds).forEach(r =>
+    (r.words || []).forEach(w => wordParts(w).forEach(p => DICT.add(p)))));
+  const MAXW = Math.max(...[...DICT].map(w => w.length));
+  const segment = s => {
+    const out = [];
+    for (let i = 0; i < s.length;) {
+      let n = Math.min(MAXW, s.length - i);
+      while (n > 1 && !DICT.has(s.slice(i, i + n))) n--;
+      out.push(s.slice(i, i + n)); i += n;
+    }
+    return out;
+  };
+  const tokens = item => (item.bd && item.bd.length ? item.bd.map(b => b.c) : [item.c])
+    .flatMap(c => segment(hanOnly(c)));
+
+  const allPaths = paths.filter(p => !p.comingSoon && (p.lessons || []).length);
+  const only = argv('path');
+  const order = argv('order');
+  const upto = +argv('upto') || 0;
+  const taughtBefore = new Map(); // word → "path lesson" where first taught
+  const taught = new Set();
+  const isTaught = w => taught.has(w) || [...w].every(ch => taught.has(ch));
+
+  allPaths.forEach(p => {
+    let lessons = p.lessons;
+    if (order && p.key === 'beginner') lessons = order.split(',').map(k => ({ topic: k.trim(), round: 1 }));
+    const rows = [];
+    const freq = new Map();
+    lessons.forEach((l, i) => {
+      const t = topics[l.topic];
+      const r = t && t.rounds[String(l.round)];
+      if (!r) { rows.push({ n: i + 1, label: `${l.topic} r${l.round} — missing` }); return; }
+      (r.words || []).forEach(w => wordParts(w).forEach(part => {
+        if (!taught.has(part)) { taught.add(part); taughtBefore.set(part, `${p.key} ${i + 1}`); }
+      }));
+      const measure = items => {
+        let all = 0, un = 0; const words = [];
+        items.forEach(it => tokens(it).forEach(tok => {
+          all++;
+          if (!isTaught(tok)) { un++; words.push(tok); }
+        }));
+        return { all, un, pct: all ? Math.round(100 * un / all) : 0, words };
+      };
+      const s = measure(r.sentences || []);
+      const c = measure((r.convo && r.convo.lines) || []);
+      if (!upto || i < upto) [...s.words, ...c.words].forEach(w => freq.set(w, (freq.get(w) || 0) + 1));
+      rows.push({ n: i + 1, label: t.meta.label + (l.round > 1 ? ` — tier ${l.round}` : ''), s, c });
+    });
+    if (only && only !== p.key) return;
+
+    const later = w => { const at = taughtBefore.get(w); return at ? `taught ${at}` : 'in no word list'; };
+    const top = ws => {
+      const m = new Map(); ws.forEach(w => m.set(w, (m.get(w) || 0) + 1));
+      return [...m].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([w, n]) => n > 1 ? `${w}×${n}` : w).join(' ');
+    };
+    console.log(MD ? `\n### ${p.label} path${order && p.key === 'beginner' ? ' — proposed order' : ''}\n` :
+      `\n── ${p.label} path${order && p.key === 'beginner' ? ' — proposed order' : ''}`);
+    if (MD) {
+      console.log('| # | Lesson | Sentences untaught | Chat untaught | Most frequent untaught words |');
+      console.log('|---|---|---|---|---|');
+      rows.forEach(x => console.log(x.s ? `| ${x.n} | ${x.label} | ${x.s.pct}% (${x.s.un} of ${x.s.all}) | ${x.c.pct}% (${x.c.un} of ${x.c.all}) | ${top([...x.s.words, ...x.c.words])} |` : `| ${x.n} | ${x.label} | | | |`));
+    } else {
+      console.log('   #  lesson                         sentences      chat      most frequent untaught');
+      rows.forEach(x => console.log(x.s
+        ? `  ${String(x.n).padStart(2)}  ${x.label.padEnd(28).slice(0, 28)}  ${String(x.s.pct).padStart(3)}% of ${String(x.s.all).padStart(3)}  ${String(x.c.pct).padStart(3)}% of ${String(x.c.all).padStart(3)}  ${top([...x.s.words, ...x.c.words])}`
+        : `  ${String(x.n).padStart(2)}  ${x.label}`));
+    }
+    const list = [...freq].sort((a, b) => b[1] - a[1]).slice(0, 25);
+    console.log(`\n${MD ? '**' : ''}Most frequent untaught words${upto ? `, lessons 1–${upto}` : ''}${MD ? '**' : ''} — where each is taught, if anywhere:`);
+    console.log((MD ? '' : '   ') + list.map(([w, n]) => `${w} ×${n} (${later(w)})`).join(MD ? ' · ' : '\n   '));
+  });
+  process.exit(0);
+}
+
 if (CHECK) {
   expected.forEach(p => console.log('  · expected: ' + p));
   if (pendingRules.length) console.log(`  · retrofit pending: ${pendingRules.length} of ${lessonRules.length} lessons do not meet the lesson rules yet (--worklist lists them)`);

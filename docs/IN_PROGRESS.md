@@ -4,9 +4,46 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-17 · sw.js at v180
+Last updated: 2026-12-18 · sw.js at v180
 
-## Now — the tier-1 retrofit is complete (v180); the tier-2 rounds are next
+## Now — the opening ramp for stages 1 and 2
+
+**Why (William, 2026-12-18):** reviewing Me You & Them on a device — the
+path's first lesson — its chat felt like a jump: tense and words a first-day
+learner has never met. He asked whether the path should get harder as it goes.
+
+**What the measure found.** `content-report.js --untaught` (new, step 1)
+counts the words in each lesson not yet taught at that point in the path. The
+early lessons are the *least* taught: median 51% of sentence words and 54% of
+chat words untaught in lessons 1–5, 43% and 51% in 6–10, against 28% and 37%
+in 11–41. The main cause is a gap: everyday verbs no lesson teaches as words —
+嚟 (lai4), 去 (heoi3), 坐 (co5), 有 (jau5), 食 (sik6), 叫 (giu3) — plus glue that
+arrives late (喺 (hai2) at lesson 30). Me You & Them's sentences are fine at 9%;
+its chat, my work at v180, is 54%.
+
+**Agreed so far:** a subtle ramp over stages 1–2, written into the tier-1 spec
+as §4.10 and §5.11, ceilings not yet set. Greetings as lesson 1 — but the
+measure shows that, as written, Greetings gets *harder* moved first (67% and
+81% untaught), because it leans on 我 (ngo5) and 你 (nei5); the swap only works
+with Greetings rewritten as set phrases.
+
+**The plan, in order:**
+1. **Measure** — done 2026-12-18: `--untaught`, `--order` to try a proposed
+   order, the spec's ramp in principle. Tools and docs only.
+2. **Path changes in one release** — decisions needed from William:
+   - **a core-verbs lesson in stage 1?** A likely list: 去 (heoi3), 嚟 (lai4),
+     食 (sik6), 飲 (jam2), 有 (jau5), 冇 (mou5), 買 (maai5), 坐 (co5), 走 (zau2),
+     返 (faan1), 睇 (tai2), 講 (gong2). A new lesson: word list, sentences, chat
+     and audio by the playbook. Measure its effect with `--order` before
+     building past the word list.
+   - **Greetings first, with Greetings rewritten** for a first lesson, and its
+     two William lines fixed in the same pass.
+   - Rows in DESIGN_DECISIONS for the path order.
+3. **Set the ceilings** from the new path's figures, then **retrofit stages 1–2**
+   to them — including Me You & Them's chat, and the open question of a
+   shorter stage-1 chat in a lesson the lesson rules give 8 lines (§4.10).
+
+## The tier-1 retrofit is complete (v180); the tier-2 rounds come after the ramp
 
 **The aim (William, 2026-11-06 and 2026-11-11):** new topics that are natural
 and relevant, QA'd by rules, needing minimal human review — content as the
@@ -25,8 +62,10 @@ Time — the last five tier-1 lessons, run as one batch. 15 new sentences, 5
 changed at scoping (Modals 3, Food 5, Days & Time 7, 8 and 9), five chats
 rebuilt; on review, seven new chat lines and one English gloss changed.
 Record: `docs/review/2026-12-17-batch-8b-9-review.md`.
-**Audio check still to run after the push:**
-`python3 tools/content-batch/audio_release_check.py --base 58b8099` — 60 clips.
+**v180 audio check done 2026-12-17: 60 of 60.** One clip more changed:
+`meatseafood-t1-s05`, re-voiced with its text unchanged, because the scope
+`food-t1-s05` matched it as a substring. Harmless — same text, same voice — and
+`generate-audio.js` matches whole name parts since (tools only, no deploy).
 
 Batch 8 (v179): audio check done 2026-12-08, 42 of 42 clips.
 Batch 7 (v178): audio check done 2026-12-07, 67 of 67 clips.
@@ -142,7 +181,7 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
 - Whether pass A2 is right more often than Claude, as opposed to merely
   different (BACKLOG, Content).
 
-**Next candidate work (everything else):** the tier-2 rounds of `feelings`, `greetings` and `numbers` (5 sentences, 4 words — CONTENT_SPEC_TIER2.md), and Greetings tier 1's two William lines with them; saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
+**Next candidate work (everything else):** the opening ramp above comes first; then the tier-2 rounds of `feelings`, `greetings` and `numbers` (5 sentences, 4 words — CONTENT_SPEC_TIER2.md), and Greetings tier 1's two William lines with them; saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
 for the standing checks, the 142 Check B structural candidates from
 `dup-css.js` (needs William's judgement), the 4 remaining Check A rule-splits,
 the open particle-rule question, and the `char-jyutping.json` coverage

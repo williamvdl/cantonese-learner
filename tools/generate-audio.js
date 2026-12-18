@@ -41,8 +41,12 @@
  * newly added content. Edited existing text won't auto-detect as stale — delete
  * the specific file, or use --force, to regenerate it.
  *
- * --force=<scope> regenerates every file whose path contains the scope, so a
- * release that changes clips under their old names lists them all in ONE run:
+ * --force=<scope> regenerates every file whose path contains the scope as whole
+ * name parts — it must start at the path's start or after / \ or -, and end at
+ * the path's end or before . / \ or - (scopeMatches). Until v180 any substring
+ * matched, so v180's food-t1-s05 also re-voiced meatseafood-t1-s05 — harmless,
+ * the same text, but one clip more than the release meant. A release that
+ * changes clips under their old names lists them all in ONE run:
  * --force=a,b,c. Until v173 it took one scope per run, a release needed one
  * command per scope, and a command that was missed failed silently (v170's
  * Body Parts sentence 5). A scope that matches no file is now an error before
@@ -321,9 +325,17 @@ function collectJobs() {
   return jobs;
 }
 
+// A scope matches only as whole name parts, so food-t1-s05 does not reach
+// meatseafood-t1-s05 and time-t1-s1 would not reach time-t1-s10. Separators
+// include \ because path.join writes it on Windows.
+function scopeMatches(outPath, scope) {
+  const esc = scope.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(^|[\\/\\\\-])${esc}(?=$|[.\\/\\\\-])`).test(outPath);
+}
+
 function needsGeneration(job) {
   if (FORCE_ALL) return true;
-  if (FORCE_SCOPES.some(scope => job.outPath.includes(scope))) return true;
+  if (FORCE_SCOPES.some(scope => scopeMatches(job.outPath, scope))) return true;
   return !fs.existsSync(job.outPath);
 }
 
@@ -332,7 +344,7 @@ async function main() {
 
   // Every --force scope must match at least one file. Checked before anything
   // is generated — or, with --dry, before the plan is printed.
-  const unmatched = FORCE_SCOPES.filter(scope => !jobs.some(j => j.outPath.includes(scope)));
+  const unmatched = FORCE_SCOPES.filter(scope => !jobs.some(j => scopeMatches(j.outPath, scope)));
   if (unmatched.length) {
     log(`\n--force scope matches no file: ${unmatched.join(', ')}`);
     log('Nothing generated. Check the spelling against the output layout above (a sid, a word id, or topic-<key>-r<round>).');
@@ -347,7 +359,7 @@ async function main() {
   log(`${jobs.length} total items (${pending.length} to generate, ${jobs.length - pending.length} already exist).`);
   log(`Words/sentences voice: ${VOICE_NAME}`);
   log(`Conversation voices: You=${VOICE_YOU}  Other=${VOICE_OTHER}\n`);
-  FORCE_SCOPES.forEach(scope => log(`  --force ${scope}: ${jobs.filter(j => j.outPath.includes(scope)).length} file(s)`));
+  FORCE_SCOPES.forEach(scope => log(`  --force ${scope}: ${jobs.filter(j => scopeMatches(j.outPath, scope)).length} file(s)`));
   if (FORCE_SCOPES.length) log('');
 
   if (DRY) {
