@@ -27,21 +27,21 @@ measure shows that, as written, Greetings gets *harder* moved first (67% and
 81% untaught), because it leans on 我 (ngo5) and 你 (nei5); the swap only works
 with Greetings rewritten as set phrases.
 
-**The plan, in order:**
-1. **Measure** — done 2026-12-18: `--untaught`, `--order` to try a proposed
-   order, the spec's ramp in principle. Tools and docs only.
-2. **Path changes in one release** — decisions needed from William:
-   - **a core-verbs lesson in stage 1?** A likely list: 去 (heoi3), 嚟 (lai4),
-     食 (sik6), 飲 (jam2), 有 (jau5), 冇 (mou5), 買 (maai5), 坐 (co5), 走 (zau2),
-     返 (faan1), 睇 (tai2), 講 (gong2). A new lesson: word list, sentences, chat
-     and audio by the playbook. Measure its effect with `--order` before
-     building past the word list.
-   - **Greetings first, with Greetings rewritten** for a first lesson, and its
-     two William lines fixed in the same pass.
-   - Rows in DESIGN_DECISIONS for the path order.
-3. **Set the ceilings** from the new path's figures, then **retrofit stages 1–2**
-   to them — including Me You & Them's chat, and the open question of a
-   shorter stage-1 chat in a lesson the lesson rules give 8 lines (§4.10).
+**The plan is `docs/PROPOSAL-beginner-path.md`** (2026-12-18) — read it first.
+It ranks what the corpus uses that the path does not teach, measures five
+candidate paths, and recommends one (V5): **four new lessons** — Core verbs 1
+and Little words early, Clock time and Core verbs 2 after — Greetings as lesson
+1 *rewritten for it*, and proposed ramp ceilings. **Core verbs 1 is agreed**
+(William, 2026-12-18). Decided to plan in this chat and build in a new one.
+
+**Waiting on William** (proposal §7): adopt V5; stage 2 at seven lessons or
+split; the ceilings; the lesson names; the word-list fixes for existing lessons.
+
+**Then, in a new chat** (proposal §8): verify what a new lesson and a path change
+need in the code; batch P1 — Core verbs 1, Little words, the Greetings rewrite
+and the path change; P2 — Clock time and Core verbs 2; P3 — retrofit stages 1–2
+to the ceilings, Me You & Them's chat first. Open, from §4.10: a shorter stage-1
+chat in a lesson the lesson rules give 8 lines.
 
 ## The tier-1 retrofit is complete (v180); the tier-2 rounds come after the ramp
 

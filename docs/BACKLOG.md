@@ -54,14 +54,17 @@ Last updated: 2026-12-18 · sw.js at v180
 - **The opening ramp, stages 1–2** (2026-12-18) — in progress; the plan and its
   decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`;
   the rule is the tier-1 spec's §4.10 and §5.11.
-- **A core-verbs lesson for stage 1?** (2026-12-18, proposed, William to decide.)
-  The app never teaches 去 (heoi3), 嚟 (lai4), 食 (sik6), 飲 (jam2), 有 (jau5),
-  冇 (mou5), 坐 (co5), 返 (faan1), 睇 (tai2), 講 (gong2) or 做 (zou6) as words;
-  買 (maai5) only in Shopping and 走 (zau2) only in Emergencies. Every early
-  lesson borrows them. The biggest single lever on the ramp.
-- **Greetings as lesson 1, rewritten for it** (2026-12-18, agreed in principle).
-  As written it gets harder moved first, because it leans on Me You & Them's 我
-  (ngo5) and 你 (nei5). Goes with the Greetings rewrite, and the William lines.
+- **Four new beginner lessons and a new opening** — `docs/PROPOSAL-beginner-path.md`
+  (2026-12-18). Core verbs 1 (agreed), Little words, Clock time and Core verbs
+  2; Greetings as lesson 1, rewritten for it (agreed in principle). Measured:
+  the lessons after stage 2 drop from 28% / 36% untaught to 15% / 20%.
+- **Lessons missing their own key word** (proposal §2C) — fold into each
+  lesson's next retrofit: Clothing has no 著 (zoek3) "wear", used 7 times in its
+  own lines; Classifiers no 間 (gaan1), used in 13 lines across the path; Money
+  tier 1 no 蚊 (man1) "dollar"; Directions and Transport no 到 (dou3) "arrive".
+  唔該 (m4 goi1) sits in Modal Verbs but belongs to Yes/No & Politeness. 冇問題
+  (mou5 man6 tai4) and 唔好意思 (m4 hou2 ji3 si1) belong in Greetings or Useful
+  Phrases.
 - **Give `--untaught` its ceilings and a place in `--check`** once §4.10's
   numbers are set.
 
