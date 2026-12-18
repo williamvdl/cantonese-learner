@@ -27,21 +27,25 @@ measure shows that, as written, Greetings gets *harder* moved first (67% and
 81% untaught), because it leans on 我 (ngo5) and 你 (nei5); the swap only works
 with Greetings rewritten as set phrases.
 
-**The plan is `docs/PROPOSAL-beginner-path.md`** (2026-12-18) — read it first.
-It ranks what the corpus uses that the path does not teach, measures five
-candidate paths, and recommends one (V5): **four new lessons** — Core verbs 1
-and Little words early, Clock time and Core verbs 2 after — Greetings as lesson
-1 *rewritten for it*, and proposed ramp ceilings. **Core verbs 1 is agreed**
-(William, 2026-12-18). Decided to plan in this chat and build in a new one.
+**The plan is `docs/PROPOSAL-beginner-path.md` — every decision settled
+(William, 2026-12-18). Read it first.** In short:
+- **Stage 1 · First Words:** Greetings (rewritten for lesson 1), Me You & Them,
+  **Everyday Verbs** (new), Yes/No & Politeness, Numbers, Useful Phrases.
+- **Stage 2 · Building Sentences:** Asking Questions, Sentence Particles,
+  **Little Words** (new), Verb Tense, Classifiers & Demonstratives.
+- **Stage 3 · Talking About Time** (new stage): **When & How Long** (new — when,
+  the clock, minutes and hours, how long; "hour" is 鐘頭 (zung1 tau4)), and
+  **Days & Dates** — Days & Time reshaped to the calendar.
+- **Stage 4 · Saying More:** **More Everyday Verbs** (new), then as today.
+- **The ramp's ceilings** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
+  sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines.
+- **Each lesson's missing key word** folds into its retrofit (proposal §2C).
 
-**Waiting on William** (proposal §7): adopt V5; stage 2 at seven lessons or
-split; the ceilings; the lesson names; the word-list fixes for existing lessons.
-
-**Then, in a new chat** (proposal §8): verify what a new lesson and a path change
-need in the code; batch P1 — Core verbs 1, Little words, the Greetings rewrite
-and the path change; P2 — Clock time and Core verbs 2; P3 — retrofit stages 1–2
-to the ceilings, Me You & Them's chat first. Open, from §4.10: a shorter stage-1
-chat in a lesson the lesson rules give 8 lines.
+Planned in this chat; **built in a new chat**, by proposal §8: verify the code
+first, then P1 — Everyday Verbs, Little Words, the Greetings rewrite and the
+path change; P2 — When & How Long and Days & Dates, with the new stage's
+checkpoint chat; P3 — More Everyday Verbs; P4 — the ramp retrofit, Me You &
+Them's chat first.
 
 ## The tier-1 retrofit is complete (v180); the tier-2 rounds come after the ramp
 

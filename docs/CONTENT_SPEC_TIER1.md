@@ -164,14 +164,23 @@ drift. Everything else in this file is the part that is particular to tier 1.
     taught at lesson 30. Final particles such as 呀 (aa3) count too until
     Sentence Particles, lesson 7.
 
-    **The ceilings are not set yet.** They wait on whether a core-verbs lesson
-    joins stage 1 (BACKLOG), because teaching those verbs moves every figure.
-    The intent is stage 1 below the later lessons' median and stage 2 near it.
-    Proposed with them, for stage 1 chats: 4–6 lines of up to 7 characters, and
-    the hitch (§5.6) optional. **Open:** a lesson of 13 or more words must have
-    an 8-line chat under the lesson rules (§5.1) — Me You & Them has 14 — so a
-    shorter stage-1 chat needs an exception there, or the words carried in
-    sentences instead.
+    **The ceilings — decided 2026-12-18 (William), for the new path in
+    `docs/PROPOSAL-beginner-path.md`:**
+
+    | Stage | Sentences | Chats |
+    |---|---|---|
+    | 1 · First Words | ≤ 25% untaught | ≤ 35% untaught |
+    | 2 · Building Sentences and 3 · Talking About Time | ≤ 35% | ≤ 45% |
+
+    **Stage-1 chats may run 4–6 lines**, with the hitch (§5.6) optional — an
+    exception to the lesson rules' 8 lines for a lesson of 13 or more words
+    (§5.1). The coverage rules do not change: a lesson's own words count as
+    taught, so they help a line pass; in a lesson of 13 or more words a word may
+    be carried by a sentence instead of the chat. **Enforced from the path
+    release** (proposal §8, P1), when the new stages exist — `--check` learns
+    the ceilings, and the exception goes into `content-report.js` and
+    CONTENT.md §3. Until then the ramp is measured, not enforced; the stages
+    named here are the new path's, which spans lessons 1–13.
 
 ---
 
@@ -329,6 +338,9 @@ written, Greetings gets harder as lesson 1 — 67% untaught in its sentences and
 81% in its chat, against 51% and 64% as lesson 2 — because its lines lean on 我
 (ngo5) and 你 (nei5), which Me You & Them teaches. So the swap goes with a
 Greetings rewrite to set phrases a first lesson can carry, not on its own.
+Later the same day, William settled the rest of the proposal — four new
+lessons, stage 2 split, the time words regrouped — and the ceilings in §4.10,
+with stage-1 chats of 4–6 lines.
 
 ---
 

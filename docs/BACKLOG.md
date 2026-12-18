@@ -54,17 +54,20 @@ Last updated: 2026-12-18 · sw.js at v180
 - **The opening ramp, stages 1–2** (2026-12-18) — in progress; the plan and its
   decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`;
   the rule is the tier-1 spec's §4.10 and §5.11.
-- **Four new beginner lessons and a new opening** — `docs/PROPOSAL-beginner-path.md`
-  (2026-12-18). Core verbs 1 (agreed), Little words, Clock time and Core verbs
-  2; Greetings as lesson 1, rewritten for it (agreed in principle). Measured:
-  the lessons after stage 2 drop from 28% / 36% untaught to 15% / 20%.
+- **Four new beginner lessons, a new stage and a new opening** —
+  `docs/PROPOSAL-beginner-path.md`, all decided 2026-12-18; next in IN_PROGRESS.
+  Everyday Verbs, Little Words, When & How Long and More Everyday Verbs; Days &
+  Time becomes Days & Dates; stage 2 splits off Talking About Time; Greetings
+  as lesson 1, rewritten for it. Measured: the lessons after the new stages drop
+  from 28% / 36% untaught to 15% / 20%.
 - **Lessons missing their own key word** (proposal §2C) — fold into each
   lesson's next retrofit: Clothing has no 著 (zoek3) "wear", used 7 times in its
   own lines; Classifiers no 間 (gaan1), used in 13 lines across the path; Money
   tier 1 no 蚊 (man1) "dollar"; Directions and Transport no 到 (dou3) "arrive".
   唔該 (m4 goi1) sits in Modal Verbs but belongs to Yes/No & Politeness. 冇問題
   (mou5 man6 tai4) and 唔好意思 (m4 hou2 ji3 si1) belong in Greetings or Useful
-  Phrases.
+  Phrases. And Transport's 搭船大概一個鐘。 (daap3 syun4 daai6 koi3 jat1 go3
+  zung1.) takes 鐘頭 (zung1 tau4), the word When & How Long teaches for "hour".
 - **Give `--untaught` its ceilings and a place in `--check`** once §4.10's
   numbers are set.
 
