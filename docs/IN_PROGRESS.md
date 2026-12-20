@@ -4,7 +4,7 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-18 · sw.js at v181
+Last updated: 2026-12-20 · sw.js at v181
 
 ## Now — the opening ramp: P1 shipped at v181, P2 next
 
@@ -25,14 +25,14 @@ settled (William, 2026-12-18). Read it first.** The path it builds:
 - **The ramp's ceilings** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
   sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines.
 
-**P1 shipped at v181 (2026-12-18) — waiting for its audio, then device QA.**
+**P1 shipped at v181 (2026-12-18), deployed, its audio checked 81 of 81. Device QA under way — good so far (William, 2026-12-20).**
 Greetings rewritten for lesson 1; Everyday Verbs (lesson 3) and Little Words
 (lesson 9) new; the Talking About Time stage made, holding Days & Time until
 P2; the Building Sentences checkpoint chat rebuilt; `content-report.js
 --check` enforces the ceilings, with seven lessons on `RAMP_PENDING` for P4.
 Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
 
-**Device QA for v181**, once the audio is pushed —
+**Device QA for v181** —
 *screens that changed:*
 - The Beginner path: the new order, 43 lessons, "12 themed chapters", and a
   new stage, Talking About Time, after Building Sentences.

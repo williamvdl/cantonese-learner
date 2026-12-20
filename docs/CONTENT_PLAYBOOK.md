@@ -14,7 +14,15 @@ the author uses along the way are in `tools/content-batch/`.*
 The four lesson rules, the same at every tier, are in `CONTENT.md` §3. The
 reasoning behind this design is in `PROPOSAL-content-playbook.md`.
 
-Last updated: 2026-12-17 · sw.js at v180
+**A checkpoint chat** — a stage's review conversation, in
+`data/path_convos.json` — goes through the same steps as a lesson's chat: a
+scene card, a draft with each line's purpose, the scripted checks, the review
+passes, and the settling rule. It has no sentences or word list of its own; its
+reviewers see the words of the lessons its stage reviews. In the draft it goes
+in `CHECKPOINTS`, beside `DRAFT` (`tools/content-batch/README.md`). First done
+for batch P1, 2026-12-18.
+
+Last updated: 2026-12-20 · sw.js at v181
 
 > **Status: CONFIRMED by William, 2026-11-14.** This is the process for all
 > content from here on; he expects it to change in small ways as it is used,
