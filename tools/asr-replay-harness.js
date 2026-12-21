@@ -413,14 +413,14 @@ console.log('\n— 7. the fold reads digits the way the target does (DES-67) —
     }
   })(path.join(ROOT, 'data'));
   const NUM = /[零一二兩三四五六七八九十百千]+/g;
-  // KNOWN LIMIT, asserted rather than skipped. Matching strips punctuation
-  // BEFORE folding, so 7、8、9、10 becomes one five-digit run, 78910, read digit
-  // by digit as 七八九一零. Older than DES-67 and not caused by it. The line is
-  // a dormant pattern-drill example that no screen renders, so no learner can
-  // reach it; folding before stripping would fix it but changes what matching
-  // sees as a run (a recogniser's "1,000" would split), so it waits for
-  // evidence (BACKLOG, Quality). If this line starts passing, take it off.
-  const KNOWN = new Set(['七、八、九、十']);
+  // A KNOWN LIMIT with no corpus line today. Matching strips punctuation BEFORE
+  // folding, so a list of numerals such as 7、8、9、10 becomes one run, 78910,
+  // read digit by digit as 七八九一零. The only line that hit it was a pattern-
+  // drill example, archived with the drills on 2026-12-21; until then this
+  // section pinned it as an expected failure. Folding before stripping would
+  // fix it but changes what matching sees as a run (a recogniser's "1,000"
+  // would split), so it waits for evidence (BACKLOG, Quality). A new list line
+  // will fail here, which is the point: author it another way or fix the fold.
   let withNum = 0, withLoeng = 0, digitRead = 0;
   const bad = [];
   for (const c of lines) {
@@ -428,10 +428,7 @@ console.log('\n— 7. the fold reads digits the way the target does (DES-67) —
     withNum++;
     const heard = c.replace(NUM, asDigits);
     const folds = env.normalizeChinese(heard, c) === env.normalizeChinese(c);
-    if (KNOWN.has(c)) {
-      if (folds) bad.push(`${c} now folds back — remove it from KNOWN and close the BACKLOG entry`);
-      else ok(`KNOWN LIMIT: ${heard} folds as one run, ${env.normalizeChinese(heard, c)} — dormant drill line`);
-    } else if (!folds) bad.push(`${c} heard as ${heard} → ${env.normalizeChinese(heard, c)}`);
+    if (!folds) bad.push(`${c} heard as ${heard} → ${env.normalizeChinese(heard, c)}`);
     if ((c.match(NUM) || []).some(r => r.length > 1 && !/[十百千]/.test(r))) digitRead++;
     if (c.includes('兩')) {
       withLoeng++;

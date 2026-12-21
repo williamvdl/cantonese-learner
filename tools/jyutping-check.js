@@ -441,8 +441,9 @@ console.log('\n— a perfect attempt reads back exactly as the lesson does —')
 // Scope: topic intro notes (rounds.N.note) since v165, and sentence notes
 // (rounds.N.sentences.N.note) since v166 — joined at zero, with no allowlist,
 // after tools/note-pairs-measure.js measured 70 gaps there and v166 fixed them.
-// patterns.json is dormant and stays outside: 81 measured gaps, to be fixed
-// before it is ever revived (CONTENT.md §4).
+// The archived pattern drills are outside data/ since 2026-12-21, so neither
+// this nor the order check above reads them: 81 measured gaps, to be fixed
+// before they are ever revived (archive/patterns/README.md).
 console.log('\n— notes: every character has its reading, every reading its character —');
 {
   // The rule itself lives in tools/note-pairs.js, shared with the measurement

@@ -4,7 +4,7 @@
 IN_PROGRESS.md when it's picked up; delete it from here once it's shipped and
 folded into STATUS.md.*
 
-Last updated: 2026-12-18 · sw.js at v180
+Last updated: 2026-12-21 · sw.js at v181
 
 ## Product
 - **Runtime Azure TTS for the Translate screen — gated on the A2 proxy.** Agreed
@@ -96,7 +96,6 @@ Last updated: 2026-12-18 · sw.js at v180
 - **Optional: say in Me You & Them that 我朋友 (ngo5 pang4 jau5) is as common as 我嘅朋友 (ngo5 ge3 pang4 jau5)** (batch 8b/9 review §5). The lesson teaches 嘅 (ge3); both models wrote either form. One note on sentence 2, no audio.
 - **Put the house list into a scripted check.** CONTENT_PLAYBOOK.md §5 holds every word, reading and phrase a native speaker has ruled on — eleven never-use entries so far. Today the author checks a draft against it by eye. A check in `content-report.js` that fails on a never-use entry would let a past finding protect a future lesson without anyone remembering it. Small. *Replaces the review-log scoring script, dropped with the native review: the log (`docs/review/review-log.jsonl`) stays as a record, but there are no native marks to score it against.*
 - **Two lines fit the classifier convention for "my" and "your" but still use 嘅 (ge3)** (CONTENT_PLAYBOOK.md §5, set 2026-11-26) — Tech sentence 1 took 我部電話 (ngo5 bou6 din6 waa2) in batch 7: checkpoint conversation `beginner-s8`, 多謝！我嘅手錶又喺邊度？ (do1 ze6! ngo5 ge3 sau2 biu1 jau6 hai2 bin1 dou6?) — 我隻手錶 (ngo5 zek3 sau2 biu1); and Restaurant tier 2's chat, 我哋嘅點心好好食，好多人鍾意。 (ngo5 dei6 ge3 dim2 sam1 hou2 hou2 sik6, hou2 do1 jan4 zung1 ji3.) — 我哋啲點心 (ngo5 dei6 di1 dim2 sam1). Each is one clip, whenever. The rest of the corpus's 嘅 (ge3) lines are relationships, abstract nouns or "mine" with no noun, where 嘅 (ge3) is right.
-- **Two dormant drills teach what batch 5 corrected (2026-11-30).** In `data/patterns.json`, drill 85 answers 多謝 (do1 ze6) "thank you" with 唔緊要 (m4 gan2 jiu3), which is the reply to "sorry", not to thanks; and drill 84's frame is Greetings 4 as it was, ▢，我遲到。 (▢, ngo5 ci4 dou3.), without 咗 (zo2). Nothing renders the drills today; fix both if they are revived.
 - **Say it back cannot match a spoken short number (batch 6, 2026-12-02).** 一百五 (jat1 baak3 ng5) is how people say 150, and 百二 (baak3 ji6) 120; if the recogniser writes "150", `foldAsrNumerals()` reads it as 一百五十 (jat1 baak3 ng5 sap6) and the line fails, so a learner saying it right is marked wrong. Batch 6's taxi lines use the full forms until this is fixed (William, 2026-12-02); pass C wanted the short ones. The fix: let the fold accept a target's short form for the same value — and `asr-replay-harness.js` §7's corpus sweep, which turns a line's numerals into digits, has to learn the short form too: it read 一百五 (jat1 baak3 ng5) as 105. Then shorten Money chat 1 and 8.
 - **Body Parts chat line 2 has a bare noun where the classifier convention would put one**: 唔係，我腳好痛呀。 (m4 hai6, ngo5 goek3 hou2 tung3 aa3.), the same shape Body Parts sentence 5 was changed away from at v170. The convention (CONTENT_PLAYBOOK.md §5, set 2026-11-26) is about "my" and "your" before a noun; whether 我腳 (ngo5 goek3) should be 我隻腳 (ngo5 zek3 goek3) is a call for the next Body Parts touch. One clip.
 - **Score the second-model pass against answers we already have.** Pass A2 is on trial (CONTENT_PLAYBOOK.md §3): batch 2 showed ChatGPT disagrees with the draft more than Claude does, not that it is right more often. The 32-question spoken-word check and the 28-line sheet both have a native speaker's answers. Giving the second model the same questions would show whether it lands on her answers more often than Claude did — the one cheap measurement available. By hand, no build. Set the pass mark before the answers come back (`docs/PROBE_METHOD.md`).
@@ -172,6 +171,15 @@ are pointers only — detail goes there, not here.*
   that cite it.
 
 ## Features
+
+- **Revive the pattern drills — only if a feature wants them.** The 66 patterns
+  and 150 drills of the removed Patterns/Drills feature are archived in
+  `archive/patterns/` (2026-12-21), outside every check, so the live corpus moves
+  on without them. Its README lists what a revival needs first: re-link the
+  drills to the live words with its own checker, fix 81 notes, correct two drills
+  (85 and 84, which teach what batch 5 corrected), and run the content playbook
+  over them. Not planned; the topics, path and checkpoint sentence review cover
+  most of the ground they did.
 
 - **A listen-only mode for Chat** (raised 2026-11-26, from the Fill-the-Gap
   discussion). The other speaker's text stays hidden until their line has been
@@ -394,9 +402,10 @@ are pointers only — detail goes there, not here.*
   never matches the line, 七 (cat1)、八 (baat3)、九 (gau2)、十 (sap6). The "You said" line folds
   the raw text instead, so there the two halves of a split number fold apart.
   DES-67 hides this wherever the target reads the joined digits too (the phone
-  numbers do), but not for a list. **Not reachable today:** the only such line
-  is a pattern-drill example that no screen renders, pinned as a known limit in
-  `tools/asr-replay-harness.js` §7. **The fix is to fold before stripping**, which
+  numbers do), but not for a list. **No line in the app hits it today:** the only
+  one was a pattern-drill example, archived with the drills on 2026-12-21, and
+  `tools/asr-replay-harness.js` §7 now fails on any new list line rather than
+  pinning that one. **The fix is to fold before stripping**, which
   makes matching and display see the same runs — but a recogniser that writes
   `1,000` would then split it into 一 (jat1) and 零 (ling4). Worth doing when a
   lesson counts aloud, after checking how Chrome writes a number over 999.

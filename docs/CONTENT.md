@@ -83,9 +83,9 @@ data/
   learning_paths.json   3 paths, their stages, their checkpoints
   path_convos.json      15 checkpoint conversations
   topics/<key>.json     the corpus — words, sentences, per-tier conversation
-  patterns.json         66 patterns, 150 drills — DORMANT, see §4
 audio/
   words/ 586    sentences/ 490    convos/ 533
+archive/patterns/       the old pattern drills, archived 2026-12-21 — see §4
 ```
 
 `topics_index.json` is a **hand-maintained summary** of the topic files, loaded
@@ -108,8 +108,7 @@ it, and the drift was nearly missed (STATUS, notes).
                    convo:     {title, speakers:[], lines:[{u, c, j, e, bd}]} } } }
 ```
 
-- Word IDs `topickey-NNN`; sentence IDs `topickey-tROUND-sNN`; drill IDs
-  `drill-NNN`. Mint with `tools/mint-ids.js` / `tools/mint-sentence-ids.js`.
+- Word IDs `topickey-NNN`; sentence IDs `topickey-tROUND-sNN`. Mint with `tools/mint-ids.js` / `tools/mint-sentence-ids.js`.
   Never by hand, never reuse a retired ID.
 - **Every conversation line carries `e` and `bd`.** Chat's Recall mode (v172,
   DES-66) shows a learner turn's `e` as the prompt and its `bd` after the reveal,
@@ -137,12 +136,6 @@ it, and the drift was nearly missed (STATUS, notes).
 | Topic conversation lines | 398 |
 | Checkpoint conversations | 15 |
 | Checkpoint conversation lines | 145 |
-
-> **586 words, not 600.** The project instructions record "600/600 words" from
-> the ID-minting work. That is the count of `wid` references inside
-> `patterns.json`'s 150 drills — 600 drill *items*, four per drill. The word
-> corpus is 586 (585 until v173 added 兩 (loeng5) to Numbers), which is what the validator reports on its `ids assigned` line
-> and what `audio/words/` holds. Two correct numbers about two different things.
 
 ### Paths
 
@@ -513,7 +506,7 @@ under in the path's P4. It works as `RETROFIT_PENDING` does.
 here rather than restating it, and the project instructions summarise it in one
 line. It was a one-line rule until v165, and it was broken more than 250 times
 — 80 terms reading-first, 28 intro-note terms and 70 sentence-note terms missing
-half their pair, and 24 dormant pattern lines in jyutping alone — because the
+half their pair, and 24 lines in jyutping alone in the pattern drills, since archived — because the
 line said what to do and nothing said what going wrong looks like, or how to find
 out.
 
@@ -521,7 +514,7 @@ out.
 in brackets.** 有冇散紙？ (jau5 mou5 saan3 zi2?). Never the reading alone, never
 the characters alone. It applies to every string a learner can see — sentences,
 breakdowns, sentence notes, topic intro notes, conversations, and
-`patterns.json` if it is ever revived. It applies to the docs too.
+the archived pattern drills if they are ever revived. It applies to the docs too.
 
 **How the pair is written:**
 - **Where the gloss goes depends on the kind of note, and each kind is
@@ -572,8 +565,9 @@ literary reading — 訂 (ding3) for the taught 訂 (deng6); the corpus table wi
 §8 fails on a reading written before its characters, anywhere in `data/`; §10
 fails on an unpaired term in any topic intro note or sentence note, and accepts
 the four compact forms above. The rule itself lives in `tools/note-pairs.js`, so
-a new accepted form is added there once. `patterns.json` is dormant and outside
-§10; measure it with `node tools/note-pairs-measure.js` before any revival.
+a new accepted form is added there once. The archived pattern drills are
+outside `data/`, so neither section reads them; `archive/patterns/README.md`
+records their 81 gaps for a revival.
 
 ---
 
@@ -664,11 +658,6 @@ written in standard Chinese, typically 請勿拍照 (cing2 mat6 paak3 ziu3, 'ple
 not take photos'). v165 wrote the characters in and kept the wording. A one-line
 rewording if a native reader agrees.
 
-**`patterns.json` would bring 81 more if revived.** 24 of its 66 `structure`
-lines are jyutping alone — nei5 hou2 / zou2 san4 / zoi3 gin3 — and the file is
-dormant (§4 *Not a defect*), so no learner sees them. Measured into a separate
-bucket by the same tool. Fix before any revival, not now.
-
 ### Open by design
 
 **`numbers` (sou3 zi6) tier 2 is unstaged.** It sits in the Intermediate
@@ -693,15 +682,16 @@ plan in §5.9. They sit in `RETROFIT_PENDING`, reported on every `--check` run a
 
 ### Not a defect, but worth knowing
 
-**`data/patterns.json` is dormant.** 66 patterns in 25 groups (48 tier-1, 18
-tier-2), 150 drills, 600 drill items, 198 KB, fully ID-minted, still validated on
-every `validate.js` run. **Nothing loads it** — not fetched by `data.js`, not in
-`sw.js`'s precache, not referenced outside the validator. Patterns/Drills were
-removed from the app entirely rather than soft-hidden; the file survived. It is a
-real asset: if the Stage 3 checkpoint activity (§5.5) ever wants drills, this is a
-large head start, and the spec already flags connectives as a natural fit for it.
-Keep it and keep validating it, but **it is not part of the live corpus and should
-not be counted as content a learner can reach.**
+**The pattern drills are archived in `archive/patterns/` (2026-12-21).** 66
+patterns in 25 groups, 150 drills, 600 drill items — the content of the
+Patterns/Drills feature, which was removed from the app rather than soft-hidden.
+The file sat in `data/` with its checks in `validate.js` long after nothing loaded
+it, so every word a batch moved or corrected failed the validator until a drill
+was edited by hand. It moved out unchanged, with its checks lifted into
+`archive/patterns/validate-patterns.js`, which nothing runs. **It is not content,
+is not counted, and no check or script reads it.** Its README says what a revival
+needs first: re-linking the drills to the live words, 81 notes fixed, two drills
+corrected, and the playbook run over all of it. Keep it; don't maintain it.
 
 **Topic and category icons are live data.** `meta.icon` in each topic file and
 the icons in `categories.json` are still emitted — on the Topics grid, its
@@ -803,14 +793,11 @@ rounds at 60% are the rest.
 
 ### 5.5 Stage 3 checkpoint activity
 
-A third checkpoint activity alongside Words and Conversation, replacing the
-removed Patterns slot. The hub already accommodates it without layout changes —
-the activities are numbered and the diamond progress ring scales to three
-segments. **If it is designed as a sentence-recall activity it needs no new
-authoring and is a pure feature; if it is designed as pattern drills it revives
-`patterns.json` and becomes a content decision.** That fork is why it appears
-here as well as in BACKLOG.md. Sentence audio is now pre-generated, which opens
-listening-based designs that were not available when the slot was emptied.
+**Built at v134 as checkpoint sentence review (DES-44/45)**, the third activity
+alongside Words and Conversation, in the slot the removed Patterns activity left.
+It took the sentence-recall branch, so it needed no new authoring and the pattern
+drills were not revived; they were archived on 2026-12-21 (§4). Kept here because
+the plan's numbering refers to it.
 
 ### 5.6 Advanced path
 
@@ -915,9 +902,10 @@ with `validate.js`.
 **`tools/note-pairs-measure.js`** — a **diagnostic**, closed at v166. It
 measured the same rule (`tools/note-pairs.js`, shared with §10) over sentence
 notes, classified every hit, and found the 70 gaps v166 fixed; sentence notes
-then joined §10 at zero. It stays in `tools/` because `patterns.json` would need
-the same measurement before any revival — it still reports that file's 81 gaps
-in a separate DORMANT bucket. Exits 0; `--list` for every finding in context.
+then joined §10 at zero. It stays in `tools/` as the record of how the gaps were
+classified. Its DORMANT bucket for the pattern drills went when they were archived
+(2026-12-21); their 81 gaps are in `archive/patterns/README.md`. Exits 0; `--list`
+for every finding in context.
 
 **`tools/gap-opts-check.js`** — deleted at v172 with Fill-the-Gap (DES-66).
 

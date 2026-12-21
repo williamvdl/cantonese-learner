@@ -299,7 +299,7 @@ when an AI's judgement of Cantonese can be trusted.
 | **Too hard, or breaks a spec rule** | Fix the line | Countable against the spec |
 | **On the house list** | Fix the line | A native speaker has already ruled on it |
 | **Written-style word, or a phrasing difference — new content, two or more signals agree** | **Take the reviewer's version** | See below |
-| **The same, in a kept line or a word already in the app** | Take the reviewer's version on **three** or more signals; on two, keep and record | Changing it costs audio and drills, so the bar is higher |
+| **The same, in a kept line or a word already in the app** | Take the reviewer's version on **three** or more signals; on two, keep and record | Changing it costs a regenerated clip, so the bar is higher |
 | **Written-style word, or a phrasing difference — one signal only** | **Keep the draft.** Record the flag | A single AI flag of this kind was right 3 times in 14 |
 | **Reading — the reviewer and a dictionary both disagree with the draft** | Take their reading, and list it for William | Right 6 times in 7 — good, not certain |
 | **Reading — the reviewer alone** | Keep the draft's reading; list it for William | Wrong the one time it was tested |
@@ -341,8 +341,8 @@ word, 13 times. That is a modest edge, not a proof — but in new content the
 change is free, because no learner has met the line and no audio exists.
 
 **Why three in existing content.** Eleven of those 18 times both words were
-fine, so a change would have bought nothing and cost a regenerated clip and a
-drill update. Most of batch 1's word flags had three or four signals behind
+fine, so a change would have bought nothing and cost a regenerated clip. (Until
+2026-12-21 it also cost a drill update; the drills are archived now.) Most of batch 1's word flags had three or four signals behind
 them, and all six were confirmed.
 
 **A native speaker's past answer outranks any number of signals.** If the house

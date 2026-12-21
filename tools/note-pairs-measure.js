@@ -32,9 +32,10 @@
 // INPUTS KNOWN BY CONSTRUCTION: the self-test runs one planted note per class
 // and must classify each correctly before the corpus is measured.
 //
-// patterns.json is dormant — nothing in the app loads it (CONTENT.md §4) — so
-// its notes and structure lines are measured into a separate DORMANT bucket and
-// never mixed into the learner-visible totals.
+// The archived pattern drills (archive/patterns/, 2026-12-21) are out of scope:
+// their notes measured 81 REAL gaps on the day they were archived, recorded in
+// archive/patterns/README.md for a revival. Until then they had a DORMANT
+// bucket here, kept apart from the learner-visible totals.
 //
 // Run: node tools/note-pairs-measure.js            summary by class
 //      node tools/note-pairs-measure.js --list     every finding, with context
@@ -166,7 +167,7 @@ if (selfFail) { console.log(`\n${selfFail} self-test failure(s) — the classifi
 console.log(`self-test: all ${FIXTURES.length} planted notes classified correctly\n`);
 
 // ── Measure ──────────────────────────────────────────────────────────────────
-const buckets = { visible: [], dormant: [] };
+const buckets = { visible: [] };
 let sentenceNotes = 0, notesWithFindings = 0;
 for (const f of fs.readdirSync(path.join(ROOT, 'data/topics')).sort()) {
   const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/topics', f), 'utf8'));
@@ -180,9 +181,6 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/topics')).sort()) {
     });
   }
 }
-const pats = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/patterns.json'), 'utf8')).patterns || [];
-pats.forEach((p, i) => ['structure', 'note'].forEach(k => p[k] &&
-  classify(p[k]).forEach(x => buckets.dormant.push({ ...x, at: `patterns ${i} ${k}`, note: p[k] }))));
 
 const report = (label, list) => {
   const by = {};
@@ -214,4 +212,3 @@ console.log(`Sentence notes measured: ${sentenceNotes}; with at least one findin
 console.log('NO_READING and NO_CHARACTERS are what is left after every other class. They were');
 console.log('read by hand at v165 and all were real; re-read any new ones before trusting a total.\n');
 report('LEARNER-VISIBLE (sentence notes)', buckets.visible);
-report('DORMANT (patterns.json — not loaded by the app)', buckets.dormant);

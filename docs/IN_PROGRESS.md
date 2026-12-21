@@ -49,10 +49,14 @@ Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
   Speak and Recall; sentence review.
 
 **Next: P2** (proposal §8) — When & How Long and Days & Dates, with the
-Talking About Time checkpoint chat. Carried from P1: Days & Time's label is the
-only thing a rename touches besides its own file — `topics_index.json` and the
-fixture `tools/asr-testset.json` — since progress and audio hang on the key
-`time` (scope §1). The batch scripts read checkpoint chats now, so the new
+Talking About Time checkpoint chat. **Scoped 2026-12-20**
+(`docs/review/2026-12-20-batch-p2-scope.md`): the word check is done with no
+candidates, and four decisions are open in its §6 — the new lesson's size (12
+words recommended, against the proposal's 17), the moved words' IDs, the icons,
+and Transport's 一個鐘 (jat1 go3 zung1). Days & Time's rename touches its own
+file and `topics_index.json` only, since progress and audio hang on the key
+`time`; `tools/asr-testset.json` is a frozen probe fixture and stays as it is
+(corrected 2026-12-20). The batch scripts read checkpoint chats now, so the new
 stage's chat goes in the draft's `CHECKPOINTS`. Then P3, More Everyday Verbs;
 then P4, the ramp retrofit of the seven pending lessons, Me You & Them's chat
 first.

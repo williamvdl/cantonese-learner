@@ -69,8 +69,10 @@ Last updated: 2026-12-18 · sw.js at v181
   `tools/validate.js`** — `app.js` cannot read a topic file at load time, so the
   set is a literal, and a hand-copied list that drifts silently is the root cause
   of several past defects. The check was verified to fail in both directions.
-- **Patterns/Drills removed** from the app entirely (not soft-hidden). Checkpoints
-  flow Words → Conversation only.
+- **Patterns/Drills removed** from the app entirely (not soft-hidden). Its
+  content, `patterns.json`, was **archived on 2026-12-21** to `archive/patterns/`
+  with its own checker, which nothing runs; no release check reads it any more
+  (CONTENT.md §4, and the folder's README for what a revival needs).
 - **TTS replaces the browser's Web Speech API** for all pre-generatable content
   (words, sentences, topic Chat conversations, checkpoint conversations). Full
   audio generation run complete, not just a test batch.
@@ -132,11 +134,9 @@ Last updated: 2026-12-18 · sw.js at v181
   - **Works offline once played** (v161). `sw.js` keeps every clip in its own
     cache, `cantonese-audio-v1`, which deploys don't clear. A clip never played
     online still can't play offline; saving all 24MB ahead of time is in BACKLOG.
-- **Stable IDs** fully in place — 610/610 words, 527/527 sentences (v181), 150/150
-  drills. Validator passes clean. *(Corrected at v127: this line read "600/600
-  words" from the ID-minting work. 600 is the count of `wid` references inside
-  `patterns.json`'s 150 drills — four per drill — not the word corpus, which is
-  585. Both numbers were right about different things; see CONTENT.md §2.)*
+- **Stable IDs** fully in place — 610/610 words, 527/527 sentences (v181).
+  Validator passes clean. The archived pattern drills keep their own IDs and are
+  not counted here.
 
 ## Design system — phases 1–6 complete, rollout closed
 
@@ -319,6 +319,8 @@ orphan hues `#B7861E`, `#e4d4ad`, `#8a6716`,
 
 ### Notes worth carrying forward
 
+- **A retired feature's data left inside the checked set taxes every change to what it points at (2026-12-21).** Patterns/Drills left the app, but `patterns.json` stayed in `data/` with its checks in `validate.js`, which required each drill to match its word's characters and reading exactly. So every word a batch moved or corrected failed the validator until a drill nobody could see was edited by hand — three batches paid it, and the playbook priced "a drill update" into the bar for changing a word. When a feature goes, decide what its data is: live, archived outside the checked set, or deleted. "Dormant but validated" is the costly fourth option.
+
 - **A lookup filled in the same loop that prints from it answers only for what came before (2026-12-18).** `--untaught` built its "where is this word taught" map path by path while printing each path's list, so the beginner list said "in no word list" for 畀 (bei2), 蚊 (man1) and 痛 (tung3), which the intermediate path teaches. Found only because v181 moved the measure into a function that walks every path first, and the regression diff showed three lines changed. Finish building a lookup before reading from it.
 
 - **A content kind that lives in a second file gets missed by every tool written for the first (2026-12-18).** Checkpoint chats are lines like any chat's, but they sit in `path_convos.json`, and four batch scripts read only `data/topics/` — so a rebuilt checkpoint chat had no readings check, no packets and no audio check, and `build-char-jyutping.js` still reads no chat at all. When a tool walks "the content", list what it does not walk.
@@ -371,7 +373,7 @@ orphan hues `#B7861E`, `#e4d4ad`, `#8a6716`,
 
 - **A word list can be wrong in a way no content check sees (2026-11-13).** Six lesson words in Family and Animals were the written form, not the spoken one — 兒子 (ji4 zi2) where people say 仔 (zai2). Every check passed, because every check takes the word list as given and tests the sentences against it. It was found only when a reviewer was shown a sentence using the word. **The lesson rules measure whether words are used, never whether they are the right words**; that needs its own step, and CONTENT_PLAYBOOK.md does not have one yet.
 
-- **Two reviewers agreeing that a word is "written-style" is a reason to ask, not to change (2026-11-13).** Across the word-list audit, a flag backed by two independent signals was right that a more everyday word exists 16 times in 18, and right that the app's word should go only 5 times in 18 — eleven were "both fine". A reading flagged the same way was right 6 times in 8, and one of the two misses had a dictionary on the reviewer's side. The native speaker's answer is the only thing that changed any word. **Follow-on, 2026-11-14:** with no native speaker to ask any more, the playbook has to act on signals alone, and these same numbers set its rule (CONTENT_PLAYBOOK.md §4) — two signals are enough to change *new* content, where a change is free and taking the alternative was right or harmless 16 times in 18 against 13 for keeping the draft; *existing* content needs three, because eleven of the 18 changes would have bought nothing and each costs a clip and a drill update.
+- **Two reviewers agreeing that a word is "written-style" is a reason to ask, not to change (2026-11-13).** Across the word-list audit, a flag backed by two independent signals was right that a more everyday word exists 16 times in 18, and right that the app's word should go only 5 times in 18 — eleven were "both fine". A reading flagged the same way was right 6 times in 8, and one of the two misses had a dictionary on the reviewer's side. The native speaker's answer is the only thing that changed any word. **Follow-on, 2026-11-14:** with no native speaker to ask any more, the playbook has to act on signals alone, and these same numbers set its rule (CONTENT_PLAYBOOK.md §4) — two signals are enough to change *new* content, where a change is free and taking the alternative was right or harmless 16 times in 18 against 13 for keeping the draft; *existing* content needs three, because eleven of the 18 changes would have bought nothing and each costs a clip (and, until the drills were archived on 2026-12-21, a drill update).
 
 - **A scan that reports nothing has not been shown to have looked (2026-11-11).** Counting past native corrections, a script walked every commit of `path_convos.json` and reported no changed lines. It had scanned nothing: the file keeps its conversations under a `convos` key and the script read the top level. The true figure was 41. Nothing flagged it — a zero looks like a clean result. The same session read `$?` after a pipe, which reports the last command in the pipe and not the script, and so showed exit 0 for a check that had failed. **Before believing an empty result, make the scan print how many things it examined; before believing an exit code, read it from the command itself.** `content-report.js`'s word matcher carries planted fixtures for this reason, as `jyutping-check.js` does.
 
