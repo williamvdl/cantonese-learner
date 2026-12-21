@@ -93,15 +93,27 @@
       }
     },
     {
-      "key": "time",
-      "label": "Days & Time",
+      "key": "when",
+      "label": "When & How Long",
       "icon": "🕐",
       "color": "#6C3483",
       "rounds": [
         1
       ],
       "wordCounts": {
-        "1": 18
+        "1": 14
+      }
+    },
+    {
+      "key": "time",
+      "label": "Days & Dates",
+      "icon": "📅",
+      "color": "#6C3483",
+      "rounds": [
+        1
+      ],
+      "wordCounts": {
+        "1": 13
       }
     },
     {

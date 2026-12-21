@@ -51,16 +51,18 @@ Last updated: 2026-12-21 · sw.js at v181
 
 ## Content
 
+- **Quarter past and quarter to (raised 2026-12-21, P2).** When & How Long teaches o'clock and half past — 三點 (saam1 dim2), 三點半 (saam1 dim2 bun3) — and no lesson goes further. Hong Kong speech tells quarters in five-minute marks, 字 (zi6): 三點三 (saam1 dim2 saam1) "3:15", three marks past three, and 三點九 (saam1 dim2 gau2) "3:45"; 一個骨 (jat1 go3 gwat1) "a quarter" is the other form. Every character but 骨 (gwat1) is taught by then, so a tier-2 round of When & How Long could teach it with sentences and a note. Left out of tier 1 (William, 2026-12-21): counting in marks is its own idea and needs its own practice.
+
 - **The opening ramp, stages 1–2** (2026-12-18) — in progress; the plan and its
   decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`,
   and enforced by `--check` since v181; the rule is the tier-1 spec's §4.10 and
   §5.11.
 - **The rest of the new beginner path** — `docs/PROPOSAL-beginner-path.md`, all
   decided 2026-12-18; next in IN_PROGRESS. P1 shipped at v181 (Greetings as
-  lesson 1, Everyday Verbs, Little Words, the Talking About Time stage). Still
-  to come: P2, When & How Long, and Days & Time becoming Days & Dates, with the
-  new stage's checkpoint chat; P3, More Everyday Verbs; P4, the ramp retrofit
-  of the seven lessons on `RAMP_PENDING`.
+  lesson 1, Everyday Verbs, Little Words, the Talking About Time stage), P2 at
+  v182 (When & How Long, Days & Dates, the stage's checkpoint chat). Still to
+  come: P3, More Everyday Verbs; P4, the ramp retrofit of the seven lessons on
+  `RAMP_PENDING`.
 - **Intro notes for Everyday Verbs and Little Words** (found at the v181
   release) — optional: 18 lessons have none, Greetings among them, but the other
   grammar lessons all do, and Little Words especially is a lesson about where

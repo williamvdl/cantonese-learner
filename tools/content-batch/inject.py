@@ -6,6 +6,8 @@ Then: node tools/mint-sentence-ids.js   (and revert any topic file it touched th
 is not in the batch — it rewrites unrelated files), node tools/build-char-jyutping.js,
 and the checks. Re-running needs a clean copy first: git checkout -- data/topics/<key>.json
 
+A lesson's `remove` list takes those sentences out first (re-running needs a clean copy).
+
 A draft's checkpoint chats (CHECKPOINTS) go into data/path_convos.json, each replacing the
 chat of that id whole — so re-running needs no clean copy for them. Checkpoint lines keep
 that file's form: "u" is written on every line, false for the other speaker.
@@ -34,6 +36,13 @@ a = ap.parse_args()
 for key, D in load_draft(a.draft).items():
     raw, d = read_topic(a.repo, key)
     r = d['rounds'][a.round]
+    # `remove`: sids that leave the lesson — a sentence moving to another lesson goes in that
+    # lesson's `new` and takes a new sid there. Added for P2 (2026-12-21); its clip is deleted
+    # at release, which audio_release_check.py lists.
+    gone = set(D.get('remove', []))
+    missing = gone - {s.get('sid') for s in r['sentences']}
+    if missing: raise SystemExit(f'{key}: remove names no sentence: {sorted(missing)}')
+    r['sentences'] = [s for s in r['sentences'] if s.get('sid') not in gone]
     for i, s in enumerate(r['sentences']):
         if s.get('sid') in D['rewrite']:
             r['sentences'][i] = sent(D['rewrite'][s['sid']][0], s['sid'])   # a rewrite keeps its ID

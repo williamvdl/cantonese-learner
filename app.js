@@ -1358,8 +1358,7 @@ function getCheckpointWords(pathKey, stage) {
   // is presented at in THIS path (round 1 on Beginner, round 2 for tier-2
   // Intermediate chapters, or a mix), deduped by Chinese surface form. Reads the
   // round from path.lessons rather than assuming round 1, so a tier-2 checkpoint
-  // reviews its tier-2 vocab. NOTE: still distinct from DRILL validation, which
-  // checks answers against a topic's full (all-rounds) vocab.
+  // reviews its tier-2 vocab.
   const seen = new Set();
   const out = [];
   for (const topicKey of (stage.topics || [])) {

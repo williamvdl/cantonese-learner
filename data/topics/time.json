@@ -1,31 +1,13 @@
 {
   "meta": {
-    "label": "Days & Time",
-    "icon": "🕐",
+    "label": "Days & Dates",
+    "icon": "📅",
     "color": "#6C3483"
   },
   "rounds": {
     "1": {
       "note": null,
       "words": [
-        {
-          "id": "time-001",
-          "c": "今日",
-          "j": "gam1 jat6",
-          "e": "Today"
-        },
-        {
-          "id": "time-002",
-          "c": "聽日",
-          "j": "ting1 jat6",
-          "e": "Tomorrow"
-        },
-        {
-          "id": "time-003",
-          "c": "琴日",
-          "j": "kam4 jat6",
-          "e": "Yesterday"
-        },
         {
           "id": "time-004",
           "c": "星期一",
@@ -67,18 +49,6 @@
           "c": "星期日",
           "j": "sing1 kei4 jat6",
           "e": "Sunday"
-        },
-        {
-          "id": "time-011",
-          "c": "朝早",
-          "j": "ziu1 zou2",
-          "e": "Morning"
-        },
-        {
-          "id": "time-012",
-          "c": "夜晚",
-          "j": "je6 maan5",
-          "e": "Night"
         },
         {
           "id": "time-013",
@@ -163,54 +133,6 @@
               "c": "星期六",
               "j": "sing1 kei4 luk6",
               "e": "Saturday"
-            }
-          ]
-        },
-        {
-          "sid": "time-t1-s03",
-          "c": "聽日朝早見。",
-          "j": "ting1 jat6 ziu1 zou2 gin3.",
-          "e": "See you tomorrow morning.",
-          "note": "聽日 (ting1 jat6) is \"tomorrow\" and 朝早 (ziu1 zou2) is \"(in the) morning\" — stacked at the front as \"tomorrow morning\". 見 (gin3) \"see / meet\" on its own can mean \"see you\", with the subject left unsaid.",
-          "bd": [
-            {
-              "c": "聽日",
-              "j": "ting1 jat6",
-              "e": "tomorrow"
-            },
-            {
-              "c": "朝早",
-              "j": "ziu1 zou2",
-              "e": "morning"
-            },
-            {
-              "c": "見",
-              "j": "gin3",
-              "e": "see / meet"
-            }
-          ]
-        },
-        {
-          "sid": "time-t1-s04",
-          "c": "夜晚十點瞓覺。",
-          "j": "je6 maan5 sap6 dim2 fan3 gaau3.",
-          "e": "Sleep at 10pm.",
-          "note": "點 (dim2) is \"o'clock\" — 十點 (sap6 dim2) \"ten o'clock\", and 幾點？(gei2 dim2?) asks \"what time?\". 夜晚 (je6 maan5) is \"night / evening\". 瞓覺 (fan3 gaau3) \"to sleep\" is distinctively Cantonese (not the Mandarin word).",
-          "bd": [
-            {
-              "c": "夜晚",
-              "j": "je6 maan5",
-              "e": "night"
-            },
-            {
-              "c": "十點",
-              "j": "sap6 dim2",
-              "e": "10 o'clock"
-            },
-            {
-              "c": "瞓覺",
-              "j": "fan3 gaau3",
-              "e": "to sleep"
             }
           ]
         },
@@ -370,6 +292,54 @@
               "c": "見",
               "j": "gin3",
               "e": "see you"
+            }
+          ]
+        },
+        {
+          "sid": "time-t1-s11",
+          "c": "我星期五唔得。",
+          "j": "ngo5 sing1 kei4 ng5 m4 dak1.",
+          "e": "Friday's no good for me.",
+          "note": "<strong>星期五</strong> (sing1 kei4 ng5) is Friday — week-five. 唔得 (m4 dak1) \"not OK\" is how you turn down a day someone suggests.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "星期五",
+              "j": "sing1 kei4 ng5",
+              "e": "Friday"
+            },
+            {
+              "c": "唔得",
+              "j": "m4 dak1",
+              "e": "can't"
+            }
+          ]
+        },
+        {
+          "sid": "time-t1-s12",
+          "c": "下個月係五月。",
+          "j": "haa6 go3 jyut6 hai6 ng5 jyut6.",
+          "e": "Next month is May.",
+          "note": "<strong>下個月</strong> (haa6 go3 jyut6) is \"next month\", the partner of 上個月 (soeng6 go3 jyut6) \"last month\". Months are numbered like the days: 五月 (ng5 jyut6), \"month five\", is May.",
+          "bd": [
+            {
+              "c": "下個月",
+              "j": "haa6 go3 jyut6",
+              "e": "next month"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "五月",
+              "j": "ng5 jyut6",
+              "e": "May"
             }
           ]
         }
@@ -596,5 +566,5 @@
     }
   },
   "_idSeq": 18,
-  "_sidSeq": 10
+  "_sidSeq": 12
 }

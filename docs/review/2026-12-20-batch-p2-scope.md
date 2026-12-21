@@ -3,7 +3,8 @@
 *Scoped 2026-12-20 against v181, by `CONTENT_PLAYBOOK.md` steps 1–2, for
 `docs/PROPOSAL-beginner-path.md` §8 item 2, following P1's record
 (`2026-12-18-batch-p1-*`). Nothing here is drafted or built.
-**Status: step 2 done; four decisions open (§6) before the scene cards.***
+**Status: step 2 done; §6's four decisions settled by William on 2026-12-21. Drafting
+and review are recorded in `2026-12-21-batch-p2-review.md`.***
 
 P2 is three pieces of content, released together:
 
@@ -25,7 +26,7 @@ and 4). The rest confirm it.
 | Check | Finding |
 |---|---|
 | **Moved words: new IDs or old** | **The proposal is silent; the corpus has a precedent.** Eight words that once moved out of `food` kept their IDs — `food-003` sits in Drinks, `food-006` in Meat & Seafood — and `validate.js` permits it: only a file's own-prefix IDs count against its `_idSeq`. Keeping `time-001`, `-002`, `-003`, `-011` and `-012` means no word audio regenerated (clips are `audio/words/{id}.mp3`) and the IDs stay stable, which is their purpose. New IDs would cost 5 clips and 5 deletions. Recommend keeping them (§6, decision 2) |
-| Moved sentences | New sids, as the proposal settled: `when-t1-s01` and `-s02`. A sid in another topic's file would tangle `_sidSeq`, which `validate.js` takes from every sid in the file whatever its prefix. 2 clips made on a plain run; `time-t1-s03` and `-s04` deleted |
+| Moved sentences | New sids, as the proposal settled — minted in lesson order, so `when-t1-s05` and `-s08`. A sid in another topic's file would tangle `_sidSeq`, which `validate.js` takes from every sid in the file whatever its prefix. 2 clips made on a plain run; `time-t1-s03` and `-s04` deleted |
 | `patterns.json` | Drills 053–055 reference the moved words, and `validate.js` would have failed on the move. **No longer P2's concern:** the drills were archived on 2026-12-21 (`archive/patterns/`), outside every check, and their README lists these three for a revival |
 | Saved progress | Lesson progress is `time-t1`; the key does not change, so Days & Dates keeps a learner's completion, as every retrofit has. Sentence-review progress is by sid: the two moved sentences start fresh. **A word-review bin entry for a moved word is dropped silently** — the bin stores the topic key, and `time` no longer holds the word. At most five entries for one learner; accepted, not fixed |
 | The rename | `time.json` `meta.label` and `topics_index.json`. **`tools/asr-testset.json` stays as it is** — it is the generated, frozen input of the closed tone probe, and v157 left it alone for the same reason. IN_PROGRESS and P1's scope §1 listed it as a place the rename touches; it is not |
@@ -148,20 +149,24 @@ kei4 ng5) and 下個月 (haa6 go3 jyut6), now only in the chat.
   unless something is forced. Delete `audio/sentences/time-t1-s03.mp3` and
   `-s04.mp3`.
 
-## 6. Decisions for William
+## 6. Decisions — settled by William, 2026-12-21
 
-1. **When & How Long's size: 12 words** (§2, recommended), 13 with 下晝 (haa6
-   zau3), or the proposal's 17 as a recorded exception to spec §3.2.
+1. **When & How Long has 14 words** — the 12 recommended in §2, with 下晝 (haa6
+   zau3) "afternoon", so the parts of the day are whole, and 半 (bun3) "half past":
+   no lesson teaches telling the time, so this is the first, and half past is how
+   it is told. **A recorded exception to spec §3.2's 10–12:** the parts of the day
+   and the clock are each a set where a missing word would feel like a gap. The
+   stage then has 27 words and its checkpoint reviews 25; William noted that 12 of
+   the 16 checkpoints already have more words than they review. Quarter past and
+   quarter to, told in five-minute marks — 三點三 (saam1 dim2 saam1) "3:15" — are
+   left for a later tier (BACKLOG).
 2. **The five moved words keep their IDs** (`time-001` and the rest, in
-   `when.json`) — recommended, by the `food` precedent; or new `when-` IDs, at
-   the cost of 5 clips.
-3. **Icons:** Days & Dates 📅 and When & How Long 🕐 — recommended; or both
-   keep 🕐.
+   `when.json`), by the `food` precedent. No word audio changes for them.
+3. **Icons:** Days & Dates 📅, When & How Long 🕐.
 4. **Transport's 搭船大概一個鐘。 (daap3 syun4 daai6 koi3 jat1 go3 zung1.) takes
    鐘頭 (zung1 tau4) in P2** — proposal decision 7, with no batch named. Doing
    it when the word lands keeps one word, one spelling (spec §3.4), for one
-   forced clip and an `AUDIO_CACHE` bump. Recommended; the alternative is
-   Transport's next retrofit.
+   forced clip and an `AUDIO_CACHE` bump. **Done in P2.**
 
 ## 7. Next
 

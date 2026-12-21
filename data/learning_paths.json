@@ -52,6 +52,10 @@
           "round": 1
         },
         {
+          "topic": "when",
+          "round": 1
+        },
+        {
           "topic": "time",
           "round": 1
         },
@@ -218,11 +222,13 @@
           "id": "beginner-s12",
           "name": "Talking About Time",
           "topics": [
+            "when",
             "time"
           ],
           "checkpoint": {
             "id": "beginner-s12-cp",
-            "wordCap": 25
+            "wordCap": 25,
+            "convo": "beginner-s12"
           }
         },
         {

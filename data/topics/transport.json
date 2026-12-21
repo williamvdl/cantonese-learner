@@ -413,8 +413,8 @@
           },
           {
             "u": true,
-            "c": "搭船大概一個鐘。",
-            "j": "daap3 syun4 daai6 koi3 jat1 go3 zung1.",
+            "c": "搭船大概一個鐘頭。",
+            "j": "daap3 syun4 daai6 koi3 jat1 go3 zung1 tau4.",
             "e": "About an hour by ferry.",
             "bd": [
               {
@@ -428,8 +428,8 @@
                 "e": "about"
               },
               {
-                "c": "一個鐘",
-                "j": "jat1 go3 zung1",
+                "c": "一個鐘頭",
+                "j": "jat1 go3 zung1 tau4",
                 "e": "an hour"
               }
             ]

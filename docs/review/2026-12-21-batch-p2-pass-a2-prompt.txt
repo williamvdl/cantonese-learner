@@ -1,0 +1,77 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: When & How Long
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 而家 (ji4 gaa1) Now; 今日 (gam1 jat6) Today; 聽日 (ting1 jat6) Tomorrow; 琴日 (kam4 jat6) Yesterday; 今晚 (gam1 maan5) Tonight; 朝早 (ziu1 zou2) Morning; 下晝 (haa6 zau3) Afternoon; 夜晚 (je6 maan5) Night; 點 (dim2) O'clock; 幾點 (gei2 dim2) What time?; 半 (bun3) Half past; 分鐘 (fan1 zung1) Minute; 鐘頭 (zung1 tau4) Hour; 幾耐 (gei2 noi6) How long?
+Scene for the chat — Who: You and your young daughter. Where: At home, early in the evening. The learner wants: To keep her time in front of the TV short. Hitch: She wants to watch for an hour. Ending: She agrees to half an hour, and dinner is at seven.
+
+Sentences (each stands alone; what each one has to do):
+W-S1. Ask what time it is now.
+W-S2. Say it is half past three now.
+W-S3. Say you don't have time today.
+W-S4. Say she came yesterday.
+W-S5. Say you'll see them tomorrow morning.
+W-S6. Say you'll be back in the afternoon.
+W-S7. Ask what you're eating tonight.
+W-S8. Say bedtime is ten at night.
+W-S9. Say it's five minutes on foot.
+W-S10. Ask how long it takes.
+W-S11. Say it takes two hours.
+
+Chat (in order; speaker in brackets; what each line has to do):
+W-C1. [Daughter] She asks what time it is now.
+W-C2. [You] You tell her it's half past six.
+W-C3. [Daughter] She asks if she can watch TV.
+W-C4. [You] You ask how long for.
+W-C5. [Daughter] She says an hour.
+W-C6. [You] You say that's too long, and offer half an hour.
+W-C7. [Daughter] She agrees, and asks what time dinner is tonight.
+W-C8. [You] You tell her dinner is at seven.
+
+## Lesson: Days & Dates
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 星期一 (sing1 kei4 jat1) Monday; 星期二 (sing1 kei4 ji6) Tuesday; 星期三 (sing1 kei4 saam1) Wednesday; 星期四 (sing1 kei4 sei3) Thursday; 星期五 (sing1 kei4 ng5) Friday; 星期六 (sing1 kei4 luk6) Saturday; 星期日 (sing1 kei4 jat6) Sunday; 月 (jyut6) Month; 號 (hou6) Date (day of month); 年 (nin4) Year; 上個月 (soeng6 go3 jyut6) Last month; 下個月 (haa6 go3 jyut6) Next month; 生日 (saang1 jat6) Birthday
+
+
+Sentences (each stands alone; what each one has to do):
+D-S1. Say today is Monday.
+D-S2. Say yesterday was Saturday.
+D-S3. Say Sunday is for resting.
+D-S4. Say your birthday is the tenth of March.
+D-S5. Say you've lived in Hong Kong for three years.
+D-S6. Say last month was very busy.
+D-S7. Say you work on Tuesdays and Wednesdays.
+D-S8. Say you'll see them on Thursday.
+D-S9. Say Friday is no good for you.
+D-S10. Say next month is May.
+
+## Review chat: Talking About Time checkpoint
+Level: beginner (the first tier of a Cantonese course).
+It reviews the lessons When & How Long, Days & Dates. Their words: 而家 (ji4 gaa1) Now; 今日 (gam1 jat6) Today; 聽日 (ting1 jat6) Tomorrow; 琴日 (kam4 jat6) Yesterday; 今晚 (gam1 maan5) Tonight; 朝早 (ziu1 zou2) Morning; 下晝 (haa6 zau3) Afternoon; 夜晚 (je6 maan5) Night; 點 (dim2) O'clock; 幾點 (gei2 dim2) What time?; 半 (bun3) Half past; 分鐘 (fan1 zung1) Minute; 鐘頭 (zung1 tau4) Hour; 幾耐 (gei2 noi6) How long?; 星期一 (sing1 kei4 jat1) Monday; 星期二 (sing1 kei4 ji6) Tuesday; 星期三 (sing1 kei4 saam1) Wednesday; 星期四 (sing1 kei4 sei3) Thursday; 星期五 (sing1 kei4 ng5) Friday; 星期六 (sing1 kei4 luk6) Saturday; 星期日 (sing1 kei4 jat6) Sunday; 月 (jyut6) Month; 號 (hou6) Date (day of month); 年 (nin4) Year; 上個月 (soeng6 go3 jyut6) Last month; 下個月 (haa6 go3 jyut6) Next month; 生日 (saang1 jat6) Birthday
+Scene for the chat — Who: You and the receptionist at a hair salon. Where: At the salon's front desk. The learner wants: To get an appointment. Hitch: Today is full, and tomorrow you're working. Ending: You take Saturday morning at half past ten.
+
+Chat (in order; speaker in brackets; what each line has to do):
+K-C1. [You] You say hi and ask if there's a free slot today.
+K-C2. [Receptionist] She says there's nothing left today, and offers tomorrow afternoon.
+K-C3. [You] You say you're working tomorrow, and ask about Saturday.
+K-C4. [Receptionist] She says yes, at half past ten in the morning.
+K-C5. [You] You agree, and ask how long it takes.
+K-C6. [Receptionist] She says about an hour.
+K-C7. [You] You say great, and thank her very much.
+K-C8. [Receptionist] She says see you on Saturday.
+
+## How to answer
+
+Answer every numbered line (37 in all), in order. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

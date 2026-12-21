@@ -223,7 +223,10 @@ file. **The record says ChatGPT, free tier, unless William says otherwise**
 two minutes a batch. The reply is
 saved in `docs/review/` beside the batch's review document. Its line breaks do
 not matter — ChatGPT's copy has run the reply onto one line twice — because
-`compare.py` splits it on the line ids, and stops if any is missing or repeated.
+`compare.py` splits it on the line ids, and stops if any is missing or repeated. Batch P2's
+reply came back reordered — one lesson's sentences ahead of another's chat —
+so it was compared as a copy put back in the packet's order, by id, and filed as
+received.
 *Comparing:* as for pass A, with three guards learned in batch 2:
 - **Its characters are a signal; its jyutping never is.** It made about four
   reading slips in 95 lines, including one the house list already settles.

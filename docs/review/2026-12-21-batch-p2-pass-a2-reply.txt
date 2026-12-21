@@ -1,0 +1,37 @@
+W-S1 | 而家幾點呀？ | ji4 gaa1 gei2 dim2 aa3? | 而家係幾點呀？ | ji4 gaa1 hai6 gei2 dim2 aa3?
+W-S2 | 而家三點半。 | ji4 gaa1 saam1 dim2 bun3 | 而家三點半喇。 | ji4 gaa1 saam1 dim2 bun3 laa3
+W-S3 | 今日冇時間。 | gam1 jat6 mou5 si4 gaan3 | 我今日冇時間。 | ngo5 gam1 jat6 mou5 si4 gaan3
+W-S4 | 佢琴日嚟咗。 | keoi5 kam4 jat6 lai4 zo2 | 佢琴日過咗嚟。 | keoi5 kam4 jat6 gwo3 zo2 lai4
+W-S5 | 聽日朝早見佢哋。 | ting1 jat6 ziu1 zou2 gin3 keoi5 dei6 | 聽日朝早同佢哋見面。 | ting1 jat6 ziu1 zou2 tung4 keoi5 dei6 gin3 min6
+W-S6 | 我下晝返嚟。 | ngo5 haa6 zau3 faan1 lai4 | 下晝我會返嚟。 | haa6 zau3 ngo5 wui5 faan1 lai4
+W-S7 | 今晚食乜嘢呀？ | gam1 maan5 sik6 mat1 je5 aa3? | 今晚我哋食乜嘢呀？ | gam1 maan5 ngo5 dei6 sik6 mat1 je5 aa3?
+W-S8 | 夜晚十點瞓覺。 | je6 maan5 sap6 dim2 fan3 gaau3 | 我夜晚十點瞓覺。 | ngo5 je6 maan5 sap6 dim2 fan3 gaau3
+W-S9 | 行路五分鐘。 | haang4 lou6 ng5 fan1 zung1 | 行過去五分鐘。 | haang4 gwo3 heoi3 ng5 fan1 zung1
+W-S10 | 要幾耐呀？ | jiu3 gei2 noi6 aa3? | 要用幾耐呀？ | jiu3 jung6 gei2 noi6 aa3?
+W-S11 | 要兩個鐘頭。 | jiu3 loeng5 go3 zung1 tau4 | 要兩個鐘。 | jiu3 loeng5 go3 zung1
+D-S1 | 今日星期一。 | gam1 jat6 sing1 kei4 jat1 | 今日係星期一。 | gam1 jat6 hai6 sing1 kei4 jat1
+D-S2 | 琴日係星期六。 | kam4 jat6 hai6 sing1 kei4 luk6 | 琴日星期六。 | kam4 jat6 sing1 kei4 luk6
+D-S3 | 星期日用嚟休息。 | sing1 kei4 jat6 jung6 lai4 jau1 sik1 | 星期日係休息日。 | sing1 kei4 jat6 hai6 jau1 sik1 jat6
+D-S4 | 我生日係三月十號。 | ngo5 saang1 jat6 hai6 saam1 jyut6 sap6 hou6 | 我三月十號生日。 | ngo5 saam1 jyut6 sap6 hou6 saang1 jat6
+D-S5 | 我喺香港住咗三年。 | ngo5 hai2 hoeng1 gong2 zyu6 zo2 saam1 nin4 | 我住喺香港三年喇。 | ngo5 zyu6 hai2 hoeng1 gong2 saam1 nin4 laa3
+D-S6 | 上個月好忙。 | soeng6 go3 jyut6 hou2 mong4 | 上個月真係好忙。 | soeng6 go3 jyut6 zan1 hai6 hou2 mong4
+D-S7 | 我星期二同星期三返工。 | ngo5 sing1 kei4 ji6 tung4 sing1 kei4 saam1 faan1 gung1 | 我星期二、三都要返工。 | ngo5 sing1 kei4 ji6 saam1 dou1 jiu3 faan1 gung1
+D-S8 | 星期四見。 | sing1 kei4 sei3 gin3 | 我哋星期四見。 | ngo5 dei6 sing1 kei4 sei3 gin3
+D-S9 | 星期五我唔得閒。 | sing1 kei4 ng5 ngo5 m4 dak1 haan4 | 星期五唔方便。 | sing1 kei4 ng5 m4 fong1 bin6
+D-S10 | 下個月係五月。 | haa6 go3 jyut6 hai6 ng5 jyut6 | 下個月就係五月。 | haa6 go3 jyut6 zau6 hai6 ng5 jyut6
+W-C1 | 而家幾點呀？ | ji4 gaa1 gei2 dim2 aa3? | 而家係幾點呀？ | ji4 gaa1 hai6 gei2 dim2 aa3?
+W-C2 | 而家六點半。 | ji4 gaa1 luk6 dim2 bun3 | 而家六點半喇。 | ji4 gaa1 luk6 dim2 bun3 laa3
+W-C3 | 我可唔可以睇電視呀？ | ngo5 ho2 m4 ho2 ji5 tai2 din6 si6 aa3? | 我想睇電視呀。 | ngo5 soeng2 tai2 din6 si6 aa3
+W-C4 | 你想睇幾耐呀？ | nei5 soeng2 tai2 gei2 noi6 aa3? | 你想睇幾多個鐘頭呀？ | nei5 soeng2 tai2 gei2 do1 go3 zung1 tau4 aa3?
+W-C5 | 一個鐘頭。 | jat1 go3 zung1 tau4 | 我想睇一個鐘頭。 | ngo5 soeng2 tai2 jat1 go3 zung1 tau4
+W-C6 | 一個鐘頭太耐喇，半個鐘頭啦。 | jat1 go3 zung1 tau4 taai3 noi6 laa3, bun3 go3 zung1 tau4 laa1 | 睇半個鐘頭就夠喇。 | tai2 bun3 go3 zung1 tau4 zau6 gau3 laa3
+W-C7 | 好呀！今晚幾點食飯呀？ | hou2 aa3! gam1 maan5 gei2 dim2 sik6 faan6 aa3? | 得呀！今晚幾點食晚飯呀？ | dak1 aa3! gam1 maan5 gei2 dim2 sik6 maan5 faan6 aa3?
+W-C8 | 七點食飯。 | cat1 dim2 sik6 faan6 | 我哋七點食晚飯。 | ngo5 dei6 cat1 dim2 sik6 maan5 faan6
+K-C1 | 你好，今日有冇位呀？ | nei5 hou2, gam1 jat6 jau5 mou5 wai2 aa3? | 唔該，今日有冇時間預約呀？ | m4 goi1, gam1 jat6 jau5 mou5 si4 gaan3 jyu6 joek3 aa3?
+K-C2 | 今日冇位喇，聽日下午得唔得呀？ | gam1 jat6 mou5 wai2 laa3, ting1 jat6 haa6 zau3 dak1 m4 dak1 aa3? | 今日已經約滿喇，聽日下午可以嗎？ | gam1 jat6 ji5 ging1 joek3 mun5 laa3, ting1 jat6 haa6 zau3 ho2 ji5 maa3?
+K-C3 | 聽日我要返工，星期六有冇位呀？ | ting1 jat6 ngo5 jiu3 faan1 gung1, sing1 kei4 luk6 jau5 mou5 wai2 aa3? | 我聽日要返工，咁星期六呢？ | ngo5 ting1 jat6 jiu3 faan1 gung1, gam2 sing1 kei4 luk6 ne1?
+K-C4 | 有呀，朝早十點半。 | jau5 aa3, ziu1 zou2 sap6 dim2 bun3 | 星期六朝早十點半有位。 | sing1 kei4 luk6 ziu1 zou2 sap6 dim2 bun3 jau5 wai2
+K-C5 | 好呀，幾耐㗎？ | hou2 aa3, gei2 noi6 gaa3? | 好呀，要幾耐呀？ | hou2 aa3, jiu3 gei2 noi6 aa3?
+K-C6 | 大約一個鐘頭。 | daai6 joek3 jat1 go3 zung1 tau4 | 差唔多一個鐘頭。 | caa1 m4 do1 jat1 go3 zung1 tau4
+K-C7 | 好呀，唔該晒！ | hou2 aa3, m4 goi1 saai3! | 冇問題，多謝晒！ | mou5 man6 tai4, do1 ze6 saai3!
+K-C8 | 星期六見！ | sing1 kei4 luk6 gin3! | 咁星期六見喇！ | gam2 sing1 kei4 luk6 gin3 laa3!

@@ -113,7 +113,9 @@ for k, D in DRAFT.items():
         status = 'new' if s['c'] in newp else 'rewritten' if s['c'] in rwp else 'kept'
         p = newp.get(s['c']) or rwp.get(s['c']) or D['keepP'][s['sid']]     # every kept line needs a purpose too
         items.append(dict(id=f"{D['pre']}-S{i}", lesson=k, kind='sent', status=status, sp=None, c=s['c'], j=s['j'], e=s['e'], p=p, sid=s['sid']))
-    for i, (l, dl) in enumerate(zip(r['convo']['lines'], D['chat']), 1):
+    # A lesson whose chat is kept and not re-reviewed has no `chat` in the draft (P2's Days &
+    # Dates, reviewed four days earlier): its packets carry its sentences only.
+    for i, (l, dl) in enumerate(zip(r['convo']['lines'], D.get('chat') or []), 1):
         assert l['c'] == dl['c'], f'{k} chat line {i}: the data is not this draft — inject first'
         items.append(dict(id=f"{D['pre']}-C{i}", lesson=k, kind='chat', status='new', sp='You' if l.get('u') else D['speakers'][0], c=l['c'], j=l['j'], e=l['e'], p=dl['p']))
 convos = read_convos(a.repo)[1]['convos'] if CPS else {}
@@ -147,7 +149,8 @@ for x in items:
     if x['id'] in ok: x['purpose_ok'] = True
 if ok: print(f"{len(ok)} watch-list purposes cleared as harmless: {', '.join(sorted(ok))}")
 def card(k):
-    c = (DRAFT.get(k) or CPS[k])['card']
+    c = (DRAFT.get(k) or CPS[k]).get('card')
+    if not c: return ''
     return f"Scene for the chat — Who: {c['who']} Where: {c['where']} The learner wants: {c['goal']} Hitch: {c['hitch']} Ending: {c['end']}"
 def wl(k): return '; '.join(f"{w['c']} ({w['j']}) {w['e']}" for w in words[k])
 A, B, C = [], [], []
@@ -156,12 +159,12 @@ for k, D in DRAFT.items():
     S = [x for x in it if x['kind'] == 'sent']; H = [x for x in it if x['kind'] == 'chat']
     A.append(f"## Lesson: {D['name']}\nLevel: beginner (the first tier of a Cantonese course).\nLesson words: {wl(k)}\n{card(k)}\n\n"
              "Sentences (each stands alone; what each one has to do):\n" + '\n'.join(f"{x['id']}. {x['p']}" for x in S) +
-             "\n\nChat (in order; speaker in brackets; what each line has to do):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['p']}" for x in H))
+             ("\n\nChat (in order; speaker in brackets; what each line has to do):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['p']}" for x in H) if H else ''))
     B.append(f"## Set {D['pre']}\nSentences (each stands alone):\n" + '\n'.join(f"{x['id']}. {x['c']}" for x in S) +
-             "\n\nA conversation (in order; speaker in brackets):\n" + '\n'.join(f"{x['id']}. [{'B' if x['sp'] == 'You' else 'A'}] {x['c']}" for x in H))
+             ("\n\nA conversation (in order; speaker in brackets):\n" + '\n'.join(f"{x['id']}. [{'B' if x['sp'] == 'You' else 'A'}] {x['c']}" for x in H) if H else ''))
     C.append(f"## Lesson: {D['name']}\nLesson words: {wl(k)}\n{card(k)}\n\nSentences (each stands alone):\n" +
-             '\n'.join(f"{x['id']}. {x['c']} ({x['j']}) — \"{x['e']}\"" for x in S) + "\n\nChat (in order):\n" +
-             '\n'.join(f"{x['id']}. [{x['sp']}] {x['c']} ({x['j']}) — \"{x['e']}\"" for x in H))
+             '\n'.join(f"{x['id']}. {x['c']} ({x['j']}) — \"{x['e']}\"" for x in S) +
+             ("\n\nChat (in order):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['c']} ({x['j']}) — \"{x['e']}\"" for x in H) if H else ''))
 for cpid, Q in CPS.items():   # Q, not C: C is pass C's packet
     H = [x for x in items if x['lesson'] == cpid]
     names = ', '.join(read_topic(a.repo, k)[1]['meta']['label'] for k in reviews[cpid])

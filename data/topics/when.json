@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "label": "When & How Long",
+    "icon": "🕐",
+    "color": "#6C3483"
+  },
+  "rounds": {
+    "1": {
+      "note": "Time words go near the front of a sentence, before the action: 我聽日返嚟 (ngo5 ting1 jat6 faan1 lai4) \"I'll be back tomorrow\". Two words for the clock are easy to mix up. <strong>點</strong> (dim2) tells the time — 三點 (saam1 dim2) \"three o'clock\" — and <strong>鐘頭</strong> (zung1 tau4) measures it — 三個鐘頭 (saam1 go3 zung1 tau4) \"three hours\".",
+      "words": [
+        {
+          "id": "when-001",
+          "c": "而家",
+          "j": "ji4 gaa1",
+          "e": "Now"
+        },
+        {
+          "id": "time-001",
+          "c": "今日",
+          "j": "gam1 jat6",
+          "e": "Today"
+        },
+        {
+          "id": "time-002",
+          "c": "聽日",
+          "j": "ting1 jat6",
+          "e": "Tomorrow"
+        },
+        {
+          "id": "time-003",
+          "c": "琴日",
+          "j": "kam4 jat6",
+          "e": "Yesterday"
+        },
+        {
+          "id": "when-002",
+          "c": "今晚",
+          "j": "gam1 maan5",
+          "e": "Tonight"
+        },
+        {
+          "id": "time-011",
+          "c": "朝早",
+          "j": "ziu1 zou2",
+          "e": "Morning"
+        },
+        {
+          "id": "when-003",
+          "c": "下晝",
+          "j": "haa6 zau3",
+          "e": "Afternoon"
+        },
+        {
+          "id": "time-012",
+          "c": "夜晚",
+          "j": "je6 maan5",
+          "e": "Night"
+        },
+        {
+          "id": "when-004",
+          "c": "點",
+          "j": "dim2",
+          "e": "O'clock"
+        },
+        {
+          "id": "when-005",
+          "c": "幾點",
+          "j": "gei2 dim2",
+          "e": "What time?"
+        },
+        {
+          "id": "when-006",
+          "c": "半",
+          "j": "bun3",
+          "e": "Half past"
+        },
+        {
+          "id": "when-007",
+          "c": "分鐘",
+          "j": "fan1 zung1",
+          "e": "Minute"
+        },
+        {
+          "id": "when-008",
+          "c": "鐘頭",
+          "j": "zung1 tau4",
+          "e": "Hour"
+        },
+        {
+          "id": "when-009",
+          "c": "幾耐",
+          "j": "gei2 noi6",
+          "e": "How long?"
+        }
+      ],
+      "sentences": [
+        {
+          "sid": "when-t1-s01",
+          "c": "而家幾點？",
+          "j": "ji4 gaa1 gei2 dim2?",
+          "e": "What time is it now?",
+          "note": "<strong>幾點</strong> (gei2 dim2), \"how many o'clock\", asks the time. <strong>而家</strong> (ji4 gaa1) is \"now\"; put first, it makes the question \"what time is it now?\".",
+          "bd": [
+            {
+              "c": "而家",
+              "j": "ji4 gaa1",
+              "e": "now"
+            },
+            {
+              "c": "幾點",
+              "j": "gei2 dim2",
+              "e": "what time"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s02",
+          "c": "而家三點半。",
+          "j": "ji4 gaa1 saam1 dim2 bun3.",
+          "e": "It's half past three now.",
+          "note": "<strong>半</strong> (bun3) \"half\" goes after the hour: 三點半 (saam1 dim2 bun3) \"half past three\". 點 (dim2) is \"o'clock\" — 三點 (saam1 dim2) \"three o'clock\". No word for \"it is\" is needed.",
+          "bd": [
+            {
+              "c": "而家",
+              "j": "ji4 gaa1",
+              "e": "now"
+            },
+            {
+              "c": "三點",
+              "j": "saam1 dim2",
+              "e": "three o'clock"
+            },
+            {
+              "c": "半",
+              "j": "bun3",
+              "e": "half"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s03",
+          "c": "我今日冇時間。",
+          "j": "ngo5 gam1 jat6 mou5 si4 gaan3.",
+          "e": "I don't have time today.",
+          "note": "<strong>今日</strong> (gam1 jat6) is \"today\". It sits after 我 (ngo5) \"I\" and before the rest: in Cantonese the time word goes near the front, never at the end as in English.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "冇",
+              "j": "mou5",
+              "e": "don't have"
+            },
+            {
+              "c": "時間",
+              "j": "si4 gaan3",
+              "e": "time"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s04",
+          "c": "佢琴日嚟咗。",
+          "j": "keoi5 kam4 jat6 lai4 zo2.",
+          "e": "She came yesterday.",
+          "note": "<strong>琴日</strong> (kam4 jat6) is \"yesterday\" — one of a trio with 今日 (gam1 jat6) \"today\" and 聽日 (ting1 jat6) \"tomorrow\". 咗 (zo2) after 嚟 (lai4) marks the coming as done.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "琴日",
+              "j": "kam4 jat6",
+              "e": "yesterday"
+            },
+            {
+              "c": "嚟咗",
+              "j": "lai4 zo2",
+              "e": "came"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s05",
+          "c": "聽日朝早見。",
+          "j": "ting1 jat6 ziu1 zou2 gin3.",
+          "e": "See you tomorrow morning.",
+          "note": "聽日 (ting1 jat6) is \"tomorrow\" and 朝早 (ziu1 zou2) is \"(in the) morning\" — stacked at the front as \"tomorrow morning\". 見 (gin3) \"see / meet\" on its own can mean \"see you\", with the subject left unsaid.",
+          "bd": [
+            {
+              "c": "聽日",
+              "j": "ting1 jat6",
+              "e": "tomorrow"
+            },
+            {
+              "c": "朝早",
+              "j": "ziu1 zou2",
+              "e": "morning"
+            },
+            {
+              "c": "見",
+              "j": "gin3",
+              "e": "see / meet"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s06",
+          "c": "我下晝返嚟。",
+          "j": "ngo5 haa6 zau3 faan1 lai4.",
+          "e": "I'll be back in the afternoon.",
+          "note": "<strong>下晝</strong> (haa6 zau3) is \"afternoon\". The day runs 朝早 (ziu1 zou2) \"morning\", 下晝 (haa6 zau3), then 夜晚 (je6 maan5) \"night\". 返嚟 (faan1 lai4) is \"come back\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "下晝",
+              "j": "haa6 zau3",
+              "e": "in the afternoon"
+            },
+            {
+              "c": "返嚟",
+              "j": "faan1 lai4",
+              "e": "come back"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s07",
+          "c": "今晚食乜嘢呀？",
+          "j": "gam1 maan5 sik6 mat1 je5 aa3?",
+          "e": "What are we eating tonight?",
+          "note": "<strong>今晚</strong> (gam1 maan5) is \"tonight\": 今 (gam1) \"this\", as in 今日 (gam1 jat6) \"today\", and 晚 (maan5) \"evening\". Nobody needs saying here — 食乜嘢 (sik6 mat1 je5) \"eat what?\" is enough.",
+          "bd": [
+            {
+              "c": "今晚",
+              "j": "gam1 maan5",
+              "e": "tonight"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "乜嘢",
+              "j": "mat1 je5",
+              "e": "what"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s08",
+          "c": "夜晚十點瞓覺。",
+          "j": "je6 maan5 sap6 dim2 fan3 gaau3.",
+          "e": "Bed at ten at night.",
+          "note": "點 (dim2) is \"o'clock\" — 十點 (sap6 dim2) \"ten o'clock\", and 幾點？(gei2 dim2?) asks \"what time?\". 夜晚 (je6 maan5) is \"night / evening\". 瞓覺 (fan3 gaau3) \"to sleep\" is distinctively Cantonese (not the Mandarin word).",
+          "bd": [
+            {
+              "c": "夜晚",
+              "j": "je6 maan5",
+              "e": "night"
+            },
+            {
+              "c": "十點",
+              "j": "sap6 dim2",
+              "e": "10 o'clock"
+            },
+            {
+              "c": "瞓覺",
+              "j": "fan3 gaau3",
+              "e": "to sleep"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s09",
+          "c": "行路五分鐘。",
+          "j": "haang4 lou6 ng5 fan1 zung1.",
+          "e": "It's a five-minute walk.",
+          "note": "<strong>分鐘</strong> (fan1 zung1) is \"minute\", counted straight after a number: 五分鐘 (ng5 fan1 zung1) \"five minutes\", with no 個 (go3) between. 行路 (haang4 lou6) \"walk\" in front makes it five minutes on foot.",
+          "bd": [
+            {
+              "c": "行路",
+              "j": "haang4 lou6",
+              "e": "walk"
+            },
+            {
+              "c": "五",
+              "j": "ng5",
+              "e": "five"
+            },
+            {
+              "c": "分鐘",
+              "j": "fan1 zung1",
+              "e": "minutes"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s10",
+          "c": "要幾耐呀？",
+          "j": "jiu3 gei2 noi6 aa3?",
+          "e": "How long does it take?",
+          "note": "<strong>幾耐</strong> (gei2 noi6) asks \"how long?\". 要 (jiu3) in front means \"it takes\": 要幾耐 (jiu3 gei2 noi6) \"how long does it take?\".",
+          "bd": [
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "take"
+            },
+            {
+              "c": "幾耐",
+              "j": "gei2 noi6",
+              "e": "how long"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "sid": "when-t1-s11",
+          "c": "要兩個鐘頭。",
+          "j": "jiu3 loeng5 go3 zung1 tau4.",
+          "e": "It takes two hours.",
+          "note": "<strong>鐘頭</strong> (zung1 tau4) is \"hour\" and, unlike 分鐘 (fan1 zung1), takes 個 (go3): 兩個鐘頭 (loeng5 go3 zung1 tau4) \"two hours\". You will also hear 一個鐘 (jat1 go3 zung1) for \"an hour\". Mind the pair: 兩點 (loeng5 dim2) is two o'clock, 兩個鐘頭 (loeng5 go3 zung1 tau4) two hours.",
+          "bd": [
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "takes"
+            },
+            {
+              "c": "兩個",
+              "j": "loeng5 go3",
+              "e": "two"
+            },
+            {
+              "c": "鐘頭",
+              "j": "zung1 tau4",
+              "e": "hours"
+            }
+          ]
+        }
+      ],
+      "convo": {
+        "title": "TV before dinner",
+        "speakers": [
+          "Daughter",
+          "You"
+        ],
+        "lines": [
+          {
+            "c": "而家幾點呀？",
+            "j": "ji4 gaa1 gei2 dim2 aa3?",
+            "e": "What time is it now?",
+            "bd": [
+              {
+                "c": "而家",
+                "j": "ji4 gaa1",
+                "e": "now"
+              },
+              {
+                "c": "幾點",
+                "j": "gei2 dim2",
+                "e": "what time"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "六點半。",
+            "j": "luk6 dim2 bun3.",
+            "e": "Half past six.",
+            "bd": [
+              {
+                "c": "六點",
+                "j": "luk6 dim2",
+                "e": "six o'clock"
+              },
+              {
+                "c": "半",
+                "j": "bun3",
+                "e": "half"
+              }
+            ]
+          },
+          {
+            "c": "我睇電視，好唔好呀？",
+            "j": "ngo5 tai2 din6 si6, hou2 m4 hou2 aa3?",
+            "e": "Can I watch TV?",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "睇",
+                "j": "tai2",
+                "e": "watch"
+              },
+              {
+                "c": "電視",
+                "j": "din6 si6",
+                "e": "TV"
+              },
+              {
+                "c": "好唔好",
+                "j": "hou2 m4 hou2",
+                "e": "OK or not"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "睇幾耐呀？",
+            "j": "tai2 gei2 noi6 aa3?",
+            "e": "For how long?",
+            "bd": [
+              {
+                "c": "睇",
+                "j": "tai2",
+                "e": "watch"
+              },
+              {
+                "c": "幾耐",
+                "j": "gei2 noi6",
+                "e": "how long"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "c": "一個鐘頭。",
+            "j": "jat1 go3 zung1 tau4.",
+            "e": "An hour.",
+            "bd": [
+              {
+                "c": "一個",
+                "j": "jat1 go3",
+                "e": "one"
+              },
+              {
+                "c": "鐘頭",
+                "j": "zung1 tau4",
+                "e": "hour"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "太耐喇，睇半個鐘頭啦。",
+            "j": "taai3 noi6 laa3, tai2 bun3 go3 zung1 tau4 laa1.",
+            "e": "That's too long — watch for half an hour.",
+            "bd": [
+              {
+                "c": "太耐",
+                "j": "taai3 noi6",
+                "e": "too long"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(that's that)"
+              },
+              {
+                "c": "睇",
+                "j": "tai2",
+                "e": "watch"
+              },
+              {
+                "c": "半個",
+                "j": "bun3 go3",
+                "e": "half (an)"
+              },
+              {
+                "c": "鐘頭",
+                "j": "zung1 tau4",
+                "e": "hour"
+              },
+              {
+                "c": "啦",
+                "j": "laa1",
+                "e": "(suggestion)"
+              }
+            ]
+          },
+          {
+            "c": "好啦。今晚幾點食飯呀？",
+            "j": "hou2 laa1. gam1 maan5 gei2 dim2 sik6 faan6 aa3?",
+            "e": "OK. What time's dinner tonight?",
+            "bd": [
+              {
+                "c": "好啦",
+                "j": "hou2 laa1",
+                "e": "OK"
+              },
+              {
+                "c": "今晚",
+                "j": "gam1 maan5",
+                "e": "tonight"
+              },
+              {
+                "c": "幾點",
+                "j": "gei2 dim2",
+                "e": "what time"
+              },
+              {
+                "c": "食飯",
+                "j": "sik6 faan6",
+                "e": "eat dinner"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "七點食飯。",
+            "j": "cat1 dim2 sik6 faan6.",
+            "e": "Dinner's at seven.",
+            "bd": [
+              {
+                "c": "七點",
+                "j": "cat1 dim2",
+                "e": "seven o'clock"
+              },
+              {
+                "c": "食飯",
+                "j": "sik6 faan6",
+                "e": "eat dinner"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "_idSeq": 9,
+  "_sidSeq": 11
+}

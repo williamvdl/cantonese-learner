@@ -5289,6 +5289,239 @@
           ]
         }
       ]
+    },
+    "beginner-s12": {
+      "title": "Booking a haircut",
+      "speakers": [
+        "Receptionist",
+        "You"
+      ],
+      "lines": [
+        {
+          "u": true,
+          "c": "你好，今日有冇位呀？",
+          "j": "nei5 hou2, gam1 jat6 jau5 mou5 wai2 aa3?",
+          "e": "Hi — have you got a free slot today?",
+          "bd": [
+            {
+              "c": "你好",
+              "j": "nei5 hou2",
+              "e": "hi"
+            },
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "have or not"
+            },
+            {
+              "c": "位",
+              "j": "wai2",
+              "e": "a free slot"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "今日冇位喇，聽日下晝得唔得？",
+          "j": "gam1 jat6 mou5 wai2 laa3, ting1 jat6 haa6 zau3 dak1 m4 dak1?",
+          "e": "No slots left today. How about tomorrow afternoon?",
+          "bd": [
+            {
+              "c": "今日",
+              "j": "gam1 jat6",
+              "e": "today"
+            },
+            {
+              "c": "冇位",
+              "j": "mou5 wai2",
+              "e": "no slots"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now)"
+            },
+            {
+              "c": "聽日",
+              "j": "ting1 jat6",
+              "e": "tomorrow"
+            },
+            {
+              "c": "下晝",
+              "j": "haa6 zau3",
+              "e": "afternoon"
+            },
+            {
+              "c": "得唔得",
+              "j": "dak1 m4 dak1",
+              "e": "OK or not"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "聽日要返工。星期六有冇呀？",
+          "j": "ting1 jat6 jiu3 faan1 gung1. sing1 kei4 luk6 jau5 mou5 aa3?",
+          "e": "I'm working tomorrow. Have you got anything on Saturday?",
+          "bd": [
+            {
+              "c": "聽日",
+              "j": "ting1 jat6",
+              "e": "tomorrow"
+            },
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "have to"
+            },
+            {
+              "c": "返工",
+              "j": "faan1 gung1",
+              "e": "go to work"
+            },
+            {
+              "c": "星期六",
+              "j": "sing1 kei4 luk6",
+              "e": "Saturday"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "have or not"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "有，朝早十點半。",
+          "j": "jau5, ziu1 zou2 sap6 dim2 bun3.",
+          "e": "Yes — half past ten in the morning.",
+          "bd": [
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "yes, there is"
+            },
+            {
+              "c": "朝早",
+              "j": "ziu1 zou2",
+              "e": "in the morning"
+            },
+            {
+              "c": "十點",
+              "j": "sap6 dim2",
+              "e": "ten o'clock"
+            },
+            {
+              "c": "半",
+              "j": "bun3",
+              "e": "half"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "好。要幾耐呀？",
+          "j": "hou2. jiu3 gei2 noi6 aa3?",
+          "e": "Great. How long does it take?",
+          "bd": [
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "great"
+            },
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "take"
+            },
+            {
+              "c": "幾耐",
+              "j": "gei2 noi6",
+              "e": "how long"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "大概一個鐘頭。",
+          "j": "daai6 koi3 jat1 go3 zung1 tau4.",
+          "e": "About an hour.",
+          "bd": [
+            {
+              "c": "大概",
+              "j": "daai6 koi3",
+              "e": "about"
+            },
+            {
+              "c": "一個",
+              "j": "jat1 go3",
+              "e": "one"
+            },
+            {
+              "c": "鐘頭",
+              "j": "zung1 tau4",
+              "e": "hour"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "好，唔該晒！",
+          "j": "hou2, m4 goi1 saai3!",
+          "e": "Great, thanks so much!",
+          "bd": [
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "great"
+            },
+            {
+              "c": "唔該晒",
+              "j": "m4 goi1 saai3",
+              "e": "thanks so much"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "星期六見！",
+          "j": "sing1 kei4 luk6 gin3!",
+          "e": "See you on Saturday!",
+          "bd": [
+            {
+              "c": "星期六",
+              "j": "sing1 kei4 luk6",
+              "e": "Saturday"
+            },
+            {
+              "c": "見",
+              "j": "gin3",
+              "e": "see you"
+            }
+          ]
+        }
+      ]
     }
   }
 }
