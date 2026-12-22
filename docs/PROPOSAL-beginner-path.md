@@ -1,5 +1,9 @@
 # PROPOSAL — The beginner path: four new lessons, a new opening, and the ramp
 
+***COMPLETE — all four parts shipped, v181 to v184 (2026-12-22).** Kept as the record of
+why; the live rules are the tier-1 spec's §4.10 and §5.11, and the path is in
+`CONTENT.md` §2.*
+
 *Drafted 2026-12-18 against v180, from the measure in `content-report.js
 --untaught`. **Every decision is settled (William, 2026-12-18) — §7.** To be
 built in a new chat, in batches, by `CONTENT_PLAYBOOK.md` (§8). **P1 shipped at
@@ -8,7 +12,10 @@ v181** (record: `docs/review/2026-12-18-batch-p1-review.md`), **P2 at v182**
 words, not the 17 below, by William's choice at scoping) and **P3 at v183**
 (record: `docs/review/2026-12-22-batch-p3-review.md` — More Everyday Verbs has 畀
 (bei2) "give" in place of 試 (si3) "try", and the Saying More checkpoint chat was
-rebuilt with it, both William's choices at scoping); P4 is to come.
+rebuilt with it, both William's choices at scoping) and **P4 at v184** (records:
+`docs/review/2026-12-22-batch-p4-scope.md`, `-round-1-review.md` and
+`-round-2-review.md` — the ramp was widened first, to limit each line as well as
+each lesson).
 One correction made at P1's scoping, marked where it falls: 唔該 (m4 goi1) was
 already taught at lesson 2. The rule it serves is the tier-1 spec's opening ramp, §4.10 and
 §5.11.*

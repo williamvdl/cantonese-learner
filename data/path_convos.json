@@ -1,17 +1,45 @@
 {
   "convos": {
     "beginner-s1": {
-      "title": "At the market",
+      "title": "Visiting a neighbour",
       "speakers": [
-        "Vendor",
+        "Neighbour",
         "You"
       ],
       "lines": [
         {
           "u": false,
-          "c": "你好！想買啲咩？",
-          "j": "nei5 hou2! soeng2 maai5 di1 me1?",
-          "e": "Hello! What would you like to buy?",
+          "c": "歡迎，歡迎！請坐！",
+          "j": "fun1 jing4, fun1 jing4! cing2 co5!",
+          "e": "Welcome, welcome! Have a seat!",
+          "bd": [
+            {
+              "c": "歡迎",
+              "j": "fun1 jing4",
+              "e": "welcome"
+            },
+            {
+              "c": "歡迎",
+              "j": "fun1 jing4",
+              "e": "welcome"
+            },
+            {
+              "c": "請",
+              "j": "cing2",
+              "e": "please"
+            },
+            {
+              "c": "坐",
+              "j": "co5",
+              "e": "sit"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "你好！呢個畀你嘅。",
+          "j": "nei5 hou2! ni1 go3 bei2 nei5 ge3.",
+          "e": "Hello! This is for you.",
           "bd": [
             {
               "c": "你好",
@@ -19,266 +47,177 @@
               "e": "hello"
             },
             {
-              "c": "想買",
-              "j": "soeng2 maai5",
-              "e": "want to buy"
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this"
             },
             {
-              "c": "啲咩",
-              "j": "di1 me1",
-              "e": "what / some of what"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "你好！我想買生果。",
-          "j": "nei5 hou2! ngo5 soeng2 maai5 saang1 gwo2.",
-          "e": "Hi! I'd like to buy some fruit.",
-          "bd": [
-            {
-              "c": "你好",
-              "j": "nei5 hou2",
-              "e": "hi"
+              "c": "畀你",
+              "j": "bei2 nei5",
+              "e": "for you"
             },
             {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "想買",
-              "j": "soeng2 maai5",
-              "e": "want to buy"
-            },
-            {
-              "c": "生果",
-              "j": "saang1 gwo2",
-              "e": "fruit"
+              "c": "嘅",
+              "j": "ge3",
+              "e": "(one that is)"
             }
           ]
         },
         {
           "u": false,
-          "c": "好呀，慢慢睇。呢啲生果好新鮮。",
-          "j": "hou2 aa3, maan6 maan6 tai2. ni1 di1 saang1 gwo2 hou2 san1 sin1.",
-          "e": "Sure, take your time. This fruit is very fresh.",
+          "c": "多謝！飲唔飲茶呀？",
+          "j": "do1 ze6! jam2 m4 jam2 caa4 aa3?",
+          "e": "Thank you! Would you like tea?",
           "bd": [
-            {
-              "c": "好呀",
-              "j": "hou2 aa3",
-              "e": "sure / OK"
-            },
-            {
-              "c": "慢慢睇",
-              "j": "maan6 maan6 tai2",
-              "e": "take your time (looking)"
-            },
-            {
-              "c": "呢啲",
-              "j": "ni1 di1",
-              "e": "these"
-            },
-            {
-              "c": "生果",
-              "j": "saang1 gwo2",
-              "e": "fruit"
-            },
-            {
-              "c": "好新鮮",
-              "j": "hou2 san1 sin1",
-              "e": "very fresh"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "幾錢呀？",
-          "j": "gei2 cin2 aa3?",
-          "e": "How much is it?",
-          "bd": [
-            {
-              "c": "幾錢",
-              "j": "gei2 cin2",
-              "e": "how much (money)"
-            },
-            {
-              "c": "呀",
-              "j": "aa3",
-              "e": "(soft question tone)"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "一個五蚊，十個四十蚊。",
-          "j": "jat1 go3 ng5 man1, sap6 go3 sei3 sap6 man1.",
-          "e": "Five dollars each, ten for forty dollars.",
-          "bd": [
-            {
-              "c": "一個",
-              "j": "jat1 go3",
-              "e": "one (of them)"
-            },
-            {
-              "c": "五蚊",
-              "j": "ng5 man1",
-              "e": "five dollars"
-            },
-            {
-              "c": "十個",
-              "j": "sap6 go3",
-              "e": "ten (of them)"
-            },
-            {
-              "c": "四十蚊",
-              "j": "sei3 sap6 man1",
-              "e": "forty dollars"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "唔好意思,我唔係好明,可唔可以講慢啲？",
-          "j": "m4 hou2 ji3 si1, ngo5 m4 hai6 hou2 ming4, ho2 m4 ho2 ji5 gong2 maan6 di1?",
-          "e": "Sorry, I didn't quite understand — could you speak more slowly?",
-          "bd": [
-            {
-              "c": "唔好意思",
-              "j": "m4 hou2 ji3 si1",
-              "e": "sorry / excuse me"
-            },
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "唔係好明",
-              "j": "m4 hai6 hou2 ming4",
-              "e": "don't quite understand"
-            },
-            {
-              "c": "可唔可以",
-              "j": "ho2 m4 ho2 ji5",
-              "e": "can you / is it possible"
-            },
-            {
-              "c": "講慢啲",
-              "j": "gong2 maan6 di1",
-              "e": "speak more slowly"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "當然！一個五蚊。你要幾多個？",
-          "j": "dong1 jin4! jat1 go3 ng5 man1. nei5 jiu3 gei2 do1 go3?",
-          "e": "Of course! Five dollars each. How many do you want?",
-          "bd": [
-            {
-              "c": "當然",
-              "j": "dong1 jin4",
-              "e": "of course"
-            },
-            {
-              "c": "一個",
-              "j": "jat1 go3",
-              "e": "one"
-            },
-            {
-              "c": "五蚊",
-              "j": "ng5 man1",
-              "e": "five dollars"
-            },
-            {
-              "c": "你",
-              "j": "nei5",
-              "e": "you"
-            },
-            {
-              "c": "要",
-              "j": "jiu3",
-              "e": "want"
-            },
-            {
-              "c": "幾多個",
-              "j": "gei2 do1 go3",
-              "e": "how many"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "我要三個。",
-          "j": "ngo5 jiu3 saam1 go3.",
-          "e": "I'll take three.",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "要",
-              "j": "jiu3",
-              "e": "want"
-            },
-            {
-              "c": "三個",
-              "j": "saam1 go3",
-              "e": "three (of them)"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "好,三個係十五蚊。",
-          "j": "hou2, saam1 go3 hai6 sap6 ng5 man1.",
-          "e": "Sure, three is fifteen dollars.",
-          "bd": [
-            {
-              "c": "好",
-              "j": "hou2",
-              "e": "sure / OK"
-            },
-            {
-              "c": "三個",
-              "j": "saam1 go3",
-              "e": "three"
-            },
-            {
-              "c": "係",
-              "j": "hai6",
-              "e": "is"
-            },
-            {
-              "c": "十五蚊",
-              "j": "sap6 ng5 man1",
-              "e": "fifteen dollars"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "明白喇,多謝！",
-          "j": "ming4 baak6 laa3, do1 ze6!",
-          "e": "Got it, thank you!",
-          "bd": [
-            {
-              "c": "明白",
-              "j": "ming4 baak6",
-              "e": "understand"
-            },
-            {
-              "c": "喇",
-              "j": "laa3",
-              "e": "(now / completion)"
-            },
             {
               "c": "多謝",
               "j": "do1 ze6",
               "e": "thank you"
+            },
+            {
+              "c": "飲唔飲",
+              "j": "jam2 m4 jam2",
+              "e": "drink or not"
+            },
+            {
+              "c": "茶",
+              "j": "caa4",
+              "e": "tea"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "好呀，唔該！",
+          "j": "hou2 aa3, m4 goi1!",
+          "e": "Yes, please!",
+          "bd": [
+            {
+              "c": "好呀",
+              "j": "hou2 aa3",
+              "e": "sure"
+            },
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "唔好意思，冇茶喇！",
+          "j": "m4 hou2 ji3 si1, mou5 caa4 laa3!",
+          "e": "Sorry, there's no tea left!",
+          "bd": [
+            {
+              "c": "唔好意思",
+              "j": "m4 hou2 ji3 si1",
+              "e": "sorry"
+            },
+            {
+              "c": "冇",
+              "j": "mou5",
+              "e": "there isn't"
+            },
+            {
+              "c": "茶",
+              "j": "caa4",
+              "e": "tea"
+            },
+            {
+              "c": "喇",
+              "j": "laa3",
+              "e": "(now)"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "唔緊要呀！",
+          "j": "m4 gan2 jiu3 aa3!",
+          "e": "That's OK!",
+          "bd": [
+            {
+              "c": "唔緊要",
+              "j": "m4 gan2 jiu3",
+              "e": "it's OK"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(friendly)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "食呢個呀，我整㗎！",
+          "j": "sik6 ni1 go3 aa3, ngo5 zing2 gaa3!",
+          "e": "Have this — I made it!",
+          "bd": [
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(friendly)"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "整",
+              "j": "zing2",
+              "e": "made"
+            },
+            {
+              "c": "㗎",
+              "j": "gaa3",
+              "e": "(it's a fact)"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "好好食！我要兩個！",
+          "j": "hou2 hou2 sik6! ngo5 jiu3 loeng5 go3!",
+          "e": "Delicious! I want two!",
+          "bd": [
+            {
+              "c": "好好食",
+              "j": "hou2 hou2 sik6",
+              "e": "delicious"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "要",
+              "j": "jiu3",
+              "e": "want"
+            },
+            {
+              "c": "兩個",
+              "j": "loeng5 go3",
+              "e": "two of them"
             }
           ]
         }

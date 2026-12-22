@@ -1,0 +1,35 @@
+P-S1 | 我哋係朋友。 | ngo5 dei6 hai6 pang4 jau5 | | 
+P-S2 | 你係我嘅朋友。 | nei5 hai6 ngo5 ge3 pang4 jau5 | | 
+P-S3 | 佢係我嘅朋友。 | keoi5 hai6 ngo5 ge3 pang4 jau5 | | 
+P-S4 | 呢個係我嘅。 | ni1 go3 hai6 ngo5 ge3 | | 
+P-S5 | 呢個係你嘅。 | ni1 go3 hai6 nei5 ge3 | | 
+P-S6 | 呢個係佢嘅。 | ni1 go3 hai6 keoi5 ge3 | | 
+P-S7 | 佢哋係我嘅朋友。 | keoi5 dei6 hai6 ngo5 ge3 pang4 jau5 | | 
+P-S8 | 佢哋係你嘅朋友。 | keoi5 dei6 hai6 nei5 ge3 pang4 jau5 | | 
+P-S9 | 我係 Ming。 | ngo5 hai6 Ming | | 
+P-S10 | 你哋好！ | nei5 dei6 hou2 | | 
+
+P-C1 | 呢個袋係你嘅？ | ni1 go3 doi2 hai6 nei5 ge3 | | 
+P-C2 | 唔係，係你嘅？ | m4 hai6, hai6 nei5 ge3 | | 
+P-C3 | 都唔係我嘅。 | dou1 m4 hai6 ngo5 ge3 | | 
+P-C4 | 係佢哋嘅？ | hai6 keoi5 dei6 ge3 | | 
+P-C5 | 係喎，係佢哋嘅。 | hai6 wo3, hai6 keoi5 dei6 ge3 | | 
+P-C6 | 呢個係你哋嘅！ | ni1 go3 hai6 nei5 dei6 ge3 | | 
+
+Y-S1 | 係，我係。 | hai6, ngo5 hai6 | | 
+Y-S2 | 唔係，唔係我。 | m4 hai6, m4 hai6 ngo5 | | 
+Y-S3 | 請坐。 | cing2 co5 | | 
+Y-S4 | 歡迎你嚟。 | fun1 jing4 nei5 lai4 | | 
+Y-S5 | 多謝你哋嚟。 | do1 ze6 nei5 dei6 lai4 | | 
+Y-S6 | 好呀，去啦！ | hou2 aa3, heoi3 laa1 | | 
+Y-S7 | 好呀，多謝。 | hou2 aa3, do1 ze6 | | 
+Y-S8 | 冇問題，得呀。 | mou5 man6 tai4, dak1 aa3 | | 
+Y-S9 | 唔好意思，唔得。 | m4 hou2 ji3 si1, m4 dak1 | | 
+Y-S10 | 唔好遲到呀。 | m4 hou2 ci4 dou3 aa3 | | 
+
+Y-C1 | 唔該，你坐啦。 | m4 goi1, nei5 co5 laa1 | | 
+Y-C2 | 唔使啦，多謝你。 | m4 sai2 laa1, do1 ze6 nei5 | | 
+Y-C3 | 冇問題，你坐啦。 | mou5 man6 tai4, nei5 co5 laa1 | | 
+Y-C4 | 咁樣得唔得呀？ | gam2 joeng6 dak1 m4 dak1 aa3 | | 
+Y-C5 | 係呀，冇問題。 | hai6 aa3, mou5 man6 tai4 | | 
+Y-C6 | 好，多謝晒你！ | hou2, do1 ze6 saai3 nei5 | |

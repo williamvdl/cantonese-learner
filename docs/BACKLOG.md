@@ -4,7 +4,7 @@
 IN_PROGRESS.md when it's picked up; delete it from here once it's shipped and
 folded into STATUS.md.*
 
-Last updated: 2026-12-22 · sw.js at v183
+Last updated: 2026-12-22 · sw.js at v184
 
 ## Product
 - **Runtime Azure TTS for the Translate screen — gated on the A2 proxy.** Agreed
@@ -53,28 +53,19 @@ Last updated: 2026-12-22 · sw.js at v183
 
 - **Quarter past and quarter to (raised 2026-12-21, P2).** When & How Long teaches o'clock and half past — 三點 (saam1 dim2), 三點半 (saam1 dim2 bun3) — and no lesson goes further. Hong Kong speech tells quarters in five-minute marks, 字 (zi6): 三點三 (saam1 dim2 saam1) "3:15", three marks past three, and 三點九 (saam1 dim2 gau2) "3:45"; 一個骨 (jat1 go3 gwat1) "a quarter" is the other form. Every character but 骨 (gwat1) is taught by then, so a tier-2 round of When & How Long could teach it with sentences and a note. Left out of tier 1 (William, 2026-12-21): counting in marks is its own idea and needs its own practice.
 
-- **The opening ramp, stages 1–3** (2026-12-18, widened 2026-12-22) — in progress;
-  the plan and its decisions are in IN_PROGRESS. Measured with `content-report.js
-  --ramp`, and enforced by `--check`; the rule is the tier-1 spec's §4.10 and §5.11.
 - **Watch three people with no Cantonese do lessons 1 and 2, before launch**
   (2026-12-22, from pressure-testing the ramp). No rule measures whether a beginner
   feels they can do it; this does. Worth writing down first what would count as a
   pass — for example, each finishes both lessons, can say three things unaided, and
-  wants to open lesson 3. After P4, so they meet the finished lessons.
+  wants to open lesson 3. Ready to run since v184, which finished those lessons.
 - **Shorter notes for the rest of the path** (2026-12-22) — optional. Stages 1 and 2
-  are held to about 20 English words a note from P4 (tier-1 spec §6.4). After them,
+  are held to about 20 English words a note since v184 (tier-1 spec §6.4). After them,
   62 of 292 sentence notes run longer; trim each lesson's when it is next open.
-- **The rest of the new beginner path** — `docs/PROPOSAL-beginner-path.md`, all
-  decided 2026-12-18; next in IN_PROGRESS. P1 shipped at v181 (Greetings as
-  lesson 1, Everyday Verbs, Little Words, the Talking About Time stage), P2 at
-  v182 (When & How Long, Days & Dates, the stage's checkpoint chat), P3 at v183
-  (More Everyday Verbs, the Saying More checkpoint chat). Still to come: P4, the
-  ramp retrofit of everything on `RAMP_PENDING`.
 - **Two common verbs no lesson teaches** (found 2026-12-22, P3). **試 (si3) "try"**
   gave up its place in More Everyday Verbs to 畀 (bei2) "give" (William): no beginner
-  lesson after it uses 試 (si3) on its own, though Numbers and Sentence Particles do
+  lesson after it uses 試 (si3) on its own, though Sentence Particles does
   before it, and two tier-2 lessons do. **知 (zi1) "know"** has 584 uses in the
-  spoken corpus, more than most words the app teaches; the app uses it in six
+  spoken corpus, more than most words the app teaches; the app uses it in five
   lines, 唔知 (m4 zi1) "don't know" among them. Either could join a lesson at its
   next retrofit, or a tier-2 round.
 - **Intro notes for Everyday Verbs and Little Words** (found at the v181
@@ -89,13 +80,12 @@ Last updated: 2026-12-22 · sw.js at v183
   default reading of a character could shift by majority, so diff the rebuild.
 - **Lessons missing their own key word** (proposal §2C) — fold into each
   lesson's next retrofit: Clothing has no 著 (zoek3) "wear", used 7 times in its
-  own lines; Classifiers no 間 (gaan1), used in 13 lines across the path; Money
+  own lines; Money
   tier 1 no 蚊 (man1) "dollar"; Directions and Transport no 到 (dou3) "arrive".
   唔該 (m4 goi1) is already taught in Greetings and Yes/No & Politeness (the
   proposal said lesson 11, corrected at P1 scoping); its third copy, in Modal
-  Verbs, can go at that lesson's retrofit. 冇問題
-  (mou5 man6 tai4) and 唔好意思 (m4 hou2 ji3 si1) belong in Greetings or Useful
-  Phrases.
+  Verbs, can go at that lesson's retrofit. *Done at v184: 間 (gaan1) in Classifiers,
+  冇問題 (mou5 man6 tai4) in Yes/No and 唔好意思 (m4 hou2 ji3 si1) in Useful Phrases.*
 
 - **One audit question was not answered:** 爽約 (song2 joek3) against 放飛機 (fong3 fei1 gei1), "cancel on someone", in Friends.
 - **Before launch, revisit the decision to ship without a native-speaker review.** Decided 2026-11-14: no native review step, because nobody can staff one. Right while William is the only user. CONTENT_PLAYBOOK.md §7 lists the triggers for reopening it — lines that sound off turning up in use, or selling to people who will not report them — and the cheapest form of it: a fluent speaker listening to ten new lines in the app, which needs no reading.
@@ -103,11 +93,11 @@ Last updated: 2026-12-22 · sw.js at v183
 
 
 - **Purposes: write step 4's rule as "say what the Cantonese says", for content words too** (batch 7 review §6, batch 8 review §6). Batch 7: nine of eleven led agreements were small words the line's English has and its Cantonese leaves implied — "now", "but", "can", "at all". Batch 8 trialled writing purposes from the Cantonese: on four lines the implied word stayed out and neither model added it, and none of its seven led agreements was such a word. But five were content words with a Cantonese word of their own that is not the line's: "worry" (擔心 (daam1 sam1) for 驚 (geng1)), "take" (搭 (daap3) for 坐 (co5)), "your son" (個仔 (go3 zai2) for 阿仔 (aa3 zai2)), "coming out" and a scene card's "out". Proposal: (1) step 4 says it in one rule — where a line's word is not the English word's ordinary translation, describe what the line does ("she reassures you", "ask after the boy"); (2) `verify.py --purposes` also lists now, but, can, at all, also, already and really wherever a purpose uses them, the trial's list. **Trialled in batches 8b and 9 (review §6): 4 led agreements in 87 lines, from 13%.** Where used, it held — both thanks lines drew 唔該晒 (m4 goi1 saai3) first from both models. Two additions for the rule: the description itself must not use a content word with a Cantonese word of its own ("thanks you for *helping*" gave 幫手 (bong1 sau2)); and in a pronoun lesson a purpose names the owner plainly, since "your" and "his" were read with speaker and listener swapped. **P3: 3 led in 30 lines** (review §5), one from a new cause — "just", a watch-list word, was swapped for "a moment ago", which is 頭先 (tau4 sin1). A synonym can name a different Cantonese word; "a moment ago" joined the watch-list.
-- **`compare.py`: keep a lesson's own words out of the set-aside** (batch 8 review §6). It drops a final particle before matching, and the filler rule marks particles and 啲 (di1) as filler — but in Sentence Particles all ten words are particles, Asking Questions teaches 嗎 (maa3) and 呢 (ne1), and Comparisons teaches 啲 (di1). Batch 8 compared them by hand. Proposal: for each lesson, take its word list out of `FINAL_PARTICLES` and the filler list before comparing its lines. **Batches 8b and 9 add two cases:** `FINAL_PARTICLES` holds 嘅 (ge3), the lesson in Me You & Them, so 呢個係我嘅 (ni1 go3 hai6 ngo5 ge3) and 呢個係我 (ni1 go3 hai6 ngo5) compared equal; and the filler list holds 唔該 (m4 goi1), a Modals word. Read by hand, three outcomes changed.
+- **`compare.py`: keep a lesson's own words out of the set-aside** (batch 8 review §6). It drops a final particle before matching, and the filler rule marks particles and 啲 (di1) as filler — but in Sentence Particles all ten words are particles, Asking Questions teaches 嗎 (maa3) and 呢 (ne1), and Comparisons teaches 啲 (di1). Batch 8 compared them by hand. Proposal: for each lesson, take its word list out of `FINAL_PARTICLES` and the filler list before comparing its lines. **Batches 8b and 9 add two cases:** `FINAL_PARTICLES` holds 嘅 (ge3), the lesson in Me You & Them, so 呢個係我嘅 (ni1 go3 hai6 ngo5 ge3) and 呢個係我 (ni1 go3 hai6 ngo5) compared equal; and the filler list holds 唔該 (m4 goi1), a Modals word. Read by hand, three outcomes changed. **P4 adds a third, and a second fix:** the hand reading changed the last particle of three lines that were already in the app (STATUS § Notes), and the script does not compare readings at all, which hid 嘩 (waa3) spelled waa1. Have it print each pass's particle and reading differences as their own list, not as flags.
 - **The A2 prompt: ask for every id, chat lines included** (batch 8b/9 review §6). Since v180 the prompt asks for plain lines in a code block, which fixed batch 8's table losses; but batch 9's half 2 skipped a whole chat, eight lines, recovered by a follow-up. One sentence in `packets.py`'s format section. Until then, the line count before comparing catches it.
 - **`verify.py` should skip Latin words** when it counts syllables against characters (COUNT) and compares breakdown text (BD-TEXT): WiFi in batch 7 and party in batch 6 showed as faults on correct lines.
 - **程式 (cing4 sik1) "app" in Technology** drew two signals in batch 7 that Hong Kong just says "app" (pass B, A2) — not enough to change a lesson word. Worth a look in the next word-list pass.
-- **One word, two spellings: the verb suffix "have a go / a bit"** (found 2026-12-17, batch 8b/9 review §5). It is 吓 (haa5) in some lessons — 試吓 (si3 haa5) 8 times, 睇吓 (tai2 haa5) 4, 傾吓 (king1 haa5) 4 — and 下 (haa5) in others — 介紹下 (gaai3 siu6 haa5) 6, 計劃下 (gai3 waak6 haa5) 4, 試下 (si3 haa5) 4. CONTENT.md §3's rule is one word, one spelling, so a learner sees 試吓 and 試下 as different words, and Say it back may mark one of them wrong, as it did 俾 (bei2) before v148. Pick one, standardise as v148 did for 畀 (bei2), and exclude any note that names the variant. Each changed line keeps its audio (same sound).
+- **One word, two spellings: the verb suffix "have a go / a bit"** (found 2026-12-17, batch 8b/9 review §5). It is 吓 (haa5) in some lessons — 試吓 (si3 haa5) 8 times, 睇吓 (tai2 haa5) 4, 傾吓 (king1 haa5) 4 — and 下 (haa5) in others — 介紹下 (gaai3 siu6 haa5) 6, 計劃下 (gai3 waak6 haa5) 4. (試下 (si3 haa5) went with Numbers' chat at v184.) CONTENT.md §3's rule is one word, one spelling, so a learner sees two spellings of one ending, and Say it back may mark one of them wrong, as it did 俾 (bei2) before v148. Pick one, standardise as v148 did for 畀 (bei2), and exclude any note that names the variant. Each changed line keeps its audio (same sound).
 - **Optional: say in Me You & Them that 我朋友 (ngo5 pang4 jau5) is as common as 我嘅朋友 (ngo5 ge3 pang4 jau5)** (batch 8b/9 review §5). The lesson teaches 嘅 (ge3); both models wrote either form. One note on sentence 2, no audio.
 - **Put the house list into a scripted check.** CONTENT_PLAYBOOK.md §5 holds every word, reading and phrase a native speaker has ruled on — eleven never-use entries so far. Today the author checks a draft against it by eye. A check in `content-report.js` that fails on a never-use entry would let a past finding protect a future lesson without anyone remembering it. Small. *Replaces the review-log scoring script, dropped with the native review: the log (`docs/review/review-log.jsonl`) stays as a record, but there are no native marks to score it against.*
 - **Two lines fit the classifier convention for "my" and "your" but still use 嘅 (ge3)** (CONTENT_PLAYBOOK.md §5, set 2026-11-26) — Tech sentence 1 took 我部電話 (ngo5 bou6 din6 waa2) in batch 7: checkpoint conversation `beginner-s8`, 多謝！我嘅手錶又喺邊度？ (do1 ze6! ngo5 ge3 sau2 biu1 jau6 hai2 bin1 dou6?) — 我隻手錶 (ngo5 zek3 sau2 biu1); and Restaurant tier 2's chat, 我哋嘅點心好好食，好多人鍾意。 (ngo5 dei6 ge3 dim2 sam1 hou2 hou2 sik6, hou2 do1 jan4 zung1 ji3.) — 我哋啲點心 (ngo5 dei6 di1 dim2 sam1). Each is one clip, whenever. The rest of the corpus's 嘅 (ge3) lines are relationships, abstract nouns or "mine" with no noun, where 嘅 (ge3) is right.

@@ -67,184 +67,26 @@
           "c": "我要呢個",
           "j": "ngo5 jiu3 ni1 go3",
           "e": "I want this one"
+        },
+        {
+          "id": "phrases-011",
+          "c": "唔好意思",
+          "j": "m4 hou2 ji3 si1",
+          "e": "Sorry / Excuse me"
         }
       ],
       "sentences": [
         {
-          "sid": "phrases-t1-s01",
-          "c": "唔該，洗手間喺邊度？",
-          "j": "m4 goi1, sai2 sau2 gaan1 hai2 bin1 dou6?",
-          "e": "Excuse me, where is the bathroom?",
-          "note": "唔該 (m4 goi1) at the front is \"excuse me\" to get a stranger's attention. 喺邊度？(hai2 bin1 dou6?) is \"where (located)?\" — note the question word 邊度 (bin1 dou6) sits at the end, not the front. 洗手間 (sai2 sau2 gaan1) is literally \"wash-hands-room\".",
-          "bd": [
-            {
-              "c": "唔該",
-              "j": "m4 goi1",
-              "e": "excuse me / please"
-            },
-            {
-              "c": "洗手間",
-              "j": "sai2 sau2 gaan1",
-              "e": "bathroom"
-            },
-            {
-              "c": "喺邊度",
-              "j": "hai2 bin1 dou6",
-              "e": "is where"
-            }
-          ]
-        },
-        {
-          "sid": "phrases-t1-s02",
-          "c": "我唔明，請講慢啲。",
-          "j": "ngo5 m4 ming4, cing2 gong2 maan6 di1.",
-          "e": "I don't understand, please speak slowly.",
-          "note": "啲 (di1) after an adjective means \"a bit / a little\" — 慢啲 (maan6 di1) \"a bit slower\", 快啲 (faai3 di1) \"a bit faster\". A very handy softener. 唔明 (m4 ming4) is \"don't understand\".",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "唔明",
-              "j": "m4 ming4",
-              "e": "don't understand"
-            },
-            {
-              "c": "請",
-              "j": "cing2",
-              "e": "please"
-            },
-            {
-              "c": "講",
-              "j": "gong2",
-              "e": "speak"
-            },
-            {
-              "c": "慢啲",
-              "j": "maan6 di1",
-              "e": "a bit slower"
-            }
-          ]
-        },
-        {
-          "sid": "phrases-t1-s03",
-          "c": "呢個幾錢？",
-          "j": "ni1 go3 gei2 cin2?",
-          "e": "How much is this?",
-          "note": "幾錢？(gei2 cin2?) \"how much (money)?\" is the everyday contraction — the fuller form is 幾多錢？(gei2 do1 cin2?). You'll hear the short 幾錢 (gei2 cin2) far more in shops and markets.",
-          "bd": [
-            {
-              "c": "呢個",
-              "j": "ni1 go3",
-              "e": "this one"
-            },
-            {
-              "c": "幾錢",
-              "j": "gei2 cin2",
-              "e": "how much money"
-            }
-          ]
-        },
-        {
-          "sid": "phrases-t1-s04",
-          "c": "我叫阿明，你呢？",
-          "j": "ngo5 giu3 aa3 ming4, nei5 ne1?",
-          "e": "I'm Ming — and you?",
-          "note": "你呢？(nei5 ne1?) is the handy \"and you? / what about you?\" tag — attach 呢 (ne1) to bounce a question back. Mind the reading: this 呢 (ne1) is the particle, not the 呢 (ni1) of 呢個 (ni1 go3) \"this one\" — same character, two jobs.",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "叫",
-              "j": "giu3",
-              "e": "am called"
-            },
-            {
-              "c": "阿明",
-              "j": "aa3 ming4",
-              "e": "Ming (a name)"
-            },
-            {
-              "c": "你呢",
-              "j": "nei5 ne1",
-              "e": "and you?"
-            }
-          ]
-        },
-        {
-          "sid": "phrases-t1-s05",
-          "c": "我要呢個，唔該。",
-          "j": "ngo5 jiu3 ni1 go3, m4 goi1.",
-          "e": "I want this one, thanks.",
-          "note": "要 (jiu3) is \"want / need\" — the blunt, direct way to ask for something (a shop, a menu). 呢個 (ni1 go3) is \"this one\"; point and say it. (A softer \"I'd like…\" is 我想… (ngo5 soeng2…).)",
-          "bd": [
-            {
-              "c": "我要",
-              "j": "ngo5 jiu3",
-              "e": "I want"
-            },
-            {
-              "c": "呢個",
-              "j": "ni1 go3",
-              "e": "this one"
-            },
-            {
-              "c": "唔該",
-              "j": "m4 goi1",
-              "e": "thanks"
-            }
-          ]
-        },
-        {
-          "sid": "phrases-t1-s06",
-          "c": "請問你叫咩名？",
-          "j": "cing2 man6 nei5 giu3 me1 meng2?",
-          "e": "May I ask your name?",
-          "note": "<strong>你叫咩名？</strong> (nei5 giu3 me1 meng2?), \"you're called what name?\", is \"what's your name?\". 請問 (cing2 man6), \"may I ask\", makes it polite with someone new.",
-          "bd": [
-            {
-              "c": "請問",
-              "j": "cing2 man6",
-              "e": "may I ask"
-            },
-            {
-              "c": "你",
-              "j": "nei5",
-              "e": "you"
-            },
-            {
-              "c": "叫",
-              "j": "giu3",
-              "e": "are called"
-            },
-            {
-              "c": "咩名",
-              "j": "me1 meng2",
-              "e": "what name"
-            }
-          ]
-        },
-        {
           "sid": "phrases-t1-s07",
-          "c": "好耐冇見，你好嗎？",
-          "j": "hou2 noi6 mou5 gin3, nei5 hou2 maa3?",
-          "e": "Long time no see — how are you?",
-          "note": "<strong>你好嗎？</strong> (nei5 hou2 maa3?) is \"how are you?\" — natural after 好耐冇見 (hou2 noi6 mou5 gin3) \"long time no see\". Day to day, people more often ask 點呀？ (dim2 aa3?).",
+          "c": "早晨，你好嗎？",
+          "j": "zou2 san4, nei5 hou2 maa3?",
+          "e": "Good morning, how are you?",
+          "note": "<strong>你好嗎？</strong> (nei5 hou2 maa3?) is \"how are you?\". Day to day, people more often ask 點呀？ (dim2 aa3?).",
           "bd": [
             {
-              "c": "好耐",
-              "j": "hou2 noi6",
-              "e": "a long time"
-            },
-            {
-              "c": "冇見",
-              "j": "mou5 gin3",
-              "e": "not seen"
+              "c": "早晨",
+              "j": "zou2 san4",
+              "e": "good morning"
             },
             {
               "c": "你",
@@ -284,6 +126,189 @@
               "c": "多謝",
               "j": "do1 ze6",
               "e": "thanks"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s03",
+          "c": "呢個幾錢？",
+          "j": "ni1 go3 gei2 cin2?",
+          "e": "How much is this?",
+          "note": "<strong>幾錢</strong> (gei2 cin2) \"how much?\" is short for 幾多錢 (gei2 do1 cin2). You'll hear the short one more.",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "幾錢",
+              "j": "gei2 cin2",
+              "e": "how much money"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s05",
+          "c": "我要呢個，唔該。",
+          "j": "ngo5 jiu3 ni1 go3, m4 goi1.",
+          "e": "I want this one, thanks.",
+          "note": "要 (jiu3) is \"want / need\" — the blunt, direct way to ask for something (a shop, a menu). 呢個 (ni1 go3) is \"this one\"; point and say it. (A softer \"I'd like…\" is 我想… (ngo5 soeng2…).)",
+          "bd": [
+            {
+              "c": "我要",
+              "j": "ngo5 jiu3",
+              "e": "I want"
+            },
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "thanks"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s09",
+          "c": "唔好意思，我冇。",
+          "j": "m4 hou2 ji3 si1, ngo5 mou5.",
+          "e": "Sorry, I don't have any.",
+          "note": "<strong>唔好意思</strong> (m4 hou2 ji3 si1) is a light \"sorry\" or \"excuse me\". For a real apology, use 對唔住 (deoi3 m4 zyu6).",
+          "bd": [
+            {
+              "c": "唔好意思",
+              "j": "m4 hou2 ji3 si1",
+              "e": "sorry"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "冇",
+              "j": "mou5",
+              "e": "don't have"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s02",
+          "c": "我唔明，請講慢啲。",
+          "j": "ngo5 m4 ming4, cing2 gong2 maan6 di1.",
+          "e": "I don't understand, please speak slowly.",
+          "note": "啲 (di1) after an adjective means \"a bit / a little\" — 慢啲 (maan6 di1) \"a bit slower\", 快啲 (faai3 di1) \"a bit faster\". A very handy softener. 唔明 (m4 ming4) is \"don't understand\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔明",
+              "j": "m4 ming4",
+              "e": "don't understand"
+            },
+            {
+              "c": "請",
+              "j": "cing2",
+              "e": "please"
+            },
+            {
+              "c": "講",
+              "j": "gong2",
+              "e": "speak"
+            },
+            {
+              "c": "慢啲",
+              "j": "maan6 di1",
+              "e": "a bit slower"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s01",
+          "c": "唔該，洗手間喺邊度？",
+          "j": "m4 goi1, sai2 sau2 gaan1 hai2 bin1 dou6?",
+          "e": "Excuse me, where is the bathroom?",
+          "note": "<strong>喺邊度</strong> (hai2 bin1 dou6), \"is where\", goes at the end, after the thing you are looking for.",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "excuse me / please"
+            },
+            {
+              "c": "洗手間",
+              "j": "sai2 sau2 gaan1",
+              "e": "bathroom"
+            },
+            {
+              "c": "喺邊度",
+              "j": "hai2 bin1 dou6",
+              "e": "is where"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s04",
+          "c": "你好，我叫阿明。",
+          "j": "nei5 hou2, ngo5 giu3 aa3 ming4.",
+          "e": "Hello, my name's Ming.",
+          "note": "<strong>我叫</strong> (ngo5 giu3), \"I am called\", is \"my name is\". Your name goes straight after it.",
+          "bd": [
+            {
+              "c": "你好",
+              "j": "nei5 hou2",
+              "e": "hello"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "叫",
+              "j": "giu3",
+              "e": "am called"
+            },
+            {
+              "c": "阿明",
+              "j": "aa3 ming4",
+              "e": "Ming (a name)"
+            }
+          ]
+        },
+        {
+          "sid": "phrases-t1-s06",
+          "c": "請問你叫咩名？",
+          "j": "cing2 man6 nei5 giu3 me1 meng2?",
+          "e": "May I ask your name?",
+          "note": "<strong>你叫咩名？</strong> (nei5 giu3 me1 meng2?), \"you're called what name?\", is \"what's your name?\". 請問 (cing2 man6), \"may I ask\", makes it polite with someone new.",
+          "bd": [
+            {
+              "c": "請問",
+              "j": "cing2 man6",
+              "e": "may I ask"
+            },
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "叫",
+              "j": "giu3",
+              "e": "are called"
+            },
+            {
+              "c": "咩名",
+              "j": "me1 meng2",
+              "e": "what name"
             }
           ]
         }
@@ -329,9 +354,9 @@
             ]
           },
           {
-            "c": "我好好！今日要咩呀？",
-            "j": "ngo5 hou2 hou2! gam1 jat6 jiu3 me1 aa3?",
-            "e": "Very well! What would you like today?",
+            "c": "我好好！要咩呀？",
+            "j": "ngo5 hou2 hou2! jiu3 me1 aa3?",
+            "e": "Very well! What would you like?",
             "bd": [
               {
                 "c": "我",
@@ -342,11 +367,6 @@
                 "c": "好好",
                 "j": "hou2 hou2",
                 "e": "very well"
-              },
-              {
-                "c": "今日",
-                "j": "gam1 jat6",
-                "e": "today"
               },
               {
                 "c": "要",
@@ -399,36 +419,41 @@
             ]
           },
           {
-            "c": "十二蚊，買二送一。",
-            "j": "sap6 ji6 man1, maai5 ji6 sung3 jat1.",
-            "e": "Twelve dollars — buy two, get one free.",
+            "c": "一個五蚊，三個十蚊。",
+            "j": "jat1 go3 ng5 man1, saam1 go3 sap6 man1.",
+            "e": "One for five dollars, three for ten.",
             "bd": [
               {
-                "c": "十二蚊",
-                "j": "sap6 ji6 man1",
-                "e": "twelve dollars"
+                "c": "一個",
+                "j": "jat1 go3",
+                "e": "one"
               },
               {
-                "c": "買二",
-                "j": "maai5 ji6",
-                "e": "buy two"
+                "c": "五蚊",
+                "j": "ng5 man1",
+                "e": "five dollars"
               },
               {
-                "c": "送一",
-                "j": "sung3 jat1",
-                "e": "get one free"
+                "c": "三個",
+                "j": "saam1 go3",
+                "e": "three"
+              },
+              {
+                "c": "十蚊",
+                "j": "sap6 man1",
+                "e": "ten dollars"
               }
             ]
           },
           {
             "u": true,
             "c": "唔好意思，我唔明。",
-            "j": "m4 hou2 ji3 si3, ngo5 m4 ming4.",
+            "j": "m4 hou2 ji3 si1, ngo5 m4 ming4.",
             "e": "Sorry, I don't understand.",
             "bd": [
               {
                 "c": "唔好意思",
-                "j": "m4 hou2 ji3 si3",
+                "j": "m4 hou2 ji3 si1",
                 "e": "sorry"
               },
               {
@@ -444,74 +469,19 @@
             ]
           },
           {
-            "c": "買兩個，送多一個。",
-            "j": "maai5 loeng5 go3, sung3 do1 jat1 go3.",
-            "e": "Buy two, and you get one more free.",
+            "c": "呢個，五蚊！",
+            "j": "ni1 go3, ng5 man1!",
+            "e": "This one — five dollars!",
             "bd": [
               {
-                "c": "買",
-                "j": "maai5",
-                "e": "buy"
+                "c": "呢個",
+                "j": "ni1 go3",
+                "e": "this one"
               },
               {
-                "c": "兩個",
-                "j": "loeng5 go3",
-                "e": "two"
-              },
-              {
-                "c": "送",
-                "j": "sung3",
-                "e": "(we) give free"
-              },
-              {
-                "c": "多一個",
-                "j": "do1 jat1 go3",
-                "e": "one more"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "咁我要兩個！",
-            "j": "gam2 ngo5 jiu3 loeng5 go3!",
-            "e": "Then I'll have two!",
-            "bd": [
-              {
-                "c": "咁",
-                "j": "gam2",
-                "e": "then"
-              },
-              {
-                "c": "我",
-                "j": "ngo5",
-                "e": "I"
-              },
-              {
-                "c": "要",
-                "j": "jiu3",
-                "e": "want"
-              },
-              {
-                "c": "兩個",
-                "j": "loeng5 go3",
-                "e": "two"
-              }
-            ]
-          },
-          {
-            "c": "好呀，二十四蚊。",
-            "j": "hou2 aa3, ji6 sap6 sei3 man1.",
-            "e": "Sure — twenty-four dollars.",
-            "bd": [
-              {
-                "c": "好呀",
-                "j": "hou2 aa3",
-                "e": "sure"
-              },
-              {
-                "c": "二十四蚊",
-                "j": "ji6 sap6 sei3 man1",
-                "e": "twenty-four dollars"
+                "c": "五蚊",
+                "j": "ng5 man1",
+                "e": "five dollars"
               }
             ]
           }
@@ -519,6 +489,6 @@
       }
     }
   },
-  "_idSeq": 10,
-  "_sidSeq": 8
+  "_idSeq": 11,
+  "_sidSeq": 9
 }

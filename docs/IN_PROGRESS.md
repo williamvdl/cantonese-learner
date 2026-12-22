@@ -4,275 +4,102 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-22 · sw.js at v183
+Last updated: 2026-12-22 · sw.js at v184
 
-## Now — the opening ramp: P1 to P3 shipped, P4 next
+## Nothing being built
 
-**Why (William, 2026-12-18):** reviewing Me You & Them on a device — then the
-path's first lesson — its chat felt like a jump: tense and words a first-day
-learner has never met. `content-report.js --untaught` confirmed it: the early
-lessons were the *least* taught, because everyday verbs and glue words were in
-no word list. **The plan is `docs/PROPOSAL-beginner-path.md` — every decision
-settled (William, 2026-12-18). Read it first.** The path it builds:
-- **Stage 1 · First Words:** Greetings, Me You & Them, **Everyday Verbs**,
-  Yes/No & Politeness, Numbers, Useful Phrases.
-- **Stage 2 · Building Sentences:** Asking Questions, Sentence Particles,
-  **Little Words**, Verb Tense, Classifiers & Demonstratives.
-- **Stage 3 · Talking About Time:** **When & How Long** (new — when, the clock,
-  minutes and hours, how long; "hour" is 鐘頭 (zung1 tau4)), and **Days &
-  Dates** — Days & Time reshaped to the calendar.
-- **Stage 4 · Saying More:** **More Everyday Verbs** (new), then as before.
-- **The opening ramp** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
-  sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines; and since
-  2026-12-22 limits on each line.
+**The beginner path is complete.** `docs/PROPOSAL-beginner-path.md` shipped in four
+parts: P1 at v181, P2 at v182, P3 at v183 and P4, the ramp retrofit, at v184. Outcomes
+are in STATUS.md; each part's record is in `docs/review/`.
 
-**P1 shipped at v181 (2026-12-18), deployed, its audio checked 81 of 81. Device QA good so far (William, 2026-12-20).**
-Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
+## Waiting on William
 
-**P2 shipped at v182 (2026-12-21), its audio checked 39 of 39 (2026-12-22).** Device
-QA is on the waiting list below. Outcome in STATUS.md; the record is
-`docs/review/2026-12-21-batch-p2-review.md`.
+**1. v184's audio, before the commit.** One command and nine deletions, both in
+STATUS's v184 row. After the push, check it with
+`python3 tools/content-batch/audio_release_check.py --base d7be3e0`. Expect 58 clips
+changed, and the nine deletions listed below them.
 
-**P3 shipped at v183 (2026-12-22), its audio checked 42 of 42.** More Everyday Verbs
-(lesson 14, 12 words, opening Saying More) and a new Saying More checkpoint chat,
-*Which photo?*, in place of *Choosing a coat*. Outcome in STATUS.md; the record is
-`docs/review/2026-12-22-batch-p3-review.md`, with the scope and William's two
-decisions in `2026-12-22-batch-p3-scope.md`.
+**2. One phone QA for the whole block, v181 to v184.** In path order. It replaces the
+separate lists for v181, v182 and v183.
 
-**Device QA for v183** —
-*screens that changed:*
-- The Beginner path: 45 lessons; Saying More holds four, More Everyday Verbs first.
-- More Everyday Verbs: its intro note, 12 words, 12 sentences and the *Someone was
-  looking for you* chat, with audio on every line.
-- The Saying More checkpoint chat, *Which photo?*, in Read and Speak — every line
-  should play its new clip, none of them the coat.
-- Topics: More Everyday Verbs (🤝) beside Everyday Verbs in Everyday Essentials.
+*Screens that changed:*
+- **The path:** 45 lessons in 12 stages. First Words opens with Greetings, Talking
+  About Time is third, and Saying More opens with More Everyday Verbs.
+- **1 Greetings:** the new word 呀 (aa3), and 係唔係呀？ (hai6 m4 hai6 aa3?) "Is it?".
+- **2 Me You & Them:** the chat is now 6 lines and ends 呢個係你哋嘅！ (ni1 go3 hai6 nei5
+  dei6 ge3!).
+- **3 Everyday Verbs:** 嚟，坐啦！ (lai4, co5 laa1!) plays its new clip.
+- **4 Yes/No & Politeness:** the new word 冇問題 (mou5 man6 tai4), three rewritten
+  sentences, and the bus-seat chat at 6 lines.
+- **5 Numbers:** the new word 個 (go3), five rewritten sentences, and chat lines 1, 3, 5
+  and 6.
+- **6 Useful Phrases:** the new word 唔好意思 (m4 hou2 ji3 si1), three new or rewritten
+  sentences, and the bakery chat at 6 lines.
+- **First Words checkpoint:** the *Visiting a neighbour* chat, 8 lines. None should
+  play the old market.
+- **7 Asking Questions:** the note at the top, sentences 3 and 5, and the last four
+  chat lines, where he comes home.
+- **8 Sentence Particles:** 係囉！ (hai6 lo1!), 你係陳太嗎？ (nei5 hai6 can4 taai2 maa3?) and
+  好貴喎！ (hou2 gwai3 wo3!); chat lines 5 and 8.
+- **9 Little Words:** the whole lesson, new at v181.
+- **10 Verb Tense:** chat lines 4, 6 and 7.
+- **11 Classifiers:** the new word 間 (gaan1) where 呢個 (ni1 go3) was, the restaurant
+  sentence, and chat lines 3 to 6.
+- **12 When & How Long:** the whole lesson and *TV before dinner*, new at v182.
+- **13 Days & Dates:** the name, the 📅 icon, and the Friday and next-month sentences.
+- **Talking About Time checkpoint:** the *Booking a haircut* chat.
+- **14 More Everyday Verbs:** the whole lesson and *Someone was looking for you*, new at
+  v183.
+- **Saying More checkpoint:** the *Which photo?* chat. None should play the old coat.
+- **36 Transport:** chat line 4, "one hour".
 
-*screens sharing the changed code — confirm only:*
-- The Saying More checkpoint's Words and Sentences, which draw on the new lesson
-  too; Modal Verbs, now lesson 15; another checkpoint's chat.
+*Screens sharing the changed code or data — confirm only:*
+- One changed chat in Read, Speak and Recall, and with *Play whole chat*.
+- One changed lesson's quiz, and the First Words and Building Sentences checkpoints'
+  Words and Sentences.
+- Days & Dates still shows complete if Days & Time was.
+- Topics: the four new lessons sit in Everyday Essentials.
+- Text only, no new audio: 唔好意思 (m4 hou2 ji3 si1) in Family, Friends and School, and
+  嘩 (waa3) in Food's last chat line.
 
-**Now: P4, the ramp retrofit — scoped, scene cards written, drafting next.** The
-scope, William's decisions and the round 1 scene cards are in
-`docs/review/2026-12-22-batch-p4-scope.md`. It takes everything on `RAMP_PENDING`: the
-seven lessons, one or two lines each in Greetings, Everyday Verbs and Verb Tense, and
-the First Words checkpoint chat. **The ramp itself was widened first** (William,
-2026-12-22): limits on the new words in one line, length aims by stage and four
-writing rules — tier-1 spec §4.10, held by `--check` and listed by `--ramp`. Two
-review rounds, stage 1 then stage 2, and one release, v184. It closes the beginner
-path. Then the small app release (BACKLOG, Features), and the tier-2 rounds of
-`feelings`, `greetings` and `numbers`.
+**3. Older QA, v170 to v180.** *Replaced by the list above:* all of v172 (the Read ·
+Speak · Recall selector) and v179; Classifiers and Numbers from v173; Greetings and
+唔緊要 (m4 gan2 jiu3) from v176; Useful Phrases and Yes/No from v178; and Me You & Them
+and Days & Time from v180. v174 was done on 2026-11-27. *Still standing — a listen
+through each lesson and its chat, whenever it comes up in use:*
+- **15 to 17:** Modal Verbs, Adjectives, Comparisons.
+- **18 to 24:** Food & Dishes, Meat & Seafood, Fruit & Vegetables, Drinks, Restaurant,
+  Cooking, Shopping.
+- **25, 27, 29 to 31:** Colors, Weather, Friends, Feelings, and Body Parts (sentence 5
+  and chat line 3 only).
+- **32 to 38:** Home, Clothing, Location, Directions, Transport, Attractions, Hotels.
+- **39 to 45:** Office, School, Technology, Money, Hobbies, Sports, Emergencies.
 
-**v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
-number and the phone numbers all pass in Say it back.
+## What could come next — William's call
 
-**Waiting on William — none of it blocks P4 or the tier-2 rounds:**
-- **Device QA of v182** — When & How Long and its *TV before dinner* chat; Days &
-  Dates, with its new name, 📅 icon and two new sentences (Friday, next month), and
-  still complete for a learner who had finished Days & Time; the Talking About Time
-  checkpoint's chat, *Booking a haircut*; and Transport's chat, line 4.
-- **Device QA of v180** — the five lessons, and Modals 3, Food 5 and Days & Time
-  7, 8 and 9 with their new audio.
-- **Device QA of v179** — the three lessons; Questions 5 and Particles 5 with
-  their new audio; and the word 啱啱 (ngaam1 ngaam1) with its new clip, in the
-  Tense word list and its quiz.
-- **Device QA of v178** — the five lessons, and Office 1 and 5, Technology 1
-  and 5, Useful Phrases 4 and 5 and Yes/No 2 with their new audio.
-- **Device QA of v177** — the five lessons, and Friends 4 and 5 and Hobbies 4
-  with their new audio.
-- **Device QA of v176** — the five lessons, Greetings 4, Hotels 3 and Shopping 5
-  with their new audio, and the words 幾錢 (gei2 cin2) and 唔緊要 (m4 gan2 jiu3).
-- **Device QA of v175** — the five lessons, and Cooking 1, Feelings 5 and
-  Feelings 9 with their new audio, and the word 悶 (mun6).
-- **Device QA of v173** — the five lessons, and Home sentence 4, Location
-  sentence 3, Drinks sentence 5 and Restaurant sentence 2 with their new audio.
-- **Device QA of v172** — Chat's Read · Speak · Recall selector, *Play whole
-  chat*, the new Recall mode, and Fill-the-Gap gone (DES-66, MOCK-41).
-- **QA of v170 and v171** in the app — the five lessons, and Body Parts
-  sentence 5 and chat line 3.
-
-**The remaining tier-1 batches** (proposed 2026-11-27; the order is not a
-decision):
-
-| Batch | Lessons | Worth knowing |
-|---|---|---|
-| 5 — released v176 | Greetings, Hotels & Accommodation, Shopping, Transport, Weather | Done |
-| 6 — released v177 | Friends & Social, Hobbies & Free Time, Meat & Seafood, Money & Banking, School & Studying | Done |
-| 7 — released v178 | Sports & Exercise, Office & Work, Technology, Useful Phrases, Yes/No & Politeness | Done |
-| 8 — released v179 | Asking Questions, Sentence Particles, Verb Tense | Done — the first grammar lessons, run as three |
-| 8b — released v180 | Modal Verbs, Comparisons | Modals needs 10 sentences and an 8-line chat, has a 15-character chat line, and shares 要 (jiu3) and 會 (wui5) with Tense — keep its lines distinct from Tense's. **Modals 3 and Sports 7 are the same sentence**, 我唔識游水。 (ngo5 m4 sik1 jau4 seoi2.) — settle it there. Comparisons teaches 啲 (di1), which the filler rule treats as noise: compare it by hand, as batch 8 did its particles |
-| 9 — released v180 | Me, You & Them, Food & Dishes, Days & Time | Done — run with 8b as one batch of five |
-
-**The filler rule is permanent (William, 2026-12-02)** — playbook §4. An
-agreement whose only point is adding or dropping 唔該 (m4 goi1), a pronoun, 啲
-(di1), 咁 (gam3), 都 (dou1), 真係 (zan1 hai6) or a final particle is not a signal;
-a question with no final particle at all is the exception. Trialled in batches 4
-to 6: thirteen stopped, twelve cosmetic. `compare.py` marks it always.
-
-**The scripts are in `tools/content-batch/`** — read its README first.
-What batches 2 to 4 taught, now in the playbook or the backlog:
-- **Write each line's purpose so it does not hand over the wording** (step 4).
-  It failed two batches running — batch 3 lost ten agreements to it, batch 4
-  twelve. **Since 2026-11-29 `packets.py` stops on it**: a watch-list of the
-  words that led both passes, cleared per line with `--purpose-ok`. Batch 5
-  raised no flag and still lost 15. **The cause, measured 2026-12-02:** in 22
-  of the 23 led agreements across batches 4 and 5 the purpose said more than
-  its line. **A purpose says what its line says, and nothing more** — write it
-  from the line's English, and read `verify.py --purposes` before the packets.
-  **Batch 6, its first use: 9 led** (batch 4: 12, batch 5: 15). Four were words
-  the list showed and the author passed as synonyms — read a listed synonym as a
-  leak whenever it has a Cantonese word of its own; five were hidden by the
-  list's ignore words, which came off it the same day (William's go-ahead).
-  **Batch 7: 11 led.** One was a synonym the list showed; one came from a scene
-  card ("in the morning" gave 早晨 (zou2 san4)); **nine were words the line's own
-  English has but its Cantonese leaves implied** — "now", "but", "can", "at
-  all" — which the list cannot show. Write the purpose from the Cantonese, not
-  its English (STATUS § Notes; BACKLOG has a proposal for `verify.py`).
-  **Batch 8, the first written from the Cantonese: 7 led** — the same share of
-  lines as batch 7, but none of them a trial word: on four lines the implied
-  word stayed out and neither model added it. One was a synonym the list showed
-  ("true" for "really"); five were content words with a Cantonese word of their
-  own — "worry", "take", "your son", "coming out", and a card's "out". The same
-  rule covers them: describe what the line does when its word is not the English
-  word's ordinary translation (BACKLOG).
-- **When a chat is short a lesson word, change the scene card, not a line** —
-  batch 6's karaoke chat took two rebuilds to learn it.
-- **Fix in the card any detail the chat turns on** — batch 4's directions hitch
-  was left-for-right, and both models built the mirror image.
-- **A chat question gets a final particle** unless it is meant to sound curt —
-  batch 7's six bare questions all drew 呀 (aa3) from both models.
-- **A2 is one standard ChatGPT run, recorded as free tier** unless William says
-  otherwise (2026-12-07). A second run with "think deeper" on
-  matched pass A no better and swung three outcomes (review §6).
-- **The A2 reply may arrive as one line**; `compare.py` reads it either way
-  (since v176). **Batch 8's came as tables and lost each lesson's first row and
-  every second version** — check the line count before comparing (BACKLOG).
-- **In a grammar lesson, compare its own small words by hand.** `compare.py`
-  and the filler rule set final particles and 啲 (di1) aside; in Sentence
-  Particles they are the lesson (batch 8 review §2). Its particle list also
-  holds 嘅 (ge3), and the filler list 唔該 (m4 goi1) — in batches 8b and 9 the
-  hand reading changed three outcomes (review §2).
-- **Batches 8b and 9: 4 purpose-led agreements in 87 lines**, from 13% in
-  batches 7 and 8. Describing the act, where the line's word is not the English
-  word's ordinary translation, held on both thanks lines it was used on. Two
-  limits (review §6, BACKLOG): the description must not use a content word of
-  its own ("helping" gave 幫手 (bong1 sau2)), and in a pronoun lesson the
-  purpose names the owner plainly — "your" and "his" were read both ways.
-- **A2 as plain lines in one code block worked** (playbook §3, `packets.py`
-  since v180). Batch 9's half 2 still skipped a whole chat: count the lines.
-- Check each learner line's English as a Recall prompt before the review
-  (rule 8), and read pass B's literal translation against it after.
-- Read every failure line of `content-report.js --check`, not only the count.
-- The release's audio is one `--force=a,b,c` command (since v173); a changed
-  word's clip is forced by its ID, e.g. `feelings-009`.
-- House list additions set by William: the classifier for "my" and "your"
-  (2026-11-26), 悶 (mun6) for "bored" (2026-11-29), and 啱啱 (ngaam1 ngaam1) for
-  "just now" (2026-12-08).
+Everything here is in BACKLOG.md with its detail.
+- **The small app release:** Slow at 85% (DES-68), the speed remembered, and perhaps new
+  words marked "just listen".
+- **Easier first steps:** lessons split into bites, and a two-minute starter. Mockups
+  first.
+- **Three people with no Cantonese try lessons 1 and 2.**
+- **The three tier-2 rounds** still on `RETROFIT_PENDING`: `feelings`, `greetings` and
+  `numbers` — 5 sentences and 4 words, by CONTENT_SPEC_TIER2.md.
 
 **Open questions:**
-- A rewritten sentence keeps its ID, so a learner's saved progress follows it
-  onto a different sentence. Accepted before; the retrofit does it at scale.
-- Whether pass A2 is right more often than Claude, as opposed to merely
-  different (BACKLOG, Content).
+- A rewritten sentence keeps its ID, so a learner's saved progress follows it onto a
+  different sentence. Accepted each time so far; v184 did it 16 times (BACKLOG, Content).
+- Whether pass A2 is right more often than Claude, or only different (BACKLOG, Content).
 
-**Next candidate work (everything else):** the opening ramp above comes first; then the tier-2 rounds of `feelings`, `greetings` and `numbers` (5 sentences, 4 words — CONTENT_SPEC_TIER2.md); saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
-for the standing checks, the 142 Check B structural candidates from
-`dup-css.js` (needs William's judgement), the 4 remaining Check A rule-splits,
-the open particle-rule question, and the `char-jyutping.json` coverage
-measurement. All in BACKLOG.md.
+## Standing checks — twelve: eleven exit 0, `dup-css.js` exits 1 on four known
 
-### Standing checks — twelve: eleven exit 0, `dup-css.js` exits 1 on four known
+1. `validate.js` · `jyutping-check.js` · `wiring-check.js` · `nav-harness.js` ·
+   `tier-harness.js` · `sentence-pool-harness.js` · `sentence-review-harness.js` ·
+   `snapshot-harness.js` · `asr-replay-harness.js` · `speech-silence-harness.js` ·
+   `dead-css.js` — all exit 0 at v184.
+2. `dup-css.js` exits 1, as it has since v152: its Check A gates on any same-selector
+   duplicate, and the four it finds are the known rule-splits in BACKLOG. Check B is
+   informational: structural 142 at v184, unchanged since v172.
 
-`validate.js` (now also asserting the chrome colours), `jyutping-check.js`,
-`wiring-check.js`, `nav-harness.js`, `tier-harness.js`, `dead-css.js`,
-`sentence-pool-harness.js`, `sentence-review-harness.js`, `snapshot-harness.js`,
-`gap-opts-check.js` and `asr-replay-harness.js` all exit 0 at v155, and all
-of them plus `tools/speech-silence-harness.js` (new at v160: the silence guard,
-pinned against eleven real recordings) exit 0 at v160. **`dup-css.js`
-exits 1**, and did at v152 too: its Check A gates on any same-selector duplicate,
-and the four it finds are the known rule-splits in BACKLOG. The count is still 4
-at v155; Check B structural is 169 — up from 164 with v154's four contextual
-`.cp-convo` recolours and v155's `.lesson-note > .eyebrow`, all the same shape
-as rules already accepted. **At v160 Check A is still 4; Check B structural is
-179**: the ten new ones are `.mic-btn.checking` refining `.mic-btn`, the same
-state-modifier shape as `.mic-btn.listening`, and `.key-row .apikey-input`, one
-contextual margin. **At v161 all thirteen were re-run: twelve exit 0, Check A
-4, Check B structural 179 — unchanged. At v163 the same: all thirteen re-run,
-twelve exit 0, `dup-css.js` output identical to v161.** This section used to say *"all green"*, which was wrong; see
-STATUS § Notes worth carrying forward. Check B is informational and never gates.
-**At v172 `gap-opts-check.js` was deleted with Fill-the-Gap, leaving twelve.**
-All twelve re-run, plus `content-report.js --check` and
-`build-char-jyutping.js --check`: eleven exit 0, Check A 4, Check B structural
-142 — down from 179 with the gap and control-row rules gone.
-**At v173 all twelve re-run, plus `content-report.js --check` and
-`build-char-jyutping.js --check`: eleven exit 0, Check A 4, Check B structural
-142 — unchanged.**
-**At v174 the same: all twelve re-run, plus the two `--check` runs; eleven exit
-0, Check A 4.** `asr-replay-harness.js` gains §7 (DES-67) and `jyutping-check.js`
-one assertion, so a fold without a target now fails the checks.
-**At v175 the same: all twelve, plus the two `--check` runs; eleven exit 0,
-Check A 4, Check B structural 142.** Batch 4 is content only, and the ASR
-harness's corpus sweep passes with the new lines.
-
-## Previously
-
-**v164, v165 and v166 shipped and device QA is done (2026-11-06).** Body's doctor chat line reads 係咪 (hai6 mai6) (v164); every term in the topic intro notes has its characters and its reading (v165); every sentence note does too, the two notes v148's find-and-replace broke are mended, and `jyutping-check.js` §10 holds intro and sentence notes at zero (v166). CONTENT.md §3 now states the character-and-reading rule in full. `tools/note-pairs-measure.js` is a **closed diagnostic**: it answered its question and stays in `tools/` for `patterns.json` before any revival. Confirmed on the Pixel. Outcomes and bug-pattern notes are in STATUS.md; the open follow-ups — the Attractions sign wording, multi-bold intro notes, the dormant patterns file — are in BACKLOG.md and CONTENT.md §4.
-
-**v155 to v159 device QA is done (confirmed 2026-11-06).** Larger tabs and labels (v155), Saying More moved ahead of Food & Drink on the Beginner path (v156), the Adjectives sentence 佢哋好高 (keoi5 dei6 hou2 gou1) and the rewritten Modal Verbs chat (v157), the checkpoint Words quiz playing its own listen prompts (v158), and the full word under "You chose" in quiz results (DES-60, v159). All confirmed on the Pixel. v156's "watch in use" note, on the first food lesson now coming 14th, moved to BACKLOG § Content beside the Saying More follow-up.
-
-**v154 shipped and device QA is done (2026-09-23)** — the replay buttons, and the new icon after an uninstall and reinstall.
-
-**v162 and v163 shipped together and device QA is done (2026-11-06).** Topic intro notes put the character first — 80 reversals across 15 topics, now caught by `jyutping-check.js` §8 (DES-64) — and a correctly said sentence reads back exactly as its lesson on every "You said" line, 哥哥 (go4 go1) included, with one shared punctuation list that now covers ； (DES-65). Confirmed on the Pixel, including the screens sharing the changed code. Outcomes and four bug-pattern notes are in STATUS.md; the follow-ups found on the way are in BACKLOG.md.
-
-**v160 and v161 shipped and device QA is done (2026-11-04).** Speaking keeps
-listening through pauses, via Azure, on all four speak surfaces (DES-61, DES-62,
-MOCK-40-B), then the two follow-ups from QA: a retry with a temporary failure
-line, and audio failure messages plus offline audio (DES-63). Outcomes, the
-probe results and two new bug-pattern notes are in STATUS.md. The three
-listening probes are closed and stay in `tools/` with the other diagnostics.
-
-**v153 shipped (2026-09-23)** — the product named *Jyut*, its nameplate, icon and
-status bar. Confirmed on the device; the icon needed v154 and a reinstall.
-
-**v152 shipped and device QA is done (2026-09-20).** The DES-57 same-sound rule
-is closed out across three deploys, all confirmed on the Pixel: v150 the rule
-itself, v151 readings resolved per whole string, v152 a fold no longer blocked by
-the four-character floor. The notes are in STATUS.md. If a fourth defect surfaces
-on this rule, instrument the matcher end to end rather than patch the next symptom.
-
-**v138 and v139 shipped and this file is cleared down again.** A
-commercial-readiness review was written up as `docs/PRODUCTISATION_REVIEW.md` —
-standalone, deliberately not yet referenced from BACKLOG.md — and its Part C
-work is complete: `tools/wiring-check.js` (v138), the four dead controls it
-found, the `snapshot-harness.js` `NAV_FIELDS` drift, and then the delegation
-refactor itself with DES-47 (v139). Nothing from that arc is open.
-
-**v139 device QA is done** — confirmed on the Pixel, nothing to carry.
-
-**v140 shipped and its device QA is done.**
-
-**v141 shipped and device QA is done** — speak-back on the Translate screen
-(DES-49, MOCK-30-A) plus the CJK Extension A jyutping fix that building it
-uncovered. Confirmed on the Pixel, including the three screens sharing the
-changed code.
-
-**The Gemini model trial ran and is closed.** Result and reasoning are in
-STATUS.md; the follow-up candidate is in BACKLOG.md. Nothing from it is open.
-
-## Nothing in progress
-
-**v144, v145 and v146 shipped and device QA is done** — the forgiven-particle
-display fix and the 架 (gaa3) variant (DES-53), the sentence-review summary row
-(DES-54, MOCK-31-B), and Fill-the-Gap options for the last nine topic
-conversations. All three confirmed on the Pixel 2026-09-12. Nothing from them is
-open; the reasoning, and the one limit on what the v144 tick actually proves,
-are in the STATUS rows.
-
-This file is cleared down. **Next candidate work:** the cross-rule
-duplicate-declaration script, and the open question about extending the particle
-rule beyond the final position. Both are in BACKLOG.md with their measurements.
-
-**Two things carried in BACKLOG.md rather than here, because nothing waits on
-them:** a clean rerun of the Translate false-reject probe with the disposition
-asked before the verdict is shown (DES-50), and the orthographic variant fold
-(`docs/PROPOSAL-variant-fold.md`), deferred pending recurrence in ordinary use.
+For content, run `content-report.js --check` and `build-char-jyutping.js --check` too.
+Both pass at v184.

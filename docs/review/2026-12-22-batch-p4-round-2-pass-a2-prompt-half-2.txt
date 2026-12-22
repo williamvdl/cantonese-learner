@@ -1,0 +1,61 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Verb Tense
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 8 syllables, or 9 for the other speaker in the chat, with very common words.
+Lesson words: 咗 (zo2) (completed action); 緊 (gan2) (currently happening); 過 (gwo3) (experienced before); 住 (zyu6) (ongoing state); 會 (wui5) will / would; 要 (jiu3) need to / will; 未 (mei6) not yet; 已經 (ji5 ging1) already; 啱啱 (ngaam1 ngaam1) just now; 快啲 (faai3 di1) soon / quickly
+Scene for the chat — Who: You and a friend who is coming to visit. Where: On the phone: you're at the airport exit, she has landed. The learner wants: To meet her as she comes out. Hitch: She needs to wait for her luggage. Ending: She finds it and is on her way out.
+
+
+
+Chat (in order; speaker in brackets; what each line has to do):
+E-C1. [You] You ask if she has arrived yet.
+E-C2. [Friend] She says yes, she has this minute got off the plane.
+E-C3. [You] You say you're waiting for her at the exit.
+E-C4. [Friend] She says she needs to wait for her luggage.
+E-C5. [You] You ask if it will take long.
+E-C6. [Friend] She says no: the luggage is coming out now.
+E-C7. [You] You say OK, and tell her to come out quickly.
+E-C8. [Friend] She has found it, and says she's coming out.
+
+## Lesson: Classifiers & Demonstratives
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 8 syllables, or 9 for the other speaker in the chat, with very common words.
+Lesson words: 個 (go3) General classifier; 隻 (zek3) Classifier: animals / one of a pair; 條 (tiu4) Classifier: long things; 張 (zoeng1) Classifier: flat things; 本 (bun2) Classifier: books; 杯 (bui1) Classifier: cups / drinks; 件 (gin6) Classifier: items / clothing; 對 (deoi3) Classifier: pairs; 部 (bou6) Classifier: machines; 間 (gaan1) Classifier: rooms / shops; 嗰個 (go2 go3) That (one); 呢啲 (ni1 di1) These
+Scene for the chat — Who: You and your partner. Where: At home, the night before a weekend away. The learner wants: To pack for the weekend. Hitch: The bag is too small. Ending: There's another bag, a big one, so you take a book as well.
+
+Sentences (each stands alone; what each one has to do):
+C-S1. Say this one is cheap.
+C-S2. Say you'd like that one.
+C-S3. Say this book is very good.
+C-S4. Say you want a cup of coffee.
+C-S5. Say the food at this restaurant is really good.
+C-S6. Ask how much this fruit is.
+C-S7. Say you bought a fish.
+C-S8. Say this photo is lovely.
+C-S9. Say you bought two tops.
+C-S10. Say your phone is broken.
+C-S11. Politely ask to be given a pair of chopsticks.
+C-S12. Ask whose dog that is.
+
+Chat (in order; speaker in brackets; what each line has to do):
+C-C1. [Partner] She asks how many tops you're taking.
+C-C2. [You] You say three tops and two pairs of trousers.
+C-C3. [Partner] She tells you to take your trainers as well.
+C-C4. [You] You say this bag is too small.
+C-C5. [Partner] She notices that that one is big.
+C-C6. [You] You say great, you'll take a book as well.
+
+## How to answer
+
+Answer every numbered line (26 in all), in order — sentences and chat lines alike. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

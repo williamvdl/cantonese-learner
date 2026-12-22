@@ -83,141 +83,6 @@
       ],
       "sentences": [
         {
-          "sid": "verbs-t1-s01",
-          "c": "我有個朋友嚟。",
-          "j": "ngo5 jau5 go3 pang4 jau5 lai4.",
-          "e": "A friend of mine is coming.",
-          "note": "<strong>有</strong> (jau5) is \"to have\", and also \"there is\". 我有個朋友嚟 (ngo5 jau5 go3 pang4 jau5 lai4) is literally \"I have a friend come\" — the everyday way to say someone is on their way to see you. 個 (go3) is the word that counts one of something; classifiers have their own lesson later.",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "有",
-              "j": "jau5",
-              "e": "have"
-            },
-            {
-              "c": "個",
-              "j": "go3",
-              "e": "a (classifier)"
-            },
-            {
-              "c": "朋友",
-              "j": "pang4 jau5",
-              "e": "friend"
-            },
-            {
-              "c": "嚟",
-              "j": "lai4",
-              "e": "coming"
-            }
-          ]
-        },
-        {
-          "sid": "verbs-t1-s02",
-          "c": "佢有冇嚟？",
-          "j": "keoi5 jau5 mou5 lai4?",
-          "e": "Did she come?",
-          "note": "<strong>有冇</strong> (jau5 mou5), \"have, not have\", in front of a verb asks whether something happened: 有冇嚟 (jau5 mou5 lai4) \"did … come?\". Answer with 有 (jau5) for yes or 冇 (mou5) for no.",
-          "bd": [
-            {
-              "c": "佢",
-              "j": "keoi5",
-              "e": "she"
-            },
-            {
-              "c": "有冇",
-              "j": "jau5 mou5",
-              "e": "did … or not"
-            },
-            {
-              "c": "嚟",
-              "j": "lai4",
-              "e": "come"
-            }
-          ]
-        },
-        {
-          "sid": "verbs-t1-s03",
-          "c": "我冇時間。",
-          "j": "ngo5 mou5 si4 gaan3.",
-          "e": "I don't have time.",
-          "note": "<strong>冇</strong> (mou5) is the opposite of 有 (jau5): \"not have\", \"there isn't\". In front of a verb it means \"didn't\": 佢冇嚟 (keoi5 mou5 lai4) \"she didn't come\".",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "冇",
-              "j": "mou5",
-              "e": "don't have"
-            },
-            {
-              "c": "時間",
-              "j": "si4 gaan3",
-              "e": "time"
-            }
-          ]
-        },
-        {
-          "sid": "verbs-t1-s04",
-          "c": "我哋去飲茶。",
-          "j": "ngo5 dei6 heoi3 jam2 caa4.",
-          "e": "We're going for yum cha.",
-          "note": "<strong>飲</strong> (jam2) is \"to drink\". 飲茶 (jam2 caa4), literally \"drink tea\", is going out for yum cha — tea with dim sum.",
-          "bd": [
-            {
-              "c": "我哋",
-              "j": "ngo5 dei6",
-              "e": "we"
-            },
-            {
-              "c": "去",
-              "j": "heoi3",
-              "e": "go"
-            },
-            {
-              "c": "飲茶",
-              "j": "jam2 caa4",
-              "e": "have yum cha"
-            }
-          ]
-        },
-        {
-          "sid": "verbs-t1-s05",
-          "c": "你食呢個啦。",
-          "j": "nei5 sik6 ni1 go3 laa1.",
-          "e": "Have this one.",
-          "note": "<strong>食</strong> (sik6) is \"to eat\", for any food. 啦 (laa1) at the end makes it a friendly nudge — \"go on, have this one\".",
-          "bd": [
-            {
-              "c": "你",
-              "j": "nei5",
-              "e": "you"
-            },
-            {
-              "c": "食",
-              "j": "sik6",
-              "e": "eat"
-            },
-            {
-              "c": "呢個",
-              "j": "ni1 go3",
-              "e": "this one"
-            },
-            {
-              "c": "啦",
-              "j": "laa1",
-              "e": "(go on)"
-            }
-          ]
-        },
-        {
           "sid": "verbs-t1-s06",
           "c": "我去睇佢。",
           "j": "ngo5 heoi3 tai2 keoi5.",
@@ -251,7 +116,7 @@
           "c": "我嚟做。",
           "j": "ngo5 lai4 zou6.",
           "e": "Let me do it.",
-          "note": "<strong>做</strong> (zou6) is \"to do\" or \"to make\". 嚟 (lai4) \"come\" in front of another verb offers to take a job on: 我嚟做 (ngo5 lai4 zou6) \"let me do it\".",
+          "note": "<strong>嚟</strong> (lai4) \"come\" before another verb offers to do it yourself: 我嚟做 (ngo5 lai4 zou6) \"let me do it\".",
           "bd": [
             {
               "c": "我",
@@ -271,11 +136,170 @@
           ]
         },
         {
+          "sid": "verbs-t1-s02",
+          "c": "佢有冇嚟？",
+          "j": "keoi5 jau5 mou5 lai4?",
+          "e": "Did she come?",
+          "note": "<strong>有冇</strong> (jau5 mou5), \"have, not have\", in front of a verb asks whether something happened: 有冇嚟 (jau5 mou5 lai4) \"did … come?\". Answer with 有 (jau5) for yes or 冇 (mou5) for no.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "有冇",
+              "j": "jau5 mou5",
+              "e": "did … or not"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s01",
+          "c": "我有個朋友嚟。",
+          "j": "ngo5 jau5 go3 pang4 jau5 lai4.",
+          "e": "A friend of mine is coming.",
+          "note": "<strong>有</strong> (jau5) is \"have\", and also \"there is\". 我有個朋友嚟 (ngo5 jau5 go3 pang4 jau5 lai4) is how you say someone is coming to see you.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "have"
+            },
+            {
+              "c": "個",
+              "j": "go3",
+              "e": "a (classifier)"
+            },
+            {
+              "c": "朋友",
+              "j": "pang4 jau5",
+              "e": "friend"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "coming"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s03",
+          "c": "我冇時間。",
+          "j": "ngo5 mou5 si4 gaan3.",
+          "e": "I don't have time.",
+          "note": "<strong>冇</strong> (mou5) is the opposite of 有 (jau5): \"not have\", \"there isn't\". In front of a verb it means \"didn't\": 佢冇嚟 (keoi5 mou5 lai4) \"she didn't come\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "冇",
+              "j": "mou5",
+              "e": "don't have"
+            },
+            {
+              "c": "時間",
+              "j": "si4 gaan3",
+              "e": "time"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s05",
+          "c": "你食呢個啦。",
+          "j": "nei5 sik6 ni1 go3 laa1.",
+          "e": "Have this one.",
+          "note": "<strong>食</strong> (sik6) is \"to eat\", for any food. 啦 (laa1) at the end makes it a friendly nudge — \"go on, have this one\".",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s09",
+          "c": "嚟，坐啦！",
+          "j": "lai4, co5 laa1!",
+          "e": "Come and sit down!",
+          "note": "<strong>坐</strong> (co5) is \"to sit\". 啦 (laa1) at the end makes it a friendly invitation, not an order.",
+          "bd": [
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come"
+            },
+            {
+              "c": "坐",
+              "j": "co5",
+              "e": "sit"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "verbs-t1-s04",
+          "c": "我哋去飲茶。",
+          "j": "ngo5 dei6 heoi3 jam2 caa4.",
+          "e": "We're going for yum cha.",
+          "note": "<strong>飲</strong> (jam2) is \"to drink\". 飲茶 (jam2 caa4), literally \"drink tea\", is going out for yum cha — tea with dim sum.",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "飲茶",
+              "j": "jam2 caa4",
+              "e": "have yum cha"
+            }
+          ]
+        },
+        {
           "sid": "verbs-t1-s08",
           "c": "我哋返屋企。",
           "j": "ngo5 dei6 faan1 uk1 kei2.",
           "e": "We're going home.",
-          "note": "<strong>返</strong> (faan1) is going back somewhere you belong — home, work, school — where 去 (heoi3) is going anywhere else. So 返屋企 (faan1 uk1 kei2) \"go home\" and 返工 (faan1 gung1) \"go to work\", never 去屋企 (heoi3 uk1 kei2).",
+          "note": "<strong>返</strong> (faan1) is going back where you belong: home, work, school. 去 (heoi3) is going anywhere else.",
           "bd": [
             {
               "c": "我哋",
@@ -295,35 +319,11 @@
           ]
         },
         {
-          "sid": "verbs-t1-s09",
-          "c": "過嚟坐啦。",
-          "j": "gwo3 lai4 co5 laa1.",
-          "e": "Come over and sit down.",
-          "note": "<strong>嚟</strong> (lai4) is \"to come\", towards the speaker; its opposite is 去 (heoi3) \"to go\". With 過 (gwo3) \"across\" in front, 過嚟 (gwo3 lai4) is \"come over\" and 過去 (gwo3 heoi3) \"go over\". <strong>坐</strong> (co5) is \"to sit\".",
-          "bd": [
-            {
-              "c": "過嚟",
-              "j": "gwo3 lai4",
-              "e": "come over"
-            },
-            {
-              "c": "坐",
-              "j": "co5",
-              "e": "sit"
-            },
-            {
-              "c": "啦",
-              "j": "laa1",
-              "e": "(go on)"
-            }
-          ]
-        },
-        {
           "sid": "verbs-t1-s10",
           "c": "我哋行過去。",
           "j": "ngo5 dei6 haang4 gwo3 heoi3.",
           "e": "We'll walk over there.",
-          "note": "<strong>行</strong> (haang4) is \"to walk\". 過去 (gwo3 heoi3) after it says which way: 行過去 (haang4 gwo3 heoi3) \"walk over there\". On its own, \"go for a walk\" is 行路 (haang4 lou6), \"walk the road\".",
+          "note": "<strong>行</strong> (haang4) is \"to walk\". 過去 (gwo3 heoi3) after it says which way: \"over there\".",
           "bd": [
             {
               "c": "我哋",

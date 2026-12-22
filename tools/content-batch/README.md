@@ -62,6 +62,9 @@ One Python file defining `DRAFT`, a dict keyed by topic file name. Copy
 | `rewrite` | Existing sentences to replace, keyed by `sid`: `(line, reason)`. The line keeps its ID, so its audio must be forced |
 | `new` | New sentences, appended in order |
 | `remove` | Optional. Existing sentences that leave the lesson, by `sid` — taken out before anything else. A sentence moving to another lesson goes in that lesson's `new` and gets a new `sid`, so both clips change. Not sent to reviewers. Added for P2 |
+| `order` | Optional. The sentences' order in the lesson, naming every one once: a `sid`, or `new1`, `new2` … for this draft's new ones. Audio is filed by sid, so reordering needs none. Added for P4 |
+| `notes` | Optional. A replacement note for a kept sentence, by `sid`. Text only. Added for P4 |
+| `only` | Optional, `True` for a finished lesson where a line or two changed: the reviewers get only its new and rewritten lines, and its chat if the draft has one. Its kept sentences need no `keepP`. Use with `order`. Added for P4 |
 | `chat` | The whole chat, in order. A learner's line is built with `U(...)`, which takes the same arguments as `L(...)` without `note` |
 
 **A checkpoint chat** goes in a second dict, `CHECKPOINTS`, keyed by the chat's

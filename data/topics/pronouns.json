@@ -95,26 +95,26 @@
       ],
       "sentences": [
         {
-          "sid": "pronouns-t1-s01",
-          "c": "我係阿明。",
-          "j": "ngo5 hai6 aa3 ming4.",
-          "e": "I am Ah Ming.",
-          "note": "係 (hai6) means \"is / am / are\" — one word for all three. 我係 (ngo5 hai6) \"I am\", 你係 (nei5 hai6) \"you are\", 佢係 (keoi5 hai6) \"he is\". And 我 (ngo5) is both \"I\" and \"me\" — it never changes shape.",
+          "sid": "pronouns-t1-s04",
+          "c": "我哋係朋友。",
+          "j": "ngo5 dei6 hai6 pang4 jau5.",
+          "e": "We are friends.",
+          "note": "<strong>係</strong> (hai6) is \"am\", \"is\" and \"are\" — one word for all three.",
           "bd": [
             {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
             },
             {
               "c": "係",
               "j": "hai6",
-              "e": "am"
+              "e": "are"
             },
             {
-              "c": "阿明",
-              "j": "aa3 ming4",
-              "e": "Ah Ming (a name)"
+              "c": "朋友",
+              "j": "pang4 jau5",
+              "e": "friends"
             }
           ]
         },
@@ -177,58 +177,6 @@
           ]
         },
         {
-          "sid": "pronouns-t1-s04",
-          "c": "我哋係朋友。",
-          "j": "ngo5 dei6 hai6 pang4 jau5.",
-          "e": "We are friends.",
-          "note": "To talk about more than one, add <b>哋</b> (dei6): 我 (ngo5) \"I\" → 我哋 (ngo5 dei6) \"we\"; 你 (nei5) → 你哋 (nei5 dei6) \"you all\"; 佢 (keoi5) → 佢哋 (keoi5 dei6) \"they\". One rule, no exceptions.",
-          "bd": [
-            {
-              "c": "我哋",
-              "j": "ngo5 dei6",
-              "e": "we"
-            },
-            {
-              "c": "係",
-              "j": "hai6",
-              "e": "are"
-            },
-            {
-              "c": "朋友",
-              "j": "pang4 jau5",
-              "e": "friends"
-            }
-          ]
-        },
-        {
-          "sid": "pronouns-t1-s05",
-          "c": "佢哋係我嘅朋友。",
-          "j": "keoi5 dei6 hai6 ngo5 ge3 pang4 jau5.",
-          "e": "They are my friends.",
-          "bd": [
-            {
-              "c": "佢哋",
-              "j": "keoi5 dei6",
-              "e": "they"
-            },
-            {
-              "c": "係",
-              "j": "hai6",
-              "e": "are"
-            },
-            {
-              "c": "我嘅",
-              "j": "ngo5 ge3",
-              "e": "my"
-            },
-            {
-              "c": "朋友",
-              "j": "pang4 jau5",
-              "e": "friends"
-            }
-          ]
-        },
-        {
           "sid": "pronouns-t1-s06",
           "c": "呢個係我嘅。",
           "j": "ni1 go3 hai6 ngo5 ge3.",
@@ -276,6 +224,59 @@
           ]
         },
         {
+          "sid": "pronouns-t1-s09",
+          "c": "呢個係佢嘅。",
+          "j": "ni1 go3 hai6 keoi5 ge3.",
+          "e": "This one is his.",
+          "note": "<strong>佢嘅</strong> (keoi5 ge3) is \"his\", \"hers\" or \"its\" — 佢 (keoi5) with 嘅 (ge3), just like 我嘅 (ngo5 ge3) and 你嘅 (nei5 ge3).",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "佢嘅",
+              "j": "keoi5 ge3",
+              "e": "his"
+            }
+          ]
+        },
+        {
+          "sid": "pronouns-t1-s05",
+          "c": "佢哋係我嘅朋友。",
+          "j": "keoi5 dei6 hai6 ngo5 ge3 pang4 jau5.",
+          "e": "They are my friends.",
+          "note": "Add <strong>哋</strong> (dei6) for more than one person: 佢 (keoi5) \"he, she\" becomes 佢哋 (keoi5 dei6) \"they\".",
+          "bd": [
+            {
+              "c": "佢哋",
+              "j": "keoi5 dei6",
+              "e": "they"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "are"
+            },
+            {
+              "c": "我嘅",
+              "j": "ngo5 ge3",
+              "e": "my"
+            },
+            {
+              "c": "朋友",
+              "j": "pang4 jau5",
+              "e": "friends"
+            }
+          ]
+        },
+        {
           "sid": "pronouns-t1-s08",
           "c": "佢哋係你嘅朋友。",
           "j": "keoi5 dei6 hai6 nei5 ge3 pang4 jau5.",
@@ -304,26 +305,26 @@
           ]
         },
         {
-          "sid": "pronouns-t1-s09",
-          "c": "呢個係佢嘅。",
-          "j": "ni1 go3 hai6 keoi5 ge3.",
-          "e": "This one is his.",
-          "note": "<strong>佢嘅</strong> (keoi5 ge3) is \"his\", \"hers\" or \"its\" — 佢 (keoi5) with 嘅 (ge3), just like 我嘅 (ngo5 ge3) and 你嘅 (nei5 ge3).",
+          "sid": "pronouns-t1-s01",
+          "c": "我係阿明。",
+          "j": "ngo5 hai6 aa3 ming4.",
+          "e": "I am Ah Ming.",
+          "note": "<strong>我</strong> (ngo5) is both \"I\" and \"me\" — it never changes shape.",
           "bd": [
             {
-              "c": "呢個",
-              "j": "ni1 go3",
-              "e": "this one"
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
             },
             {
               "c": "係",
               "j": "hai6",
-              "e": "is"
+              "e": "am"
             },
             {
-              "c": "佢嘅",
-              "j": "keoi5 ge3",
-              "e": "his"
+              "c": "阿明",
+              "j": "aa3 ming4",
+              "e": "Ah Ming (a name)"
             }
           ]
         },
@@ -488,84 +489,29 @@
           },
           {
             "u": true,
-            "c": "佢哋走咗喇！",
-            "j": "keoi5 dei6 zau2 zo2 laa3!",
-            "e": "They've gone!",
+            "c": "呢個係你哋嘅！",
+            "j": "ni1 go3 hai6 nei5 dei6 ge3!",
+            "e": "This is yours, you two!",
             "bd": [
               {
-                "c": "佢哋",
-                "j": "keoi5 dei6",
-                "e": "they"
+                "c": "呢個",
+                "j": "ni1 go3",
+                "e": "this one"
               },
               {
-                "c": "走咗",
-                "j": "zau2 zo2",
-                "e": "have left"
+                "c": "係",
+                "j": "hai6",
+                "e": "is"
               },
               {
-                "c": "喇",
-                "j": "laa3",
-                "e": "(now)"
-              }
-            ]
-          },
-          {
-            "c": "我哋快啲追佢哋吖！",
-            "j": "ngo5 dei6 faai3 di1 zeoi1 keoi5 dei6 aa1!",
-            "e": "Quick — let's go after them!",
-            "bd": [
-              {
-                "c": "我哋",
-                "j": "ngo5 dei6",
-                "e": "we"
+                "c": "你哋",
+                "j": "nei5 dei6",
+                "e": "you two"
               },
               {
-                "c": "快啲",
-                "j": "faai3 di1",
-                "e": "quickly"
-              },
-              {
-                "c": "追",
-                "j": "zeoi1",
-                "e": "chase"
-              },
-              {
-                "c": "佢哋",
-                "j": "keoi5 dei6",
-                "e": "them"
-              },
-              {
-                "c": "吖",
-                "j": "aa1",
-                "e": "(go on)"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "好！佢哋喺嗰度。",
-            "j": "hou2! keoi5 dei6 hai2 go2 dou6.",
-            "e": "OK! There they are.",
-            "bd": [
-              {
-                "c": "好",
-                "j": "hou2",
-                "e": "OK"
-              },
-              {
-                "c": "佢哋",
-                "j": "keoi5 dei6",
-                "e": "they"
-              },
-              {
-                "c": "喺",
-                "j": "hai2",
-                "e": "are at"
-              },
-              {
-                "c": "嗰度",
-                "j": "go2 dou6",
-                "e": "there"
+                "c": "嘅",
+                "j": "ge3",
+                "e": "'s"
               }
             ]
           }

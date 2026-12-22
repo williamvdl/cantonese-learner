@@ -67,6 +67,12 @@
           "c": "唔係",
           "j": "m4 hai6",
           "e": "No"
+        },
+        {
+          "id": "greetings-021",
+          "c": "呀",
+          "j": "aa3",
+          "e": "(friendly ending)"
         }
       ],
       "sentences": [
@@ -75,7 +81,7 @@
           "c": "你好，你好！",
           "j": "nei5 hou2, nei5 hou2!",
           "e": "Hello, hello!",
-          "note": "<strong>你好</strong> (nei5 hou2) is the all-purpose \"hello\", fine at any time of day. Said twice, warmly, it is how people greet someone they are meeting — Cantonese often doubles a polite phrase, as in 對唔住，對唔住 (deoi3 m4 zyu6, deoi3 m4 zyu6) \"sorry, sorry\".",
+          "note": "<strong>你好</strong> (nei5 hou2) is \"hello\" at any time of day. Said twice, it is a warm way to meet someone.",
           "bd": [
             {
               "c": "你好",
@@ -94,7 +100,7 @@
           "c": "早晨！",
           "j": "zou2 san4!",
           "e": "Good morning!",
-          "note": "<strong>早晨</strong> (zou2 san4) is \"good morning\" — mornings only, unlike 你好 (nei5 hou2). It is the greeting you will hear most: to a neighbour, a doorman, a colleague arriving at work.",
+          "note": "<strong>早晨</strong> (zou2 san4) is \"good morning\" — mornings only. You will hear it from neighbours, doormen and colleagues.",
           "bd": [
             {
               "c": "早晨",
@@ -108,7 +114,7 @@
           "c": "多謝，再見！",
           "j": "do1 ze6, zoi3 gin3!",
           "e": "Thank you, goodbye!",
-          "note": "Two \"thank-you\"s in Cantonese: 多謝 (do1 ze6) is for gifts and real kindness, while 唔該 (m4 goi1) is for service and small favours (a waiter, someone passing the salt). Mixing them up is the classic learner giveaway. 再見 (zoi3 gin3) is the standard \"goodbye\".",
+          "note": "<strong>多謝</strong> (do1 ze6) is \"thank you\" for a gift or real kindness. For a small favour, it is 唔該 (m4 goi1).",
           "bd": [
             {
               "c": "多謝",
@@ -127,7 +133,7 @@
           "c": "對唔住，對唔住！",
           "j": "deoi3 m4 zyu6, deoi3 m4 zyu6!",
           "e": "Sorry, sorry!",
-          "note": "<strong>對唔住</strong> (deoi3 m4 zyu6) is a real apology — for bumping into someone, or getting something wrong. For a lighter \"excuse me\" when no harm is done, people say 唔好意思 (m4 hou2 ji3 si1); reaching for 對唔住 (deoi3 m4 zyu6) there can sound oddly heavy.",
+          "note": "<strong>對唔住</strong> (deoi3 m4 zyu6) is a real apology. For a light \"excuse me\", people say 唔好意思 (m4 hou2 ji3 si1).",
           "bd": [
             {
               "c": "對唔住",
@@ -161,59 +167,26 @@
           ]
         },
         {
-          "sid": "greetings-t1-s13",
-          "c": "各位，晚上好！",
-          "j": "gok3 wai2, maan5 soeng6 hou2!",
-          "e": "Good evening, everyone!",
-          "note": "<strong>晚上好</strong> (maan5 soeng6 hou2) \"good evening\" is said by a host or a speaker on stage, after 各位 (gok3 wai2) \"ladies and gentlemen\". Between friends in the evening, just say 你好 (nei5 hou2).",
+          "sid": "greetings-t1-s18",
+          "c": "係唔係呀？",
+          "j": "hai6 m4 hai6 aa3?",
+          "e": "Is it?",
+          "note": "<strong>呀</strong> (aa3) has no meaning of its own. At the end of a line, above all a question, it sounds friendly.",
           "bd": [
             {
-              "c": "各位",
-              "j": "gok3 wai2",
-              "e": "everybody (addressing a room)"
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
             },
             {
-              "c": "晚上好",
-              "j": "maan5 soeng6 hou2",
-              "e": "good evening"
-            }
-          ]
-        },
-        {
-          "sid": "greetings-t1-s14",
-          "c": "唔該借借。",
-          "j": "m4 goi1 ze3 ze3.",
-          "e": "Excuse me, coming through.",
-          "note": "<strong>唔該</strong> (m4 goi1) is \"excuse me\" as well as \"thank you\" for a small service. 借借 (ze3 ze3), literally \"lend, lend\", asks for a bit of the space someone is standing in.",
-          "bd": [
-            {
-              "c": "唔該",
-              "j": "m4 goi1",
-              "e": "excuse me"
+              "c": "唔係",
+              "j": "m4 hai6",
+              "e": "is not"
             },
             {
-              "c": "借借",
-              "j": "ze3 ze3",
-              "e": "let me past"
-            }
-          ]
-        },
-        {
-          "sid": "greetings-t1-s15",
-          "c": "唔該晒！",
-          "j": "m4 goi1 saai3!",
-          "e": "Thanks so much!",
-          "note": "<strong>唔該</strong> (m4 goi1) is the thank-you for a service or a small favour — someone holding a door, a waiter bringing the bill. Adding 晒 (saai3) makes it \"thanks so much\", and 多謝晒 (do1 ze6 saai3) works the same way.",
-          "bd": [
-            {
-              "c": "唔該",
-              "j": "m4 goi1",
-              "e": "thank you (for a service)"
-            },
-            {
-              "c": "晒",
-              "j": "saai3",
-              "e": "(so much)"
+              "c": "呀",
+              "j": "aa3",
+              "e": "(friendly ending)"
             }
           ]
         },
@@ -222,7 +195,7 @@
           "c": "係，唔該。",
           "j": "hai6, m4 goi1.",
           "e": "Yes, please.",
-          "note": "Cantonese has no single word for \"yes\". <strong>係</strong> (hai6) \"is\" says yes to a question about who or what something is — \"Is it this one?\" \"Yes, please.\"",
+          "note": "Cantonese has no single word for \"yes\". <strong>係</strong> (hai6), \"is\", says yes to an \"is it?\" question.",
           "bd": [
             {
               "c": "係",
@@ -252,6 +225,63 @@
               "c": "對唔住",
               "j": "deoi3 m4 zyu6",
               "e": "sorry"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s15",
+          "c": "唔該晒！",
+          "j": "m4 goi1 saai3!",
+          "e": "Thanks so much!",
+          "note": "<strong>唔該</strong> (m4 goi1) thanks someone for a small favour. With 晒 (saai3) after it, it is \"thanks so much\".",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "thank you (for a service)"
+            },
+            {
+              "c": "晒",
+              "j": "saai3",
+              "e": "(so much)"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s14",
+          "c": "唔該借借。",
+          "j": "m4 goi1 ze3 ze3.",
+          "e": "Excuse me, coming through.",
+          "note": "<strong>唔該</strong> (m4 goi1) is also \"excuse me\". 借借 (ze3 ze3), literally \"lend, lend\", asks someone to let you past.",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "excuse me"
+            },
+            {
+              "c": "借借",
+              "j": "ze3 ze3",
+              "e": "let me past"
+            }
+          ]
+        },
+        {
+          "sid": "greetings-t1-s13",
+          "c": "各位，晚上好！",
+          "j": "gok3 wai2, maan5 soeng6 hou2!",
+          "e": "Good evening, everyone!",
+          "note": "<strong>晚上好</strong> (maan5 soeng6 hou2) is for a host or a speaker. To a friend in the evening, 你好 (nei5 hou2) is enough.",
+          "bd": [
+            {
+              "c": "各位",
+              "j": "gok3 wai2",
+              "e": "everybody (addressing a room)"
+            },
+            {
+              "c": "晚上好",
+              "j": "maan5 soeng6 hou2",
+              "e": "good evening"
             }
           ]
         }
@@ -937,6 +967,6 @@
       }
     }
   },
-  "_idSeq": 20,
-  "_sidSeq": 17
+  "_idSeq": 21,
+  "_sidSeq": 18
 }

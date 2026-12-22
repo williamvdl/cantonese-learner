@@ -1,0 +1,28 @@
+E-C1 | 你到咗未呀？ | nei5 dou3 zo2 mei6 aa3 | 你到咗未？ | nei5 dou3 zo2 mei6
+E-C2 | 啱啱落咗機。 | ngaam1 ngaam1 lok6 zo2 gei1 | 我啱啱落機。 | ngo5 ngaam1 ngaam1 lok6 gei1
+E-C3 | 我喺出口等緊你。 | ngo5 hai2 ceot1 hau2 dang2 gan2 nei5 | 我喺出口等你。 | ngo5 hai2 ceot1 hau2 dang2 nei5
+E-C4 | 我要等行李。 | ngo5 jiu3 dang2 hang4 lei5 | 我仲要等行李。 | ngo5 zung6 jiu3 dang2 hang4 lei5
+E-C5 | 要等好耐嗎？ | jiu3 dang2 hou2 noi6 maa3 | 要等好耐呀？ | jiu3 dang2 hou2 noi6 aa3
+E-C6 | 唔使，行李出緊嚟。 | m4 sai2, hang4 lei5 ceot1 gan2 lai4 | 唔使，行李就嚟喇。 | m4 sai2, hang4 lei5 zau6 lai4 laa3
+E-C7 | 好，快啲出嚟啦。 | hou2, faai3 di1 ceot1 lai4 laa1 | 好呀，快啲出嚟。 | hou2 aa3, faai3 di1 ceot1 lai4
+E-C8 | 搵到喇，我出緊嚟。 | wan2 dou2 laa3, ngo5 ceot1 gan2 lai4 | 搵到行李喇，我就出嚟。 | wan2 dou2 hang4 lei5 laa3, ngo5 zau6 ceot1 lai4
+
+C-S1 | 呢個好平。 | ni1 go3 hou2 peng4 | 呢件好平。 | ni1 gin6 hou2 peng4
+C-S2 | 我想要嗰個。 | ngo5 soeng2 jiu3 go2 go3 | 我想買嗰個。 | ngo5 soeng2 maai5 go2 go3
+C-S3 | 呢本書好好睇。 | ni1 bun2 syu1 hou2 hou2 tai2 | 呢本書好好。 | ni1 bun2 syu1 hou2 hou2
+C-S4 | 我想要杯咖啡。 | ngo5 soeng2 jiu3 bui1 gaa3 fe1 | 我要杯咖啡。 | ngo5 jiu3 bui1 gaa3 fe1
+C-S5 | 呢間餐廳啲嘢好好食。 | ni1 gaan1 caan1 teng1 di1 je5 hou2 hou2 sik6 | 呢間餐廳啲嘢真係好食。 | ni1 gaan1 caan1 teng1 di1 je5 zan1 hai6 hou2 sik6
+C-S6 | 呢啲生果幾多錢？ | ni1 di1 saang1 gwo2 gei2 do1 cin2 | 呢啲生果幾錢？ | ni1 di1 saang1 gwo2 gei2 cin2
+C-S7 | 我買咗條魚。 | ngo5 maai5 zo2 tiu4 jyu2 | 我買咗一條魚。 | ngo5 maai5 zo2 jat1 tiu4 jyu2
+C-S8 | 呢張相好靚。 | ni1 zoeng1 soeng2 hou2 leng3 | 呢張相真係好靚。 | ni1 zoeng1 soeng2 zan1 hai6 hou2 leng3
+C-S9 | 我買咗兩件上衣。 | ngo5 maai5 zo2 loeng5 gin6 soeng6 ji1 | 我買咗兩件衫。 | ngo5 maai5 zo2 loeng5 gin6 saam1
+C-S10 | 我部電話壞咗。 | ngo5 bou6 din6 waa2 waai6 zo2 | 我部手機壞咗。 | ngo5 bou6 sau2 gei1 waai6 zo2
+C-S11 | 唔該，畀對筷子我。 | m4 goi1, bei2 deoi3 faai3 zi2 ngo5 | 唔該，畀對筷子我呀。 | m4 goi1, bei2 deoi3 faai3 zi2 ngo5 aa3
+C-S12 | 嗰個係邊個嘅狗？ | go2 go3 hai6 bin1 go3 ge3 gau2 | 嗰隻狗係邊個嘅？ | go2 zek3 gau2 hai6 bin1 go3 ge3
+
+C-C1 | 你帶幾多件上衣？ | nei5 daai3 gei2 do1 gin6 soeng6 ji1 | 你帶幾多件衫？ | nei5 daai3 gei2 do1 gin6 saam1
+C-C2 | 三件上衣，兩條褲。 | saam1 gin6 soeng6 ji1, loeng5 tiu4 fu3 | 三件衫，兩條褲。 | saam1 gin6 saam1, loeng5 tiu4 fu3
+C-C3 | 記得帶埋你對波鞋。 | gei3 dak1 daai3 maai4 nei5 deoi3 bo1 haai4 | 你要帶埋對波鞋呀。 | nei5 jiu3 daai3 maai4 deoi3 bo1 haai4
+C-C4 | 呢個袋太細喇。 | ni1 go3 doi2 taai3 sai3 laa3 | 呢個袋唔夠大。 | ni1 go3 doi2 m4 gau3 daai6
+C-C5 | 嗰個袋好大喎。 | go2 go3 doi2 hou2 daai6 wo3 | 嗰個大好多喎。 | go2 go3 daai6 hou2 do1 wo3
+C-C6 | 好呀，我會帶埋本書。 | hou2 aa3, ngo5 wui5 daai3 maai4 bun2 syu1 | 好呀，我帶多本書。 | hou2 aa3, ngo5 daai3 do1 bun2 syu1

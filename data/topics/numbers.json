@@ -79,64 +79,84 @@
           "c": "十",
           "j": "sap6",
           "e": "Ten"
+        },
+        {
+          "id": "numbers-023",
+          "c": "個",
+          "j": "go3",
+          "e": "(counts people or things)"
         }
       ],
       "sentences": [
         {
-          "sid": "numbers-t1-s01",
-          "c": "我有三個蘋果。",
-          "j": "ngo5 jau5 saam1 go3 ping4 gwo2.",
-          "e": "I have three apples.",
-          "note": "That 個 (go3) between the number and the noun is a <b>classifier</b> — Cantonese needs one whenever you count things. 個 (go3) is the safe all-purpose one; you can't say 三蘋果 (saam1 ping4 gwo2) without it.",
+          "sid": "numbers-t1-s05",
+          "c": "佢有五個朋友。",
+          "j": "keoi5 jau5 ng5 go3 pang4 jau5.",
+          "e": "He has five friends.",
+          "note": "<strong>個</strong> (go3) goes between a number and what you count: 五個朋友 (ng5 go3 pang4 jau5) \"five friends\".",
           "bd": [
             {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
+              "c": "佢",
+              "j": "keoi5",
+              "e": "he / she"
             },
             {
               "c": "有",
               "j": "jau5",
-              "e": "have"
+              "e": "has"
             },
             {
-              "c": "三個",
-              "j": "saam1 go3",
-              "e": "three (items)"
+              "c": "五個",
+              "j": "ng5 go3",
+              "e": "five (items)"
             },
             {
-              "c": "蘋果",
-              "j": "ping4 gwo2",
-              "e": "apple"
+              "c": "朋友",
+              "j": "pang4 jau5",
+              "e": "friends"
             }
           ]
         },
         {
-          "sid": "numbers-t1-s02",
-          "c": "呢度有十個人。",
-          "j": "ni1 dou6 jau5 sap6 go3 jan4.",
-          "e": "There are ten people here.",
-          "note": "有 (jau5) means \"have\", but here it's doing \"there is/are\" — 呢度有… (ni1 dou6 jau5…) \"here there are…\". The one word covers both possession and existence. 呢度 (ni1 dou6) is \"here\".",
+          "sid": "numbers-t1-s11",
+          "c": "四個得唔得呀？",
+          "j": "sei3 go3 dak1 m4 dak1 aa3?",
+          "e": "Is four OK?",
+          "note": "Once it is clear what you are counting, the noun can go: <strong>四個</strong> (sei3 go3) is \"four of them\".",
           "bd": [
             {
-              "c": "呢度",
-              "j": "ni1 dou6",
-              "e": "here"
+              "c": "四個",
+              "j": "sei3 go3",
+              "e": "four of them"
             },
             {
-              "c": "有",
-              "j": "jau5",
-              "e": "there are"
+              "c": "得唔得",
+              "j": "dak1 m4 dak1",
+              "e": "OK or not"
             },
             {
-              "c": "十個",
-              "j": "sap6 go3",
-              "e": "ten (items)"
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s14",
+          "c": "唔該，六零八。",
+          "j": "m4 goi1, luk6 ling4 baat3.",
+          "e": "Six-oh-eight, please.",
+          "note": "Room and phone numbers are read out digit by digit, and 0 is <strong>零</strong> (ling4).",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
             },
             {
-              "c": "人",
-              "j": "jan4",
-              "e": "people"
+              "c": "六零八",
+              "j": "luk6 ling4 baat3",
+              "e": "six-zero-eight"
             }
           ]
         },
@@ -175,127 +195,6 @@
           ]
         },
         {
-          "sid": "numbers-t1-s04",
-          "c": "佢今年九歲。",
-          "j": "keoi5 gam1 nin4 gau2 seoi3.",
-          "e": "He's nine this year.",
-          "note": "Age is counted in <strong>歲</strong> (seoi3) \"years old\": 九歲 (gau2 seoi3) \"nine\". Two years old is 兩歲 (loeng5 seoi3), not 二歲 (ji6 seoi3).",
-          "bd": [
-            {
-              "c": "佢",
-              "j": "keoi5",
-              "e": "he"
-            },
-            {
-              "c": "今年",
-              "j": "gam1 nin4",
-              "e": "this year"
-            },
-            {
-              "c": "九",
-              "j": "gau2",
-              "e": "nine"
-            },
-            {
-              "c": "歲",
-              "j": "seoi3",
-              "e": "years old"
-            }
-          ]
-        },
-        {
-          "sid": "numbers-t1-s05",
-          "c": "佢有五個朋友。",
-          "j": "keoi5 jau5 ng5 go3 pang4 jau5.",
-          "e": "He has five friends.",
-          "note": "佢 (keoi5) covers \"he\", \"she\" and \"it\" all at once — Cantonese doesn't mark gender in pronouns, so 佢 (keoi5) here could just as easily be \"she\". Context tells you which.",
-          "bd": [
-            {
-              "c": "佢",
-              "j": "keoi5",
-              "e": "he / she"
-            },
-            {
-              "c": "有",
-              "j": "jau5",
-              "e": "has"
-            },
-            {
-              "c": "五個",
-              "j": "ng5 go3",
-              "e": "five (items)"
-            },
-            {
-              "c": "朋友",
-              "j": "pang4 jau5",
-              "e": "friends"
-            }
-          ]
-        },
-        {
-          "sid": "numbers-t1-s11",
-          "c": "我屋企有四個人。",
-          "j": "ngo5 uk1 kei2 jau5 sei3 go3 jan4.",
-          "e": "There are four people in my family.",
-          "note": "<strong>屋企</strong> (uk1 kei2) is \"home\", and also the family who live there.",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "my"
-            },
-            {
-              "c": "屋企",
-              "j": "uk1 kei2",
-              "e": "home, family"
-            },
-            {
-              "c": "有",
-              "j": "jau5",
-              "e": "has"
-            },
-            {
-              "c": "四",
-              "j": "sei3",
-              "e": "four"
-            },
-            {
-              "c": "個",
-              "j": "go3",
-              "e": "(classifier)"
-            },
-            {
-              "c": "人",
-              "j": "jan4",
-              "e": "people"
-            }
-          ]
-        },
-        {
-          "sid": "numbers-t1-s12",
-          "c": "而家七點。",
-          "j": "ji4 gaa1 cat1 dim2.",
-          "e": "It's seven o'clock.",
-          "note": "<strong>點</strong> (dim2) after a number gives the hour — 七點 (cat1 dim2) \"seven o'clock\". Listen for 七 (cat1) against 一 (jat1): they are easy to mix up.",
-          "bd": [
-            {
-              "c": "而家",
-              "j": "ji4 gaa1",
-              "e": "now"
-            },
-            {
-              "c": "七",
-              "j": "cat1",
-              "e": "seven"
-            },
-            {
-              "c": "點",
-              "j": "dim2",
-              "e": "o'clock"
-            }
-          ]
-        },
-        {
           "sid": "numbers-t1-s13",
           "c": "呢個八蚊。",
           "j": "ni1 go3 baat3 man1.",
@@ -320,11 +219,35 @@
           ]
         },
         {
-          "sid": "numbers-t1-s14",
-          "c": "我住六零八號房。",
-          "j": "ngo5 zyu6 luk6 ling4 baat3 hou6 fong2.",
-          "e": "I'm in room 608.",
-          "note": "Room and phone numbers are read out digit by digit, and 0 is <strong>零</strong> (ling4): 六零八 (luk6 ling4 baat3) \"six-oh-eight\".",
+          "sid": "numbers-t1-s04",
+          "c": "佢九歲。",
+          "j": "keoi5 gau2 seoi3.",
+          "e": "He's nine.",
+          "note": "<strong>歲</strong> (seoi3) after a number is someone's age. There is no word for \"is\" here.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "he"
+            },
+            {
+              "c": "九",
+              "j": "gau2",
+              "e": "nine"
+            },
+            {
+              "c": "歲",
+              "j": "seoi3",
+              "e": "years old"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s01",
+          "c": "我有三個蘋果。",
+          "j": "ngo5 jau5 saam1 go3 ping4 gwo2.",
+          "e": "I have three apples.",
+          "note": "Things need <strong>個</strong> (go3) too: 三個蘋果 (saam1 go3 ping4 gwo2) \"three apples\". Some things have a counting word of their own.",
           "bd": [
             {
               "c": "我",
@@ -332,19 +255,77 @@
               "e": "I"
             },
             {
-              "c": "住",
-              "j": "zyu6",
-              "e": "am staying in"
+              "c": "有",
+              "j": "jau5",
+              "e": "have"
             },
             {
-              "c": "六零八",
-              "j": "luk6 ling4 baat3",
-              "e": "six-zero-eight"
+              "c": "三個",
+              "j": "saam1 go3",
+              "e": "three (items)"
             },
             {
-              "c": "號房",
-              "j": "hou6 fong2",
-              "e": "room number"
+              "c": "蘋果",
+              "j": "ping4 gwo2",
+              "e": "apple"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s02",
+          "c": "我哋有十個人。",
+          "j": "ngo5 dei6 jau5 sap6 go3 jan4.",
+          "e": "There are ten of us.",
+          "note": "<strong>人</strong> (jan4) is \"person\" or \"people\". 我哋有… (ngo5 dei6 jau5…) says how many of you there are.",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "有",
+              "j": "jau5",
+              "e": "have"
+            },
+            {
+              "c": "十個",
+              "j": "sap6 go3",
+              "e": "ten"
+            },
+            {
+              "c": "人",
+              "j": "jan4",
+              "e": "people"
+            }
+          ]
+        },
+        {
+          "sid": "numbers-t1-s12",
+          "c": "我哋七點去。",
+          "j": "ngo5 dei6 cat1 dim2 heoi3.",
+          "e": "We're going at seven.",
+          "note": "<strong>點</strong> (dim2) after a number gives the hour. The time goes before the verb, not at the end.",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
+            {
+              "c": "七",
+              "j": "cat1",
+              "e": "seven"
+            },
+            {
+              "c": "點",
+              "j": "dim2",
+              "e": "o'clock"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
             }
           ]
         },
@@ -391,8 +372,8 @@
         ],
         "lines": [
           {
-            "c": "你電話幾多號呀？",
-            "j": "nei5 din6 waa2 gei2 do1 hou6 aa3?",
+            "c": "你電話幾號呀？",
+            "j": "nei5 din6 waa2 gei2 hou6 aa3?",
             "e": "What's your phone number?",
             "bd": [
               {
@@ -406,8 +387,8 @@
                 "e": "phone"
               },
               {
-                "c": "幾多號",
-                "j": "gei2 do1 hou6",
+                "c": "幾號",
+                "j": "gei2 hou6",
                 "e": "what number"
               },
               {
@@ -466,13 +447,13 @@
             ]
           },
           {
-            "c": "係咪零一三二呀？",
-            "j": "hai6 mai6 ling4 jat1 saam1 ji6 aa3?",
+            "c": "係唔係零一三二呀？",
+            "j": "hai6 m4 hai6 ling4 jat1 saam1 ji6 aa3?",
             "e": "Is that 0132?",
             "bd": [
               {
-                "c": "係咪",
-                "j": "hai6 mai6",
+                "c": "係唔係",
+                "j": "hai6 m4 hai6",
                 "e": "is it"
               },
               {
@@ -541,9 +522,9 @@
             ]
           },
           {
-            "c": "好，我打畀你試下。",
-            "j": "hou2, ngo5 daa2 bei2 nei5 si3 haa5.",
-            "e": "OK, I'll call you to check.",
+            "c": "好，我打畀你呀。",
+            "j": "hou2, ngo5 daa2 bei2 nei5 aa3.",
+            "e": "OK, I'll call you.",
             "bd": [
               {
                 "c": "好",
@@ -561,32 +542,22 @@
                 "e": "call you"
               },
               {
-                "c": "試下",
-                "j": "si3 haa5",
-                "e": "to try it"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(friendly)"
               }
             ]
           },
           {
             "u": true,
-            "c": "響喇，啱喇！",
-            "j": "hoeng2 laa3, ngaam1 laa3!",
-            "e": "It's ringing — that's right!",
+            "c": "得喇！",
+            "j": "dak1 laa3!",
+            "e": "It works!",
             "bd": [
               {
-                "c": "響",
-                "j": "hoeng2",
-                "e": "ring"
-              },
-              {
-                "c": "喇",
-                "j": "laa3",
-                "e": "(now)"
-              },
-              {
-                "c": "啱",
-                "j": "ngaam1",
-                "e": "right"
+                "c": "得",
+                "j": "dak1",
+                "e": "it works"
               },
               {
                 "c": "喇",
@@ -978,6 +949,6 @@
       }
     }
   },
-  "_idSeq": 22,
+  "_idSeq": 23,
   "_sidSeq": 15
 }

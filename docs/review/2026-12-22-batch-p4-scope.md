@@ -2,8 +2,8 @@
 
 *Scoped 2026-12-22 against v183 (commit d7be3e0), by `CONTENT_PLAYBOOK.md` steps
 1–3, for `docs/PROPOSAL-beginner-path.md` §8 item 4. **Status: every decision
-settled (William, 2026-12-22), §2. The round 1 scene cards are in §7. No line is
-drafted yet.***
+settled (William, 2026-12-22), §2. The round 1 scene cards are in §7. Both rounds
+reviewed and approved the same day, and released at v184.***
 
 | Piece | Kind |
 |---|---|

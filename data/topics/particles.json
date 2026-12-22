@@ -71,11 +71,68 @@
       ],
       "sentences": [
         {
+          "sid": "particles-t1-s03",
+          "c": "係呀！",
+          "j": "hai6 aa3!",
+          "e": "That's right!",
+          "note": "<strong>呀</strong> (aa3) warms a line up. A bare 係 (hai6) can sound curt; 係呀 (hai6 aa3) doesn't.",
+          "bd": [
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "yes / is"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(soft confirmation)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s05",
+          "c": "係咩？",
+          "j": "hai6 me1?",
+          "e": "Really?",
+          "note": "<strong>咩</strong> (me1) on the end asks in surprise: \"really?\", said to news you didn't expect.",
+          "bd": [
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is it so"
+            },
+            {
+              "c": "咩",
+              "j": "me1",
+              "e": "(surprised question)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s08",
+          "c": "好好食㗎！",
+          "j": "hou2 hou2 sik6 gaa3!",
+          "e": "It's really good, you know!",
+          "note": "<strong>㗎</strong> (gaa3) states a fact firmly, like \"you know\" or \"I'm telling you\": 好好食㗎！ (hou2 hou2 sik6 gaa3!).",
+          "bd": [
+            {
+              "c": "好好食",
+              "j": "hou2 hou2 sik6",
+              "e": "really good to eat"
+            },
+            {
+              "c": "㗎",
+              "j": "gaa3",
+              "e": "(you know)"
+            }
+          ]
+        },
+        {
           "sid": "particles-t1-s01",
           "c": "食飯喇！",
           "j": "sik6 faan6 laa3!",
           "e": "Time to eat!",
-          "note": "喇 (laa3) marks a change of state — \"now it's the case / now's the time\". 食飯喇！(sik6 faan6 laa3!) isn't just \"eat\" but \"it's time to eat now / food's ready\". The particle carries that \"now\" the English can't show.",
+          "note": "<strong>喇</strong> (laa3) says something is now so: not just \"eat\", but \"it's time to eat\".",
           "bd": [
             {
               "c": "食",
@@ -99,7 +156,7 @@
           "c": "一齊去啦。",
           "j": "jat1 cai4 heoi3 laa1.",
           "e": "Let's go together.",
-          "note": "啦 (laa1) softens an instruction into a friendly nudge — \"come on, let's…\". Watch the tone against 喇 (laa3): 啦 (laa1, high) urges or suggests, while 喇 (laa3, mid) marks \"now\" — near-identical particles, different tones, different jobs. 一齊 (jat1 cai4) is \"together\".",
+          "note": "<strong>啦</strong> (laa1), high, turns an order into a friendly nudge. 喇 (laa3), lower, says \"now\".",
           "bd": [
             {
               "c": "一齊",
@@ -119,11 +176,11 @@
           ]
         },
         {
-          "sid": "particles-t1-s03",
-          "c": "係呀！",
-          "j": "hai6 aa3!",
-          "e": "That's right!",
-          "note": "呀 (aa3) is a soft, warming particle — it takes the bare 係 (hai6) \"yes/correct\" and makes 係呀！(hai6 aa3!) sound natural and friendly rather than curt. It carries no meaning of its own; it just softens the tone.",
+          "sid": "particles-t1-s07",
+          "c": "係囉！",
+          "j": "hai6 lo1!",
+          "e": "Exactly!",
+          "note": "<strong>囉</strong> (lo1) says \"it's obvious\". 係呀 (hai6 aa3) is \"yes\"; 係囉 (hai6 lo1) is \"exactly, that's what I mean\".",
           "bd": [
             {
               "c": "係",
@@ -131,124 +188,9 @@
               "e": "yes / is"
             },
             {
-              "c": "呀",
-              "j": "aa3",
-              "e": "(soft confirmation)"
-            }
-          ]
-        },
-        {
-          "sid": "particles-t1-s04",
-          "c": "咁貴喎！",
-          "j": "gam3 gwai3 wo3!",
-          "e": "That's so expensive!",
-          "note": "喎 (wo3) flags that you've just noticed or are remarking on something, often with mild surprise — 咁貴喎！(gam3 gwai3 wo3!) is \"oh — that's expensive!\". 咁 (gam3) here is \"so / that much\".",
-          "bd": [
-            {
-              "c": "咁",
-              "j": "gam3",
-              "e": "so"
-            },
-            {
-              "c": "貴",
-              "j": "gwai3",
-              "e": "expensive"
-            },
-            {
-              "c": "喎",
-              "j": "wo3",
-              "e": "(emphasis)"
-            }
-          ]
-        },
-        {
-          "sid": "particles-t1-s05",
-          "c": "係咩？",
-          "j": "hai6 me1?",
-          "e": "Really?",
-          "note": "<strong>咩</strong> (me1) on the end makes a surprised or doubtful question: 係咩？ (hai6 me1?) is \"really? is that so?\", said back to news you didn't expect. It is the same 咩 (me1) as the casual \"what\", doing question-particle duty here.",
-          "bd": [
-            {
-              "c": "係",
-              "j": "hai6",
-              "e": "is it so"
-            },
-            {
-              "c": "咩",
-              "j": "me1",
-              "e": "(surprised question)"
-            }
-          ]
-        },
-        {
-          "sid": "particles-t1-s06",
-          "c": "你識講英文嗎？",
-          "j": "nei5 sik1 gong2 jing1 man2 maa3?",
-          "e": "Do you speak English?",
-          "note": "<strong>嗎</strong> (maa3) on the end makes a plain yes/no question. 識 (sik1) is \"know how to\", for something learned, like a language.",
-          "bd": [
-            {
-              "c": "你",
-              "j": "nei5",
-              "e": "you"
-            },
-            {
-              "c": "識",
-              "j": "sik1",
-              "e": "know how to"
-            },
-            {
-              "c": "講",
-              "j": "gong2",
-              "e": "speak"
-            },
-            {
-              "c": "英文",
-              "j": "jing1 man2",
-              "e": "English"
-            },
-            {
-              "c": "嗎",
-              "j": "maa3",
-              "e": "(yes/no question)"
-            }
-          ]
-        },
-        {
-          "sid": "particles-t1-s07",
-          "c": "梗係囉！",
-          "j": "gang2 hai6 lo1!",
-          "e": "Of course!",
-          "note": "<strong>囉</strong> (lo1) says \"it's obvious\": 梗係囉！ (gang2 hai6 lo1!) \"of course!\". It is the same 囉 (lo1) as in 係囉 (hai6 lo1) \"exactly\".",
-          "bd": [
-            {
-              "c": "梗係",
-              "j": "gang2 hai6",
-              "e": "of course"
-            },
-            {
               "c": "囉",
               "j": "lo1",
               "e": "(obviously)"
-            }
-          ]
-        },
-        {
-          "sid": "particles-t1-s08",
-          "c": "好好食㗎！",
-          "j": "hou2 hou2 sik6 gaa3!",
-          "e": "It's really good, you know!",
-          "note": "<strong>㗎</strong> (gaa3) states a fact firmly, like \"you know\" or \"I'm telling you\": 好好食㗎！ (hou2 hou2 sik6 gaa3!).",
-          "bd": [
-            {
-              "c": "好好食",
-              "j": "hou2 hou2 sik6",
-              "e": "really good to eat"
-            },
-            {
-              "c": "㗎",
-              "j": "gaa3",
-              "e": "(you know)"
             }
           ]
         },
@@ -289,6 +231,59 @@
               "e": "(go on)"
             }
           ]
+        },
+        {
+          "sid": "particles-t1-s06",
+          "c": "你係陳太嗎？",
+          "j": "nei5 hai6 can4 taai2 maa3?",
+          "e": "Are you Mrs Chan?",
+          "note": "<strong>嗎</strong> (maa3) on the end makes a plain yes/no question. It is a little formal, so it suits a stranger.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "are"
+            },
+            {
+              "c": "陳太",
+              "j": "can4 taai2",
+              "e": "Mrs Chan"
+            },
+            {
+              "c": "嗎",
+              "j": "maa3",
+              "e": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "sid": "particles-t1-s04",
+          "c": "好貴喎！",
+          "j": "hou2 gwai3 wo3!",
+          "e": "That's expensive!",
+          "note": "<strong>喎</strong> (wo3) says you have just noticed something, often with mild surprise.",
+          "bd": [
+            {
+              "c": "好",
+              "j": "hou2",
+              "e": "very"
+            },
+            {
+              "c": "貴",
+              "j": "gwai3",
+              "e": "expensive"
+            },
+            {
+              "c": "喎",
+              "j": "wo3",
+              "e": "(I notice)"
+            }
+          ]
         }
       ],
       "convo": {
@@ -323,12 +318,12 @@
           },
           {
             "c": "嘩，好大喎！",
-            "j": "waa1, hou2 daai6 wo3!",
+            "j": "waa3, hou2 daai6 wo3!",
             "e": "Wow, it's big!",
             "bd": [
               {
                 "c": "嘩",
-                "j": "waa1",
+                "j": "waa3",
                 "e": "wow"
               },
               {
@@ -395,19 +390,14 @@
           },
           {
             "u": true,
-            "c": "係呀，不過好遠㗎。",
-            "j": "hai6 aa3, bat1 gwo3 hou2 jyun5 gaa3.",
-            "e": "Yes — but it's very far, you know.",
+            "c": "係呀，好遠㗎。",
+            "j": "hai6 aa3, hou2 jyun5 gaa3.",
+            "e": "Yes — it's very far, you know.",
             "bd": [
               {
                 "c": "係呀",
                 "j": "hai6 aa3",
                 "e": "yes"
-              },
-              {
-                "c": "不過",
-                "j": "bat1 gwo3",
-                "e": "but"
               },
               {
                 "c": "好遠",
@@ -477,9 +467,9 @@
             ]
           },
           {
-            "c": "我都想搬喇！",
-            "j": "ngo5 dou1 soeng2 bun1 laa3!",
-            "e": "Now I want to move too!",
+            "c": "我都好鍾意呀！",
+            "j": "ngo5 dou1 hou2 zung1 ji3 aa3!",
+            "e": "I love it too!",
             "bd": [
               {
                 "c": "我",
@@ -492,19 +482,14 @@
                 "e": "too"
               },
               {
-                "c": "想",
-                "j": "soeng2",
-                "e": "want to"
+                "c": "好鍾意",
+                "j": "hou2 zung1 ji3",
+                "e": "really like"
               },
               {
-                "c": "搬",
-                "j": "bun1",
-                "e": "move"
-              },
-              {
-                "c": "喇",
-                "j": "laa3",
-                "e": "(now)"
+                "c": "呀",
+                "j": "aa3",
+                "e": "(friendly)"
               }
             ]
           }

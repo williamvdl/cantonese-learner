@@ -7,6 +7,8 @@ is not in the batch — it rewrites unrelated files), node tools/build-char-jyut
 and the checks. Re-running needs a clean copy first: git checkout -- data/topics/<key>.json
 
 A lesson's `remove` list takes those sentences out first (re-running needs a clean copy).
+Its `notes` replace the note of a kept sentence, by sid; its `order` sets the sentences' order
+(both added for P4, 2026-12-22: shorter notes, and easiest sentence first).
 
 A draft's checkpoint chats (CHECKPOINTS) go into data/path_convos.json, each replacing the
 chat of that id whole — so re-running needs no clean copy for them. Checkpoint lines keep
@@ -46,7 +48,18 @@ for key, D in load_draft(a.draft).items():
     for i, s in enumerate(r['sentences']):
         if s.get('sid') in D['rewrite']:
             r['sentences'][i] = sent(D['rewrite'][s['sid']][0], s['sid'])   # a rewrite keeps its ID
-    r['sentences'] += [sent(l) for l in D['new']]
+    for sid, note in D.get('notes', {}).items():
+        s = next((s for s in r['sentences'] if s.get('sid') == sid and sid not in D['rewrite']), None)
+        if not s: raise SystemExit(f'{key}: notes names no kept sentence: {sid}')
+        s['note'] = note
+        if 'bd' in s: s['bd'] = s.pop('bd')        # keep the file's key order: note, then bd
+    new = [sent(l) for l in D['new']]
+    r['sentences'] += new
+    if D.get('order'):
+        by = {**{s['sid']: s for s in r['sentences'] if s.get('sid')}, **{f'new{i}': s for i, s in enumerate(new, 1)}}
+        if sorted(by) != sorted(D['order']):
+            raise SystemExit(f"{key}: order must name every sentence once; differs on {sorted(set(by) ^ set(D['order']))}")
+        r['sentences'] = [by[x] for x in D['order']]
     if D.get('chat'):
         r['convo'] = dict(title=D['title'], speakers=D['speakers'], lines=[line(l) for l in D['chat']])
     write_topic(a.repo, key, raw, d)

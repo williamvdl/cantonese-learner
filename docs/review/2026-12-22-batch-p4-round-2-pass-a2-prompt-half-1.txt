@@ -1,0 +1,71 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Asking Questions
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 8 syllables, or 9 for the other speaker in the chat, with very common words.
+Lesson words: 邊個 (bin1 go3) Who; 乜嘢 (mat1 je5) What; 邊度 (bin1 dou6) Where; 幾時 (gei2 si4) When; 點解 (dim2 gaai2) Why; 點樣 (dim2 joeng2) How; 幾多 (gei2 do1) How many / much; 邊 (bin1) Which; 嗎 (maa3) (yes/no question); 呢 (ne1) (and you? / what about?)
+Scene for the chat — Who: You and your wife. Where: At home, at ten o'clock at night. The learner wants: To find out where your son is. Hitch: He said he'd be back at nine, and he hasn't phoned. Ending: There's someone at the door, and it's him.
+
+Sentences (each stands alone; what each one has to do):
+Q-S1. Ask someone who they are.
+Q-S2. Ask what this is.
+Q-S3. Ask when you're all leaving.
+Q-S4. Ask how much money it is.
+Q-S5. Ask someone why he isn't coming.
+Q-S6. Ask someone where he lives.
+Q-S7. Ask if someone has time.
+Q-S8. Ask how to get to the airport.
+Q-S9. You can't see your phone: ask after it.
+Q-S10. Ask someone which bus he takes.
+
+Chat (in order; speaker in brackets; what each line has to do):
+Q-C1. [You] You ask after your boy.
+Q-C2. [Wife] She says he's still not back.
+Q-C3. [You] You ask when he said he'd be back.
+Q-C4. [Wife] She says he said nine.
+Q-C5. [You] You say it's ten, and ask where he is.
+Q-C6. [Wife] She says he didn't say.
+Q-C7. [You] You ask why he hasn't phoned.
+Q-C8. [Wife] Someone's at the door: she asks who it is — and it's your boy.
+
+## Lesson: Sentence Particles
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 8 syllables, or 9 for the other speaker in the chat, with very common words.
+Lesson words: 喇 (laa3) (now / completion); 啦 (laa1) (softening / suggestion); 呀 (aa3) (soft confirmation); 嗎 (maa3) (yes/no question); 喎 (wo3) (emphasis / surprise); 囉 (lo1) (obviously / exasperation); 㗎 (gaa3) (matter-of-fact); 咋 (zaa3) (only / limitation); 咩 (me1) (surprised question); 吖 (aa1) (gentle prompt)
+Scene for the chat — Who: You and a friend. Where: At the flat you've moved into, on her first visit. The learner wants: To show her your new flat. Hitch: It's big and the rent is cheap, but it's very far. Ending: She doesn't mind it being far, and now she wants to move.
+
+Sentences (each stands alone; what each one has to do):
+T-S1. Agree warmly: that's right.
+T-S2. React to news you didn't expect: is that so?
+T-S3. Tell a friend firmly how good the food is.
+T-S4. Call the family: it's time to eat.
+T-S5. Say you should go together.
+T-S6. Say of course — it's obvious.
+T-S7. Say it's ten dollars, no more than that.
+T-S8. Encourage a friend to try it.
+T-S9. Ask a woman you don't know if she is Mrs Chan.
+T-S10. React to a price: it's so expensive!
+
+Chat (in order; speaker in brackets; what each line has to do):
+T-C1. [You] You invite her in to sit down.
+T-C2. [Friend] She's struck by how big it is.
+T-C3. [You] You say the rent is eight thousand dollars, no more.
+T-C4. [Friend] She's surprised that it's so cheap.
+T-C5. [You] You say yes, but it's very far.
+T-C6. [Friend] She says it doesn't matter that it's slightly far.
+T-C7. [You] You agree completely, and say you love it here.
+T-C8. [Friend] She says that now she wants to move.
+
+## How to answer
+
+Answer every numbered line (36 in all), in order — sentences and chat lines alike. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

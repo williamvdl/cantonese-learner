@@ -71,98 +71,11 @@
       ],
       "sentences": [
         {
-          "sid": "tense-t1-s01",
-          "c": "我食咗飯。",
-          "j": "ngo5 sik6 zo2 faan6.",
-          "e": "I have eaten.",
-          "note": "Cantonese marks <b>aspect</b> — whether an action is finished — not tense (when it happened). 咗 (zo2) tags an action as completed: 食咗 (sik6 zo2) \"have eaten / ate\". Context, not the verb, tells you it was today or yesterday. So 咗 (zo2) means \"done\", not strictly \"past\".",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "食",
-              "j": "sik6",
-              "e": "eat"
-            },
-            {
-              "c": "咗",
-              "j": "zo2",
-              "e": "(completed)"
-            },
-            {
-              "c": "飯",
-              "j": "faan6",
-              "e": "rice / meal"
-            }
-          ]
-        },
-        {
-          "sid": "tense-t1-s02",
-          "c": "佢食緊飯。",
-          "j": "keoi5 sik6 gan2 faan6.",
-          "e": "He's eating now.",
-          "note": "緊 (gan2) marks an action in progress — the \"-ing\" of Cantonese. 食緊 (sik6 gan2) \"eating\", 睇緊 (tai2 gan2) \"watching\". It attaches right after the verb, the same slot 咗 (zo2) uses for \"completed\".",
-          "bd": [
-            {
-              "c": "佢",
-              "j": "keoi5",
-              "e": "he / she"
-            },
-            {
-              "c": "食",
-              "j": "sik6",
-              "e": "eat"
-            },
-            {
-              "c": "緊",
-              "j": "gan2",
-              "e": "(currently)"
-            },
-            {
-              "c": "飯",
-              "j": "faan6",
-              "e": "rice"
-            }
-          ]
-        },
-        {
-          "sid": "tense-t1-s03",
-          "c": "我去過香港。",
-          "j": "ngo5 heoi3 gwo3 hoeng1 gong2.",
-          "e": "I have been to Hong Kong.",
-          "note": "過 (gwo3) marks experience — \"have done at least once\". 去過 (heoi3 gwo3) \"have been (there) before\". Compare 咗 (zo2): 去咗 (heoi3 zo2) is \"have gone (and maybe still there)\", while 去過 (heoi3 gwo3) is \"have visited at some point\".",
-          "bd": [
-            {
-              "c": "我",
-              "j": "ngo5",
-              "e": "I"
-            },
-            {
-              "c": "去",
-              "j": "heoi3",
-              "e": "go"
-            },
-            {
-              "c": "過",
-              "j": "gwo3",
-              "e": "(experienced)"
-            },
-            {
-              "c": "香港",
-              "j": "hoeng1 gong2",
-              "e": "Hong Kong"
-            }
-          ]
-        },
-        {
           "sid": "tense-t1-s04",
           "c": "我未食。",
           "j": "ngo5 mei6 sik6.",
           "e": "I haven't eaten yet.",
-          "note": "未 (mei6) means \"not yet\" — it leaves the door open for it to still happen. Keep it apart from 唔 (m4) \"not / won't\": 我未食 (ngo5 mei6 sik6) \"haven't eaten yet\" vs 我唔食 (ngo5 m4 sik6) \"I'm not eating / won't eat\". \"Not yet\" vs \"not at all\".",
+          "note": "<strong>未</strong> (mei6) is \"not yet\". 我唔食 (ngo5 m4 sik6), with \"not\", would be \"I'm not eating\".",
           "bd": [
             {
               "c": "我",
@@ -206,26 +119,108 @@
           ]
         },
         {
-          "sid": "tense-t1-s06",
-          "c": "佢戴住眼鏡。",
-          "j": "keoi5 daai3 zyu6 ngaan5 geng2.",
-          "e": "She's wearing glasses.",
-          "note": "<strong>住</strong> (zyu6) after a verb marks a state that carries on: 戴住 (daai3 zyu6) \"wearing\" — the glasses stay on. Compare 緊 (gan2), for an action in progress.",
+          "sid": "tense-t1-s10",
+          "c": "快啲嚟！",
+          "j": "faai3 di1 lai4!",
+          "e": "Come quickly!",
+          "note": "<strong>快啲</strong> (faai3 di1), \"a bit faster\", before a verb means \"hurry up and…\": 快啲嚟 (faai3 di1 lai4) \"come quickly\".",
+          "bd": [
+            {
+              "c": "快啲",
+              "j": "faai3 di1",
+              "e": "quickly"
+            },
+            {
+              "c": "嚟",
+              "j": "lai4",
+              "e": "come"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s01",
+          "c": "我食咗飯。",
+          "j": "ngo5 sik6 zo2 faan6.",
+          "e": "I have eaten.",
+          "note": "<strong>咗</strong> (zo2) after a verb says the action is done: 食咗 (sik6 zo2) \"have eaten\" or \"ate\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
+            },
+            {
+              "c": "咗",
+              "j": "zo2",
+              "e": "(completed)"
+            },
+            {
+              "c": "飯",
+              "j": "faan6",
+              "e": "rice / meal"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s02",
+          "c": "佢食緊飯。",
+          "j": "keoi5 sik6 gan2 faan6.",
+          "e": "He's eating now.",
+          "note": "<strong>緊</strong> (gan2) after a verb is the \"-ing\" of Cantonese: 食緊 (sik6 gan2) \"eating\", 睇緊 (tai2 gan2) \"watching\".",
           "bd": [
             {
               "c": "佢",
               "j": "keoi5",
-              "e": "she"
+              "e": "he / she"
             },
             {
-              "c": "戴住",
-              "j": "daai3 zyu6",
-              "e": "is wearing"
+              "c": "食",
+              "j": "sik6",
+              "e": "eat"
             },
             {
-              "c": "眼鏡",
-              "j": "ngaan5 geng2",
-              "e": "glasses"
+              "c": "緊",
+              "j": "gan2",
+              "e": "(currently)"
+            },
+            {
+              "c": "飯",
+              "j": "faan6",
+              "e": "rice"
+            }
+          ]
+        },
+        {
+          "sid": "tense-t1-s03",
+          "c": "我去過香港。",
+          "j": "ngo5 heoi3 gwo3 hoeng1 gong2.",
+          "e": "I have been to Hong Kong.",
+          "note": "<strong>過</strong> (gwo3) after a verb says you have done it at least once: 去過 (heoi3 gwo3) \"have been there\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "過",
+              "j": "gwo3",
+              "e": "(experienced)"
+            },
+            {
+              "c": "香港",
+              "j": "hoeng1 gong2",
+              "e": "Hong Kong"
             }
           ]
         },
@@ -307,21 +302,26 @@
           ]
         },
         {
-          "sid": "tense-t1-s10",
-          "c": "快啲嚟！",
-          "j": "faai3 di1 lai4!",
-          "e": "Come quickly!",
-          "note": "<strong>快啲</strong> (faai3 di1), \"a bit faster\", before a verb means \"hurry up and…\": 快啲嚟 (faai3 di1 lai4) \"come quickly\".",
+          "sid": "tense-t1-s06",
+          "c": "佢戴住眼鏡。",
+          "j": "keoi5 daai3 zyu6 ngaan5 geng2.",
+          "e": "She's wearing glasses.",
+          "note": "<strong>住</strong> (zyu6) after a verb marks a state that carries on: 戴住 (daai3 zyu6) \"wearing\" — the glasses stay on. Compare 緊 (gan2), for an action in progress.",
           "bd": [
             {
-              "c": "快啲",
-              "j": "faai3 di1",
-              "e": "quickly"
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
             },
             {
-              "c": "嚟",
-              "j": "lai4",
-              "e": "come"
+              "c": "戴住",
+              "j": "daai3 zyu6",
+              "e": "is wearing"
+            },
+            {
+              "c": "眼鏡",
+              "j": "ngaan5 geng2",
+              "e": "glasses"
             }
           ]
         }
@@ -427,19 +427,14 @@
             ]
           },
           {
-            "c": "我仲要等行李呀。",
-            "j": "ngo5 zung6 jiu3 dang2 hang4 lei5 aa3.",
-            "e": "I still have to wait for my luggage.",
+            "c": "我要等行李呀。",
+            "j": "ngo5 jiu3 dang2 hang4 lei5 aa3.",
+            "e": "I have to wait for my luggage.",
             "bd": [
               {
                 "c": "我",
                 "j": "ngo5",
                 "e": "I"
-              },
-              {
-                "c": "仲",
-                "j": "zung6",
-                "e": "still"
               },
               {
                 "c": "要",
@@ -487,9 +482,9 @@
             ]
           },
           {
-            "c": "唔會，啲行李已經出緊嚟。",
-            "j": "m4 wui5, di1 hang4 lei5 ji5 ging1 ceot1 gan2 lai4.",
-            "e": "No — the luggage is already coming out.",
+            "c": "唔會，行李出緊嚟喇。",
+            "j": "m4 wui5, hang4 lei5 ceot1 gan2 lai4 laa3.",
+            "e": "No — the luggage is coming out now.",
             "bd": [
               {
                 "c": "唔會",
@@ -497,26 +492,26 @@
                 "e": "it won't"
               },
               {
-                "c": "啲行李",
-                "j": "di1 hang4 lei5",
+                "c": "行李",
+                "j": "hang4 lei5",
                 "e": "the luggage"
-              },
-              {
-                "c": "已經",
-                "j": "ji5 ging1",
-                "e": "already"
               },
               {
                 "c": "出緊嚟",
                 "j": "ceot1 gan2 lai4",
                 "e": "is coming out"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
               }
             ]
           },
           {
             "u": true,
-            "c": "好，快啲出嚟呀！",
-            "j": "hou2, faai3 di1 ceot1 lai4 aa3!",
+            "c": "好，快啲出嚟啦！",
+            "j": "hou2, faai3 di1 ceot1 lai4 laa1!",
             "e": "OK — come out quick!",
             "bd": [
               {
@@ -535,9 +530,9 @@
                 "e": "come out"
               },
               {
-                "c": "呀",
-                "j": "aa3",
-                "e": "(friendly)"
+                "c": "啦",
+                "j": "laa1",
+                "e": "(friendly nudge)"
               }
             ]
           },

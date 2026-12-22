@@ -6,7 +6,7 @@
   },
   "rounds": {
     "1": {
-      "note": "Question words in Cantonese usually sit where the answer would go: 'who is going?' becomes 邊個去？ (bin1 go3 heoi3?) — literally 'who go?'. To form a yes/no question, add <strong>嗎</strong> (maa3) to the end of any statement. To ask 'why', put <strong>點解</strong> (dim2 gaai2) at the start. The particle <strong>呢</strong> (ne1) attaches to a noun or pronoun to mean 'and you?' / 'what about X?' — a tiny but very useful word for keeping conversation flowing.",
+      "note": "Question words in Cantonese usually sit where the answer would go: 'who is going?' becomes 邊個去？ (bin1 go3 heoi3?) — literally 'who go?'. To form a yes/no question, add <strong>嗎</strong> (maa3) to the end of any statement. To ask 'why', put <strong>點解</strong> (dim2 gaai2) at the start, or straight after the person. The particle <strong>呢</strong> (ne1) attaches to a noun or pronoun to mean 'and you?' / 'what about X?' — a tiny but very useful word for keeping conversation flowing.",
       "words": [
         {
           "id": "questions-001",
@@ -75,7 +75,7 @@
           "c": "你係邊個？",
           "j": "nei5 hai6 bin1 go3?",
           "e": "Who are you?",
-          "note": "邊個 (bin1 go3) is \"who\", literally \"which one\". It goes exactly where the answer would sit — 你係邊個？(nei5 hai6 bin1 go3?) \"you are who?\" — Cantonese doesn't move question words to the front like English.",
+          "note": "<strong>邊個</strong> (bin1 go3) \"who\" sits where the answer would go: \"you are who?\". Question words don't move to the front.",
           "bd": [
             {
               "c": "你",
@@ -95,12 +95,41 @@
           ]
         },
         {
-          "sid": "questions-t1-s02",
-          "c": "幾時走？",
-          "j": "gei2 si4 zau2?",
-          "e": "When are we leaving?",
-          "note": "幾時 (gei2 si4) is \"when\". Notice there's no word for \"we\" — Cantonese freely drops a subject that's obvious from context, so 幾時走？(gei2 si4 zau2?) is simply \"when leave?\".",
+          "sid": "questions-t1-s05",
+          "c": "呢個係乜嘢？",
+          "j": "ni1 go3 hai6 mat1 je5?",
+          "e": "What's this?",
+          "note": "<strong>乜嘢</strong> (mat1 je5) is \"what\". Day to day it is often cut to 咩 (me1): 呢個係咩？ (ni1 go3 hai6 me1?).",
           "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this"
+            },
+            {
+              "c": "係",
+              "j": "hai6",
+              "e": "is"
+            },
+            {
+              "c": "乜嘢",
+              "j": "mat1 je5",
+              "e": "what"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s02",
+          "c": "我哋幾時走？",
+          "j": "ngo5 dei6 gei2 si4 zau2?",
+          "e": "When are we leaving?",
+          "note": "<strong>幾時</strong> (gei2 si4) is \"when\". It goes after the person, not at the front: \"we when leave?\".",
+          "bd": [
+            {
+              "c": "我哋",
+              "j": "ngo5 dei6",
+              "e": "we"
+            },
             {
               "c": "幾時",
               "j": "gei2 si4",
@@ -114,12 +143,36 @@
           ]
         },
         {
+          "sid": "questions-t1-s07",
+          "c": "幾多錢？",
+          "j": "gei2 do1 cin2?",
+          "e": "How much is it?",
+          "note": "<strong>幾多</strong> (gei2 do1) is \"how much\" or \"how many\". 幾多錢？ (gei2 do1 cin2?) asks a price; you'll also hear the shorter 幾錢？ (gei2 cin2?).",
+          "bd": [
+            {
+              "c": "幾多",
+              "j": "gei2 do1",
+              "e": "how much"
+            },
+            {
+              "c": "錢",
+              "j": "cin2",
+              "e": "money"
+            }
+          ]
+        },
+        {
           "sid": "questions-t1-s03",
-          "c": "點解唔嚟？",
-          "j": "dim2 gaai2 m4 lai4?",
+          "c": "你點解唔嚟？",
+          "j": "nei5 dim2 gaai2 m4 lai4?",
           "e": "Why aren't you coming?",
           "note": "點解 (dim2 gaai2) is \"why\", literally \"how to explain\". 唔嚟 (m4 lai4) is \"not come\" — 唔 (m4) negates the verb 嚟 (lai4) \"come\".",
           "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
             {
               "c": "點解",
               "j": "dim2 gaai2",
@@ -142,7 +195,7 @@
           "c": "你住喺邊度？",
           "j": "nei5 zyu6 hai2 bin1 dou6?",
           "e": "Where do you live?",
-          "note": "Don't confuse 喺 (hai2) with 係 (hai6). 喺 (hai2) means \"at / in / located at\" — 住喺 (zyu6 hai2) \"live at\" — while 係 (hai6) means \"to be / is\". They sound close but do completely different jobs. 邊度 (bin1 dou6) \"where\" sits at the end.",
+          "note": "<strong>喺</strong> (hai2) is \"at\" or \"in\"; 係 (hai6) is \"is\". They sound close but do different jobs.",
           "bd": [
             {
               "c": "你",
@@ -163,73 +216,6 @@
               "c": "邊度",
               "j": "bin1 dou6",
               "e": "where"
-            }
-          ]
-        },
-        {
-          "sid": "questions-t1-s05",
-          "c": "呢個係乜嘢？",
-          "j": "ni1 go3 hai6 mat1 je5?",
-          "e": "What's this?",
-          "note": "<strong>乜嘢</strong> (mat1 je5) is \"what\". Day to day it is often cut to 咩 (me1): 呢個係咩？ (ni1 go3 hai6 me1?). Like every question word, it sits where the answer would go.",
-          "bd": [
-            {
-              "c": "呢個",
-              "j": "ni1 go3",
-              "e": "this"
-            },
-            {
-              "c": "係",
-              "j": "hai6",
-              "e": "is"
-            },
-            {
-              "c": "乜嘢",
-              "j": "mat1 je5",
-              "e": "what"
-            }
-          ]
-        },
-        {
-          "sid": "questions-t1-s06",
-          "c": "點樣去機場？",
-          "j": "dim2 joeng2 heoi3 gei1 coeng4?",
-          "e": "How do I get to the airport?",
-          "note": "<strong>點樣</strong> (dim2 joeng2) is \"how\". It comes before the verb: 點樣去 (dim2 joeng2 heoi3) \"how to get to\".",
-          "bd": [
-            {
-              "c": "點樣",
-              "j": "dim2 joeng2",
-              "e": "how"
-            },
-            {
-              "c": "去",
-              "j": "heoi3",
-              "e": "go to"
-            },
-            {
-              "c": "機場",
-              "j": "gei1 coeng4",
-              "e": "the airport"
-            }
-          ]
-        },
-        {
-          "sid": "questions-t1-s07",
-          "c": "幾多錢？",
-          "j": "gei2 do1 cin2?",
-          "e": "How much is it?",
-          "note": "<strong>幾多</strong> (gei2 do1) is \"how much\" or \"how many\". 幾多錢？ (gei2 do1 cin2?) asks a price; you'll also hear the shorter 幾錢？ (gei2 cin2?).",
-          "bd": [
-            {
-              "c": "幾多",
-              "j": "gei2 do1",
-              "e": "how much"
-            },
-            {
-              "c": "錢",
-              "j": "cin2",
-              "e": "money"
             }
           ]
         },
@@ -259,6 +245,30 @@
               "c": "嗎",
               "j": "maa3",
               "e": "(yes/no question)"
+            }
+          ]
+        },
+        {
+          "sid": "questions-t1-s06",
+          "c": "點樣去機場？",
+          "j": "dim2 joeng2 heoi3 gei1 coeng4?",
+          "e": "How do I get to the airport?",
+          "note": "<strong>點樣</strong> (dim2 joeng2) is \"how\". It comes before the verb: 點樣去 (dim2 joeng2 heoi3) \"how to get to\".",
+          "bd": [
+            {
+              "c": "點樣",
+              "j": "dim2 joeng2",
+              "e": "how"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go to"
+            },
+            {
+              "c": "機場",
+              "j": "gei1 coeng4",
+              "e": "the airport"
             }
           ]
         },
@@ -435,15 +445,10 @@
           },
           {
             "u": true,
-            "c": "而家十點喇！佢喺邊度呀？",
-            "j": "ji4 gaa1 sap6 dim2 laa3! keoi5 hai2 bin1 dou6 aa3?",
-            "e": "It's ten now! Where is he?",
+            "c": "十點喇！佢喺邊度呀？",
+            "j": "sap6 dim2 laa3! keoi5 hai2 bin1 dou6 aa3?",
+            "e": "It's ten! Where is he?",
             "bd": [
-              {
-                "c": "而家",
-                "j": "ji4 gaa1",
-                "e": "now"
-              },
               {
                 "c": "十點",
                 "j": "sap6 dim2",
@@ -477,67 +482,67 @@
             ]
           },
           {
-            "c": "去咗睇戲，唔知邊間戲院。",
-            "j": "heoi3 zo2 tai2 hei3, m4 zi1 bin1 gaan1 hei3 jyun2.",
-            "e": "He's gone to a film — I don't know which cinema.",
+            "c": "佢冇講去邊呀。",
+            "j": "keoi5 mou5 gong2 heoi3 bin1 aa3.",
+            "e": "He didn't say where he was going.",
             "bd": [
-              {
-                "c": "去咗",
-                "j": "heoi3 zo2",
-                "e": "has gone"
-              },
-              {
-                "c": "睇戲",
-                "j": "tai2 hei3",
-                "e": "to see a film"
-              },
-              {
-                "c": "唔知",
-                "j": "m4 zi1",
-                "e": "don't know"
-              },
-              {
-                "c": "邊",
-                "j": "bin1",
-                "e": "which"
-              },
-              {
-                "c": "間",
-                "j": "gaan1",
-                "e": "(classifier)"
-              },
-              {
-                "c": "戲院",
-                "j": "hei3 jyun2",
-                "e": "cinema"
-              }
-            ]
-          },
-          {
-            "u": true,
-            "c": "點解佢唔聽電話呀？",
-            "j": "dim2 gaai2 keoi5 m4 teng1 din6 waa2 aa3?",
-            "e": "Why isn't he answering his phone?",
-            "bd": [
-              {
-                "c": "點解",
-                "j": "dim2 gaai2",
-                "e": "why"
-              },
               {
                 "c": "佢",
                 "j": "keoi5",
                 "e": "he"
               },
               {
-                "c": "唔聽",
-                "j": "m4 teng1",
-                "e": "isn't answering"
+                "c": "冇",
+                "j": "mou5",
+                "e": "didn't"
               },
               {
-                "c": "電話",
-                "j": "din6 waa2",
-                "e": "the phone"
+                "c": "講",
+                "j": "gong2",
+                "e": "say"
+              },
+              {
+                "c": "去",
+                "j": "heoi3",
+                "e": "go"
+              },
+              {
+                "c": "邊",
+                "j": "bin1",
+                "e": "where"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(you see)"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "佢點解冇打電話呀？",
+            "j": "keoi5 dim2 gaai2 mou5 daa2 din6 waa2 aa3?",
+            "e": "Why hasn't he phoned?",
+            "bd": [
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "he"
+              },
+              {
+                "c": "點解",
+                "j": "dim2 gaai2",
+                "e": "why"
+              },
+              {
+                "c": "冇",
+                "j": "mou5",
+                "e": "hasn't"
+              },
+              {
+                "c": "打電話",
+                "j": "daa2 din6 waa2",
+                "e": "phoned"
               },
               {
                 "c": "呀",
@@ -547,14 +552,14 @@
             ]
           },
           {
-            "c": "唔使驚，佢返嚟喇！",
-            "j": "m4 sai2 geng1, keoi5 faan1 lai4 laa3!",
-            "e": "Don't worry — he's back!",
+            "c": "你睇，佢返嚟喇！",
+            "j": "nei5 tai2, keoi5 faan1 lai4 laa3!",
+            "e": "Look, he's back!",
             "bd": [
               {
-                "c": "唔使驚",
-                "j": "m4 sai2 geng1",
-                "e": "don't worry"
+                "c": "你睇",
+                "j": "nei5 tai2",
+                "e": "look"
               },
               {
                 "c": "佢",

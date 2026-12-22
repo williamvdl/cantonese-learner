@@ -1,0 +1,97 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Greetings
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+Lesson words: 你好 (nei5 hou2) Hello; 早晨 (zou2 san4) Good morning; 晚上好 (maan5 soeng6 hou2) Good evening; 再見 (zoi3 gin3) Goodbye; 唔該 (m4 goi1) Thank you / Excuse me; 多謝 (do1 ze6) Thank you (for a gift); 唔緊要 (m4 gan2 jiu3) It's OK / Never mind; 對唔住 (deoi3 m4 zyu6) Sorry; 係 (hai6) Yes; 唔係 (m4 hai6) No; 呀 (aa3) (friendly ending)
+
+
+Sentences (each stands alone; what each one has to do):
+G-S6. Ask whether something is so.
+
+## Lesson: Everyday Verbs
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+Lesson words: 有 (jau5) Have / There is; 冇 (mou5) Not have / There isn't; 去 (heoi3) Go; 嚟 (lai4) Come; 食 (sik6) Eat; 飲 (jam2) Drink; 睇 (tai2) Look at / Watch / Read; 做 (zou6) Do / Make; 返 (faan1) Go back (home, to work); 坐 (co5) Sit; 行 (haang4) Walk; 瞓覺 (fan3 gaau3) Sleep / Go to bed
+
+
+Sentences (each stands alone; what each one has to do):
+V-S7. Invite a friend to join you and take a seat.
+
+## Lesson: Numbers
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+Lesson words: 零 (ling4) Zero; 一 (jat1) One; 二 (ji6) Two; 兩 (loeng5) Two (of something); 三 (saam1) Three; 四 (sei3) Four; 五 (ng5) Five; 六 (luk6) Six; 七 (cat1) Seven; 八 (baat3) Eight; 九 (gau2) Nine; 十 (sap6) Ten; 個 (go3) (counts people or things)
+Scene for the chat — Who: You and a colleague. Where: At the office. The learner wants: To give her your phone number. Hitch: She gets the second half wrong. Ending: She has it right, and tries it to be sure.
+
+Sentences (each stands alone; what each one has to do):
+N-S1. Say that he has five friends.
+N-S2. Ask if four of them is all right.
+N-S3. At a hotel desk, ask politely for 608.
+N-S4. Say that one plus two is three.
+N-S5. Say that this one is eight dollars.
+N-S6. Say that he is nine years old.
+N-S7. Say you have three apples.
+N-S8. Say that there are ten of you, yourself included.
+N-S9. Say that you're all going at seven o'clock.
+N-S10. Say you have two kids.
+
+Chat (in order; speaker in brackets; what each line has to do):
+N-C1. [Colleague] She asks for your phone number.
+N-C2. [You] You give it: 9468 0732.
+N-C3. [Colleague] She checks the second half with you, wrongly: 0132?
+N-C4. [You] You say no, it's 0732.
+N-C5. [Colleague] She says OK, she'll call you to check it.
+N-C6. [You] Your phone rings: you tell her it works.
+
+## Lesson: Useful Phrases
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+Lesson words: 你叫咩名？ (nei5 giu3 me1 meng2) What is your name?; 我叫… (ngo5 giu3) My name is…; 你好嗎？ (nei5 hou2 maa3) How are you?; 我好好 (ngo5 hou2 hou2) I am very well; 幾錢？ (gei2 cin2) How much?; 喺邊度？ (hai2 bin1 dou6) Where is it?; 我唔明 (ngo5 m4 ming4) I don't understand; 請講慢啲 (cing2 gong2 maan6 di1) Please speak slowly; 洗手間喺邊？ (sai2 sau2 gaan1 hai2 bin1) Where is the bathroom?; 我要呢個 (ngo5 jiu3 ni1 go3) I want this one; 唔好意思 (m4 hou2 ji3 si1) Sorry / Excuse me
+Scene for the chat — Who: You and Mrs Chan, who runs the bakery near your flat. Where: At the counter, in the morning. The learner wants: To buy the one you're pointing at. Hitch: She gives you two prices, for one and for three, and you don't understand. Ending: She says it again, more simply.
+
+Sentences (each stands alone; what each one has to do):
+U-S1. In the morning, greet someone and ask how they are.
+U-S2. Answer that you're very well, with thanks.
+U-S3. Ask how much this one is.
+U-S4. Say you want this one, politely.
+U-S5. Someone asks you for a thing: tell them, with a light apology, that you have none.
+U-S6. Say you don't understand, and ask the person to speak slowly.
+U-S7. Politely ask a stranger where the bathroom is.
+U-S8. Say hello, and tell someone your name: Ming.
+U-S9. Politely ask someone's name.
+
+Chat (in order; speaker in brackets; what each line has to do):
+U-C1. [You] You wish Mrs Chan good morning and ask how she is.
+U-C2. [Baker] She says she's very well, and asks what you want.
+U-C3. [You] You say you want this one, and ask how much it is.
+U-C4. [Baker] She gives two prices: one is five dollars, three are ten.
+U-C5. [You] You apologise: you don't understand.
+U-C6. [Baker] She points at yours and gives its price: five dollars.
+
+## Review chat: First Words checkpoint
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+It reviews the lessons Greetings, Me, You & Them, Everyday Verbs, Yes/No & Politeness, Numbers, Useful Phrases. Their words: 你好 (nei5 hou2) Hello; 早晨 (zou2 san4) Good morning; 晚上好 (maan5 soeng6 hou2) Good evening; 再見 (zoi3 gin3) Goodbye; 唔該 (m4 goi1) Thank you / Excuse me; 多謝 (do1 ze6) Thank you (for a gift); 唔緊要 (m4 gan2 jiu3) It's OK / Never mind; 對唔住 (deoi3 m4 zyu6) Sorry; 係 (hai6) Yes; 唔係 (m4 hai6) No; 呀 (aa3) (friendly ending); 我 (ngo5) I / me; 你 (nei5) you; 佢 (keoi5) he / she / it; 我哋 (ngo5 dei6) we / us; 你哋 (nei5 dei6) you (more than one); 佢哋 (keoi5 dei6) they / them; 我嘅 (ngo5 ge3) my / mine; 你嘅 (nei5 ge3) your / yours; 佢嘅 (keoi5 ge3) his / hers; 哋 (dei6) plural marker (more than one); 嘅 (ge3) possessive marker (like 's); 係 (hai6) to be (is / am / are); 朋友 (pang4 jau5) friend; 呢個 (ni1 go3) this one; 有 (jau5) Have / There is; 冇 (mou5) Not have / There isn't; 去 (heoi3) Go; 嚟 (lai4) Come; 食 (sik6) Eat; 飲 (jam2) Drink; 睇 (tai2) Look at / Watch / Read; 做 (zou6) Do / Make; 返 (faan1) Go back (home, to work); 坐 (co5) Sit; 行 (haang4) Walk; 瞓覺 (fan3 gaau3) Sleep / Go to bed; 係 (hai6) Yes / It is; 唔係 (m4 hai6) No / It isn't; 好 (hou2) OK / Good; 唔好 (m4 hou2) No / Not good; 得 (dak1) OK / Can do; 唔得 (m4 dak1) Not OK / Can't; 唔該 (m4 goi1) Please / Excuse me; 多謝 (do1 ze6) Thank you (gift); 請 (cing2) Please (formal); 歡迎 (fun1 jing4) Welcome; 冇問題 (mou5 man6 tai4) No problem; 零 (ling4) Zero; 一 (jat1) One; 二 (ji6) Two; 兩 (loeng5) Two (of something); 三 (saam1) Three; 四 (sei3) Four; 五 (ng5) Five; 六 (luk6) Six; 七 (cat1) Seven; 八 (baat3) Eight; 九 (gau2) Nine; 十 (sap6) Ten; 個 (go3) (counts people or things); 你叫咩名？ (nei5 giu3 me1 meng2) What is your name?; 我叫… (ngo5 giu3) My name is…; 你好嗎？ (nei5 hou2 maa3) How are you?; 我好好 (ngo5 hou2 hou2) I am very well; 幾錢？ (gei2 cin2) How much?; 喺邊度？ (hai2 bin1 dou6) Where is it?; 我唔明 (ngo5 m4 ming4) I don't understand; 請講慢啲 (cing2 gong2 maan6 di1) Please speak slowly; 洗手間喺邊？ (sai2 sau2 gaan1 hai2 bin1) Where is the bathroom?; 我要呢個 (ngo5 jiu3 ni1 go3) I want this one; 唔好意思 (m4 hou2 ji3 si1) Sorry / Excuse me
+Scene for the chat — Who: You and your neighbour, the one you met in the lift. Where: At her flat, one evening; she has asked you over. The learner wants: To be a good guest: greet her, and give her something. Hitch: She offers you tea, but there isn't any left. Ending: You say that's fine; she gives you something to eat that she made, and you ask for two.
+
+Chat (in order; speaker in brackets; what each line has to do):
+K-C1. [Neighbour] She welcomes you warmly and invites you to sit.
+K-C2. [You] You say hello and hand her something: this is for her.
+K-C3. [Neighbour] She thanks you, and asks if you'd like tea.
+K-C4. [You] You accept, politely.
+K-C5. [Neighbour] She finds there's no tea left, and apologises.
+K-C6. [You] You tell her it doesn't matter.
+K-C7. [Neighbour] She offers you this to eat, and says she made it.
+K-C8. [You] You say it's delicious, and ask for two.
+
+## How to answer
+
+Answer every numbered line (41 in all), in order — sentences and chat lines alike. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

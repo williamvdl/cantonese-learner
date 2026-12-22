@@ -22,7 +22,7 @@ reviewers see the words of the lessons its stage reviews. In the draft it goes
 in `CHECKPOINTS`, beside `DRAFT` (`tools/content-batch/README.md`). First done
 for batch P1, 2026-12-18.
 
-Last updated: 2026-12-22 · sw.js at v183
+Last updated: 2026-12-22 · sw.js at v184
 
 > **Status: CONFIRMED by William, 2026-11-14.** This is the process for all
 > content from here on; he expects it to change in small ways as it is used,
@@ -99,6 +99,11 @@ is read the same way: name a thing as the chat names it — Shopping's card said
 "an electric fan", and so did both models. The rarer case, one in 23: avoid the
 English word whose obvious translation is the line's own word ("says it has
 not come yet", not "says it has not been *delivered*"). §6 has why.
+*Three habits from the retrofit batches:* when a chat is a lesson word short,
+change the scene card, not a line (batch 6's karaoke chat took two rebuilds to
+learn it); fix in the card any detail the chat turns on, such as left or right
+(batch 4's two reviewers built the mirror image); and end a chat question on a
+particle unless it is meant to sound curt (batch 7).
 *Two aids* (`tools/content-batch/README.md`): `verify.py --purposes` lists,
 beside each line's English, the purpose's words the English lacks, and the
 card's goal, hitch and ending words no chat line has — read each and ask "does
@@ -113,7 +118,7 @@ read the **Lesson rules** table and the tier's shape table for the lesson, and
 Check every line against the house list. **Rebuild `data/char-jyutping.json`
 here too** (`build-char-jyutping.js`) before `jyutping-check.js` — new content
 can change a character's default reading, and at v170 that surfaced only at
-release. Fix everything before going on — a reviewer's attention is not spent
+release. Read every failure line, not only the count. Fix everything before going on — a reviewer's attention is not spent
 on what a script can find.
 
 ### Independent AI review
@@ -137,7 +142,8 @@ review document and the log — including the ones that look wrong.
 
 **8. Settle the flags — once.** *(Author)* By the rule in §4. Record before and
 after for every line changed. **No second round:** revised lines are not sent
-back for another AI review. Looping until the reviewer stops flagging produces
+back for another AI review, except a line the author had to word because no
+reviewer's version fitted; that gets one read, in its chat (batches 3 and P4). Looping until the reviewer stops flagging produces
 a draft that satisfies the reviewer, which is not the same as a good one.
 
 ### Approval and release
@@ -180,6 +186,13 @@ passes. In practice the author session starts a separate reviewer agent for
 each pass and hands it the packet as a file in a folder of its own. That
 independence is real — pass A cannot be led by a draft it has never seen.
 
+**Check it, don't assume it** *(since P4, 2026-12-22).* In P4's follow-up read,
+three of four reviewer agents said the authoring chat had been carried into their
+context, drafts and all. So each reviewer is told to say, before its first
+answer, whether it can already see any of the packet's lines. If it can, its
+answers are logged as not blind, and its agreement is not counted as one. ChatGPT's
+pass is the one that is sure to be blind.
+
 It is **not** independence of judgement. The reviewer is the same kind of model
 as the author and shares its blind spots about Cantonese. So the passes lean on
 what a model does reliably — translating, comparing two English sentences,
@@ -214,6 +227,10 @@ draft's phrasing, and it agreed on 41 lines of 57.
 *Comparing (author, step 7):* a draft line **agrees** if it matches either
 version once punctuation and a sentence-final particle are set aside. Anything
 else is a **phrasing flag**, carrying the reviewer's nearest version.
+**Two things `compare.py` does not compare, so read them by hand:** the final
+particles of any lesson that teaches them, against the spoken corpus as well as
+the two passes, and the readings. In P4, three odd endings and one wrong reading
+had been in the app since earlier batches, because the script passes over both.
 
 **Pass A2 — Say it yourself, on a second model.** *On trial since batch 2.*
 *Packet:* pass A's packet, unchanged, with a short section at the end fixing
@@ -425,6 +442,12 @@ by ear.
   to 0 in the spoken corpus, and William chose it by ear, calling it a coin flip.
   *2026-12-08, batch 8: pass A, A2 and pass B; the Tense word `tense-009`, Tense
   9, Tense chat 2 and three drill entries changed at v179.*
+- **係囉 (hai6 lo1) for "exactly", and 梗係啦 (gang2 hai6 laa1) for "of course" — not
+  梗係囉 (gang2 hai6 lo1).** The spoken corpus has 係囉 (hai6 lo1) 299 times, 梗係啦
+  (gang2 hai6 laa1) 18 and 梗係囉 (gang2 hai6 lo1) none. *2026-12-22, batch P4: pass A, A2
+  and the corpus; Sentence Particles' line for 囉 (lo1) changed at v184.*
+- **嘩 (waa3) "wow", not waa1.** All 239 in the spoken corpus, and passes A and A2.
+  *2026-12-22, batch P4: two chats corrected at v184.*
 
 ---
 

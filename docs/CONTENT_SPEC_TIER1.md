@@ -5,7 +5,7 @@ Read this before authoring a new topic or retrofitting an existing tier-1
 lesson. `CONTENT.md` records what exists and what is planned; this file records
 how to build one. Its sibling is `CONTENT_SPEC_TIER2.md`.*
 
-Last updated: 2026-12-22 · sw.js at v183
+Last updated: 2026-12-22 · sw.js at v184
 
 > **Status: APPROVED by William, 2026-11-12.** Tier 1 had never had a written
 > spec — CONTENT.md §3 only described what was built. This is the first one,
@@ -167,7 +167,7 @@ drift. Everything else in this file is the part that is particular to tier 1.
       and no lesson opens on a hard one. Audio is filed by sentence ID, so
       reordering needs no new audio.
     - **What stage 1 teaches comes back** by the end of stage 3, in a later lesson or
-      a checkpoint chat. At v183, 20 of its 68 words do not.
+      a checkpoint chat. At v184, 15 of its 72 words do not (20 of 68 at v183).
 
     **Two small words are taught early for this,** from v184 (William, 2026-12-22): 呀 (aa3) in
     Greetings and 個 (go3) in Numbers, because nearly every early line leans on them.
@@ -202,8 +202,8 @@ drift. Everything else in this file is the part that is particular to tier 1.
     be carried by a sentence instead of the chat. **Enforced since v181**,
     the path release that made the new stages: `content-report.js --check`
     holds each lesson in them to its shares, and since 2026-12-22 each line to its
-    new words, with what is still over on a ratchet, `RAMP_PENDING`, until the
-    path's P4 (v184). CONTENT.md §3 states how the count works.
+    new words. What was over sat on a ratchet, `RAMP_PENDING`, until the path's P4
+    emptied it at v184. CONTENT.md §3 states how the count works.
 
 ---
 

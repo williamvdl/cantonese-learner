@@ -80,6 +80,7 @@ House list (already ruled on by a native speaker):
 House convention (set by the course owner):
 - A particular thing someone owns takes a classifier for "my"/"your", not 嘅: 我間房, 你個銀包, 我部電話. 嘅 stays right for a relationship after 係 (佢係我嘅朋友), something abstract (我嘅興趣), "mine" with no noun (呢個係我嘅), and set phrases (多謝你嘅邀請).
 - "Bored" is 悶, not 無聊 (which can be heard as "silly" or "boring" about yourself).
+- "Exactly" is 係囉 and "of course" is 梗係啦, not 梗係囉. 嘩 "wow" is read waa3.
 
 Codes:
 W  A written-Chinese or Mandarin-style word where speech uses another
@@ -112,6 +113,8 @@ for k, D in DRAFT.items():
     rwp = {v[0]['c']: v[0]['p'] for v in D['rewrite'].values()}
     for i, s in enumerate(r['sentences'], 1):
         status = 'new' if s['c'] in newp else 'rewritten' if s['c'] in rwp else 'kept'
+        # `only`: a finished lesson where a line or two changed sends just those (P4, 2026-12-22).
+        if D.get('only') and status == 'kept': continue
         p = newp.get(s['c']) or rwp.get(s['c']) or D['keepP'][s['sid']]     # every kept line needs a purpose too
         items.append(dict(id=f"{D['pre']}-S{i}", lesson=k, kind='sent', status=status, sp=None, c=s['c'], j=s['j'], e=s['e'], p=p, sid=s['sid']))
     # A lesson whose chat is kept and not re-reviewed has no `chat` in the draft (P2's Days &
@@ -171,14 +174,15 @@ def wl(k): return '; '.join(f"{w['c']} ({w['j']}) {w['e']}" for w in words[k])
 A, B, C = [], [], []
 for k, D in DRAFT.items():
     it = [x for x in items if x['lesson'] == k]
+    if not it: continue          # an `only` lesson whose notes alone changed has nothing to review
     S = [x for x in it if x['kind'] == 'sent']; H = [x for x in it if x['kind'] == 'chat']
-    A.append(f"## Lesson: {D['name']}\n{level(k)}\nLesson words: {wl(k)}\n{card(k)}\n\n"
-             "Sentences (each stands alone; what each one has to do):\n" + '\n'.join(f"{x['id']}. {x['p']}" for x in S) +
+    A.append(f"## Lesson: {D['name']}\n{level(k)}\nLesson words: {wl(k)}\n{card(k)}\n\n" +
+             ("Sentences (each stands alone; what each one has to do):\n" + '\n'.join(f"{x['id']}. {x['p']}" for x in S) if S else '') +
              ("\n\nChat (in order; speaker in brackets; what each line has to do):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['p']}" for x in H) if H else ''))
-    B.append(f"## Set {D['pre']}\nSentences (each stands alone):\n" + '\n'.join(f"{x['id']}. {x['c']}" for x in S) +
+    B.append(f"## Set {D['pre']}\n" + ("Sentences (each stands alone):\n" + '\n'.join(f"{x['id']}. {x['c']}" for x in S) if S else '') +
              ("\n\nA conversation (in order; speaker in brackets):\n" + '\n'.join(f"{x['id']}. [{'B' if x['sp'] == 'You' else 'A'}] {x['c']}" for x in H) if H else ''))
-    C.append(f"## Lesson: {D['name']}{mark(k)}\nLesson words: {wl(k)}\n{card(k)}\n\nSentences (each stands alone):\n" +
-             '\n'.join(f"{x['id']}. {x['c']} ({x['j']}) — \"{x['e']}\"" for x in S) +
+    C.append(f"## Lesson: {D['name']}{mark(k)}\nLesson words: {wl(k)}\n{card(k)}\n\n" + ("Sentences (each stands alone):\n" +
+             '\n'.join(f"{x['id']}. {x['c']} ({x['j']}) — \"{x['e']}\"" for x in S) if S else '') +
              ("\n\nChat (in order):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['c']} ({x['j']}) — \"{x['e']}\"" for x in H) if H else ''))
 for cpid, Q in CPS.items():   # Q, not C: C is pass C's packet
     H = [x for x in items if x['lesson'] == cpid]

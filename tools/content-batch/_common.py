@@ -135,6 +135,14 @@ def draft_purposes(repo, key, D, rnd='1'):
     an existing sentence is one the draft names in keepP or rewrite, so lines from an older
     injection are never mistaken for kept ones. (A kept line missing from keepP is caught by
     packets.py, which stops on it.)"""
+    if D.get('order'):   # the order names every sentence, so it gives the ids outright
+        out = []
+        for i, x in enumerate(D['order'], 1):
+            p = (D['new'][int(x[3:]) - 1]['p'] if x.startswith('new') else
+                 D['rewrite'][x][0]['p'] if x in D['rewrite'] else D['keepP'].get(x))
+            if p: out.append((f"{D['pre']}-S{i}", p))
+            elif not D.get('only'): raise SystemExit(f'{key}: kept sentence {x} has no purpose in keepP')
+        return out + [(f"{D['pre']}-C{i}", l['p']) for i, l in enumerate(D.get('chat', []), 1)]
     known = set(D['keepP']) | set(D['rewrite'])
     old = [s for s in read_topic(repo, key)[1]['rounds'][rnd]['sentences'] if s.get('sid') in known]
     out = []

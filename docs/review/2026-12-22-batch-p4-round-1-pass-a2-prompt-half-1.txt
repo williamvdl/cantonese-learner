@@ -1,0 +1,67 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: Me, You & Them
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+Lesson words: 我 (ngo5) I / me; 你 (nei5) you; 佢 (keoi5) he / she / it; 我哋 (ngo5 dei6) we / us; 你哋 (nei5 dei6) you (more than one); 佢哋 (keoi5 dei6) they / them; 我嘅 (ngo5 ge3) my / mine; 你嘅 (nei5 ge3) your / yours; 佢嘅 (keoi5 ge3) his / hers; 哋 (dei6) plural marker (more than one); 嘅 (ge3) possessive marker (like 's); 係 (hai6) to be (is / am / are); 朋友 (pang4 jau5) friend; 呢個 (ni1 go3) this one
+Scene for the chat — Who: You and a friend. Where: At a café, after lunch with two other friends, who have just left. The learner wants: To find out whose bag is on the chair. Hitch: It isn't yours or hers. Ending: It's the other two's, and you call out to them that it's theirs.
+
+Sentences (each stands alone; what each one has to do):
+P-S1. Say that the two of you are friends.
+P-S2. Tell the listener that he, the listener, is your friend.
+P-S3. Say that he is your friend.
+P-S4. Say that this one belongs to you, the speaker.
+P-S5. Tell the listener that this one belongs to him, the listener.
+P-S6. Say that this one belongs to him — a man you're both talking about.
+P-S7. Say that they are your friends.
+P-S8. Tell the listener that they are friends of his, the listener's.
+P-S9. Say that you are Ming.
+P-S10. Say hello to several people at once.
+
+Chat (in order; speaker in brackets; what each line has to do):
+P-C1. [Friend] She asks if this bag is yours.
+P-C2. [You] You say no, and ask if it's hers.
+P-C3. [Friend] She says it's not hers either.
+P-C4. [You] You ask if it's theirs — the other two's.
+P-C5. [Friend] She realises you're right: it's theirs.
+P-C6. [You] You call out to the two of them that this one is theirs.
+
+## Lesson: Yes/No & Politeness
+Level: beginner (the first tier of a Cantonese course). This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about 6 syllables, or 8 for the other speaker in the chat, with very common words.
+Lesson words: 係 (hai6) Yes / It is; 唔係 (m4 hai6) No / It isn't; 好 (hou2) OK / Good; 唔好 (m4 hou2) No / Not good; 得 (dak1) OK / Can do; 唔得 (m4 dak1) Not OK / Can't; 唔該 (m4 goi1) Please / Excuse me; 多謝 (do1 ze6) Thank you (gift); 請 (cing2) Please (formal); 歡迎 (fun1 jing4) Welcome; 冇問題 (mou5 man6 tai4) No problem
+Scene for the chat — Who: You and an older woman you don't know. Where: On a crowded bus. The learner wants: For her to have your seat. Hitch: She won't take it at first. Ending: You reassure her, and she takes it and thanks you.
+
+Sentences (each stands alone; what each one has to do):
+Y-S1. Answer yes: that's you.
+Y-S2. Answer no: that's not you.
+Y-S3. Politely invite someone to sit down.
+Y-S4. Welcome someone who has come to see you.
+Y-S5. Thank several people for coming.
+Y-S6. Agree happily to go.
+Y-S7. Accept something you're offered, politely.
+Y-S8. Agree to what someone asks: it's no trouble.
+Y-S9. Turn down what someone asks, with an apology.
+Y-S10. Tell a friend not to be late.
+
+Chat (in order; speaker in brackets; what each line has to do):
+Y-C1. [You] You politely offer her your seat.
+Y-C2. [Woman] She turns it down, and thanks you.
+Y-C3. [You] You say it's fine, and tell her to sit.
+Y-C4. [Woman] She asks if that's all right.
+Y-C5. [You] You tell her yes, it's no trouble at all.
+Y-C6. [Woman] She accepts, and thanks you very much.
+
+## How to answer
+
+Answer every numbered line (32 in all), in order — sentences and chat lines alike. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

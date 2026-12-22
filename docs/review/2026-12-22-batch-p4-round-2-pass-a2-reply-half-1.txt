@@ -1,0 +1,36 @@
+Q-S1 | 你係邊個？ | nei5 hai6 bin1 go3 | | 
+Q-S2 | 呢個係乜嘢？ | ni1 go3 hai6 mat1 je5 | 呢個係咩？ | ni1 go3 hai6 me1
+Q-S3 | 我哋幾時走？ | ngo5 dei6 gei2 si4 zau2 | 我哋幾時出發？ | ngo5 dei6 gei2 si4 ceot1 faat3
+Q-S4 | 呢個幾多錢？ | ni1 go3 gei2 do1 cin2 | 要幾多錢？ | jiu3 gei2 do1 cin2
+Q-S5 | 你點解唔嚟？ | nei5 dim2 gaai2 m4 lai4 | 你點解唔過嚟？ | nei5 dim2 gaai2 m4 gwo3 lai4
+Q-S6 | 你住喺邊度？ | nei5 zyu6 hai2 bin1 dou6 | 你住邊度？ | nei5 zyu6 bin1 dou6
+Q-S7 | 你得唔得閒呀？ | nei5 dak1 m4 dak1 haan4 aa3 | 你有冇時間呀？ | nei5 jau5 mou5 si4 gaan3 aa3
+Q-S8 | 點樣去機場？ | dim2 joeng2 heoi3 gei1 coeng4 | 去機場點去？ | heoi3 gei1 coeng4 dim2 heoi3
+Q-S9 | 我部電話呢？ | ngo5 bou6 din6 waa2 ne1 | 我電話去咗邊？ | ngo5 din6 waa2 heoi3 zo2 bin1
+Q-S10 | 你搭邊架巴士？ | nei5 daap3 bin1 gaa3 baa1 si2 | 你坐邊架巴士？ | nei5 co5 bin1 gaa3 baa1 si2
+Q-C1 | 個仔喺邊呀？ | go3 zai2 hai2 bin1 aa3 | 個仔呢？ | go3 zai2 ne1
+Q-C2 | 佢仲未返嚟呀。 | keoi5 zung6 mei6 faan1 lai4 aa3 | 佢仲未返呀。 | keoi5 zung6 mei6 faan1 aa3
+Q-C3 | 佢話幾時返？ | keoi5 waa6 gei2 si4 faan1 | 佢話幾時返嚟？ | keoi5 waa6 gei2 si4 faan1 lai4
+Q-C4 | 佢話九點返。 | keoi5 waa6 gau2 dim2 faan1 | 佢話九點返嚟。 | keoi5 waa6 gau2 dim2 faan1 lai4
+Q-C5 | 而家十點喇，佢喺邊？ | ji4 gaa1 sap6 dim2 laa3, keoi5 hai2 bin1 | 十點喇，佢去咗邊？ | sap6 dim2 laa3, keoi5 heoi3 zo2 bin1
+Q-C6 | 佢冇講喎。 | keoi5 mou5 gong2 wo3 | 佢冇話喎。 | keoi5 mou5 waa6 wo3
+Q-C7 | 佢點解仲未打電話？ | keoi5 dim2 gaai2 zung6 mei6 daa2 din6 waa2 | 佢點解冇打電話？ | keoi5 dim2 gaai2 mou5 daa2 din6 waa2
+Q-C8 | 邊個呀？係個仔呀！ | bin1 go3 aa3? hai6 go3 zai2 aa3 | 有人喎！係個仔返嚟喇！ | jau5 jan4 wo3! hai6 go3 zai2 faan1 lai4 laa3
+T-S1 | 係呀！ | hai6 aa3 | 冇錯呀！ | mou5 co3 aa3
+T-S2 | 係咩？ | hai6 me1 | 真㗎？ | zan1 gaa3
+T-S3 | 啲嘢食好好食㗎！ | di1 je5 sik6 hou2 hou2 sik6 gaa3 | 真係好好食㗎！ | zan1 hai6 hou2 hou2 sik6 gaa3
+T-S4 | 食飯喇！ | sik6 faan6 laa3 | 食飯啦！ | sik6 faan6 laa1
+T-S5 | 我哋一齊去啦！ | ngo5 dei6 jat1 cai4 heoi3 laa1 | 一齊去啦！ | jat1 cai4 heoi3 laa1
+T-S6 | 梗係啦！ | gang2 hai6 laa1 | 一定㗎！ | jat1 ding6 gaa3
+T-S7 | 十蚊咋！ | sap6 man1 zaa3 | 只係十蚊咋！ | zi2 hai6 sap6 man1 zaa3
+T-S8 | 你試吓啦！ | nei5 si3 haa5 laa1 | 試吓呀！ | si3 haa5 aa1
+T-S9 | 你係陳太嗎？ | nei5 hai6 can4 taai3 maa3 | 你係咪陳太呀？ | nei5 hai6 mai6 can4 taai3 aa3
+T-S10 | 咁貴㗎！ | gam3 gwai3 gaa3 | 好貴呀！ | hou2 gwai3 aa3
+T-C1 | 入嚟坐啦！ | jap6 lai4 co5 laa1 | 入嚟坐吖！ | jap6 lai4 co5 aa1
+T-C2 | 嘩！好大喎！ | waa3! hou2 daai6 wo3 | 間屋好大呀！ | gaan1 uk1 hou2 daai6 aa3
+T-C3 | 租金八千蚊咋。 | zou1 gam1 baat3 cin1 man1 zaa3 | 一個月八千蚊咋。 | jat1 go3 jyut6 baat3 cin1 man1 zaa3
+T-C4 | 咁平㗎？ | gam3 peng4 gaa3 | 咁平呀？ | gam3 peng4 aa3
+T-C5 | 係呀，不過好遠喎。 | hai6 aa3, bat1 gwo3 hou2 jyun5 wo3 | 係呀，但係好遠。 | hai6 aa3, daan6 hai6 hou2 jyun5
+T-C6 | 遠少少都唔緊要啦。 | jyun5 siu2 siu2 dou1 m4 gan2 jiu3 laa1 | 遠啲都冇所謂啦。 | jyun5 di1 dou1 mou5 so2 wai6 laa1
+T-C7 | 係呀，我好鍾意呢度。 | hai6 aa3, ngo5 hou2 zung1 ji3 ni1 dou6 | 我真係好鍾意呢度。 | ngo5 zan1 hai6 hou2 zung1 ji3 ni1 dou6
+T-C8 | 我而家都想搬過嚟喇！ | ngo5 ji4 gaa1 dou1 soeng2 bun1 gwo3 lai4 laa3 | 我都想搬嚟住喇！ | ngo5 dou1 soeng2 bun1 lai4 zyu6 laa3

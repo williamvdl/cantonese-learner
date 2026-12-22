@@ -506,18 +506,12 @@ const RAMP = {
     'beginner-s12': { sent: 35, chat: 45, fresh: { sent: 2, you: 2, other: 2 }, len: { sent: 8, you: 8, other: 9 } }   // Talking About Time
   }
 };
-// Over the ramp, to be brought under in the path's P4, v184
-// (docs/PROPOSAL-beginner-path.md). A ratchet like RETROFIT_PENDING: --check
-// fails for a lesson not listed that is over, and for a listed one now under —
-// delete its entry in the same commit as the fix. The list only gets shorter —
-// with one exception, 2026-12-22: the new-words limit and the checkpoint chats
-// joined the rule, and the entries marked "new limit" joined the list with them.
-const RAMP_PENDING = [
-  'pronouns:1', 'yesno:1', 'numbers:1', 'phrases:1',   // stage 1
-  'questions:1', 'particles:1', 'classifiers:1',       // stage 2
-  'greetings:1', 'verbs:1', 'tense:1',                 // new limit: one or two lines each
-  'cp:beginner-s1'                                     // new limit: At the market
-];
+// A ratchet like RETROFIT_PENDING: --check fails for a lesson not listed that is
+// over, and for a listed one now under. EMPTY SINCE v184, when the path's P4
+// brought the last eleven entries under (docs/PROPOSAL-beginner-path.md), so every
+// lesson and checkpoint chat in the first three stages is held to the ramp now.
+// Do not add to it to get a new line through: change what the line says.
+const RAMP_PENDING = [];
 const rampStage = {};
 ((paths.find(p => p.key === RAMP.path) || {}).stages || []).forEach(st => {
   if (RAMP.stages[st.id]) (st.topics || []).forEach(k => { rampStage[k] = st.id; });
