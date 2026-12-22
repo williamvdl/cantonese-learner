@@ -60,6 +60,10 @@
           "round": 1
         },
         {
+          "topic": "moreverbs",
+          "round": 1
+        },
+        {
           "topic": "modals",
           "round": 1
         },
@@ -235,6 +239,7 @@
           "id": "beginner-s5",
           "name": "Saying More",
           "topics": [
+            "moreverbs",
             "modals",
             "adjectives",
             "comparisons"

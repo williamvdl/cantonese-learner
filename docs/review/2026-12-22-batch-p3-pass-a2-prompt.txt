@@ -1,0 +1,63 @@
+You are writing Cantonese lesson content as spoken in Hong Kong, for the
+level stated. For each numbered line, write how a Hong Kong speaker would
+naturally say it in everyday speech, in traditional characters with
+jyutping. Give two versions where there are two natural ways. Use the
+lesson's words where the line calls for them. Keep each line as short and
+simple as the level needs. Do not explain.
+
+## Lesson: More Everyday Verbs
+Level: beginner (the first tier of a Cantonese course).
+Lesson words: 聽 (teng1) Listen / Hear; 講 (gong2) Speak / Talk; 話 (waa6) Say (that…); 叫 (giu3) Ask (someone to) / Call; 見 (gin3) See / Meet; 等 (dang2) Wait; 幫 (bong1) Help; 畀 (bei2) Give; 搵 (wan2) Look for / Find; 用 (jung6) Use; 開 (hoi1) Open / Turn on; 記得 (gei3 dak1) Remember
+Scene for the chat — Who: You and a colleague. Where: At the office, after lunch. The learner wants: To find out who was looking for you. Hitch: Your colleague doesn't remember her name. Ending: She left your book for you, so you know who it was.
+
+Sentences (each stands alone; what each one has to do):
+M-S1. Tell your friend to listen to what you're saying.
+M-S2. Say she's on the phone at the moment.
+M-S3. Pass on that she says she's not coming.
+M-S4. Say he asked you to wait for him.
+M-S5. Say you saw her yesterday.
+M-S6. Ask your friend to wait a moment for you.
+M-S7. Offer to help.
+M-S8. Politely ask to be given this one.
+M-S9. Ask someone who they're looking for.
+M-S10. Ask how to use this.
+M-S11. Say you'll go and open the door.
+M-S12. Say it has slipped your mind.
+
+Chat (in order; speaker in brackets; what each line has to do):
+M-C1. [Colleague] She tells you someone was looking for you a moment ago.
+M-C2. [You] You ask who.
+M-C3. [Colleague] She says she doesn't remember her name.
+M-C4. [You] You ask what she said.
+M-C5. [Colleague] She says the person will come again tomorrow.
+M-C6. [You] You say OK, you'll wait for her, and ask what time.
+M-C7. [Colleague] She says the person didn't say, and asked her to give you this.
+M-C8. [You] You see it's your book, and say you know who it was now.
+
+## Review chat: Saying More checkpoint
+Level: beginner (the first tier of a Cantonese course).
+It reviews the lessons More Everyday Verbs, Modal Verbs, Common Adjectives, Comparisons. Their words: 聽 (teng1) Listen / Hear; 講 (gong2) Speak / Talk; 話 (waa6) Say (that…); 叫 (giu3) Ask (someone to) / Call; 見 (gin3) See / Meet; 等 (dang2) Wait; 幫 (bong1) Help; 畀 (bei2) Give; 搵 (wan2) Look for / Find; 用 (jung6) Use; 開 (hoi1) Open / Turn on; 記得 (gei3 dak1) Remember; 想 (soeng2) Want to; 要 (jiu3) Need to / must; 可以 (ho2 ji5) Can / may; 會 (wui5) Will / be able to; 識 (sik1) Know how to; 鍾意 (zung1 ji3) Like to; 應該 (jing1 goi1) Should; 需要 (seoi1 jiu3) To need; 唔想 (m4 soeng2) Don't want to; 唔使 (m4 sai2) Needn't / no need; 唔識 (m4 sik1) Don't know how to; 唔可以 (m4 ho2 ji5) May not / can't; 唔該 (m4 goi1) Please (polite request) / excuse me / thank you (for a service); 大 (daai6) Big; 細 (sai3) Small; 多 (do1) Many / much; 少 (siu2) Few / little; 快 (faai3) Fast; 慢 (maan6) Slow; 新 (san1) New; 舊 (gau6) Old (things); 長 (coeng4) Long; 短 (dyun2) Short; 高 (gou1) Tall / high; 矮 (ai2) Short (height); 比 (bei2) Than (compared to); 過 (gwo3) Than (A adj 過 B); 最 (zeoi3) Most / -est; 啲 (di1) A bit more / -er; 一樣 (jat1 joeng6) The same; 同 (tung4) As / with; 差唔多 (caa1 m4 do1) About the same; 唔同 (m4 tung4) Different; 貴 (gwai3) Expensive; 平 (peng4) Cheap; 靚 (leng3) Pretty / nice; 叻 (lek1) Clever / good at
+Scene for the chat — Who: You and a friend. Where: At a café, looking at photos of her on her phone. The learner wants: To help her choose which photo to use. Hitch: The nice one is old, and she doesn't like the new one. Ending: You offer to take a new one of her.
+
+Chat (in order; speaker in brackets; what each line has to do):
+K-C1. [Friend] She asks which photo she should use.
+K-C2. [You] You ask to have a look, and say this one is lovely.
+K-C3. [Friend] She says this one is really old.
+K-C4. [You] You're surprised, and say she looks the same as now.
+K-C5. [Friend] She says it's different, and her hair is much shorter now.
+K-C6. [You] You tell her to use the new one, then.
+K-C7. [Friend] She says she doesn't like the new one.
+K-C8. [You] You say you can take a new one for her.
+K-C9. [Friend] She agrees, and asks for a nicer one.
+K-C10. [You] You say sure, this will be the nicest one.
+
+## How to answer
+
+Answer every numbered line (30 in all), in order. Reply with plain text lines inside one code block — not a table, no columns. One line per numbered item, in this exact form and nothing else:
+
+ID | first version in traditional characters | its jyutping | second version (or leave blank) | its jyutping
+
+Example:
+X-S0 | 早晨！ | zou2 san4 | |   (an example of the form only; X-S0 is not one of the lines)
+
+Do not add explanations, headings or comments.

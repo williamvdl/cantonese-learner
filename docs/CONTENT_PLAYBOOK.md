@@ -22,7 +22,7 @@ reviewers see the words of the lessons its stage reviews. In the draft it goes
 in `CHECKPOINTS`, beside `DRAFT` (`tools/content-batch/README.md`). First done
 for batch P1, 2026-12-18.
 
-Last updated: 2026-12-20 · sw.js at v181
+Last updated: 2026-12-22 · sw.js at v183
 
 > **Status: CONFIRMED by William, 2026-11-14.** This is the process for all
 > content from here on; he expects it to change in small ways as it is used,
@@ -312,7 +312,9 @@ when an AI's judgement of Cantonese can be trusted.
 differently; pass B noted it; pass C flagged it; the spoken corpus has none of
 the draft's word and some of the alternative. Each counts once, and two signals
 agree only when they make **the same point** about the line — not merely when
-both differ from the draft.
+both differ from the draft. **Search the corpus by its own spellings before
+reading a zero:** HKCanCor writes 畀 (bei2) as 俾 (bei2), 搵 (wan2) as 揾 (wan2), 喇
+(laa3) sometimes as 嚹 (laa3) and 呢度 (ni1 dou6) as 哩度 (li1 dou6).
 
 **Passes A and A2 share a packet, so their agreement can be the packet
 talking.** When both write the same thing, check the line's purpose first: if a

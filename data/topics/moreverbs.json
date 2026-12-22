@@ -1,0 +1,707 @@
+{
+  "meta": {
+    "label": "More Everyday Verbs",
+    "icon": "🤝",
+    "color": "#3E7C6B"
+  },
+  "rounds": {
+    "1": {
+      "note": "Two of these verbs are both \"say\" in English. <strong>講</strong> (gong2) is to speak or talk — a language, or about something. 話 (waa6) comes before what someone said: 佢話佢唔嚟 (keoi5 waa6 keoi5 m4 lai4) \"she says she's not coming\".",
+      "words": [
+        {
+          "id": "moreverbs-001",
+          "c": "聽",
+          "j": "teng1",
+          "e": "Listen / Hear"
+        },
+        {
+          "id": "moreverbs-002",
+          "c": "講",
+          "j": "gong2",
+          "e": "Speak / Talk"
+        },
+        {
+          "id": "moreverbs-003",
+          "c": "話",
+          "j": "waa6",
+          "e": "Say (that…)"
+        },
+        {
+          "id": "moreverbs-004",
+          "c": "叫",
+          "j": "giu3",
+          "e": "Ask (someone to) / Call"
+        },
+        {
+          "id": "moreverbs-005",
+          "c": "見",
+          "j": "gin3",
+          "e": "See / Meet"
+        },
+        {
+          "id": "moreverbs-006",
+          "c": "等",
+          "j": "dang2",
+          "e": "Wait"
+        },
+        {
+          "id": "moreverbs-007",
+          "c": "幫",
+          "j": "bong1",
+          "e": "Help"
+        },
+        {
+          "id": "moreverbs-008",
+          "c": "畀",
+          "j": "bei2",
+          "e": "Give"
+        },
+        {
+          "id": "moreverbs-009",
+          "c": "搵",
+          "j": "wan2",
+          "e": "Look for / Find"
+        },
+        {
+          "id": "moreverbs-010",
+          "c": "用",
+          "j": "jung6",
+          "e": "Use"
+        },
+        {
+          "id": "moreverbs-011",
+          "c": "開",
+          "j": "hoi1",
+          "e": "Open / Turn on"
+        },
+        {
+          "id": "moreverbs-012",
+          "c": "記得",
+          "j": "gei3 dak1",
+          "e": "Remember"
+        }
+      ],
+      "sentences": [
+        {
+          "sid": "moreverbs-t1-s01",
+          "c": "你聽我講啦。",
+          "j": "nei5 teng1 ngo5 gong2 laa1.",
+          "e": "Listen to me.",
+          "note": "<strong>聽</strong> (teng1) is \"to listen\" or \"to hear\". 聽我講 (teng1 ngo5 gong2), \"listen to me speak\", is the everyday \"listen to me\". 聽日 (ting1 jat6) \"tomorrow\" shares the character but not the sound.",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "聽",
+              "j": "teng1",
+              "e": "listen"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I / me"
+            },
+            {
+              "c": "講",
+              "j": "gong2",
+              "e": "speak"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(urging)"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s02",
+          "c": "佢講緊電話。",
+          "j": "keoi5 gong2 gan2 din6 waa2.",
+          "e": "She's on the phone.",
+          "note": "<strong>講</strong> (gong2) is \"to speak\" or \"to talk\". 講電話 (gong2 din6 waa2), \"talk phone\", is to be on a call, and 緊 (gan2) says it is going on now.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "講緊",
+              "j": "gong2 gan2",
+              "e": "talking"
+            },
+            {
+              "c": "電話",
+              "j": "din6 waa2",
+              "e": "phone"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s03",
+          "c": "佢話佢唔嚟。",
+          "j": "keoi5 waa6 keoi5 m4 lai4.",
+          "e": "She says she's not coming.",
+          "note": "<strong>話</strong> (waa6) \"say\" goes straight before what was said, with no word for \"that\". In 電話 (din6 waa2) \"phone\" the same character has a different tone.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "話",
+              "j": "waa6",
+              "e": "says"
+            },
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "she"
+            },
+            {
+              "c": "唔嚟",
+              "j": "m4 lai4",
+              "e": "not come"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s04",
+          "c": "佢叫我等佢。",
+          "j": "keoi5 giu3 ngo5 dang2 keoi5.",
+          "e": "He asked me to wait for him.",
+          "note": "<strong>叫</strong> (giu3) is the \"be called\" of 我叫阿明 (ngo5 giu3 aa3 ming4) \"my name is Ming\". Before a person and a verb, it means asking or telling them to do it.",
+          "bd": [
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "he"
+            },
+            {
+              "c": "叫",
+              "j": "giu3",
+              "e": "asked"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "me"
+            },
+            {
+              "c": "等",
+              "j": "dang2",
+              "e": "wait for"
+            },
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "him"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s05",
+          "c": "我琴日見過佢。",
+          "j": "ngo5 kam4 jat6 gin3 gwo3 keoi5.",
+          "e": "I saw her yesterday.",
+          "note": "<strong>見</strong> (gin3) is \"to see\" someone or \"to meet\" them — the 見 (gin3) of 再見 (zoi3 gin3) \"goodbye\". 睇 (tai2) is for looking at something on purpose.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "琴日",
+              "j": "kam4 jat6",
+              "e": "yesterday"
+            },
+            {
+              "c": "見過",
+              "j": "gin3 gwo3",
+              "e": "saw"
+            },
+            {
+              "c": "佢",
+              "j": "keoi5",
+              "e": "her"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s06",
+          "c": "等我一陣。",
+          "j": "dang2 ngo5 jat1 zan6.",
+          "e": "Wait for me a moment.",
+          "note": "<strong>等</strong> (dang2) is \"to wait\", and \"to wait for\": the person comes straight after, with no word for \"for\". 一陣 (jat1 zan6) is \"a moment\".",
+          "bd": [
+            {
+              "c": "等",
+              "j": "dang2",
+              "e": "wait for"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "me"
+            },
+            {
+              "c": "一陣",
+              "j": "jat1 zan6",
+              "e": "a moment"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s07",
+          "c": "我幫你吖。",
+          "j": "ngo5 bong1 nei5 aa1.",
+          "e": "Let me help you.",
+          "note": "<strong>幫</strong> (bong1) is \"to help\". 吖 (aa1) at the end turns \"I help you\" into a friendly offer.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "幫",
+              "j": "bong1",
+              "e": "help"
+            },
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "吖",
+              "j": "aa1",
+              "e": "(go on)"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s08",
+          "c": "唔該，畀呢個我。",
+          "j": "m4 goi1, bei2 ni1 go3 ngo5.",
+          "e": "Give me this one, please.",
+          "note": "<strong>畀</strong> (bei2) is \"to give\". The thing comes first and the person after: 畀呢個我 (bei2 ni1 go3 ngo5), \"give this one me\" — the other way round from English.",
+          "bd": [
+            {
+              "c": "唔該",
+              "j": "m4 goi1",
+              "e": "please"
+            },
+            {
+              "c": "畀",
+              "j": "bei2",
+              "e": "give"
+            },
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this one"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "me"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s09",
+          "c": "你搵邊個呀？",
+          "j": "nei5 wan2 bin1 go3 aa3?",
+          "e": "Who are you looking for?",
+          "note": "<strong>搵</strong> (wan2) is \"to look for\". The question word stays where the answer would go: 搵邊個 (wan2 bin1 go3) \"look for who?\".",
+          "bd": [
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "搵",
+              "j": "wan2",
+              "e": "look for"
+            },
+            {
+              "c": "邊個",
+              "j": "bin1 go3",
+              "e": "who"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s10",
+          "c": "呢個點用呀？",
+          "j": "ni1 go3 dim2 jung6 aa3?",
+          "e": "How do you use this?",
+          "note": "<strong>用</strong> (jung6) is \"to use\". 點 (dim2) here is \"how\", short for 點樣 (dim2 joeng2) — not the \"o'clock\" of 三點 (saam1 dim2).",
+          "bd": [
+            {
+              "c": "呢個",
+              "j": "ni1 go3",
+              "e": "this"
+            },
+            {
+              "c": "點",
+              "j": "dim2",
+              "e": "how"
+            },
+            {
+              "c": "用",
+              "j": "jung6",
+              "e": "use"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s11",
+          "c": "我去開門。",
+          "j": "ngo5 heoi3 hoi1 mun4.",
+          "e": "I'll get the door.",
+          "note": "<strong>開</strong> (hoi1) is \"to open\" a door or a window — and \"to turn on\" a light or the TV.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "去",
+              "j": "heoi3",
+              "e": "go"
+            },
+            {
+              "c": "開",
+              "j": "hoi1",
+              "e": "open"
+            },
+            {
+              "c": "門",
+              "j": "mun4",
+              "e": "door"
+            }
+          ]
+        },
+        {
+          "sid": "moreverbs-t1-s12",
+          "c": "我唔記得咗。",
+          "j": "ngo5 m4 gei3 dak1 zo2.",
+          "e": "I've forgotten.",
+          "note": "<strong>記得</strong> (gei3 dak1) is \"to remember\". Cantonese says \"forget\" as \"not remember\": 唔記得 (m4 gei3 dak1). 咗 (zo2) after it says it has happened: \"I've forgotten\".",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔記得",
+              "j": "m4 gei3 dak1",
+              "e": "not remember"
+            },
+            {
+              "c": "咗",
+              "j": "zo2",
+              "e": "(completed)"
+            }
+          ]
+        }
+      ],
+      "convo": {
+        "title": "Someone was looking for you",
+        "speakers": [
+          "Colleague",
+          "You"
+        ],
+        "lines": [
+          {
+            "c": "啱啱有人搵你。",
+            "j": "ngaam1 ngaam1 jau5 jan4 wan2 nei5.",
+            "e": "Someone was just looking for you.",
+            "bd": [
+              {
+                "c": "啱啱",
+                "j": "ngaam1 ngaam1",
+                "e": "just now"
+              },
+              {
+                "c": "有人",
+                "j": "jau5 jan4",
+                "e": "someone"
+              },
+              {
+                "c": "搵",
+                "j": "wan2",
+                "e": "look for"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "邊個呀？",
+            "j": "bin1 go3 aa3?",
+            "e": "Who was it?",
+            "bd": [
+              {
+                "c": "邊個",
+                "j": "bin1 go3",
+                "e": "who"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "c": "我唔記得佢叫咩名。",
+            "j": "ngo5 m4 gei3 dak1 keoi5 giu3 me1 meng2.",
+            "e": "I don't remember her name.",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "唔記得",
+                "j": "m4 gei3 dak1",
+                "e": "don't remember"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "she"
+              },
+              {
+                "c": "叫",
+                "j": "giu3",
+                "e": "be called"
+              },
+              {
+                "c": "咩名",
+                "j": "me1 meng2",
+                "e": "what name"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "佢講咗咩呀？",
+            "j": "keoi5 gong2 zo2 me1 aa3?",
+            "e": "What did she say?",
+            "bd": [
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "she"
+              },
+              {
+                "c": "講咗",
+                "j": "gong2 zo2",
+                "e": "said"
+              },
+              {
+                "c": "咩",
+                "j": "me1",
+                "e": "what"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "c": "佢話聽日再嚟。",
+            "j": "keoi5 waa6 ting1 jat6 zoi3 lai4.",
+            "e": "She said she'd come again tomorrow.",
+            "bd": [
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "she"
+              },
+              {
+                "c": "話",
+                "j": "waa6",
+                "e": "say"
+              },
+              {
+                "c": "聽日",
+                "j": "ting1 jat6",
+                "e": "tomorrow"
+              },
+              {
+                "c": "再",
+                "j": "zoi3",
+                "e": "again"
+              },
+              {
+                "c": "嚟",
+                "j": "lai4",
+                "e": "come"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "好，我等佢。幾點呀？",
+            "j": "hou2, ngo5 dang2 keoi5. gei2 dim2 aa3?",
+            "e": "OK, I'll wait for her. What time?",
+            "bd": [
+              {
+                "c": "好",
+                "j": "hou2",
+                "e": "OK"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "等",
+                "j": "dang2",
+                "e": "wait for"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "her"
+              },
+              {
+                "c": "幾點",
+                "j": "gei2 dim2",
+                "e": "what time"
+              },
+              {
+                "c": "呀",
+                "j": "aa3",
+                "e": "(question)"
+              }
+            ]
+          },
+          {
+            "c": "冇講喎。佢叫我畀呢個你。",
+            "j": "mou5 gong2 wo3. keoi5 giu3 ngo5 bei2 ni1 go3 nei5.",
+            "e": "She didn't say. She asked me to give you this.",
+            "bd": [
+              {
+                "c": "冇講",
+                "j": "mou5 gong2",
+                "e": "didn't say"
+              },
+              {
+                "c": "喎",
+                "j": "wo3",
+                "e": "(it turns out)"
+              },
+              {
+                "c": "佢",
+                "j": "keoi5",
+                "e": "she"
+              },
+              {
+                "c": "叫",
+                "j": "giu3",
+                "e": "asked"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "me"
+              },
+              {
+                "c": "畀",
+                "j": "bei2",
+                "e": "give"
+              },
+              {
+                "c": "呢個",
+                "j": "ni1 go3",
+                "e": "this"
+              },
+              {
+                "c": "你",
+                "j": "nei5",
+                "e": "you"
+              }
+            ]
+          },
+          {
+            "u": true,
+            "c": "我本書！我知係邊個喇！",
+            "j": "ngo5 bun2 syu1! ngo5 zi1 hai6 bin1 go3 laa3!",
+            "e": "My book! Now I know who it was!",
+            "bd": [
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "my"
+              },
+              {
+                "c": "本書",
+                "j": "bun2 syu1",
+                "e": "book"
+              },
+              {
+                "c": "我",
+                "j": "ngo5",
+                "e": "I"
+              },
+              {
+                "c": "知",
+                "j": "zi1",
+                "e": "know"
+              },
+              {
+                "c": "係",
+                "j": "hai6",
+                "e": "is"
+              },
+              {
+                "c": "邊個",
+                "j": "bin1 go3",
+                "e": "who"
+              },
+              {
+                "c": "喇",
+                "j": "laa3",
+                "e": "(now)"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "_idSeq": 12,
+  "_sidSeq": 12
+}

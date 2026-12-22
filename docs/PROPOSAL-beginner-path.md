@@ -3,9 +3,12 @@
 *Drafted 2026-12-18 against v180, from the measure in `content-report.js
 --untaught`. **Every decision is settled (William, 2026-12-18) — §7.** To be
 built in a new chat, in batches, by `CONTENT_PLAYBOOK.md` (§8). **P1 shipped at
-v181** (record: `docs/review/2026-12-18-batch-p1-review.md`) and **P2 at v182**
+v181** (record: `docs/review/2026-12-18-batch-p1-review.md`), **P2 at v182**
 (record: `docs/review/2026-12-21-batch-p2-review.md` — When & How Long has 14
-words, not the 17 below, by William's choice at scoping); P3 and P4 are to come.
+words, not the 17 below, by William's choice at scoping) and **P3 at v183**
+(record: `docs/review/2026-12-22-batch-p3-review.md` — More Everyday Verbs has 畀
+(bei2) "give" in place of 試 (si3) "try", and the Saying More checkpoint chat was
+rebuilt with it, both William's choices at scoping); P4 is to come.
 One correction made at P1's scoping, marked where it falls: 唔該 (m4 goi1) was
 already taught at lesson 2. The rule it serves is the tier-1 spec's opening ramp, §4.10 and
 §5.11.*

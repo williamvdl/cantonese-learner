@@ -117,6 +117,7 @@ PURPOSE_WATCH = (   # (pattern, the Cantonese it led to, the batch where it did)
     (r'\bnever\b|\bever\b', '從來 (cung4 loi4)', 5),
     (r'\bbring', '帶嚟 (daai3 lai4)', 5),
     (r'\bcom(?:e|es|ing) back\b', '返嚟 (faan1 lai4)', 5),
+    (r'\ba moment ago\b', '頭先 (tau4 sin1)', 'P3'),   # written to avoid "just" — a synonym can name another word
 )
 
 def purpose_flags(p):

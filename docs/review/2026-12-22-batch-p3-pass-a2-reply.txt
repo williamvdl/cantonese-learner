@@ -1,0 +1,30 @@
+M-S1 | 你聽我講。 | nei5 teng1 ngo5 gong2 | 你聽住我講。 | nei5 teng1 zyu6 ngo5 gong2
+M-S2 | 佢而家講緊電話。 | keoi5 ji4 gaa1 gong2 gan2 din6 waa2 | 佢而家喺度講電話。 | keoi5 ji4 gaa1 hai2 dou6 gong2 din6 waa2
+M-S3 | 佢話佢唔嚟喇。 | keoi5 waa6 keoi5 m4 lai4 laa3 | 佢話佢唔會嚟。 | keoi5 waa6 keoi5 m4 wui5 lai4
+M-S4 | 佢叫我等佢。 | keoi5 giu3 ngo5 dang2 keoi5 | 佢話叫我等佢。 | keoi5 waa6 giu3 ngo5 dang2 keoi5
+M-S5 | 我尋日見過佢。 | ngo5 cam4 jat6 gin3 gwo3 keoi5 | 我噚日見到佢。 | ngo5 cam4 jat6 gin3 dou2 keoi5
+M-S6 | 你等我一陣。 | nei5 dang2 ngo5 jat1 zan6 | 你等我陣間。 | nei5 dang2 ngo5 zan6 gaan1
+M-S7 | 我幫你啦。 | ngo5 bong1 nei5 laa1 | 有咩我可以幫你？ | jau5 me1 ngo5 ho2 ji5 bong1 nei5
+M-S8 | 唔該，畀呢個我。 | m4 goi1 bei2 ni1 go3 ngo5 | 唔該，畀呢個我啦。 | m4 goi1 bei2 ni1 go3 ngo5 laa1
+M-S9 | 你搵緊邊個？ | nei5 wan2 gan2 bin1 go3 | 你喺度搵邊個？ | nei5 hai2 dou6 wan2 bin1 go3
+M-S10 | 呢個點樣用？ | ni1 go3 dim2 joeng6 jung6 | 呢個點用㗎？ | ni1 go3 dim2 jung6 gaa3
+M-S11 | 我去開門。 | ngo5 heoi3 hoi1 mun4 | 我去開門先。 | ngo5 heoi3 hoi1 mun4 sin1
+M-S12 | 我唔記得咗。 | ngo5 m4 gei3 dak1 zo2 | 我唔記得喇。 | ngo5 m4 gei3 dak1 laa3
+M-C1 | 頭先有個女仔搵過你。 | tau4 sin1 jau5 go3 neoi5 zai2 wan2 gwo3 nei5 | 頭先有人搵你。 | tau4 sin1 jau5 jan4 wan2 nei5
+M-C2 | 邊個呀？ | bin1 go3 aa3 | 係邊個呀？ | hai6 bin1 go3 aa3
+M-C3 | 我唔記得佢個名。 | ngo5 m4 gei3 dak1 keoi5 go3 meng2 | 我唔記得佢叫咩名。 | ngo5 m4 gei3 dak1 keoi5 giu3 me1 meng2
+M-C4 | 佢話咗啲咩呀？ | keoi5 waa6 zo2 di1 me1 aa3 | 佢講咗啲咩呀？ | keoi5 gong2 zo2 di1 me1 aa3
+M-C5 | 佢話聽日會再嚟。 | keoi5 waa6 ting1 jat6 wui5 zoi3 lai4 | 佢話聽日再嚟。 | keoi5 waa6 ting1 jat6 zoi3 lai4
+M-C6 | 好呀，我等佢。幾點呀？ | hou2 aa3 ngo5 dang2 keoi5 gei2 dim2 aa3 | 好，我等佢啦。幾點鐘呀？ | hou2 ngo5 dang2 keoi5 laa1 gei2 dim2 zung1 aa3
+M-C7 | 佢冇講喎，叫我畀呢本書你。 | keoi5 mou5 gong2 wo3 giu3 ngo5 bei2 ni1 bun2 syu1 nei5 | 佢冇話幾點，叫我將呢本書畀你。 | keoi5 mou5 waa6 gei2 dim2 giu3 ngo5 zoeng1 ni1 bun2 syu1 bei2 nei5
+M-C8 | 哦，係我本書！我知係邊個喇。 | o2 hai6 ngo5 bun2 syu1 ngo5 zi1 hai6 bin1 go3 laa3 | 哦，原來係佢！我知喇。 | o2 jyun4 loi4 hai6 keoi5 ngo5 zi1 laa3
+K-C1 | 我應該用邊張相呀？ | ngo5 jing1 goi1 jung6 bin1 zoeng1 soeng2 aa3 | 你覺得我用邊張相好呀？ | nei5 gok3 dak1 ngo5 jung6 bin1 zoeng1 soeng2 hou2 aa3
+K-C2 | 畀我睇吓，呢張好靚呀！ | bei2 ngo5 tai2 haa5 ni1 zoeng1 hou2 leng3 aa3 | 等我睇吓，呢張真係好靚！ | dang2 ngo5 tai2 haa5 ni1 zoeng1 zan1 hai6 hou2 leng3
+K-C3 | 呢張好舊㗎喇。 | ni1 zoeng1 hou2 gau6 gaa3 laa3 | 呢張相影咗好耐喇。 | ni1 zoeng1 soeng2 jing2 zo2 hou2 noi6 laa3
+K-C4 | 吓？你同而家一樣喎！ | haa2 nei5 tung4 ji4 gaa1 jat1 joeng6 wo3 | 係咩？你睇落同而家一樣喎！ | hai6 me1 nei5 tai2 lok6 tung4 ji4 gaa1 jat1 joeng6 wo3
+K-C5 | 唔同呀，我而家啲頭髮短咗好多。 | m4 tung4 aa3 ngo5 ji4 gaa1 di1 tau4 faat3 dyun2 zo2 hou2 do1 | 而家啲頭髮短好多喇。 | ji4 gaa1 di1 tau4 faat3 dyun2 hou2 do1 laa3
+K-C6 | 咁就用新嗰張啦。 | gam2 zau6 jung6 san1 go2 zoeng1 laa1 | 咁你用新嗰張啦。 | gam2 nei5 jung6 san1 go2 zoeng1 laa1
+K-C7 | 但係我唔鍾意新嗰張。 | daan6 hai6 ngo5 m4 zung1 ji3 san1 go2 zoeng1 | 我唔係咁鍾意新嗰張。 | ngo5 m4 hai6 gam3 zung1 ji3 san1 go2 zoeng1
+K-C8 | 我可以幫你影張新嘅。 | ngo5 ho2 ji5 bong1 nei5 jing2 zoeng1 san1 ge3 | 不如我幫你影張新相啦。 | bat1 jyu4 ngo5 bong1 nei5 jing2 zoeng1 san1 soeng2 laa1
+K-C9 | 好呀，影張靚啲嘅呀！ | hou2 aa3 jing2 zoeng1 leng3 di1 ge3 aa3 | 好呀，幫我影張靚啲嘅！ | hou2 aa3 bong1 ngo5 jing2 zoeng1 leng3 di1 ge3
+K-C10 | 冇問題，呢張一定最靚！ | mou5 man6 tai4 ni1 zoeng1 jat1 ding6 zeoi3 leng3 | 得呀，呢張一定係最靚嗰張！ | dak1 aa3 ni1 zoeng1 jat1 ding6 hai6 zeoi3 leng3 go2 zoeng1

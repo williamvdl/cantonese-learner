@@ -1327,7 +1327,7 @@
       ]
     },
     "beginner-s5": {
-      "title": "Choosing a coat",
+      "title": "Which photo?",
       "speakers": [
         "Friend",
         "You"
@@ -1335,221 +1335,10 @@
       "lines": [
         {
           "u": false,
-          "c": "你想買邊件外套？",
-          "j": "nei5 soeng2 maai5 bin1 gin6 ngoi6 tou3?",
-          "e": "Which coat do you want to buy?",
+          "c": "我應該用邊張相呀？",
+          "j": "ngo5 jing1 goi1 jung6 bin1 zoeng1 soeng2 aa3?",
+          "e": "Which photo should I use?",
           "bd": [
-            {
-              "c": "你想",
-              "j": "nei5 soeng2",
-              "e": "do you want to"
-            },
-            {
-              "c": "買",
-              "j": "maai5",
-              "e": "buy"
-            },
-            {
-              "c": "邊件",
-              "j": "bin1 gin6",
-              "e": "which [item]"
-            },
-            {
-              "c": "外套",
-              "j": "ngoi6 tou3",
-              "e": "coat"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "我鍾意呢件，不過有啲貴。",
-          "j": "ngo5 zung1 ji3 ni1 gin6, bat1 gwo3 jau5 di1 gwai3.",
-          "e": "I like this one, but it's a bit expensive.",
-          "bd": [
-            {
-              "c": "我鍾意",
-              "j": "ngo5 zung1 ji3",
-              "e": "I like"
-            },
-            {
-              "c": "呢件",
-              "j": "ni1 gin6",
-              "e": "this one"
-            },
-            {
-              "c": "不過",
-              "j": "bat1 gwo3",
-              "e": "but"
-            },
-            {
-              "c": "有啲",
-              "j": "jau5 di1",
-              "e": "a bit"
-            },
-            {
-              "c": "貴",
-              "j": "gwai3",
-              "e": "expensive"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "嗰件平啲，而且仲新啲。",
-          "j": "go2 gin6 peng4 di1, ji4 ce2 zung6 san1 di1.",
-          "e": "That one's cheaper, and newer too.",
-          "bd": [
-            {
-              "c": "嗰件",
-              "j": "go2 gin6",
-              "e": "that one"
-            },
-            {
-              "c": "平啲",
-              "j": "peng4 di1",
-              "e": "cheaper"
-            },
-            {
-              "c": "而且",
-              "j": "ji4 ce2",
-              "e": "and also"
-            },
-            {
-              "c": "仲",
-              "j": "zung6",
-              "e": "even"
-            },
-            {
-              "c": "新啲",
-              "j": "san1 di1",
-              "e": "newer"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "但係呢件靚過嗰件。",
-          "j": "daan6 hai6 ni1 gin6 leng3 gwo3 go2 gin6.",
-          "e": "But this one is nicer than that one.",
-          "bd": [
-            {
-              "c": "但係",
-              "j": "daan6 hai6",
-              "e": "but"
-            },
-            {
-              "c": "呢件",
-              "j": "ni1 gin6",
-              "e": "this one"
-            },
-            {
-              "c": "靚過",
-              "j": "leng3 gwo3",
-              "e": "nicer than"
-            },
-            {
-              "c": "嗰件",
-              "j": "go2 gin6",
-              "e": "that one"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "你可以兩件都試下。",
-          "j": "nei5 ho2 ji5 loeng5 gin6 dou1 si3 haa5.",
-          "e": "You can try both on.",
-          "bd": [
-            {
-              "c": "你可以",
-              "j": "nei5 ho2 ji5",
-              "e": "you can"
-            },
-            {
-              "c": "兩件",
-              "j": "loeng5 gin6",
-              "e": "both [items]"
-            },
-            {
-              "c": "都",
-              "j": "dou1",
-              "e": "both"
-            },
-            {
-              "c": "試下",
-              "j": "si3 haa5",
-              "e": "try on"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "好主意！我想要最舒服嗰件。",
-          "j": "hou2 zyu2 ji3! ngo5 soeng2 jiu3 zeoi3 syu1 fuk6 go2 gin6.",
-          "e": "Good idea! I want the most comfortable one.",
-          "bd": [
-            {
-              "c": "好主意",
-              "j": "hou2 zyu2 ji3",
-              "e": "good idea"
-            },
-            {
-              "c": "我想要",
-              "j": "ngo5 soeng2 jiu3",
-              "e": "I want"
-            },
-            {
-              "c": "最舒服",
-              "j": "zeoi3 syu1 fuk6",
-              "e": "most comfortable"
-            },
-            {
-              "c": "嗰件",
-              "j": "go2 gin6",
-              "e": "that one"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "呢件大啲，著得舒服啲。",
-          "j": "ni1 gin6 daai6 di1, zoek3 dak1 syu1 fuk6 di1.",
-          "e": "This one is bigger, more comfortable to wear.",
-          "bd": [
-            {
-              "c": "呢件",
-              "j": "ni1 gin6",
-              "e": "this one"
-            },
-            {
-              "c": "大啲",
-              "j": "daai6 di1",
-              "e": "bigger"
-            },
-            {
-              "c": "著得",
-              "j": "zoek3 dak1",
-              "e": "to wear"
-            },
-            {
-              "c": "舒服啲",
-              "j": "syu1 fuk6 di1",
-              "e": "more comfortable"
-            }
-          ]
-        },
-        {
-          "u": true,
-          "c": "咁我應該買呢件喇。",
-          "j": "gam2 ngo5 jing1 goi1 maai5 ni1 gin6 laa3.",
-          "e": "Then I should buy this one.",
-          "bd": [
-            {
-              "c": "咁",
-              "j": "gam2",
-              "e": "then"
-            },
             {
               "c": "我",
               "j": "ngo5",
@@ -1561,85 +1350,326 @@
               "e": "should"
             },
             {
-              "c": "買",
-              "j": "maai5",
-              "e": "buy"
+              "c": "用",
+              "j": "jung6",
+              "e": "use"
             },
             {
-              "c": "呢件",
-              "j": "ni1 gin6",
-              "e": "this one"
+              "c": "邊張",
+              "j": "bin1 zoeng1",
+              "e": "which"
             },
             {
-              "c": "喇",
-              "j": "laa3",
-              "e": "(particle)"
-            }
-          ]
-        },
-        {
-          "u": false,
-          "c": "啱呀，呢件同你條褲好襯。",
-          "j": "ngaam1 aa3, ni1 gin6 tung4 nei5 tiu4 fu3 hou2 can3.",
-          "e": "Right, it goes well with your trousers.",
-          "bd": [
-            {
-              "c": "啱呀",
-              "j": "ngaam1 aa3",
-              "e": "right"
+              "c": "相",
+              "j": "soeng2",
+              "e": "photo"
             },
             {
-              "c": "呢件",
-              "j": "ni1 gin6",
-              "e": "this one"
-            },
-            {
-              "c": "同",
-              "j": "tung4",
-              "e": "with"
-            },
-            {
-              "c": "你",
-              "j": "nei5",
-              "e": "your"
-            },
-            {
-              "c": "條褲",
-              "j": "tiu4 fu3",
-              "e": "trousers"
-            },
-            {
-              "c": "好襯",
-              "j": "hou2 can3",
-              "e": "matches well"
+              "c": "呀",
+              "j": "aa3",
+              "e": "(question)"
             }
           ]
         },
         {
           "u": true,
-          "c": "決定喇，我要呢件！",
-          "j": "kyut3 ding6 laa3, ngo5 jiu3 ni1 gin6!",
-          "e": "Decided — I'll take this one!",
+          "c": "畀我睇下。呢張好靚喎！",
+          "j": "bei2 ngo5 tai2 haa5. ni1 zoeng1 hou2 leng3 wo3!",
+          "e": "Let me have a look. This one's lovely!",
           "bd": [
             {
-              "c": "決定",
-              "j": "kyut3 ding6",
-              "e": "decided"
+              "c": "畀",
+              "j": "bei2",
+              "e": "give / let"
+            },
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "me"
+            },
+            {
+              "c": "睇下",
+              "j": "tai2 haa5",
+              "e": "have a look"
+            },
+            {
+              "c": "呢張",
+              "j": "ni1 zoeng1",
+              "e": "this one"
+            },
+            {
+              "c": "好靚",
+              "j": "hou2 leng3",
+              "e": "lovely"
+            },
+            {
+              "c": "喎",
+              "j": "wo3",
+              "e": "(surprise)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "呢張好舊喇。",
+          "j": "ni1 zoeng1 hou2 gau6 laa3.",
+          "e": "This one's really old.",
+          "bd": [
+            {
+              "c": "呢張",
+              "j": "ni1 zoeng1",
+              "e": "this one"
+            },
+            {
+              "c": "好舊",
+              "j": "hou2 gau6",
+              "e": "really old"
             },
             {
               "c": "喇",
               "j": "laa3",
-              "e": "(particle)"
+              "e": "(by now)"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "係咩？你同而家一樣喎！",
+          "j": "hai6 me1? nei5 tung4 ji4 gaa1 jat1 joeng6 wo3!",
+          "e": "Really? You look the same as now!",
+          "bd": [
+            {
+              "c": "係咩",
+              "j": "hai6 me1",
+              "e": "really?"
             },
             {
-              "c": "我要",
-              "j": "ngo5 jiu3",
-              "e": "I want"
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
             },
             {
-              "c": "呢件",
-              "j": "ni1 gin6",
+              "c": "同",
+              "j": "tung4",
+              "e": "as"
+            },
+            {
+              "c": "而家",
+              "j": "ji4 gaa1",
+              "e": "now"
+            },
+            {
+              "c": "一樣",
+              "j": "jat1 joeng6",
+              "e": "the same"
+            },
+            {
+              "c": "喎",
+              "j": "wo3",
+              "e": "(surprise)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "唔同呀，而家頭髮短好多。",
+          "j": "m4 tung4 aa3, ji4 gaa1 tau4 faat3 dyun2 hou2 do1.",
+          "e": "No, it's different — my hair's much shorter now.",
+          "bd": [
+            {
+              "c": "唔同",
+              "j": "m4 tung4",
+              "e": "different"
+            },
+            {
+              "c": "呀",
+              "j": "aa3",
+              "e": "(softener)"
+            },
+            {
+              "c": "而家",
+              "j": "ji4 gaa1",
+              "e": "now"
+            },
+            {
+              "c": "頭髮",
+              "j": "tau4 faat3",
+              "e": "hair"
+            },
+            {
+              "c": "短",
+              "j": "dyun2",
+              "e": "short"
+            },
+            {
+              "c": "好多",
+              "j": "hou2 do1",
+              "e": "much"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "咁用新嗰張啦。",
+          "j": "gam2 jung6 san1 go2 zoeng1 laa1.",
+          "e": "Use the new one, then.",
+          "bd": [
+            {
+              "c": "咁",
+              "j": "gam2",
+              "e": "then"
+            },
+            {
+              "c": "用",
+              "j": "jung6",
+              "e": "use"
+            },
+            {
+              "c": "新",
+              "j": "san1",
+              "e": "new"
+            },
+            {
+              "c": "嗰張",
+              "j": "go2 zoeng1",
+              "e": "that one"
+            },
+            {
+              "c": "啦",
+              "j": "laa1",
+              "e": "(suggestion)"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "我唔鍾意新嗰張。",
+          "j": "ngo5 m4 zung1 ji3 san1 go2 zoeng1.",
+          "e": "I don't like the new one.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "唔鍾意",
+              "j": "m4 zung1 ji3",
+              "e": "don't like"
+            },
+            {
+              "c": "新",
+              "j": "san1",
+              "e": "new"
+            },
+            {
+              "c": "嗰張",
+              "j": "go2 zoeng1",
+              "e": "that one"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "我可以幫你影張新嘅。",
+          "j": "ngo5 ho2 ji5 bong1 nei5 jing2 zoeng1 san1 ge3.",
+          "e": "I can take a new one for you.",
+          "bd": [
+            {
+              "c": "我",
+              "j": "ngo5",
+              "e": "I"
+            },
+            {
+              "c": "可以",
+              "j": "ho2 ji5",
+              "e": "can"
+            },
+            {
+              "c": "幫",
+              "j": "bong1",
+              "e": "help"
+            },
+            {
+              "c": "你",
+              "j": "nei5",
+              "e": "you"
+            },
+            {
+              "c": "影",
+              "j": "jing2",
+              "e": "take (a photo)"
+            },
+            {
+              "c": "張",
+              "j": "zoeng1",
+              "e": "one"
+            },
+            {
+              "c": "新嘅",
+              "j": "san1 ge3",
+              "e": "new"
+            }
+          ]
+        },
+        {
+          "u": false,
+          "c": "好呀！影張靚啲嘅！",
+          "j": "hou2 aa3! jing2 zoeng1 leng3 di1 ge3!",
+          "e": "OK! Take a nicer one!",
+          "bd": [
+            {
+              "c": "好呀",
+              "j": "hou2 aa3",
+              "e": "OK"
+            },
+            {
+              "c": "影",
+              "j": "jing2",
+              "e": "take (a photo)"
+            },
+            {
+              "c": "張",
+              "j": "zoeng1",
+              "e": "one"
+            },
+            {
+              "c": "靚啲",
+              "j": "leng3 di1",
+              "e": "nicer"
+            },
+            {
+              "c": "嘅",
+              "j": "ge3",
+              "e": "(one)"
+            }
+          ]
+        },
+        {
+          "u": true,
+          "c": "得！呢張一定最靚！",
+          "j": "dak1! ni1 zoeng1 jat1 ding6 zeoi3 leng3!",
+          "e": "Sure! This one will definitely be the nicest!",
+          "bd": [
+            {
+              "c": "得",
+              "j": "dak1",
+              "e": "sure"
+            },
+            {
+              "c": "呢張",
+              "j": "ni1 zoeng1",
               "e": "this one"
+            },
+            {
+              "c": "一定",
+              "j": "jat1 ding6",
+              "e": "definitely"
+            },
+            {
+              "c": "最靚",
+              "j": "zeoi3 leng3",
+              "e": "nicest"
             }
           ]
         }

@@ -523,6 +523,18 @@
       }
     },
     {
+      "key": "moreverbs",
+      "label": "More Everyday Verbs",
+      "icon": "🤝",
+      "color": "#3E7C6B",
+      "rounds": [
+        1
+      ],
+      "wordCounts": {
+        "1": 12
+      }
+    },
+    {
       "key": "modals",
       "label": "Modal Verbs",
       "icon": "💭",

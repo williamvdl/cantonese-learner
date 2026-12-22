@@ -4,7 +4,7 @@
 IN_PROGRESS.md when it's picked up; delete it from here once it's shipped and
 folded into STATUS.md.*
 
-Last updated: 2026-12-21 · sw.js at v181
+Last updated: 2026-12-22 · sw.js at v183
 
 ## Product
 - **Runtime Azure TTS for the Translate screen — gated on the A2 proxy.** Agreed
@@ -60,9 +60,16 @@ Last updated: 2026-12-21 · sw.js at v181
 - **The rest of the new beginner path** — `docs/PROPOSAL-beginner-path.md`, all
   decided 2026-12-18; next in IN_PROGRESS. P1 shipped at v181 (Greetings as
   lesson 1, Everyday Verbs, Little Words, the Talking About Time stage), P2 at
-  v182 (When & How Long, Days & Dates, the stage's checkpoint chat). Still to
-  come: P3, More Everyday Verbs; P4, the ramp retrofit of the seven lessons on
-  `RAMP_PENDING`.
+  v182 (When & How Long, Days & Dates, the stage's checkpoint chat), P3 at v183
+  (More Everyday Verbs, the Saying More checkpoint chat). Still to come: P4, the
+  ramp retrofit of the seven lessons on `RAMP_PENDING`.
+- **Two common verbs no lesson teaches** (found 2026-12-22, P3). **試 (si3) "try"**
+  gave up its place in More Everyday Verbs to 畀 (bei2) "give" (William): no beginner
+  lesson after it uses 試 (si3) on its own, though Numbers and Sentence Particles do
+  before it, and two tier-2 lessons do. **知 (zi1) "know"** has 584 uses in the
+  spoken corpus, more than most words the app teaches; the app uses it in six
+  lines, 唔知 (m4 zi1) "don't know" among them. Either could join a lesson at its
+  next retrofit, or a tier-2 round.
 - **Intro notes for Everyday Verbs and Little Words** (found at the v181
   release) — optional: 18 lessons have none, Greetings among them, but the other
   grammar lessons all do, and Little Words especially is a lesson about where
@@ -81,15 +88,14 @@ Last updated: 2026-12-21 · sw.js at v181
   proposal said lesson 11, corrected at P1 scoping); its third copy, in Modal
   Verbs, can go at that lesson's retrofit. 冇問題
   (mou5 man6 tai4) and 唔好意思 (m4 hou2 ji3 si1) belong in Greetings or Useful
-  Phrases. And Transport's 搭船大概一個鐘。 (daap3 syun4 daai6 koi3 jat1 go3
-  zung1.) takes 鐘頭 (zung1 tau4), the word When & How Long teaches for "hour".
+  Phrases.
 
 - **One audit question was not answered:** 爽約 (song2 joek3) against 放飛機 (fong3 fei1 gei1), "cancel on someone", in Friends.
 - **Before launch, revisit the decision to ship without a native-speaker review.** Decided 2026-11-14: no native review step, because nobody can staff one. Right while William is the only user. CONTENT_PLAYBOOK.md §7 lists the triggers for reopening it — lines that sound off turning up in use, or selling to people who will not report them — and the cheapest form of it: a fluent speaker listening to ten new lines in the app, which needs no reading.
 
 
 
-- **Purposes: write step 4's rule as "say what the Cantonese says", for content words too** (batch 7 review §6, batch 8 review §6). Batch 7: nine of eleven led agreements were small words the line's English has and its Cantonese leaves implied — "now", "but", "can", "at all". Batch 8 trialled writing purposes from the Cantonese: on four lines the implied word stayed out and neither model added it, and none of its seven led agreements was such a word. But five were content words with a Cantonese word of their own that is not the line's: "worry" (擔心 (daam1 sam1) for 驚 (geng1)), "take" (搭 (daap3) for 坐 (co5)), "your son" (個仔 (go3 zai2) for 阿仔 (aa3 zai2)), "coming out" and a scene card's "out". Proposal: (1) step 4 says it in one rule — where a line's word is not the English word's ordinary translation, describe what the line does ("she reassures you", "ask after the boy"); (2) `verify.py --purposes` also lists now, but, can, at all, also, already and really wherever a purpose uses them, the trial's list. **Trialled in batches 8b and 9 (review §6): 4 led agreements in 87 lines, from 13%.** Where used, it held — both thanks lines drew 唔該晒 (m4 goi1 saai3) first from both models. Two additions for the rule: the description itself must not use a content word with a Cantonese word of its own ("thanks you for *helping*" gave 幫手 (bong1 sau2)); and in a pronoun lesson a purpose names the owner plainly, since "your" and "his" were read with speaker and listener swapped.
+- **Purposes: write step 4's rule as "say what the Cantonese says", for content words too** (batch 7 review §6, batch 8 review §6). Batch 7: nine of eleven led agreements were small words the line's English has and its Cantonese leaves implied — "now", "but", "can", "at all". Batch 8 trialled writing purposes from the Cantonese: on four lines the implied word stayed out and neither model added it, and none of its seven led agreements was such a word. But five were content words with a Cantonese word of their own that is not the line's: "worry" (擔心 (daam1 sam1) for 驚 (geng1)), "take" (搭 (daap3) for 坐 (co5)), "your son" (個仔 (go3 zai2) for 阿仔 (aa3 zai2)), "coming out" and a scene card's "out". Proposal: (1) step 4 says it in one rule — where a line's word is not the English word's ordinary translation, describe what the line does ("she reassures you", "ask after the boy"); (2) `verify.py --purposes` also lists now, but, can, at all, also, already and really wherever a purpose uses them, the trial's list. **Trialled in batches 8b and 9 (review §6): 4 led agreements in 87 lines, from 13%.** Where used, it held — both thanks lines drew 唔該晒 (m4 goi1 saai3) first from both models. Two additions for the rule: the description itself must not use a content word with a Cantonese word of its own ("thanks you for *helping*" gave 幫手 (bong1 sau2)); and in a pronoun lesson a purpose names the owner plainly, since "your" and "his" were read with speaker and listener swapped. **P3: 3 led in 30 lines** (review §5), one from a new cause — "just", a watch-list word, was swapped for "a moment ago", which is 頭先 (tau4 sin1). A synonym can name a different Cantonese word; "a moment ago" joined the watch-list.
 - **`compare.py`: keep a lesson's own words out of the set-aside** (batch 8 review §6). It drops a final particle before matching, and the filler rule marks particles and 啲 (di1) as filler — but in Sentence Particles all ten words are particles, Asking Questions teaches 嗎 (maa3) and 呢 (ne1), and Comparisons teaches 啲 (di1). Batch 8 compared them by hand. Proposal: for each lesson, take its word list out of `FINAL_PARTICLES` and the filler list before comparing its lines. **Batches 8b and 9 add two cases:** `FINAL_PARTICLES` holds 嘅 (ge3), the lesson in Me You & Them, so 呢個係我嘅 (ni1 go3 hai6 ngo5 ge3) and 呢個係我 (ni1 go3 hai6 ngo5) compared equal; and the filler list holds 唔該 (m4 goi1), a Modals word. Read by hand, three outcomes changed.
 - **The A2 prompt: ask for every id, chat lines included** (batch 8b/9 review §6). Since v180 the prompt asks for plain lines in a code block, which fixed batch 8's table losses; but batch 9's half 2 skipped a whole chat, eight lines, recovered by a follow-up. One sentence in `packets.py`'s format section. Until then, the line count before comparing catches it.
 - **`verify.py` should skip Latin words** when it counts syllables against characters (COUNT) and compares breakdown text (BD-TEXT): WiFi in batch 7 and party in batch 6 showed as faults on correct lines.
@@ -118,9 +124,7 @@ Last updated: 2026-12-21 · sw.js at v181
   English, *Can you make fried rice?*, is correct. *Do you know how to make fried
   rice?* would reinforce its own note, which contrasts 識 (sik1), a learned skill,
   with 可以 (ho2 ji5), permission. William's call; not yet decided.
-- **Re-set the Saying More checkpoint conversation.** *Choosing a coat* rests on
-  clothing nouns taught five stages later. Detail and fix in CONTENT.md §4 *Open*.
-- **Watch: the first food lesson is now 14th on the Beginner path, not 11th** (v156), after eight function-word topics in a row. The counts that justified the move cannot see that cost; if beginners stall before Food & Drink, this is the first place to look.
+- **Watch: the first food lesson is now 18th on the Beginner path** (v183; 11th before v156, 14th after it), behind the four new lessons. Two of those are everyday verbs, 食 (sik6) and 飲 (jam2) among them, so the run before it is less abstract than it was. The counts that justified the order cannot see the cost; if beginners stall before Food & Drink, this is the first place to look.
 
 *The corpus register, the full Intermediate chapter plan, and the tier-2
 authoring spec live in `docs/CONTENT.md` and `docs/CONTENT_SPEC_TIER2.md`. These

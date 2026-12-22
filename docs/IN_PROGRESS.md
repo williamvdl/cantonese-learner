@@ -4,9 +4,9 @@
 questions behind it. Meant to be short-lived — when a piece ships, fold its
 outcome into STATUS.md and clear this file back down for the next thing.*
 
-Last updated: 2026-12-21 · sw.js at v182
+Last updated: 2026-12-22 · sw.js at v183
 
-## Now — the opening ramp: P1 and P2 shipped, P3 next
+## Now — the opening ramp: P1 to P3 shipped, P4 next
 
 **Why (William, 2026-12-18):** reviewing Me You & Them on a device — then the
 path's first lesson — its chat felt like a jump: tense and words a first-day
@@ -21,47 +21,51 @@ settled (William, 2026-12-18). Read it first.** The path it builds:
 - **Stage 3 · Talking About Time:** **When & How Long** (new — when, the clock,
   minutes and hours, how long; "hour" is 鐘頭 (zung1 tau4)), and **Days &
   Dates** — Days & Time reshaped to the calendar.
-- **Stage 4 · Saying More:** **More Everyday Verbs** (new), then as today.
+- **Stage 4 · Saying More:** **More Everyday Verbs** (new), then as before.
 - **The ramp's ceilings** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
   sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines.
 
 **P1 shipped at v181 (2026-12-18), deployed, its audio checked 81 of 81. Device QA good so far (William, 2026-12-20).**
 Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
 
-**P2 released at v182 (2026-12-21) — audio and push are William's step.**
-When & How Long (lesson 12, 14 words, the first lesson to teach the clock),
-Days & Time reshaped into Days & Dates (lesson 13), the Talking About Time
-checkpoint chat, and Transport's 一個鐘頭 (jat1 go3 zung1 tau4). Outcome in
-STATUS.md; the record is `docs/review/2026-12-21-batch-p2-review.md`, with the
-scope and William's four decisions in `2026-12-20-batch-p2-scope.md`. After the
-push: `python3 tools/content-batch/audio_release_check.py --base c362a0b`.
+**P2 shipped at v182 (2026-12-21), its audio checked 39 of 39 (2026-12-22).** Device
+QA is on the waiting list below. Outcome in STATUS.md; the record is
+`docs/review/2026-12-21-batch-p2-review.md`.
 
-**Device QA for v182** —
+**P3 released at v183 (2026-12-22) — audio and push are William's step.** More
+Everyday Verbs (lesson 14, 12 words, opening Saying More) and a new Saying More
+checkpoint chat, *Which photo?*, in place of *Choosing a coat*. Outcome in STATUS.md;
+the record is `docs/review/2026-12-22-batch-p3-review.md`, with the scope and
+William's two decisions in `2026-12-22-batch-p3-scope.md`. After the push:
+`python3 tools/content-batch/audio_release_check.py --base 1b5835d`.
+
+**Device QA for v183** —
 *screens that changed:*
-- The Beginner path: 44 lessons; Talking About Time holds When & How Long, then
-  Days & Dates.
-- When & How Long: its 14 words, 11 sentences and the *TV before dinner* chat,
-  with audio on every line, and its intro note.
-- Days & Dates: the new name and 📅 icon, its 13 words, the two new sentences
-  (Friday, next month), and its chat as before.
-- The Talking About Time checkpoint: Words, Sentences and now a chat, *Booking a
-  haircut*, in Read and Speak.
-- Topics: When & How Long (🕐) beside Days & Dates in Everyday Essentials.
-- Transport's chat, line 4: "an hour by ferry" now 一個鐘頭 (jat1 go3 zung1 tau4),
-  with its new clip.
+- The Beginner path: 45 lessons; Saying More holds four, More Everyday Verbs first.
+- More Everyday Verbs: its intro note, 12 words, 12 sentences and the *Someone was
+  looking for you* chat, with audio on every line.
+- The Saying More checkpoint chat, *Which photo?*, in Read and Speak — every line
+  should play its new clip, none of them the coat.
+- Topics: More Everyday Verbs (🤝) beside Everyday Verbs in Everyday Essentials.
 
 *screens sharing the changed code — confirm only:*
-- A learner who had completed Days & Time still sees Days & Dates as complete;
-  another lesson's chat and another checkpoint's chat; sentence review.
+- The Saying More checkpoint's Words and Sentences, which draw on the new lesson
+  too; Modal Verbs, now lesson 15; another checkpoint's chat.
 
-**Next: P3** (proposal §8) — More Everyday Verbs, opening stage 4, Saying More.
-Then P4, the ramp retrofit of the seven lessons on `RAMP_PENDING`; and the
-tier-2 rounds of `feelings`, `greetings` and `numbers`.
+**Next: P4** (proposal §8) — the ramp retrofit of the seven lessons on
+`RAMP_PENDING`: Me You & Them (its chat first), Yes/No & Politeness, Numbers, Useful
+Phrases, Asking Questions, Sentence Particles and Classifiers & Demonstratives, which
+also gains 間 (gaan1). P3 does not change their numbers, since it comes after them.
+Then the tier-2 rounds of `feelings`, `greetings` and `numbers`.
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
 
-**Waiting on William — none of it blocks the tier-2 rounds:**
+**Waiting on William — none of it blocks P4 or the tier-2 rounds:**
+- **Device QA of v182** — When & How Long and its *TV before dinner* chat; Days &
+  Dates, with its new name, 📅 icon and two new sentences (Friday, next month), and
+  still complete for a learner who had finished Days & Time; the Talking About Time
+  checkpoint's chat, *Booking a haircut*; and Transport's chat, line 4.
 - **Device QA of v180** — the five lessons, and Modals 3, Food 5 and Days & Time
   7, 8 and 9 with their new audio.
 - **Device QA of v179** — the three lessons; Questions 5 and Particles 5 with
