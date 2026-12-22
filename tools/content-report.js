@@ -15,6 +15,8 @@
  *
  *   node tools/content-report.js --worklist  what each lesson needs to meet the
  *                                            lesson rules (add --md to paste)
+ *   node tools/content-report.js --ramp      the early stages against the opening
+ *                                            ramp, line by line
  *
  * The --check mode is the standing-check half. It asserts the invariants the
  * content model rests on, in the spirit of tier-harness.js: a fact the docs
@@ -322,7 +324,8 @@ const bestUse = (id, word, lines) => lines.reduce((best, l) => {
 // A sentence or chat line is split into words — its breakdown chunks first, then
 // within each chunk the longest word from any lesson's word list, else one
 // character — and a word counts as taught once a lesson at or before this one
-// in the path has it, or every character of it, as a word. A later path starts
+// in the path has it, or every character of it, as a word, or when it stands inside
+// a taught phrase. A later path starts
 // with every word of the paths before it. Latin text is left out of the count.
 const stripLatin = s => (s || '').replace(/[A-Za-z]+/g, '');
 const hanOnly = s => [...stripLatin(s)].filter(isHan).join('');
@@ -341,8 +344,21 @@ const segment = s => {
   }
   return out;
 };
-const utokens = item => (item.bd && item.bd.length ? item.bd.map(b => b.c) : [item.c])
-  .flatMap(c => segment(hanOnly(c)));
+const uchunks = item => (item.bd && item.bd.length ? item.bd.map(b => b.c) : [item.c])
+  .map(c => segment(hanOnly(c)));
+// Which of a line's characters sit inside a taught word or phrase of two or more
+// characters, as the line has it. The breakdown splits a taught phrase into its
+// words — 我唔明 (ngo5 m4 ming4) into "I" and "don't understand" — and until v184
+// each piece counted as untaught, in the lesson that teaches the phrase. A phrase
+// is not matched across punctuation (William, 2026-12-22).
+const coverOf = (line, taught) => stripLatin(line).split(/[^㐀-鿿豈-﫿]+/u).filter(Boolean).flatMap(cl => {
+  const inside = Array(cl.length).fill(false);
+  taught.forEach(w => {
+    if (w.length < 2) return;
+    for (let i = cl.indexOf(w); i >= 0; i = cl.indexOf(w, i + 1)) inside.fill(true, i, i + w.length);
+  });
+  return inside;
+});
 // order: a proposed tier-1 order for the beginner path (comma-separated keys), or none.
 // Returns every path that is not coming soon, each with one row per lesson:
 // { n, key, round, label, s, c }, where s and c are { all, un, pct, words }.
@@ -350,17 +366,36 @@ function measureUntaught(order) {
   const taughtBefore = new Map(); // word → "path lesson" where first taught
   const taught = new Set();
   const isTaught = w => taught.has(w) || [...w].every(ch => taught.has(ch));
+  // Per line, two counts. `un` is every untaught token, a word in no list counted a
+  // character at a time: the share's measure. `fresh` is the line's distinct NEW
+  // WORDS, as a learner meets them: side-by-side untaught characters in one
+  // breakdown chunk are one word unless every piece is a listed word, so 禮物
+  // (lai5 mat6) "present" is one and 想買 (soeng2 maai5) "want to buy" is two.
+  const measureLine = it => {
+    const cover = coverOf(it.c || '', taught);
+    let pos = 0, all = 0; const words = [], fresh = new Set();
+    uchunks(it).forEach(toks => {
+      let run = [];
+      const close = () => { (run.every(t => UDICT.has(t)) ? run : [run.join('')]).forEach(w => w && fresh.add(w)); run = []; };
+      toks.forEach(tok => {
+        const known = isTaught(tok) || cover.slice(pos, pos + tok.length).every(Boolean);
+        all++; pos += tok.length;
+        if (known) close(); else { words.push(tok); run.push(tok); }
+      });
+      close();
+    });
+    return { c: it.c, j: it.j, you: !!it.u, len: hanOnly(it.c).length, all, words, fresh: [...fresh] };
+  };
   const measure = items => {
-    let all = 0, un = 0; const words = [];
-    items.forEach(it => utokens(it).forEach(tok => {
-      all++;
-      if (!isTaught(tok)) { un++; words.push(tok); }
-    }));
-    return { all, un, pct: all ? Math.round(100 * un / all) : 0, words };
+    const lines = items.map(measureLine);
+    const all = lines.reduce((n, l) => n + l.all, 0), words = lines.flatMap(l => l.words);
+    return { all, un: words.length, pct: all ? Math.round(100 * words.length / all) : 0, words, lines };
   };
   const measured = paths.filter(p => !p.comingSoon && (p.lessons || []).length).map(p => {
     let lessons = p.lessons;
     if (order && p.key === 'beginner') lessons = order.split(',').map(k => ({ topic: k.trim(), round: 1 }));
+    // A stage's checkpoint chat, measured once its stage's last lesson is taught.
+    const cps = [];
     const rows = lessons.map((l, i) => {
       const t = topics[l.topic];
       const r = t && t.rounds[String(l.round)];
@@ -368,10 +403,15 @@ function measureUntaught(order) {
       (r.words || []).forEach(w => wordParts(w).forEach(part => {
         if (!taught.has(part)) { taught.add(part); taughtBefore.set(part, `${p.key} ${i + 1}`); }
       }));
-      return { n: i + 1, key: l.topic, round: l.round, label: t.meta.label + (l.round > 1 ? ` — tier ${l.round}` : ''),
+      const row = { n: i + 1, key: l.topic, round: l.round, label: t.meta.label + (l.round > 1 ? ` — tier ${l.round}` : ''),
+        words: (r.words || []).map(w => trimPunct(w.c)),
         s: measure(r.sentences || []), c: measure((r.convo && r.convo.lines) || []) };
+      const st = (p.stages || []).find(x => (x.topics || []).slice(-1)[0] === l.topic);
+      const cv = st && st.checkpoint && convos[st.checkpoint.convo];
+      if (cv) cps.push({ n: i + 1, stage: st.id, label: `${st.name} checkpoint chat`, s: measure([]), c: measure(cv.lines || []) });
+      return row;
     });
-    return { p, rows };
+    return { p, rows, cps };
   });
   return { taughtBefore, measured };
 }
@@ -447,46 +487,65 @@ SPLIT_ACCEPTED.forEach(k => {
 const pendingRules = lessonRules.filter(l => l.fails.length && RETROFIT_PENDING.includes(l.id));
 
 // ── The opening ramp (CONTENT_SPEC_TIER1.md §4.10) ──────────────────────────
-// The share of each early lesson's words the learner has not been taught yet,
-// measured as --untaught does, against its stage's ceiling. Decided 2026-12-18
-// (William), enforced from v181 — the release that made the stages they name.
-// Exact shares are compared, not the rounded figures --untaught prints.
+// Holds the early stages to what a first-day learner can take in. ENFORCED:
+//   SHARE      a lesson's untaught share, sentences and chat, as --untaught
+//              measures it. Exact shares are compared, not the rounded figures.
+//   NEW WORDS  how many new words any ONE line may hold — an average hides a line
+//              that is nearly all new. In a chat the learner's own lines (you) and
+//              the other speaker's are held separately: saying is harder than
+//              following. Added 2026-12-22 (William).
+// A stage's checkpoint chat is held to the chat limits of its stage.
+// REPORTED by --ramp, never enforced: length, the order of a lesson's sentences,
+// and stage words that do not come back.
+// Shares decided 2026-12-18 (William), enforced from v181.
 const RAMP = {
   path: 'beginner',
   stages: {
-    'beginner-s1':  { sent: 25, chat: 35 },   // First Words
-    'beginner-s2':  { sent: 35, chat: 45 },   // Building Sentences
-    'beginner-s12': { sent: 35, chat: 45 }    // Talking About Time
+    'beginner-s1':  { sent: 25, chat: 35, fresh: { sent: 1, you: 1, other: 2 }, len: { sent: 6, you: 6, other: 8 } },  // First Words
+    'beginner-s2':  { sent: 35, chat: 45, fresh: { sent: 2, you: 2, other: 2 }, len: { sent: 8, you: 8, other: 9 } },  // Building Sentences
+    'beginner-s12': { sent: 35, chat: 45, fresh: { sent: 2, you: 2, other: 2 }, len: { sent: 8, you: 8, other: 9 } }   // Talking About Time
   }
 };
-// Lessons over their ceiling at v181, to be brought under in the path's P4
+// Over the ramp, to be brought under in the path's P4, v184
 // (docs/PROPOSAL-beginner-path.md). A ratchet like RETROFIT_PENDING: --check
 // fails for a lesson not listed that is over, and for a listed one now under —
-// delete its entry in the same commit as the fix. The list only gets shorter.
+// delete its entry in the same commit as the fix. The list only gets shorter —
+// with one exception, 2026-12-22: the new-words limit and the checkpoint chats
+// joined the rule, and the entries marked "new limit" joined the list with them.
 const RAMP_PENDING = [
   'pronouns:1', 'yesno:1', 'numbers:1', 'phrases:1',   // stage 1
-  'questions:1', 'particles:1', 'classifiers:1'        // stage 2
+  'questions:1', 'particles:1', 'classifiers:1',       // stage 2
+  'greetings:1', 'verbs:1', 'tense:1',                 // new limit: one or two lines each
+  'cp:beginner-s1'                                     // new limit: At the market
 ];
 const rampStage = {};
 ((paths.find(p => p.key === RAMP.path) || {}).stages || []).forEach(st => {
   if (RAMP.stages[st.id]) (st.topics || []).forEach(k => { rampStage[k] = st.id; });
 });
-const rampRows = (measureUntaught().measured.find(x => x.p.key === RAMP.path) || { rows: [] }).rows
-  .filter(r => r.s && r.round === 1 && rampStage[r.key]);
+const rampPath = measureUntaught().measured.find(x => x.p.key === RAMP.path) || { rows: [], cps: [] };
+const rampRows = [
+  ...rampPath.rows.filter(r => r.s && r.round === 1 && rampStage[r.key]).map(r => ({ ...r, id: `${r.key}:1`, stage: rampStage[r.key] })),
+  ...rampPath.cps.filter(r => RAMP.stages[r.stage]).map(r => ({ ...r, id: `cp:${r.stage}` }))
+];
 const ramp = rampRows.map(r => {
-  const lim = RAMP.stages[rampStage[r.key]];
+  const lim = RAMP.stages[r.stage];
   const over = [];
   if (r.s.all && 100 * r.s.un / r.s.all > lim.sent) over.push(`sentences ${r.s.pct}% untaught, ceiling ${lim.sent}%`);
   if (r.c.all && 100 * r.c.un / r.c.all > lim.chat) over.push(`chat ${r.c.pct}% untaught, ceiling ${lim.chat}%`);
-  return { id: `${r.key}:1`, over };
+  const lines = [...r.s.lines.map((l, i) => ({ ...l, at: `sentence ${i + 1}`, kind: 'sent' })),
+                 ...r.c.lines.map((l, i) => ({ ...l, at: `chat ${i + 1}`, kind: l.you ? 'you' : 'other' }))];
+  const heavy = lines.filter(l => l.fresh.length > lim.fresh[l.kind]);
+  const long = lines.filter(l => l.len > lim.len[l.kind]);
+  if (heavy.length) over.push(`too many new words in ${heavy.map(l => `${l.at} (${l.fresh.length}, limit ${lim.fresh[l.kind]})`).join(', ')}`);
+  return { ...r, over, heavy, long };
 });
 ramp.forEach(r => {
   const pending = RAMP_PENDING.includes(r.id);
   if (r.over.length && !pending) problems.push(`opening ramp: ${r.id} — ${r.over.join('; ')}`);
-  if (!r.over.length && pending) problems.push(`opening ramp: ${r.id} is now under its ceilings — remove it from RAMP_PENDING`);
+  if (!r.over.length && pending) problems.push(`opening ramp: ${r.id} is now inside the ramp — remove it from RAMP_PENDING`);
 });
 RAMP_PENDING.forEach(id => {
-  if (!ramp.some(r => r.id === id)) problems.push(`opening ramp: RAMP_PENDING names a lesson not in a ramp stage: ${id}`);
+  if (!ramp.some(r => r.id === id)) problems.push(`opening ramp: RAMP_PENDING names nothing in a ramp stage: ${id}`);
 });
 const pendingRamp = ramp.filter(r => r.over.length && RAMP_PENDING.includes(r.id));
 
@@ -623,10 +682,45 @@ if (process.argv.includes('--untaught')) {
   process.exit(0);
 }
 
+// --ramp: the opening ramp line by line (2026-12-22) — for writing a lesson, and for
+// reading what --check does not enforce. For each lesson and checkpoint chat in the
+// ramp's stages: its shares, every line over the new-words limit, lines past the
+// length aim, and a lesson whose first sentence is not among its easiest. Then the
+// First Words words that no later lesson or checkpoint chat of these stages uses.
+//   --ramp                every one of them
+//   --ramp=yesno,numbers  these lessons only, with every line shown
+if (process.argv.some(a => a === '--ramp' || a.startsWith('--ramp='))) {
+  const only = (process.argv.find(a => a.startsWith('--ramp=')) || '').slice(7).split(',').filter(Boolean);
+  // A note's English words: tags and bracketed jyutping left out.
+  const noteWords = n => ((n || '').replace(/<[^>]+>/g, '').replace(/\([^)]*\d[^)]*\)/g, '').match(/[A-Za-z']{2,}/g) || []).length;
+  const show = l => `${l.at.padEnd(12)}${String(l.fresh.length)} new  ${String(l.len).padStart(2)} syll  ${l.c} (${l.j})${l.fresh.length ? `  — new: ${l.fresh.join(' ')}` : ''}`;
+  ramp.filter(r => !only.length || only.includes(r.key) || only.includes(r.stage)).forEach(r => {
+    const lim = RAMP.stages[r.stage];
+    console.log(`\n── ${r.n} ${r.label} · ${r.s.all ? `sentences ${r.s.pct}% (ceiling ${lim.sent}%) · ` : ''}chat ${r.c.pct}% (ceiling ${lim.chat}%) · ${r.over.length ? 'OVER' : 'inside'}`);
+    if (only.length) [...r.s.lines.map((l, i) => ({ ...l, at: `sentence ${i + 1}` })), ...r.c.lines.map((l, i) => ({ ...l, at: `${l.you ? 'you' : 'other'} ${i + 1}` }))].forEach(l => console.log('   ' + show(l)));
+    r.heavy.forEach(l => console.log('   ✗ too many new words  ' + show(l)));
+    r.long.forEach(l => console.log('   · past the length aim ' + show(l)));
+    const first = r.s.lines[0], easier = first ? r.s.lines.filter(l => l.fresh.length < first.fresh.length).length : 0;
+    if (easier) console.log(`   · sentence 1 has ${first.fresh.length} new word${first.fresh.length > 1 ? 's' : ''}; ${easier} later one${easier > 1 ? 's have' : ' has'} fewer — easiest first`);
+    if (r.key && r.stage !== 'beginner-s12') {
+      const wordy = topics[r.key].rounds['1'].sentences.map((x, i) => [i + 1, noteWords(x.note)]).filter(x => x[1] > 20);
+      if (wordy.length) console.log(`   · notes over 20 words: ${wordy.map(([i, n]) => `sentence ${i} (${n})`).join(', ')}`);
+    }
+  });
+  // Does what First Words teaches come back soon? A one-character word also counts as
+  // back inside a longer word, so this under-reports.
+  const all = ramp.map(r => ({ n: r.n, cp: !r.key, lines: [...r.s.lines, ...r.c.lines].map(l => l.c) }));
+  const first = ramp.filter(r => r.key && STAGE1.has(r.key));
+  const gone = first.map(r => [r.label, r.words.filter(w => !all.some(x => (x.n > r.n || (x.cp && x.n >= r.n)) && x.lines.some(c => wordUse(w, c) === 'used')))]).filter(x => x[1].length);
+  console.log(`\n── First Words' words not met again by the end of these stages: ${gone.reduce((n, g) => n + g[1].length, 0)} of ${first.reduce((n, r) => n + r.words.length, 0)}`);
+  gone.forEach(([l, w]) => console.log(`   ${l}: ${w.join(' ')}`));
+  process.exit(0);
+}
+
 if (CHECK) {
   expected.forEach(p => console.log('  · expected: ' + p));
   if (pendingRules.length) console.log(`  · retrofit pending: ${pendingRules.length} of ${lessonRules.length} lessons do not meet the lesson rules yet (--worklist lists them)`);
-  if (pendingRamp.length) console.log(`  · ramp pending: ${pendingRamp.length} of ${ramp.length} early lessons are over the opening ramp's ceilings yet (--untaught measures them)`);
+  if (pendingRamp.length) console.log(`  · ramp pending: ${pendingRamp.length} of ${ramp.length} early lessons and checkpoint chats are over the opening ramp yet (--ramp lists the lines)`);
   if (real.length) {
     console.log(`content-report --check: ${real.length} issue(s)`);
     real.forEach(p => console.log('  ✗ ' + p));

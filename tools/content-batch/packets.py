@@ -70,6 +70,7 @@ Level limits (beginner tier):
 - No connective words in a stand-alone sentence. In a chat, a plain connective may appear in at most two lines.
 - The words around the lesson word must be common, everyday and plain.
 - Register: neutral, everyday, spoken Hong Kong Cantonese. No written-Chinese forms, no slang, no formal register.
+- A lesson or chat marked OPENING RAMP is for someone who starts with no Cantonese at all. Flag H for a line that person could not say back after hearing it twice, for a line with two ideas, or for a new word that is grammar (a tense marker, a linking word) and not a thing you can picture or a final particle. How many new words a line has is already checked; do not count them.
 
 House list (already ruled on by a native speaker):
 - Never use -> use instead: 好的 as an agreeing reply -> 好呀; 兒子 -> 仔; 女兒 -> 女; 嬰兒 -> BB; 鳥 -> 雀仔; 外公/外婆 -> 公公/婆婆; 激動 for "excited" -> 興奮; 派對 -> party; 圍巾 -> 頸巾; 棕色 -> 啡色; 找換 for "change money" -> 唱錢.
@@ -119,7 +120,21 @@ for k, D in DRAFT.items():
         assert l['c'] == dl['c'], f'{k} chat line {i}: the data is not this draft — inject first'
         items.append(dict(id=f"{D['pre']}-C{i}", lesson=k, kind='chat', status='new', sp='You' if l.get('u') else D['speakers'][0], c=l['c'], j=l['j'], e=l['e'], p=dl['p']))
 convos = read_convos(a.repo)[1]['convos'] if CPS else {}
-paths = json.load(open(os.path.join(a.repo, 'data', 'learning_paths.json'), encoding='utf-8'))['paths'] if CPS else []
+paths = json.load(open(os.path.join(a.repo, 'data', 'learning_paths.json'), encoding='utf-8'))['paths']
+# The opening ramp (CONTENT_SPEC_TIER1.md §4.10): the beginner path's first three stages, and
+# the length its lines aim for. The level line tells passes A and A2; the mark tells pass C.
+RAMP_LEN = [('beginner-s1', 6, 8), ('beginner-s2', 8, 9), ('beginner-s12', 8, 9)]
+def ramp(k):   # a lesson key or a checkpoint chat id -> (syllables, syllables for the other speaker), or None
+    for p in paths:
+        for s in p.get('stages', []):
+            for sid, n, m in RAMP_LEN:
+                if s['id'] == sid and a.round == '1' and (k in s['topics'] or (s.get('checkpoint') or {}).get('convo') == k): return n, m
+def level(k):
+    r = ramp(k)
+    return "Level: beginner (the first tier of a Cantonese course)." + (
+        f" This is one of the course's first lessons, for someone starting with no Cantonese: keep each line to about {r[0]} syllables"
+        + (f", or {r[1]} for the other speaker in the chat" if r[1] != r[0] else '') + ", with very common words." if r else '')
+def mark(k): return ' — OPENING RAMP' if ramp(k) else ''
 reviews = {}   # checkpoint chat id -> the lesson keys its stage reviews
 for cpid, Q in CPS.items():
     st = next((s for p in paths for s in p.get('stages', []) if (s.get('checkpoint') or {}).get('convo') == cpid), None)
@@ -157,23 +172,23 @@ A, B, C = [], [], []
 for k, D in DRAFT.items():
     it = [x for x in items if x['lesson'] == k]
     S = [x for x in it if x['kind'] == 'sent']; H = [x for x in it if x['kind'] == 'chat']
-    A.append(f"## Lesson: {D['name']}\nLevel: beginner (the first tier of a Cantonese course).\nLesson words: {wl(k)}\n{card(k)}\n\n"
+    A.append(f"## Lesson: {D['name']}\n{level(k)}\nLesson words: {wl(k)}\n{card(k)}\n\n"
              "Sentences (each stands alone; what each one has to do):\n" + '\n'.join(f"{x['id']}. {x['p']}" for x in S) +
              ("\n\nChat (in order; speaker in brackets; what each line has to do):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['p']}" for x in H) if H else ''))
     B.append(f"## Set {D['pre']}\nSentences (each stands alone):\n" + '\n'.join(f"{x['id']}. {x['c']}" for x in S) +
              ("\n\nA conversation (in order; speaker in brackets):\n" + '\n'.join(f"{x['id']}. [{'B' if x['sp'] == 'You' else 'A'}] {x['c']}" for x in H) if H else ''))
-    C.append(f"## Lesson: {D['name']}\nLesson words: {wl(k)}\n{card(k)}\n\nSentences (each stands alone):\n" +
+    C.append(f"## Lesson: {D['name']}{mark(k)}\nLesson words: {wl(k)}\n{card(k)}\n\nSentences (each stands alone):\n" +
              '\n'.join(f"{x['id']}. {x['c']} ({x['j']}) — \"{x['e']}\"" for x in S) +
              ("\n\nChat (in order):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['c']} ({x['j']}) — \"{x['e']}\"" for x in H) if H else ''))
 for cpid, Q in CPS.items():   # Q, not C: C is pass C's packet
     H = [x for x in items if x['lesson'] == cpid]
     names = ', '.join(read_topic(a.repo, k)[1]['meta']['label'] for k in reviews[cpid])
     head = f"It reviews the lessons {names}. Their words: {wl(cpid)}\n{card(cpid)}\n\n"
-    A.append(f"## Review chat: {Q['name']}\nLevel: beginner (the first tier of a Cantonese course).\n" + head +
+    A.append(f"## Review chat: {Q['name']}\n{level(cpid)}\n" + head +
              "Chat (in order; speaker in brackets; what each line has to do):\n" + '\n'.join(f"{x['id']}. [{x['sp']}] {x['p']}" for x in H))
     B.append(f"## Set {Q['pre']}\nA conversation (in order; speaker in brackets):\n" +
              '\n'.join(f"{x['id']}. [{'B' if x['sp'] == 'You' else 'A'}] {x['c']}" for x in H))
-    C.append(f"## Review chat: {Q['name']}\n" + head + "Chat (in order):\n" +
+    C.append(f"## Review chat: {Q['name']}{mark(cpid)}\n" + head + "Chat (in order):\n" +
              '\n'.join(f"{x['id']}. [{x['sp']}] {x['c']} ({x['j']}) — \"{x['e']}\"" for x in H))
 def put(sub, name, text):
     os.makedirs(os.path.join(a.out, sub), exist_ok=True)

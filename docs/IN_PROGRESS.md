@@ -22,8 +22,9 @@ settled (William, 2026-12-18). Read it first.** The path it builds:
   minutes and hours, how long; "hour" is 鐘頭 (zung1 tau4)), and **Days &
   Dates** — Days & Time reshaped to the calendar.
 - **Stage 4 · Saying More:** **More Everyday Verbs** (new), then as before.
-- **The ramp's ceilings** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
-  sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines.
+- **The opening ramp** (spec §4.10): stage 1 ≤ 25% / 35% untaught words in
+  sentences / chats; stages 2–3 ≤ 35% / 45%; stage-1 chats 4–6 lines; and since
+  2026-12-22 limits on each line.
 
 **P1 shipped at v181 (2026-12-18), deployed, its audio checked 81 of 81. Device QA good so far (William, 2026-12-20).**
 Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
@@ -32,12 +33,11 @@ Outcome in STATUS.md; the record is `docs/review/2026-12-18-batch-p1-review.md`.
 QA is on the waiting list below. Outcome in STATUS.md; the record is
 `docs/review/2026-12-21-batch-p2-review.md`.
 
-**P3 released at v183 (2026-12-22) — audio and push are William's step.** More
-Everyday Verbs (lesson 14, 12 words, opening Saying More) and a new Saying More
-checkpoint chat, *Which photo?*, in place of *Choosing a coat*. Outcome in STATUS.md;
-the record is `docs/review/2026-12-22-batch-p3-review.md`, with the scope and
-William's two decisions in `2026-12-22-batch-p3-scope.md`. After the push:
-`python3 tools/content-batch/audio_release_check.py --base 1b5835d`.
+**P3 shipped at v183 (2026-12-22), its audio checked 42 of 42.** More Everyday Verbs
+(lesson 14, 12 words, opening Saying More) and a new Saying More checkpoint chat,
+*Which photo?*, in place of *Choosing a coat*. Outcome in STATUS.md; the record is
+`docs/review/2026-12-22-batch-p3-review.md`, with the scope and William's two
+decisions in `2026-12-22-batch-p3-scope.md`.
 
 **Device QA for v183** —
 *screens that changed:*
@@ -52,11 +52,16 @@ William's two decisions in `2026-12-22-batch-p3-scope.md`. After the push:
 - The Saying More checkpoint's Words and Sentences, which draw on the new lesson
   too; Modal Verbs, now lesson 15; another checkpoint's chat.
 
-**Next: P4** (proposal §8) — the ramp retrofit of the seven lessons on
-`RAMP_PENDING`: Me You & Them (its chat first), Yes/No & Politeness, Numbers, Useful
-Phrases, Asking Questions, Sentence Particles and Classifiers & Demonstratives, which
-also gains 間 (gaan1). P3 does not change their numbers, since it comes after them.
-Then the tier-2 rounds of `feelings`, `greetings` and `numbers`.
+**Now: P4, the ramp retrofit — scoped, scene cards written, drafting next.** The
+scope, William's decisions and the round 1 scene cards are in
+`docs/review/2026-12-22-batch-p4-scope.md`. It takes everything on `RAMP_PENDING`: the
+seven lessons, one or two lines each in Greetings, Everyday Verbs and Verb Tense, and
+the First Words checkpoint chat. **The ramp itself was widened first** (William,
+2026-12-22): limits on the new words in one line, length aims by stage and four
+writing rules — tier-1 spec §4.10, held by `--check` and listed by `--ramp`. Two
+review rounds, stage 1 then stage 2, and one release, v184. It closes the beginner
+path. Then the small app release (BACKLOG, Features), and the tier-2 rounds of
+`feelings`, `greetings` and `numbers`.
 
 **v174 is QA'd on the device** (William, 2026-11-27): 兩 (loeng5), the room
 number and the phone numbers all pass in Say it back.
@@ -170,7 +175,7 @@ What batches 2 to 4 taught, now in the playbook or the backlog:
 - Whether pass A2 is right more often than Claude, as opposed to merely
   different (BACKLOG, Content).
 
-**Next candidate work (everything else):** the opening ramp above comes first; then the tier-2 rounds of `feelings`, `greetings` and `numbers` (5 sentences, 4 words — CONTENT_SPEC_TIER2.md), and Greetings tier 1's two William lines with them; saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
+**Next candidate work (everything else):** the opening ramp above comes first; then the tier-2 rounds of `feelings`, `greetings` and `numbers` (5 sentences, 4 words — CONTENT_SPEC_TIER2.md); saving every audio clip for offline ahead of time and, once a few real failures have been read, removing v161's temporary speech-failure line (both new at v161); styling the styleguide's speak demos, an aggregating runner
 for the standing checks, the 142 Check B structural candidates from
 `dup-css.js` (needs William's judgement), the 4 remaining Check A rule-splits,
 the open particle-rule question, and the `char-jyutping.json` coverage

@@ -53,16 +53,23 @@ Last updated: 2026-12-22 · sw.js at v183
 
 - **Quarter past and quarter to (raised 2026-12-21, P2).** When & How Long teaches o'clock and half past — 三點 (saam1 dim2), 三點半 (saam1 dim2 bun3) — and no lesson goes further. Hong Kong speech tells quarters in five-minute marks, 字 (zi6): 三點三 (saam1 dim2 saam1) "3:15", three marks past three, and 三點九 (saam1 dim2 gau2) "3:45"; 一個骨 (jat1 go3 gwat1) "a quarter" is the other form. Every character but 骨 (gwat1) is taught by then, so a tier-2 round of When & How Long could teach it with sentences and a note. Left out of tier 1 (William, 2026-12-21): counting in marks is its own idea and needs its own practice.
 
-- **The opening ramp, stages 1–2** (2026-12-18) — in progress; the plan and its
-  decisions are in IN_PROGRESS. Measured with `content-report.js --untaught`,
-  and enforced by `--check` since v181; the rule is the tier-1 spec's §4.10 and
-  §5.11.
+- **The opening ramp, stages 1–3** (2026-12-18, widened 2026-12-22) — in progress;
+  the plan and its decisions are in IN_PROGRESS. Measured with `content-report.js
+  --ramp`, and enforced by `--check`; the rule is the tier-1 spec's §4.10 and §5.11.
+- **Watch three people with no Cantonese do lessons 1 and 2, before launch**
+  (2026-12-22, from pressure-testing the ramp). No rule measures whether a beginner
+  feels they can do it; this does. Worth writing down first what would count as a
+  pass — for example, each finishes both lessons, can say three things unaided, and
+  wants to open lesson 3. After P4, so they meet the finished lessons.
+- **Shorter notes for the rest of the path** (2026-12-22) — optional. Stages 1 and 2
+  are held to about 20 English words a note from P4 (tier-1 spec §6.4). After them,
+  62 of 292 sentence notes run longer; trim each lesson's when it is next open.
 - **The rest of the new beginner path** — `docs/PROPOSAL-beginner-path.md`, all
   decided 2026-12-18; next in IN_PROGRESS. P1 shipped at v181 (Greetings as
   lesson 1, Everyday Verbs, Little Words, the Talking About Time stage), P2 at
   v182 (When & How Long, Days & Dates, the stage's checkpoint chat), P3 at v183
   (More Everyday Verbs, the Saying More checkpoint chat). Still to come: P4, the
-  ramp retrofit of the seven lessons on `RAMP_PENDING`.
+  ramp retrofit of everything on `RAMP_PENDING`.
 - **Two common verbs no lesson teaches** (found 2026-12-22, P3). **試 (si3) "try"**
   gave up its place in More Everyday Verbs to 畀 (bei2) "give" (William): no beginner
   lesson after it uses 試 (si3) on its own, though Numbers and Sentence Particles do
@@ -178,6 +185,27 @@ are pointers only — detail goes there, not here.*
 
 ## Features
 
+- **Easier first steps, for a learner starting from nothing** (William, 2026-12-22,
+  out of the opening ramp). Each needs a mockup before any code.
+  - **Split lessons into bites:** four or five words, then the sentences that use
+    them, then the next bite. Today's Learn screen is one long page — every word
+    card, then every sentence with its note open. *To settle:* how a bite's end is
+    shown, whether progress is saved per bite, and whether later stages want it too.
+    Each sentence already carries its lesson's words, so the grouping can probably be
+    worked out from the data rather than authored.
+  - **A two-minute starter before lesson 1:** a few phrases, and how tones and the
+    jyutping numbers work. The tone guide now sits at the bottom of every lesson
+    page, so a first-day learner meets the numbers long before the explanation. It
+    could be the first-run screen `PRODUCTISATION_REVIEW.md` B1 says is missing.
+- **Small app release after v184: easier listening and reading** (2026-12-22).
+  - **A gentler Slow, 85% speed in place of 75%** (DES-68, settled by William by
+    ear). `AUDIO_RATES.slow` in `app.js`. Normal stays exactly as recorded, and there
+    is no hidden slower default for early lessons.
+  - **Remember the speed.** It is held in memory only, so the app is back at Normal
+    each time it is opened.
+  - **Mark a line's new words as "new, just listen"** in the early stages, so a
+    learner knows which words they are not expected to know. `content-report.js`
+    already works them out per line. *Proposed, not decided;* mockup first.
 - **Revive the pattern drills — only if a feature wants them.** The 66 patterns
   and 150 drills of the removed Patterns/Drills feature are archived in
   `archive/patterns/` (2026-12-21), outside every check, so the live corpus moves

@@ -6,7 +6,7 @@ the visual rules in DESIGN_SYSTEM.md, the UX decisions in DESIGN_DECISIONS.md,
 the authoring rules in CONTENT_SPEC_TIER1.md and CONTENT_SPEC_TIER2.md, and the
 procedure in CONTENT_PLAYBOOK.md, which serves every tier.*
 
-Last updated: 2026-12-17 · sw.js at v180 · inventory derived from
+Last updated: 2026-12-22 (§3, the opening ramp) · sw.js at v183 · inventory derived from
 `node tools/content-report.js` (§2 not re-run since v156, except *Tier-2 spec compliance* and *Lesson rules*, run 2026-11-11; §3, §4, §6, §7 updated at v165–v166; lesson rules added to §2–§6 on 2026-11-11)
 
 ---
@@ -475,7 +475,7 @@ lesson that starts passing fails the check until its entry is deleted. The list
 only gets shorter.
 
 **Two additions for the early beginner path, enforced since v181** (decided by
-William on 2026-12-18; the reasoning is CONTENT_SPEC_TIER1.md §4.10 and
+William on 2026-12-18, the first widened 2026-12-22; the reasoning is CONTENT_SPEC_TIER1.md §4.10 and
 `docs/PROPOSAL-beginner-path.md`):
 
 - **The opening ramp.** In the beginner path's first three stages, a tier-1
@@ -490,9 +490,19 @@ William on 2026-12-18; the reasoning is CONTENT_SPEC_TIER1.md §4.10 and
   "Untaught" is measured as `content-report.js --untaught` does: the line split
   into words by its breakdown and the corpus word lists, a word counting as
   taught once a lesson at or before this one has it, or each of its characters,
-  as a word. A lesson's own words count as taught, so they help a line pass.
-  Latin letters are not counted, and a word in no word list is counted one
-  character at a time.
+  as a word. A lesson's own words count as taught, so they help a line pass —
+  **its phrases too, however the breakdown splits them** (since 2026-12-22; until
+  then 我唔明 (ngo5 m4 ming4) counted two untaught words in the lesson that
+  teaches it). Latin letters are not counted, and a word in no word list is
+  counted one character at a time.
+
+  **And no one line may hold too many new words,** since an average hides the line
+  that is nearly all new (2026-12-22): in stage 1, one in a sentence or the
+  learner's chat line and two in the other speaker's; in stages 2 and 3, two in
+  any line. Here a new word is counted as a learner meets it: 禮物 (lai5 mat6)
+  "present" is one, 想買 (soeng2 maai5) "want to buy" is two. **A stage's checkpoint
+  chat is held to its stage's chat limits.** The length aims and writing rules that
+  go with these are the tier-1 spec's §4.10; `--ramp` lists the lines.
 - **Stage-1 chats may run 4–6 lines,** with the hitch optional — so a stage-1
   lesson of 13 or more words needs 4 lines, not 8. The other rules do not
   change: in a lesson of 13 or more words a word may still be carried by a
@@ -500,8 +510,10 @@ William on 2026-12-18; the reasoning is CONTENT_SPEC_TIER1.md §4.10 and
 
 The ramp has a ratchet of its own, `RAMP_PENDING`: the seven lessons over their
 ceiling at v181 (Me You & Them, Yes/No & Politeness, Numbers, Useful Phrases,
-Asking Questions, Sentence Particles, Classifiers & Demonstratives), brought
-under in the path's P4. It works as `RETROFIT_PENDING` does.
+Asking Questions, Sentence Particles, Classifiers & Demonstratives), and four
+entries the 2026-12-22 limits added (Greetings, Everyday Verbs and Verb Tense, for
+one or two lines each, and First Words' checkpoint chat). All are brought under in
+the path's P4. It works as `RETROFIT_PENDING` does.
 
 ### Writing Chinese in English text
 

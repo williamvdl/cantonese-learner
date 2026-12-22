@@ -62,6 +62,11 @@ The same eleven steps serve a new topic and a retrofit, at any tier.
   lacks, then **read every existing sentence and chat line against the spec**
   and mark each *keep* or *rewrite*. The worklist counts; it does not judge. A
   retrofit is finished when the lesson would pass if authored new today.
+- *Any lesson or checkpoint chat in the Beginner path's first three stages:* the
+  **opening ramp** applies as well — short lines, few new words in each, building
+  from what has been taught, for a learner starting from nothing. The rule and its
+  limits are tier-1 spec §4.10; `node tools/content-report.js --ramp` shows where a
+  lesson stands.
 
 **2. Check the word list.** *(Author, with two reviewer sessions)* Before a
 sentence is written, the lesson's words are checked for the one fault no other
@@ -75,7 +80,8 @@ were covered by the 2026-11-13 audit and have not changed since.*
 **3. Write the scene card.** *(Author)* Five lines, before any Cantonese: who
 the two speakers are to each other, where they are, what the learner wants, one
 small hitch or choice, how it ends. Add the setting: home and family, everyday
-life, travel, or work.
+life, travel, or work. *In the opening ramp,* pick a scene the taught words can
+carry: a scene that needs new words is the usual reason a chat goes over.
 
 **4. Draft the lesson.** *(Author)* Compose in Cantonese; write the English
 second, as a gloss. Reuse a frame the app already has before inventing one.
@@ -102,7 +108,8 @@ watch-list until it is reworded or cleared.
 **5. Run the scripted checks on the draft.** *(Author)* The draft goes into a
 working copy of the data so the scripts can read it: `validate.js`,
 `jyutping-check.js` and `content-report.js --check`, then
-read the **Lesson rules** table and the tier's shape table for the lesson.
+read the **Lesson rules** table and the tier's shape table for the lesson, and
+`--ramp=<lesson>` for one in the opening ramp.
 Check every line against the house list. **Rebuild `data/char-jyutping.json`
 here too** (`build-char-jyutping.js`) before `jyutping-check.js` — new content
 can change a character's default reading, and at v170 that surfaced only at
@@ -192,8 +199,9 @@ playbook, made here.
 
 **Pass A — Say it yourself.**
 *Packet:* the scene card; the lesson's word list with meanings; each sentence's
-and chat line's **purpose**, numbered; who speaks each chat line. *Not the
-lesson's English glosses* — in the pilot those led the reviewer straight to the
+and chat line's **purpose**, numbered; who speaks each chat line; the level, with
+the length to aim for when the lesson is in the opening ramp (since 2026-12-22).
+*Not the lesson's English glosses* — in the pilot those led the reviewer straight to the
 draft's phrasing, and it agreed on 41 lines of 57.
 *Instruction:*
 > You are writing Cantonese lesson content as spoken in Hong Kong, for the
@@ -259,7 +267,8 @@ the Cantonese so word for word that it hands over the wording, that is a
 **Pass C — Rubric read.**
 *Packet:* the scene card; every line with Chinese, jyutping and English; the
 tier's length and difficulty limits from its spec; the house list; the codes
-below.
+below. A lesson in the opening ramp is marked, and the ramp's writing rules are
+in the limits (since 2026-12-22); the script has already counted its new words.
 *Instruction:*
 > Check each numbered line against the list. For each line answer PASS, or
 > FLAG with one code and one sentence of reason. Do not rewrite any line. Only

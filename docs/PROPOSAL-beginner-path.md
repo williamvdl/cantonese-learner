@@ -182,6 +182,10 @@ lesson; 人 (jan4) and 嘢 (je5) carried in the new lessons' sentences.
 
 ## 6. The ramp's ceilings — decided
 
+*Widened at P4's scoping, 2026-12-22: limits on the new words in one line, length
+aims and writing rules join the shares below. The rule as it now stands is the
+tier-1 spec's §4.10; this section is the record of how it began.*
+
 | Stage | Sentences | Chats |
 |---|---|---|
 | 1 · First Words | ≤ 25% untaught | ≤ 35% untaught |

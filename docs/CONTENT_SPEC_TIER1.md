@@ -5,7 +5,7 @@ Read this before authoring a new topic or retrofitting an existing tier-1
 lesson. `CONTENT.md` records what exists and what is planned; this file records
 how to build one. Its sibling is `CONTENT_SPEC_TIER2.md`.*
 
-Last updated: 2026-12-18 · sw.js at v180
+Last updated: 2026-12-22 · sw.js at v183
 
 > **Status: APPROVED by William, 2026-11-12.** Tier 1 had never had a written
 > spec — CONTENT.md §3 only described what was built. This is the first one,
@@ -136,19 +136,51 @@ drift. Everything else in this file is the part that is particular to tier 1.
    beginner absorbs it. *Decided 2026-11-12.*
 9. **A `bd` breakdown on every sentence**, covering every token. *As built:*
    every sentence has one.
-10. **The opening ramp: stages 1 and 2 build mostly from taught words.** In the
-    path's first two stages (lessons 1–10), sentences and chats lean on words
-    the learner has already been taught — this lesson's or an earlier one's —
-    and the share of words not yet taught rises gently: lowest in stage 1, near
-    the rest of the path by the end of stage 2. It sharpens rule 7 for those
-    stages; rule 7 still holds everywhere. *Approved in principle 2026-12-18
-    (William: "some subtle ramp in difficulty is worthwhile for the first couple
-    of stages").*
+10. **The opening ramp: the path's first three stages (lessons 1–13) start short
+    and light, and grow.** They are written for someone with no Cantonese at all,
+    who should finish a lesson feeling they can do it. It sharpens rules 1 and 7
+    for those stages; both still hold everywhere. *Decided 2026-12-18 as a limit on
+    untaught words, and widened 2026-12-22 (William): a share alone passed lines
+    that were nearly all new words, and said nothing about length.*
 
-    **Measured, not judged by eye:** `node tools/content-report.js --untaught`
-    splits every line into words and counts those not yet taught at that point
-    in the path. **Baseline at v180** — the share of words untaught, median per
-    lesson:
+    | | Stage 1 · First Words | Stages 2–3 · Building Sentences, Talking About Time | |
+    |---|---|---|---|
+    | **Sentences:** untaught share of the lesson | ≤ 25% | ≤ 35% | Enforced |
+    | New words in any one sentence | 1 | 2 | Enforced |
+    | Length to aim for | 6 syllables | 8 | Reported |
+    | **Chat:** untaught share of the chat | ≤ 35% | ≤ 45% | Enforced |
+    | New words in a line — the learner's / the other speaker's | 1 / 2 | 2 / 2 | Enforced |
+    | Length to aim for — the learner's / the other speaker's | 6 / 8 syllables | 8 / 9 | Reported |
+
+    A stage's checkpoint chat is held to its stage's chat limits. The learner's own
+    lines are the lightest, because saying a line is harder than following one. Past
+    the length aim is fine for a line with nothing new in it — a phone number, or
+    佢哋係我嘅朋友。 (keoi5 dei6 hai6 ngo5 ge3 pang4 jau5.) "They are my friends."
+
+    **Four writing rules go with it,** judged at drafting and review:
+
+    - **A new word is a thing you can picture, or a final particle.** Never grammar
+      a later lesson teaches — no tense marker before Verb Tense.
+    - **One idea a line.** A beginner should be able to say it back after hearing it
+      twice.
+    - **Easiest first.** A lesson's sentences run from its lightest to its heaviest,
+      and no lesson opens on a hard one. Audio is filed by sentence ID, so
+      reordering needs no new audio.
+    - **What stage 1 teaches comes back** by the end of stage 3, in a later lesson or
+      a checkpoint chat. At v183, 20 of its 68 words do not.
+
+    **Two small words are taught early for this,** from v184 (William, 2026-12-22): 呀 (aa3) in
+    Greetings and 個 (go3) in Numbers, because nearly every early line leans on them.
+    Both keep their place in Sentence Particles and Classifiers. A final particle no
+    lesson has taught yet still counts as a new word, with no exemption.
+
+    **Measured, not judged by eye:** `node tools/content-report.js --ramp` lists every
+    line over a limit or past an aim, `--ramp=<lesson>` shows all of a lesson's lines,
+    and `--untaught` gives the shares along the whole path. *Taught* means in the word
+    list of this lesson or an earlier one, or inside a phrase one of them teaches,
+    however the breakdown splits it.
+
+    **Where it started.** At v180 the share of words untaught, median per lesson, was:
 
     | Lessons | Sentences | Chats |
     |---|---|---|
@@ -156,21 +188,12 @@ drift. Everything else in this file is the part that is particular to tier 1.
     | 6–10 (stage 2) | 43% | 51% |
     | 11–41 | 28% | 37% |
 
-    So the path is hardest where the learner knows least. **The cause is
+    So the path was hardest where the learner knew least. **The cause was
     mostly a gap, not careless lines:** the commonest untaught words in lessons
     1–10 include everyday verbs that no lesson teaches as words — 嚟 (lai4)
     "come", 去 (heoi3) "go", 坐 (co5) "sit", 有 (jau5) "have", 食 (sik6) "eat",
     叫 (giu3) "be called" — and glue that arrives late, like 喺 (hai2) "at",
-    taught at lesson 30. Final particles such as 呀 (aa3) count too until
-    Sentence Particles, lesson 7.
-
-    **The ceilings — decided 2026-12-18 (William), for the new path in
-    `docs/PROPOSAL-beginner-path.md`:**
-
-    | Stage | Sentences | Chats |
-    |---|---|---|
-    | 1 · First Words | ≤ 25% untaught | ≤ 35% untaught |
-    | 2 · Building Sentences and 3 · Talking About Time | ≤ 35% | ≤ 45% |
+    taught at lesson 30.
 
     **Stage-1 chats may run 4–6 lines**, with the hitch (§5.6) optional — an
     exception to the lesson rules' 8 lines for a lesson of 13 or more words
@@ -178,10 +201,9 @@ drift. Everything else in this file is the part that is particular to tier 1.
     taught, so they help a line pass; in a lesson of 13 or more words a word may
     be carried by a sentence instead of the chat. **Enforced since v181**,
     the path release that made the new stages: `content-report.js --check`
-    holds each lesson in them to its ceiling, with the lessons still over it
-    on a ratchet, `RAMP_PENDING`, until the path's P4; the rule is stated in
-    CONTENT.md §3. The stages named here are the new path's, which spans
-    lessons 1–12 at v181 and 1–13 once P2 adds When & How Long.
+    holds each lesson in them to its shares, and since 2026-12-22 each line to its
+    new words, with what is still over on a ratchet, `RAMP_PENDING`, until the
+    path's P4 (v184). CONTENT.md §3 states how the count works.
 
 ---
 
@@ -226,10 +248,11 @@ drift. Everything else in this file is the part that is particular to tier 1.
     travel, or work — and no two lessons share a scene. *Decided 2026-11-12.
     Needs a field in the data and is not built yet; until it is, the setting is
     stated on the scene card.*
-11. **In stages 1 and 2, the opening ramp applies to the chat too** — §4.10.
-    It is where the gap is widest: Me You & Them's chat is 54% untaught words
-    against 9% in its sentences, because a hitch needs verbs and tense a
-    first-lesson learner has not met.
+11. **In stages 1 to 3 the opening ramp applies to the chat too, and to the
+    stage's checkpoint chat** — §4.10. It is where the gap is widest, because a
+    hitch pulls in verbs and tense the learner has not met. **Fit the scene to the
+    words, not the other way round:** if a line needs three new words, change what
+    happens.
 
 ---
 
@@ -241,7 +264,12 @@ drift. Everything else in this file is the part that is particular to tier 1.
 2. **A sentence note says one thing**, about the lesson word or the frame, in
    plain language. *As built:* 185 of 212 sentences (87%) have one.
 3. **No note for the sake of it.** A sentence with nothing to explain gets none.
-4. **House style** — `<strong>` for the single key term, and every Chinese term
+4. **In stages 1 and 2, a sentence note is about 20 English words at most** and
+   makes one point. Notes sit open under every sentence, so on a first lesson they
+   are most of the page. They stay open: the nuance is worth having, and a beginner
+   may never open a closed one. *Decided 2026-12-22 (William); 45 of the 108 were
+   longer.*
+5. **House style** — `<strong>` for the single key term, and every Chinese term
    as characters then jyutping in brackets — is CONTENT.md §3, *Writing Chinese
    in English text*. Not restated here.
 
@@ -264,11 +292,16 @@ the written-form scan that would hold it is proposed, not built
 **Lesson rules — enforced.** Sentence count, word use, on-topic sentences and
 the chat's share of the words. `--check` fails a new lesson that breaks one.
 
-**Untaught words — reported, not yet enforced.** `--untaught` gives each
+**The opening ramp — enforced, in the path's first three stages** (§4.10): each
+lesson's untaught shares since v181; the new words in any one line, and the
+checkpoint chats, since 2026-12-22. `--ramp` lists the lines, and reports what is
+not enforced: length, a lesson that opens on a hard sentence, long notes, and
+stage-1 words that do not come back.
+
+**Untaught words — reported for the whole path.** `--untaught` gives each
 lesson's share of words not yet taught, in path order, and the commonest of
 them with where each is taught, if anywhere. `--order=a,b,c` measures a
-proposed beginner order before anyone commits to it. It fails nothing until the
-opening ramp's ceilings are set (§4.10).
+proposed beginner order before anyone commits to it.
 
 **Tier-1 shape — reported, never enforced.** Because the length rules are a
 guide with exceptions, nothing in this table can fail a check. It counts, and
@@ -342,6 +375,17 @@ Greetings rewrite to set phrases a first lesson can carry, not on its own.
 Later the same day, William settled the rest of the proposal — four new
 lessons, stage 2 split, the time words regrouped — and the ceilings in §4.10,
 with stage-1 chats of 4–6 lines.
+
+**2026-12-22. The ramp widened, at P4's scoping.** William asked whether it was only
+a count of untaught words, and whether early lines should also be short, sharp and
+easy to take in, for a learner starting from nothing. Tested against stages 1 and 2,
+the share alone was too thin: 14 of stage 1's 42 chat lines held three or more
+untaught words, hidden by the average, and a typical stage-1 sentence was 5
+syllables against 6 after stage 3. Decided: limits on the new words in one line, for
+sentences and chats alike; length aims by stage; the four writing rules; 呀 (aa3) and
+個 (go3) taught early; and shorter notes. **Two ideas dropped after discussion:**
+closing the notes by default, since they carry the nuance, and a slower default speed
+for early lessons — one speed setting, with a gentler Slow instead (DES-68).
 
 ---
 
